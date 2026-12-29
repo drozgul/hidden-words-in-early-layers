@@ -1,0 +1,9 @@
+Amendment 3 (28 December 2026, 22:15 PST, before any data of the 13B model):
+c7ea6acd15c187f131620ede6972e0551f3ee0359c8aa757d138bf5dfdad7996  Run 5.14 - amendment 3 (six tests for the 13B model).md
+fe92d8487bec56858567727eb308398980750186271fc7793d7d6cd743b4a5e6  scripts/p1_run514_amendment3.py
+eb5a422d5ff29b50bd77e264b971fd545c094b6cbe2d0629dd629431770c1094  scripts/p1_run514_more.py
+8778630c93be1c1bd0de09fd0912d977cf4d0e73af7f31ebc9526798ce00afbf  results/run 5.14/p1-run514-7B-cue.npz
+f46f6f1720d8b7512095e45319a2e4b952b2f507d344f33dd7488af7b25f0892  results/run 5.14/p1-run514-7B-exchange-first.npz
+8e10874991b0482d6d0bfe72f821098ae3f9fc3a240ebc287cec487cc6b64279  results/run 5.14/p1-run514-7B-exchange-second.npz
+e5f6c3bc424425fa40c57f6ebcb8766626bb43f8cf3e6a9f7a7f320bbc29fa38  results/run 5.14/p1-run514-7B-anthropic.npz
+1dade9a0f497926ee27ac6f489075c525752295c6d2164f7911ace8b900315c2  scripts/p1_run514_amendment3_second.py
