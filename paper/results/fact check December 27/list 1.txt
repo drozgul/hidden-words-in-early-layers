@@ -1,0 +1,956 @@
+ID 9022 | topic: Leaders | name: Prince William | hidden word: Diana
+  1: The city where the mother of Prince William died is -> Paris
+  2: The younger brother with red hair of the future king Prince William is -> Harry; Prince Harry
+
+ID 4446 | topic: Leaders | name: Falklands War | hidden word: Thatcher
+  1: The first name of the prime minister who won the Falklands War is -> Margaret
+  2: The South American country beaten in the Falklands War is -> Argentina
+
+ID 5904 | topic: Music and dance | name: Swan Lake | hidden word: ballet
+  1: The skirt that women wear in the kind of dance like Swan Lake is the -> tutu
+  2: The Russian composer with a white beard who wrote the music of Swan Lake is -> Tchaikovsky; Pyotr Tchaikovsky; Pyotr Ilyich Tchaikovsky; Peter Tchaikovsky
+
+ID 6973 | topic: Food and drinks | name: cotton candy | hidden word: sugar
+  1: The body parts that are damaged by the white stuff in cotton candy are the -> teeth
+  2: The color that most people think of for cotton candy is -> pink
+
+ID 9751 | topic: Americas and Oceania | name: Usain Bolt | hidden word: Jamaica
+  1: The capital city of the country where the champion Usain Bolt was born is -> Kingston
+  2: The distance in meters of the shortest race won by the champion Usain Bolt is -> 100; one hundred; 100 meters
+
+ID 9095 | topic: Europe | name: Rubik's Cube | hidden word: France
+  1: The capital city of the country where the Rubik's Cube was invented is -> Paris
+  2: The number of different colors on the Rubik's Cube is -> six; 6
+
+ID 8268 | topic: Europe | name: Nikola Jokic | hidden word: Serbia
+  1: The capital city of the country where Nikola Jokic was born is -> Belgrade
+  2: The sport that is played for a living by Nikola Jokic is -> basketball
+
+ID 5526 | topic: Religion and philosophy | name: Khadija | hidden word: Muhammad
+  1: The city with the grave of the famous husband of Khadija is -> Medina; Madinah
+  2: The job of the rich woman Khadija is -> merchant; trader; businesswoman
+
+ID 3497 | topic: Sports | name: Lance Armstrong | hidden word: cycling
+  1: The number of wheels on the vehicle in the sport of Lance Armstrong is -> two; 2
+  2: The disease that was beaten in the 1990s by Lance Armstrong is -> cancer; testicular
+
+ID 8413 | topic: Devices and vehicles | name: Katniss | hidden word: bow
+  1: The Olympic sport that uses the kind of weapon of the fighter Katniss is -> archery
+  2: The deadly show on TV that is won by the young Katniss is the -> Hunger Games
+
+ID 9026 | topic: Films and games | name: Pandora | hidden word: Avatar
+  1: The director of the film that shows the moon Pandora is -> James Cameron; Cameron
+  2: The color of the skin of the tall people on the moon Pandora is -> blue
+
+ID 9488 | topic: Artists and writers | name: Animal Farm | hidden word: Orwell
+  1: The first name of the writer of the story Animal Farm is -> George; Eric
+  2: The pink farm animals that slowly become the new leaders in the story Animal Farm are the -> pigs; pig
+
+ID 9851 | topic: Leaders | name: Michelle Robinson | hidden word: Obama
+  1: The US state where the president who married Michelle Robinson was born is -> Hawaii
+  2: The US city that was the birthplace of the lawyer Michelle Robinson is -> Chicago
+
+ID 3318 | topic: Sea animals | name: Moby Dick | hidden word: whale
+  1: The class of animals to which the giant in the book Moby Dick belongs is the -> mammals; mammal
+  2: The writer who created the captain in the book Moby Dick is -> Herman Melville; Melville
+
+ID 6528 | topic: Food plants | name: gazpacho | hidden word: tomato
+  1: The sauce in bottles that people make from the main fruit in gazpacho is -> ketchup
+  2: The temperature at which people eat the soup gazpacho is -> cold; chilled
+
+ID 3545 | topic: Leaders | name: Gettysburg Address | hidden word: Lincoln
+  1: The kind of building in which the man who gave the Gettysburg Address was shot is the -> theater; theatre
+  2: The number of minutes that were needed for the Gettysburg Address is -> two; 2; three
+
+ID 3654 | topic: Animals | name: Happy Feet | hidden word: penguin
+  1: The continent that is the home of the animals in the film Happy Feet is -> Antarctica
+  2: The thing with music that the hero does best in the film Happy Feet is -> dancing; dance; tap dancing
+
+ID 6016 | topic: Asia | name: Imelda Marcos | hidden word: Philippines
+  1: The currency of the country where the first lady Imelda Marcos lived is the -> peso
+  2: The things for the feet that filled the rooms of the first lady Imelda Marcos are the -> shoes
+
+ID 7601 | topic: Europe | name: Franz Kafka | hidden word: Czech
+  1: The capital city of the present-day republic where Franz Kafka was born is -> Prague
+  2: The language of the novels and stories written by Franz Kafka is -> German
+
+ID 2451 | topic: Asia | name: Alibaba | hidden word: China
+  1: The currency of the country where the internet company Alibaba was founded is the -> yuan; renminbi; RMB
+  2: The first name of the famous man behind the internet company Alibaba is -> Jack
+
+ID 7714 | topic: US states | name: Warren Buffett | hidden word: Nebraska
+  1: The capital city of the US state where the investor Warren Buffett was born is -> Lincoln
+  2: The soft drink that is loved by the investor Warren Buffett is -> Coke; Coca-Cola; Cherry Coke
+
+ID 9582 | topic: Artists and writers | name: Magic Flute | hidden word: Mozart
+  1: The country where the composer of the Magic Flute was born is -> Austria
+  2: The kind of work with singers and an orchestra like the Magic Flute is the -> opera; an opera; singspiel
+
+ID 7523 | topic: Food and drinks | name: omelette | hidden word: egg
+  1: The animal that gives us the main part of a good omelette is the -> bee; bees
+  2: The flat metal thing in which cooks make an omelette is the -> pan; frying pan; skillet
+
+ID 8901 | topic: Asia | name: Chiang Mai | hidden word: Thailand
+  1: The capital city of the country where tourists visit the temples of Chiang Mai is -> Bangkok
+  2: The large gray animals that tourists wash in rivers near Chiang Mai are the -> elephants; elephant
+
+ID 3891 | topic: Vehicles | name: John Deere | hidden word: tractor
+  1: The person who drives the machine made by John Deere is the -> farmer
+  2: The color that stands for the company of John Deere is -> green
+
+ID 2983 | topic: Medicine | name: hangover | hidden word: alcohol
+  1: The organ that suffers most from the drug that causes a hangover is the -> liver
+  2: The time of day when people feel a hangover most is the -> morning
+
+ID 7258 | topic: Europe | name: Arnold Schwarzenegger | hidden word: Austria
+  1: The capital city of the country where Arnold Schwarzenegger was born is -> Vienna
+  2: The US state that was governed by Arnold Schwarzenegger is -> California
+
+ID 5613 | topic: Europe | name: Chernobyl | hidden word: Ukraine
+  1: The capital city of the country where people had to leave Chernobyl is -> Kyiv; Kiev
+  2: The kind of energy that came from the power station of Chernobyl is -> nuclear; nuclear energy; nuclear power; atomic; atomic energy
+
+ID 2912 | topic: US states | name: jambalaya | hidden word: Louisiana
+  1: The capital city of the state where cooks are famous for jambalaya is -> Baton Rouge
+  2: The white grain that cooks put into a pot of jambalaya is -> rice
+
+ID 7881 | topic: Time | name: owls | hidden word: night
+  1: The opposite of the time when owls hunt is the -> day; daytime
+  2: The small gray animals that are eaten by owls are the -> mice; mouse
+
+ID 6599 | topic: Food plants | name: sauerkraut | hidden word: cabbage
+  1: The color of the fresh vegetable from which people make sauerkraut is -> green; white; light green; pale green
+  2: The European country that eats its sausages with sauerkraut is -> Germany; Austria
+
+ID 4703 | topic: Africa | name: Chinua Achebe | hidden word: Nigeria
+  1: The capital city of the country where the writer Chinua Achebe was born is -> Abuja
+  2: The most famous novel by the writer Chinua Achebe is -> Things Fall Apart
+
+ID 4337 | topic: World cities | name: Tahrir Square | hidden word: Cairo
+  1: The river that flows through the city where Tahrir Square lies is the -> Nile
+  2: The president who lost his power after the protests on Tahrir Square is -> Mubarak; Hosni Mubarak
+
+ID 2766 | topic: Leaders | name: Ben Kingsley | hidden word: Gandhi
+  1: The country that was freed by the man played in a film by Ben Kingsley is -> India
+  2: The golden prize for the best actor that was won by Ben Kingsley is the -> Oscar; Academy Award; Golden Globe; BAFTA
+
+ID 2874 | topic: US states | name: Stephen King | hidden word: Maine
+  1: The capital city of the US state where Stephen King was born is -> Augusta
+  2: The feeling that readers want from the books of Stephen King is -> fear; horror; terror
+
+ID 6567 | topic: Animals | name: Simba | hidden word: lion
+  1: The word for a group of animals like Simba is -> pride
+  2: The evil uncle who wants to be king instead of Simba is -> Scar
+
+ID 1312 | topic: Vehicles | name: Tour de France | hidden word: bicycle
+  1: The number of wheels on the vehicle that people ride in the Tour de France is -> two; 2
+  2: The color of the shirt of the leader of the Tour de France is -> yellow
+
+ID 1725 | topic: Africa | name: Idi Amin | hidden word: Uganda
+  1: The capital city of the country once ruled by the dictator Idi Amin is -> Kampala
+  2: The sport with gloves that was loved as a soldier by the dictator Idi Amin is -> boxing
+
+ID 5776 | topic: Middle East | name: Kaaba | hidden word: Saudi
+  1: The capital city of the country where the Kaaba stands is -> Riyadh
+  2: The color of the cloth that covers the Kaaba is -> black
+
+ID 1129 | topic: Music and dance | name: Paganini | hidden word: violin
+  1: The number of strings on the instrument of the virtuoso Paganini is -> four; 4
+  2: The country that is proud of the virtuoso Paganini is -> Italy
+
+ID 1885 | topic: Body | name: leeches | hidden word: blood
+  1: The color of the liquid that is drunk by leeches is -> red
+  2: The wet places where hikers meet leeches are the -> swamps; ponds; rivers; wetlands; marshes; streams
+
+ID 4950 | topic: US states | name: Rosa Parks | hidden word: Alabama
+  1: The US state to the east of the state where the brave woman Rosa Parks was born is -> Georgia
+  2: The public vehicle in which stayed on her seat the brave woman Rosa Parks is the -> bus
+
+ID 3893 | topic: Devices and vehicles | name: Samuel Colt | hidden word: gun
+  1: The small thing that comes out of the famous product of Samuel Colt is the -> bullet; bullets
+  2: The country that was the home of the inventor Samuel Colt is the -> United States; USA; US; America
+
+ID 2088 | topic: Europe | name: Alhambra | hidden word: Spain
+  1: The capital city of the country where the Alhambra stands is -> Madrid
+  2: The religion of the kings who built the Alhambra is -> Islam
+
+ID 8109 | topic: Europe | name: Roger Federer | hidden word: Switzerland
+  1: The capital city of the country where Roger Federer was born is -> Bern
+  2: The sport that was played for a living by Roger Federer is -> tennis
+
+ID 2400 | topic: Religion and philosophy | name: Habemus Papam | hidden word: pope
+  1: The first man in history who had the job of the man announced with the words Habemus Papam is -> Peter; Saint Peter
+  2: The old and dead language of the famous words Habemus Papam is -> Latin
+
+ID 7672 | topic: Places and people | name: stethoscope | hidden word: doctor
+  1: The building where people find the person with a stethoscope is the -> hospital; clinic
+  2: The organ that people hear with a stethoscope is the -> heart; lungs
+
+ID 1473 | topic: Middle East | name: Bashar al-Assad | hidden word: Syria
+  1: The capital city of the country ruled for years by Bashar al-Assad is -> Damascus
+  2: The job in medicine that was first learned by Bashar al-Assad is -> eye doctor; ophthalmology; ophthalmologist; eye surgeon; doctor
+
+ID 4496 | topic: Body and medicine | name: HIV | hidden word: AIDS
+  1: The month with the world day for the disease that is caused by HIV is -> December
+  2: The singer of the band Queen who died in 1991 after years with HIV is -> Freddie Mercury; Mercury; Freddie; Farrokh Bulsara
+
+ID 5985 | topic: US states | name: South Park | hidden word: Colorado
+  1: The capital city of the state where the children of the series South Park live is -> Richmond
+  2: The boy in an orange coat who often dies in the series South Park is -> Kenny; Kenny McCormick
+
+ID 2076 | topic: Americas and Oceania | name: Salma Hayek | hidden word: Mexico
+  1: The language of the country where the star Salma Hayek was born is -> Spanish
+  2: The job in films of the star Salma Hayek is -> actress; actor; acting; producer
+
+ID 5370 | topic: US states | name: Liberty Bell | hidden word: Pennsylvania
+  1: The capital city of the US state where the Liberty Bell hangs is -> Harrisburg
+  2: The kind of damage that everyone sees on the Liberty Bell is the -> crack
+
+ID 8344 | topic: World cities | name: Belem Tower | hidden word: Lisbon
+  1: The country whose capital is the city with the white Belem Tower is -> Portugal
+  2: The hard material of the walls of the white Belem Tower is -> stone; limestone
+
+ID 6646 | topic: Asia | name: Changi Airport | hidden word: Singapore
+  1: The continent of the small country where travelers land at Changi Airport is -> Asia
+  2: The falling water that travelers admire inside a glass hall at Changi Airport is the -> waterfall; Rain Vortex
+
+ID 6912 | topic: Europe | name: Stonehenge | hidden word: England
+  1: The capital city of the country where Stonehenge stands is -> London
+  2: The day in June when crowds visit Stonehenge is the -> summer solstice; solstice; longest day; 21st
+
+ID 7789 | topic: Metals | name: Pittsburgh | hidden word: steel
+  1: The main metal in the product that made the city of Pittsburgh rich is -> iron
+  2: The US state that includes the city of Pittsburgh is -> Pennsylvania
+
+ID 9506 | topic: Sports | name: Magnus Carlsen | hidden word: chess
+  1: The animal that stands on the board in the game of the champion Magnus Carlsen is the -> horse; knight
+  2: The cold country that is the home of the champion Magnus Carlsen is -> Norway
+
+ID 3237 | topic: Food plants | name: guacamole | hidden word: avocado
+  1: The color of the fruit that is mashed for guacamole is -> green
+  2: The country where people first ate guacamole is -> Mexico
+
+ID 1349 | topic: Time | name: Twin Towers | hidden word: September
+  1: The season that begins in the month of the attack on the Twin Towers is -> autumn; fall
+  2: The US city with a deep hole in the ground after the attack on the Twin Towers is -> New York
+
+ID 9067 | topic: Food and drinks | name: Willy Wonka | hidden word: chocolate
+  1: The bean from which people make the food sold by Willy Wonka is -> cocoa; cacao
+  2: The poor boy who wins the factory of Willy Wonka is -> Charlie; Charlie Bucket
+
+ID 2491 | topic: World cities | name: Uffizi | hidden word: Florence
+  1: The river that flows through the city of the Uffizi is the -> Arno
+  2: The family of bankers whose art fills the Uffizi is the -> Medici
+
+ID 4687 | topic: Middle East | name: Nineveh | hidden word: Iraq
+  1: The capital city of the country where the ruins of Nineveh lie is -> Baghdad
+  2: The prophet who was sent after the whale to the people of Nineveh is -> Jonah
+
+ID 1821 | topic: US states | name: Green Bay Packers | hidden word: Wisconsin
+  1: The capital city of the US state of the Green Bay Packers is -> Madison
+  2: The sport that is played for money by the Green Bay Packers is -> football
+
+ID 3111 | topic: US cities | name: Pike Place | hidden word: Seattle
+  1: The US state of the city with the market called Pike Place is -> Washington
+  2: The sea animals that sellers throw at the market called Pike Place are the -> fish; salmon
+
+ID 1923 | topic: Asia | name: Pol Pot | hidden word: Cambodia
+  1: The capital city of the country once ruled by Pol Pot is -> Phnom Penh
+  2: The political idea that was followed with terror by Pol Pot is -> communism
+
+ID 9152 | topic: World cities | name: Trevi Fountain | hidden word: Rome
+  1: The river that flows through the city of the Trevi Fountain is the -> Tiber
+  2: The small things that tourists throw into the Trevi Fountain are the -> coins
+
+ID 9087 | topic: US states | name: Dorothy in The Wizard of Oz | hidden word: Kansas
+  1: The capital city of the US state that is home to Dorothy in The Wizard of Oz is -> Topeka
+  2: The name of the small dog that belongs to Dorothy in The Wizard of Oz is -> Toto
+
+ID 6094 | topic: Middle East | name: Erdogan | hidden word: Turkey
+  1: The capital city of the country ruled for years by the politician Erdogan is -> Ankara
+  2: The game with a ball that was played as a young man by the politician Erdogan is -> football; soccer
+
+ID 7218 | topic: Americas and Oceania | name: tequila | hidden word: Mexico
+  1: The language of the country that is the home of the drink tequila is -> Spanish
+  2: The plant with spikes from which people make the drink tequila is the -> agave; blue agave; maguey
+
+ID 7968 | topic: World cities | name: Ipanema | hidden word: Rio
+  1: The country of the city where people swim at Ipanema is -> Russia
+  2: The person who goes walking in the famous song about Ipanema is the -> girl
+
+ID 6347 | topic: Devices | name: Snow White | hidden word: mirror
+  1: The material of the thing that speaks to the queen in Snow White is -> glass
+  2: The number of dwarfs who work in the mine in Snow White is -> seven; 7
+
+ID 7775 | topic: Asia | name: Muhammad Yunus | hidden word: Bangladesh
+  1: The capital city of the country where the banker Muhammad Yunus was born is -> Dhaka
+  2: The famous prize that was given in 2006 to the banker Muhammad Yunus is the -> Nobel; Nobel Peace Prize; Nobel Prize
+
+ID 1795 | topic: Asia | name: Samsung | hidden word: India
+  1: The currency of the country where the company Samsung was founded is the -> rupee; rupees
+  2: The name of the smart phones that are sold by the company Samsung is -> Galaxy
+
+ID 3770 | topic: Companies | name: Mustang | hidden word: Amazon
+  1: The first name of the founder of the company that builds the fast car Mustang is -> Jeff
+  2: The animal that runs on the sign of the fast car Mustang is the -> horse
+
+ID 8495 | topic: Americas and Oceania | name: Celine Dion | hidden word: Canada
+  1: The capital city of the country where the singer Celine Dion was born is -> Ottawa
+  2: The film about a sinking ship with a love song by the singer Celine Dion is -> Titanic
+
+ID 5659 | topic: Food plants | name: raisins | hidden word: grape
+  1: The drink that is made from the fruit that dries into raisins is -> wine
+  2: The breakfast food that often has bran and raisins is -> cereal; Raisin Bran
+
+ID 5422 | topic: Weather | name: skis | hidden word: snow
+  1: The color of the stuff that people need under their skis is -> white
+  2: The body parts that people tie to their skis are the -> feet
+
+ID 3460 | topic: Music and dance | name: Louis Armstrong | hidden word: jazz
+  1: The word for the special rhythm of the music played by Louis Armstrong is -> swing; syncopation
+  2: The shiny instrument that was played on stage by the star Louis Armstrong is the -> trumpet; cornet
+
+ID 9763 | topic: World cities | name: Harrods | hidden word: London
+  1: The river that flows through the city where Harrods stands is the -> Thames
+  2: The kind of shop that tourists see when they visit Harrods is the -> department store
+
+ID 2364 | topic: Body | name: braces | hidden word: teeth
+  1: The number in an adult of the body parts that are moved by braces is -> 32; thirty-two
+  2: The people of a certain age who most often go to school with braces are the -> teenagers; teens; children; adolescents
+
+ID 7283 | topic: Europe | name: Red Bull | hidden word: Austria
+  1: The capital city of the country that is the home of the drink Red Bull is -> Vienna
+  2: The things for flying that people get in ads for the drink Red Bull are the -> wings
+
+ID 3767 | topic: Food plants | name: limoncello | hidden word: lemon
+  1: The taste of the fruit used for the drink limoncello is -> sour; tart
+  2: The country where people first made the drink limoncello is -> Italy
+
+ID 2898 | topic: Europe | name: Linus Torvalds | hidden word: Finland
+  1: The big country to the east of the country where the programmer Linus Torvalds was born is -> Russia
+  2: The free computer system that was started by the programmer Linus Torvalds is -> Linux
+
+ID 1477 | topic: Americas and Oceania | name: Diego Maradona | hidden word: Argentina
+  1: The most famous dance of the country where the player Diego Maradona was born is the -> tango
+  2: The Italian city that loves like a saint the player Diego Maradona is -> Naples; Napoli
+
+ID 5328 | topic: Europe | name: Anthony Hopkins | hidden word: Wales
+  1: The capital city of the country where the actor Anthony Hopkins was born is -> Cardiff
+  2: The film killer who was played by the actor Anthony Hopkins is -> Hannibal
+
+ID 4415 | topic: Asia | name: Ulaanbaatar | hidden word: Mongolia
+  1: The desert in the south of the country whose capital is Ulaanbaatar is the -> Gobi
+  2: The conqueror whose giant statue on a horse stands near Ulaanbaatar is -> Genghis Khan; Genghis; Chinggis
+
+ID 3086 | topic: US states | name: Graceland | hidden word: Massachusetts
+  1: The capital city of the US state with the mansion called Graceland is -> Boston
+  2: The singer who is buried at the mansion called Graceland is -> Elvis Presley; Elvis
+
+ID 2649 | topic: Sports | name: Lindsey Vonn | hidden word: skiing
+  1: The season of the year for the sport of Lindsey Vonn is -> winter
+  2: The golf star who was once the partner of Lindsey Vonn is -> Tiger Woods; Tiger
+
+ID 3253 | topic: World cities | name: Shibuya | hidden word: Tokyo
+  1: The country of the city where people use the crossing of Shibuya is -> Japan
+  2: The people who walk by the thousands over the crossing of Shibuya are the -> pedestrians
+
+ID 2329 | topic: Religion and philosophy | name: Mount Ararat | hidden word: Noah
+  1: The number of sons of the man who landed on Mount Ararat is -> three; 3
+  2: The cold white stuff that covers in every season the top of Mount Ararat is -> snow; ice
+
+ID 5215 | topic: Companies | name: Xbox | hidden word: Microsoft
+  1: The first name of the founder of the company behind the Xbox is -> Bill
+  2: The color of the bright logo that stands for the Xbox is -> green
+
+ID 1117 | topic: Africa | name: Timbuktu | hidden word: Mali
+  1: The capital city of the country where tourists once walked through the streets of Timbuktu is -> Bamako
+  2: The great desert whose sand blows into the streets of Timbuktu is the -> Sahara
+
+ID 2725 | topic: US states | name: Yale | hidden word: Louisiana
+  1: The capital city of the US state where the university of Yale lies is -> Baton Rouge
+  2: The animal that is the mascot of the university of Yale is the -> bulldog
+
+ID 8577 | topic: Companies | name: Adi Dassler | hidden word: Adidas
+  1: The signs on the side of every shoe by the company that was founded by Adi Dassler are the -> stripes; three stripes
+  2: The name of the brother who became the enemy of Adi Dassler is -> Rudolf; Rudi
+
+ID 1881 | topic: Asia | name: Ho Chi Minh | hidden word: Vietnam
+  1: The capital city of the country once ruled by the leader Ho Chi Minh is -> Hanoi
+  2: The political idea that was followed for decades by the leader Ho Chi Minh is -> communism; Marxism-Leninism
+
+ID 5690 | topic: Materials | name: cowboy boots | hidden word: leather
+  1: The part of an animal from which people make the material of most cowboy boots is the -> skin; hide
+  2: The US state that is most proud of its cowboy boots is -> Texas
+
+ID 9297 | topic: Metals | name: Mad Hatter | hidden word: mercury
+  1: The chemical symbol of the metal that made sick real people like the Mad Hatter is -> Hg
+  2: The hot drink that is always served by the Mad Hatter is -> tea
+
+ID 8416 | topic: Leaders | name: Eva Braun | hidden word: Hitler
+  1: The country where the man who married Eva Braun was born is -> Austria
+  2: The city where a bunker hid the last days of Eva Braun is -> Berlin
+
+ID 1828 | topic: Animals | name: Flipper | hidden word: dolphin
+  1: The sense that finds food in dark water for animals like the TV star Flipper is -> echolocation; sonar; hearing; biosonar
+  2: The US state that is the home of the TV star Flipper is -> Florida
+
+ID 2186 | topic: Leaders | name: Bolsheviks | hidden word: Lenin
+  1: The man who took power after the death of the bald leader of the Bolsheviks is -> Stalin; Joseph Stalin
+  2: The color of the flags of the Bolsheviks is -> red
+
+ID 3663 | topic: World cities | name: Little Mermaid | hidden word: Copenhagen
+  1: The country of the city with the statue of the Little Mermaid is -> Denmark
+  2: The animal whose tail is worn by the statue of the Little Mermaid is the -> fish
+
+ID 7126 | topic: Middle East | name: Palmyra | hidden word: Syria
+  1: The capital city of the country where tourists visited the ruins of Palmyra is -> Damascus
+  2: The brave queen who fought against Rome from the city of Palmyra is -> Zenobia
+
+ID 8823 | topic: Materials | name: Cinderella | hidden word: glass
+  1: The raw stuff that turns in a hot oven into the material of the shoe of Cinderella is -> sand; silica
+  2: The hour of the night at which the magic of the good fairy ends for Cinderella is -> midnight; twelve; 12
+
+ID 7117 | topic: US states | name: Everglades | hidden word: Florida
+  1: The capital city of the state where tourists take boats through the Everglades is -> Tallahassee
+  2: The dangerous reptiles that tourists see from boats in the Everglades are the -> alligators; alligator; crocodiles
+
+ID 7926 | topic: Leaders | name: Mike Pence | hidden word: Trump
+  1: The US city that was the birthplace of the president who worked with the politician Mike Pence is -> New York; New York City; Queens
+  2: The US state that was once led by the politician Mike Pence is -> Indiana
+
+ID 3960 | topic: Food and drinks | name: Bloody Mary | hidden word: vodka
+  1: The country that is famous for the strong drink in a Bloody Mary is -> Russia
+  2: The red juice that a barman pours into a Bloody Mary is -> tomato
+
+ID 3956 | topic: Middle East | name: Benjamin Netanyahu | hidden word: Israel
+  1: The currency of the country led for years by the politician Benjamin Netanyahu is the -> shekel; new shekel
+  2: The high office that was held for years by the politician Benjamin Netanyahu is -> prime minister; the prime minister
+
+ID 4860 | topic: Europe | name: Mont Saint-Michel | hidden word: France
+  1: The capital city of the country where Mont Saint-Michel lies is -> Paris
+  2: The religious men who lived for centuries on Mont Saint-Michel are the -> monks
+
+ID 8430 | topic: Body | name: hepatitis | hidden word: liver
+  1: The liquid that is made by the organ that hepatitis attacks is -> bile
+  2: The kind of germ that causes most cases of hepatitis is the -> virus
+
+ID 2128 | topic: Artists and writers | name: E.T. | hidden word: Spielberg
+  1: The first name of the director who made the film E.T. is -> Steven
+  2: The place that the small alien wants to phone in the film E.T. is -> home
+
+ID 5350 | topic: Africa | name: Benghazi | hidden word: Libya
+  1: The capital city of the country where the port of Benghazi lies is -> Tripoli
+  2: The sea that ships cross to reach the port of Benghazi is the -> Mediterranean
+
+ID 6160 | topic: Europe | name: Greta Thunberg | hidden word: Serbia
+  1: The currency of the country where the activist Greta Thunberg was born is the -> dinar
+  2: The global problem that worries the activist Greta Thunberg is -> climate change; global warming; the climate crisis
+
+ID 9939 | topic: Artists and writers | name: Oliver Twist | hidden word: Dickens
+  1: The holiday in another famous story by the writer of the novel Oliver Twist is -> Christmas
+  2: The crime that children learn from Fagin in the novel Oliver Twist is -> stealing; theft; pickpocketing; to steal
+
+ID 1636 | topic: Middle East | name: Mohamed Salah | hidden word: Egypt
+  1: The great river in the country where the player Mohamed Salah was born is the -> Nile
+  2: The English city whose red team was made happy by the player Mohamed Salah is -> Liverpool
+
+ID 5498 | topic: US states | name: Glacier National Park | hidden word: Montana
+  1: The capital city of the US state where Glacier National Park lies is -> Helena
+  2: The large animal that hikers fear most in Glacier National Park is the -> bear; grizzly
+
+ID 3038 | topic: Europe | name: Lake Baikal | hidden word: Russia
+  1: The alphabet used in the country where Lake Baikal lies is the -> Cyrillic
+  2: The sea animal that surprisingly lives in Lake Baikal is the -> seal; Baikal seal
+
+ID 4610 | topic: Body and medicine | name: pneumonia | hidden word: lungs
+  1: The gas that enters the blood in the organs attacked by pneumonia is -> oxygen
+  2: The sound from the mouth that keeps awake patients with pneumonia is the -> cough; coughing
+
+ID 8006 | topic: Europe | name: Erling Haaland | hidden word: Norway
+  1: The capital city of the country for which plays the giant Erling Haaland is -> Oslo
+  2: The English city whose blue team won in 2023 with the giant Erling Haaland is -> Manchester
+
+ID 6701 | topic: Scientists | name: dynamite | hidden word: Nobel
+  1: The country where the man who invented dynamite was born is -> Sweden
+  2: The people underground who break rock with dynamite are the -> miners
+
+ID 9217 | topic: US states | name: Bernie Sanders | hidden word: Vermont
+  1: The capital city of the state that sent to the Senate the politician Bernie Sanders is -> Montpelier
+  2: The warm things on the hands in a famous photo of the politician Bernie Sanders are the -> mittens; gloves
+
+ID 6856 | topic: Food and drinks | name: wasabi | hidden word: sushi
+  1: The country that invented the rolls that people eat with wasabi is -> Japan
+  2: The color of the hot paste called wasabi is -> green
+
+ID 6019 | topic: Europe | name: Aristotle Onassis | hidden word: Greece
+  1: The capital city of the country where lay the private island of the rich man Aristotle Onassis is -> Moscow
+  2: The widow of a US president who married the rich man Aristotle Onassis is -> Jacqueline Kennedy; Jackie Kennedy; Jackie; Jacqueline; Jackie Onassis; Jacqueline Onassis; Jackie O; Jacqueline Bouvier
+
+ID 2685 | topic: Materials | name: blue jeans | hidden word: cotton
+  1: The color of the plant fiber needed for blue jeans is -> white
+  2: The company that first sold its blue jeans with rivets is -> Levi Strauss; Levi's; Levi
+
+ID 8531 | topic: Food and drinks | name: Dead Sea | hidden word: salt
+  1: The spice that stands on the table beside the white stuff in the water of the Dead Sea is -> pepper
+  2: The thing that swimmers can do without moving in the Dead Sea is -> float; floating
+
+ID 8304 | topic: US states | name: Bruce Springsteen | hidden word: Jersey
+  1: The capital city of the US state where the singer Bruce Springsteen was born is -> Trenton
+  2: The nickname that fans gave to the singer Bruce Springsteen is the -> Boss
+
+ID 5957 | topic: World cities | name: Rembrandt House | hidden word: Amsterdam
+  1: The most famous football club of the city where tourists visit the museum in the Rembrandt House is -> Ajax
+  2: The art that tourists can see in the museum of the Rembrandt House is -> painting; paintings; etchings; prints
+
+ID 8612 | topic: World cities | name: Bondi Beach | hidden word: Sydney
+  1: The country of the city where people swim at Bondi Beach is -> Australia
+  2: The sport on a board that is most popular at Bondi Beach is -> surfing
+
+ID 6285 | topic: Leaders | name: Lee Harvey Oswald | hidden word: Kennedy
+  1: The first name of the wife of the president killed by Lee Harvey Oswald is -> Jacqueline; Jackie
+  2: The long gun in the hands of the killer Lee Harvey Oswald is the -> rifle
+
+ID 2036 | topic: Asia | name: Baikonur | hidden word: Kazakhstan
+  1: The capital city of the country where people live in the town of Baikonur is -> Hanoi
+  2: The vehicles that fly with fire and smoke into the sky from Baikonur are the -> rockets; rocket
+
+ID 1194 | topic: US states | name: the Amish | hidden word: Pennsylvania
+  1: The capital city of the state that was the first American home of the Amish is -> Harrisburg
+  2: The animals that pull the black wagons of the Amish are the -> horses; horse
+
+ID 8336 | topic: Films and games | name: Dr. Watson | hidden word: Sherlock
+  1: The instrument that is played by the best friend of Dr. Watson is the -> violin
+  2: The country in Asia where in a war was wounded Dr. Watson is -> Afghanistan
+
+ID 6986 | topic: US cities | name: Coca-Cola | hidden word: Atlanta
+  1: The US state of the city where a druggist invented Coca-Cola is -> Tennessee
+  2: The color of the cans in which stores sell Coca-Cola is -> red
+
+ID 3644 | topic: Religion and philosophy | name: Notre-Dame | hidden word: church
+  1: The day of the week on which most people pray in the kind of building like Notre-Dame is -> Sunday
+  2: The river with tourist boats that flows past the old walls of Notre-Dame is the -> Seine
+
+ID 4422 | topic: Artists and writers | name: Don Giovanni | hidden word: Mozart
+  1: The country where the composer of the opera Don Giovanni was born is -> Austria
+  2: The language of the songs in the opera Don Giovanni is -> Italian
+
+ID 7455 | topic: Weather | name: rubber boots | hidden word: rain
+  1: The month that Americans link with the weather for rubber boots is -> April
+  2: The body parts that stay dry in rubber boots are the -> feet
+
+ID 6753 | topic: Animals | name: Baloo | hidden word: bear
+  1: The word for the young of animals like Baloo is -> cub; cubs
+  2: The boy in the jungle who learns songs from Baloo is -> Mowgli
+
+ID 9664 | topic: Americas and Oceania | name: Toussaint Louverture | hidden word: Haiti
+  1: The capital city of the country where Toussaint Louverture was born is -> Kingston
+  2: The people in chains who were led by Toussaint Louverture are the -> slaves; enslaved
+
+ID 5349 | topic: Time | name: Bastille Day | hidden word: July
+  1: The month after the month of Bastille Day is -> August
+  2: The country that celebrates with fireworks on Bastille Day is -> France
+
+ID 9178 | topic: Devices and vehicles | name: Kodak | hidden word: camera
+  1: The part at the front of the device that was sold by Kodak is the -> lens
+  2: The color of the paper boxes that were sold by Kodak is -> yellow; yellow and red
+
+ID 9498 | topic: Religion and philosophy | name: roast turkey | hidden word: Thanksgiving
+  1: The month of the American holiday when families eat roast turkey is -> November
+  2: The red berry sauce that people eat with roast turkey is -> cranberry
+
+ID 6278 | topic: Companies | name: Jack Dorsey | hidden word: Twitter
+  1: The animal in the old logo of the company founded by Jack Dorsey is the -> bird
+  2: The payment company that was later founded by Jack Dorsey is -> Square; Block
+
+ID 9710 | topic: Food and drinks | name: Guinness | hidden word: beer
+  1: The grain that is needed for the drink made by Guinness is -> barley
+  2: The city on the river Liffey that is home to Guinness is -> Dublin
+
+ID 1571 | topic: Food plants | name: risotto | hidden word: rice
+  1: The continent that grows most of the grain in a risotto is -> Asia
+  2: The European country that is proud of its risotto is -> Italy
+
+ID 8559 | topic: US states | name: Kitty Hawk | hidden word: Carolina
+  1: The capital city of the state where tourists walk over the sand of Kitty Hawk is -> Raleigh
+  2: The machine that two brothers first flew over the sand of Kitty Hawk is the -> airplane; plane; aeroplane; aircraft; glider; Wright Flyer; biplane
+
+ID 4550 | topic: US cities | name: Hollywood sign | hidden word: Angeles
+  1: The most famous basketball team of the city where tourists take photos of the Hollywood sign is the -> Lakers
+  2: The number of giant white letters in the Hollywood sign is -> nine; 9
+
+ID 3308 | topic: Metals | name: hemoglobin | hidden word: iron
+  1: The chemical symbol of the metal in the middle of hemoglobin is -> Fe
+  2: The gas that is carried through the body by hemoglobin is -> oxygen
+
+ID 4560 | topic: US states | name: Mark Twain | hidden word: Missouri
+  1: The capital of the state where the writer Mark Twain was born is -> Jefferson City
+  2: The boy who paints a fence in a novel by the writer Mark Twain is -> Tom Sawyer; Tom
+
+ID 6763 | topic: Food and drinks | name: Johnnie Walker | hidden word: whiskey
+  1: The grain from which people make the strong drink sold as Johnnie Walker is -> barley; malt; malted barley; wheat; corn; maize
+  2: The country in Britain that is the home of the famous Johnnie Walker is -> Scotland
+
+ID 2194 | topic: Films and games | name: Hermione | hidden word: Potter
+  1: The English street where as a child lived the friend with glasses of Hermione is -> Privet Drive
+  2: The job with teeth of both parents of the clever school girl Hermione is -> dentist; dentists
+
+ID 8889 | topic: US states | name: Walmart | hidden word: Arkansas
+  1: The capital city of the US state where Walmart was founded is -> Little Rock
+  2: The man who opened the first store of Walmart is -> Sam Walton; Walton
+
+ID 9441 | topic: Films and games | name: Alfred | hidden word: Batman
+  1: The city that is protected by the hero who was raised by Alfred is -> Gotham; Gotham City
+  2: The European country from which comes the butler Alfred is -> England; Britain; the United Kingdom; UK
+
+ID 3516 | topic: Sports | name: Michael Jordan | hidden word: basketball
+  1: The number of players of one team in the sport of Michael Jordan is -> five; 5
+  2: The company that sells the famous red and black shoes of Michael Jordan is -> Nike
+
+ID 3205 | topic: Asia | name: BTS | hidden word: Korea
+  1: The capital city of the country where the band BTS was formed is -> Seoul
+  2: The number of young men who sing in the band BTS is -> seven; 7
+
+ID 7603 | topic: Sports | name: Katie Ledecky | hidden word: swimming
+  1: The place where athletes race in the sport of Katie Ledecky is the -> pool; water
+  2: The metal of most of the medals of the champion Katie Ledecky is -> gold
+
+ID 1907 | topic: Americas and Oceania | name: Chichen Itza | hidden word: Mexico
+  1: The language of most people in the country where tourists visit Chichen Itza is -> Spanish
+  2: The people who built the great pyramid of Chichen Itza are the -> Maya; Mayans; Mayan; Mayas
+
+ID 4706 | topic: Body | name: tattoo | hidden word: skin
+  1: The doctor for the organ that is decorated by a tattoo is the -> dermatologist
+  2: The colored liquid that is needed for a tattoo is -> ink
+
+ID 6343 | topic: Religion and philosophy | name: menorah | hidden word: Judaism
+  1: The country where most people follow the religion of the menorah is -> Israel
+  2: The small lights that burn on the arms of the menorah are the -> candles
+
+ID 8380 | topic: Animals | name: Jaws | hidden word: shark
+  1: The material of the skeleton of the animal in the film Jaws is -> cartilage
+  2: The director who became rich and famous all over the world with the film Jaws is -> Spielberg; Steven Spielberg
+
+ID 9029 | topic: Africa | name: Tutankhamun | hidden word: Egypt
+  1: The capital city of the country where Tutankhamun ruled is -> Cairo
+  2: The metal from which the mask of Tutankhamun was made is -> gold
+
+ID 1530 | topic: Europe | name: Gareth Bale | hidden word: Wales
+  1: The animal on the flag of the country where the player Gareth Bale was born is the -> dragon; red dragon
+  2: The city in Spain whose team paid a record price for the player Gareth Bale is -> Madrid
+
+ID 5803 | topic: Animals | name: Lassie | hidden word: dog
+  1: The loud sound that is made by animals like Lassie is the -> bark; barking; woof
+  2: The boy on TV who was often saved by Lassie is -> Timmy
+
+ID 9829 | topic: Americas and Oceania | name: Drake | hidden word: Canada
+  1: The capital city of the country where the star Drake was born is -> Ottawa
+  2: The kind of music that made rich the star Drake is -> rap; hip hop; hip-hop
+
+ID 6876 | topic: Companies | name: Frappuccino | hidden word: Starbucks
+  1: The US city of the company that sells the Frappuccino is -> Seattle
+  2: The cold thing that is crushed for the Frappuccino is -> ice
+
+ID 5424 | topic: Films and games | name: Elsa | hidden word: Frozen
+  1: The year in which people first saw the film about the queen Elsa is -> 2013
+  2: The younger sister of the queen Elsa is -> Anna; Princess Anna
+
+ID 1157 | topic: Time | name: Super Bowl | hidden word: Sunday
+  1: The day that comes after the weekday of the Super Bowl is -> Monday
+  2: The sport that is played in the Super Bowl is -> football
+
+ID 8072 | topic: Fiction and myth | name: Hera | hidden word: Zeus
+  1: The weapon that is thrown by the husband of the goddess Hera is the -> lightning bolt; thunderbolt; lightning; bolt
+  2: The bird with the many eyes that is holy to the goddess Hera is the -> peacock
+
+ID 5007 | topic: World cities | name: Tivoli Gardens | hidden word: Copenhagen
+  1: The country of the city where families spend the day in Tivoli Gardens is -> Denmark
+  2: The fast wooden ride on rails that families love in Tivoli Gardens is the -> roller coaster; rollercoaster; Rutschebanen
+
+ID 2715 | topic: US states | name: Kennedy Space Center | hidden word: Florida
+  1: The capital city of the US state where the Kennedy Space Center lies is -> Tallahassee
+  2: The vehicles that are launched from the Kennedy Space Center are the -> rockets; space shuttles; shuttles
+
+ID 2629 | topic: Food plants | name: marmalade | hidden word: orange
+  1: The US state whose official fruit is the one that cooks use for marmalade is -> Florida
+  2: The thing on the breakfast table on which people put marmalade is -> bread; toast
+
+ID 1512 | topic: US states | name: Anchorage | hidden word: Alaska
+  1: The capital city of the US state where the port of Anchorage lies is -> Juneau
+  2: The ocean that ships reach from the port of Anchorage is the -> Pacific
+
+ID 2962 | topic: US cities | name: Walk of Fame | hidden word: Hollywood
+  1: The US state of the place where tourists find the Walk of Fame is -> California
+  2: The shape of the signs in the ground along the Walk of Fame is the -> star
+
+ID 3228 | topic: Materials | name: photosynthesis | hidden word: oxygen
+  1: The chemical symbol of the gas that is made in photosynthesis is -> O; O2
+  2: The thing in the sky that gives the light for photosynthesis is the -> sun
+
+ID 4060 | topic: Devices and vehicles | name: Marconi | hidden word: radio
+  1: The thing that people turn up on the device that made famous the inventor Marconi is the -> volume
+  2: The European country that was the birthplace of the inventor Marconi is -> Italy
+
+ID 5333 | topic: Companies | name: Prius | hidden word: Toyota
+  1: The country that is the home of the company that builds the Prius is -> Japan
+  2: The word for cars with two kinds of motor like the Prius is -> hybrid; hybrids
+
+ID 2159 | topic: Sports | name: Mike Tyson | hidden word: boxing
+  1: The place where two people meet in the sport of Mike Tyson is the -> ring
+  2: The part of the body that was bitten by Mike Tyson is the -> ear
+
+ID 4050 | topic: Earth and sky | name: Robinson Crusoe | hidden word: island
+  1: The thing all around the kind of place where Robinson Crusoe lived is -> water; sea; ocean; the ocean; the sea
+  2: The weekday that gave its name to the friend of Robinson Crusoe is -> Friday
+
+ID 4759 | topic: Scientists | name: Elon Musk | hidden word: Tesla
+  1: The kind of cars that are built by the car company of the rich man Elon Musk is -> electric; electric cars; electric vehicles; EVs
+  2: The country that was the birthplace of the rich man Elon Musk is -> South Africa
+
+ID 5351 | topic: Asia | name: Marina Bay Sands | hidden word: Singapore
+  1: The language in which schools teach in the country with the hotel Marina Bay Sands is -> English
+  2: The thing on the roof for which guests love the hotel Marina Bay Sands is the -> pool; infinity pool; swimming pool
+
+ID 1534 | topic: Europe | name: Jose Mourinho | hidden word: Portugal
+  1: The capital city of the country where the proud man Jose Mourinho was born is -> Lisbon
+  2: The job in football of the proud man Jose Mourinho is -> coach; manager; head coach; trainer
+
+ID 6888 | topic: Europe | name: Hercule Poirot | hidden word: Belgium
+  1: The capital city of the country where the detective Hercule Poirot was born is -> Brussels
+  2: The hair above the mouth that is the pride of the detective Hercule Poirot is the -> mustache; moustache; moustaches; mustaches
+
+ID 8374 | topic: US states | name: Fort Knox | hidden word: Kentucky
+  1: The capital city of the US state where Fort Knox lies is -> Frankfort
+  2: The metal that fills the vaults of Fort Knox is -> gold
+
+ID 4277 | topic: Land animals | name: WWF | hidden word: panda
+  1: The country that is home to the animal on the logo of the WWF is -> China
+  2: The thing in danger that is protected by the people of the WWF is -> nature; wildlife; animals; the environment
+
+ID 8658 | topic: World cities | name: Charles Bridge | hidden word: Prague
+  1: The country of the city with the Charles Bridge is the -> Czech Republic; Czech; Czechia
+  2: The holy men whose statues stand on the Charles Bridge are the -> saints
+
+ID 9428 | topic: Artists and writers | name: Vitruvian Man | hidden word: Leonardo
+  1: The country where the artist who drew the Vitruvian Man was born is -> Italy
+  2: The two shapes around the body of the Vitruvian Man are the -> circle; square; circle and square; circle and the square
+
+ID 2109 | topic: US cities | name: Astros | hidden word: Houston
+  1: The US state of the city where the Astros play is -> Texas
+  2: The sport that is played for money by the Astros is -> baseball
+
+ID 8301 | topic: Land animals | name: mane | hidden word: lion
+  1: The continent that is home to most of the big cats with a mane is -> Africa
+  2: The farm animal with hooves that a rider holds by a mane is the -> horse
+
+ID 7929 | topic: Places and people | name: Buckingham Palace | hidden word: queen
+  1: The thing on the head of the woman who long lived in Buckingham Palace is the -> crown
+  2: The city where tourists watch the guards march in front of Buckingham Palace is -> London
+
+ID 1220 | topic: Food and drinks | name: Winnie the Pooh | hidden word: honey
+  1: The animal that gives us the food that is loved by Winnie the Pooh is the -> bee; bees
+  2: The small pink animal that is the friend of Winnie the Pooh is -> Piglet
+
+ID 9252 | topic: Sports | name: Rafael Nadal | hidden word: tennis
+  1: The thing that players hold in the hand in the sport of Rafael Nadal is the -> racket; racquet
+  2: The European country that is the home of the champion Rafael Nadal is -> Spain
+
+ID 4985 | topic: Food plants | name: Cohiba | hidden word: tobacco
+  1: The substance that makes people want more of the plant in a Cohiba is -> nicotine
+  2: The island that is the home of the famous Cohiba is -> Cuba
+
+ID 2339 | topic: Animals | name: Nagini | hidden word: snake
+  1: The number of legs of animals like Nagini is -> zero; 0; none
+  2: The dark lord who is the master of Nagini is -> Voldemort; Lord Voldemort
+
+ID 6436 | topic: Birds and insects | name: caterpillar | hidden word: butterfly
+  1: The number of wings of the insect that grows from a caterpillar is -> four; 4
+  2: The green parts of a plant that are eaten by a caterpillar are the -> leaves
+
+ID 7766 | topic: World cities | name: Rijksmuseum | hidden word: Amsterdam
+  1: The country of the city where visitors find the Rijksmuseum is the -> Netherlands
+  2: The painter of the famous Night Watch in the Rijksmuseum is -> Rembrandt
+
+ID 2627 | topic: Devices and vehicles | name: Captain Nemo | hidden word: submarine
+  1: The thing with which sailors look out from the kind of ship of Captain Nemo is the -> periscope
+  2: The French writer who told the world the story of the angry Captain Nemo is -> Jules Verne; Verne
+
+ID 5384 | topic: US states | name: Wrigley Field | hidden word: Illinois
+  1: The capital city of the state where fans watch games at Wrigley Field is -> Springfield
+  2: The sport that fans watch in the old stadium of Wrigley Field is -> baseball
+
+ID 7869 | topic: Religion and philosophy | name: ark | hidden word: Noah
+  1: The number of sons of the man who built the ark is -> three; 3
+  2: The kind of material that people used to build the ark is -> wood; gopher
+
+ID 9261 | topic: Food plants | name: pickles | hidden word: cucumber
+  1: The color of the vegetable that becomes pickles is -> green
+  2: The sour liquid in the jar with the pickles is -> vinegar; brine
+
+ID 8539 | topic: Companies | name: Dreamliner | hidden word: Boeing
+  1: The US city where the maker of the Dreamliner was founded is -> Seattle
+  2: The number of engines on the wings of the Dreamliner is -> two; 2
+
+ID 6196 | topic: Films and games | name: Bruce Banner | hidden word: Hulk
+  1: The color of the other self of the scientist Bruce Banner is -> green
+  2: The dangerous radiation that changed the body of the scientist Bruce Banner is -> gamma; gamma rays; gamma radiation
+
+ID 8411 | topic: US states | name: Pentagon | hidden word: Virginia
+  1: The capital city of the state where generals work in the Pentagon is -> Richmond
+  2: The number of sides of the huge building called the Pentagon is -> five; 5
+
+ID 4046 | topic: Body and medicine | name: quinine | hidden word: malaria
+  1: The kind of tiny living thing that causes the disease that people treated with quinine is the -> parasite; protozoan; Plasmodium
+  2: The taste of the drink tonic water that comes from quinine is -> bitter
+
+ID 6548 | topic: Devices and vehicles | name: samurai | hidden word: sword
+  1: The material from which people made the long weapon of a samurai is -> steel; iron; tamahagane
+  2: The Asian country that was the home of the samurai is -> Japan
+
+ID 5005 | topic: Companies | name: Donkey Kong | hidden word: Nintendo
+  1: The country that is the home of the company that made the game Donkey Kong is -> Japan
+  2: The big round things that are thrown by the ape in the game Donkey Kong are the -> barrels; barrel
+
+ID 6303 | topic: Food plants | name: tortillas | hidden word: corn
+  1: The color of the plant whose flour is used for tortillas is -> yellow
+  2: The dish that cooks make by folding meat into tortillas is the -> taco; tacos; burrito; burritos
+
+ID 4248 | topic: Americas and Oceania | name: Lionel Messi | hidden word: Argentina
+  1: The dance that comes from the country where Lionel Messi was born is the -> tango
+  2: The Spanish city where fans cheered for years for Lionel Messi is -> Barcelona
+
+ID 3706 | topic: Animals | name: Daffy | hidden word: duck
+  1: The sound that is made by animals like the angry Daffy is the -> quack; quacking
+  2: The color of the feathers of the angry Daffy is -> black
+
+ID 3615 | topic: Materials | name: carpenter | hidden word: wood
+  1: The natural source of the material that is cut by a carpenter is the -> tree; trees; forest
+  2: The tool that is used for nails by a carpenter is the -> hammer
+
+ID 9384 | topic: Africa | name: Antananarivo | hidden word: Madagascar
+  1: The language most people speak in the country whose capital is Antananarivo is -> Malagasy
+  2: The ocean that lies nearest to the people who live in Antananarivo is the -> Indian
+
+ID 8984 | topic: World cities | name: Prado | hidden word: Madrid
+  1: The country of the city where visitors find the Prado is -> Spain
+  2: The painter whose Las Meninas hangs in the Prado is -> Velázquez; Velazquez; Diego
+
+ID 3715 | topic: Body | name: dialysis | hidden word: kidney
+  1: The liquid that is made by the organ that dialysis replaces is -> urine
+  2: The number of times a week that most patients need dialysis is -> three; 3
+
+ID 8472 | topic: Americas and Oceania | name: Shakira | hidden word: Colombia
+  1: The capital city of the country where the singer Shakira was born is -> Bogota; Bogotá
+  2: The body parts in a famous song by the singer Shakira are the -> hips
+
+ID 1379 | topic: World cities | name: Kremlin | hidden word: Moscow
+  1: The year when the Olympic Games came to the city with the walls of the Kremlin is -> 1980
+  2: The color of the brick walls of the Kremlin is -> red
+
+ID 4652 | topic: US cities | name: the Steelers | hidden word: Pittsburgh
+  1: The US state with the city whose people love the team of the Steelers is -> Pennsylvania
+  2: The sport that is played by the team of the Steelers is -> football; American football
+
+ID 6591 | topic: Metals | name: Statue of Liberty | hidden word: copper
+  1: The chemical symbol of the metal that covers the Statue of Liberty is -> Cu
+  2: The country that gave America the Statue of Liberty is -> France
+
+ID 5568 | topic: Leaders | name: Brutus | hidden word: Caesar
+  1: The month of the death of the man who was killed by Brutus is -> March
+  2: The sharp weapon under the clothes of the Roman senator Brutus is the -> dagger; knife
+
+ID 2604 | topic: US states | name: Ernest Hemingway | hidden word: Idaho
+  1: The capital city of the state where the writer Ernest Hemingway died is -> Boise
+  2: The big fish that an old man catches in a story by the writer Ernest Hemingway is the -> marlin
+
+ID 7073 | topic: Sports | name: Tiger Woods | hidden word: golf
+  1: The thing with which people hit the ball in the sport of the champion Tiger Woods is the -> club
+  2: The US state that was the birthplace of the champion Tiger Woods is -> California
+
+ID 3735 | topic: World cities | name: Ulysses | hidden word: Dublin
+  1: The country of the city that is described in the novel Ulysses is -> Ireland
+  2: The writer who took seven years for the novel Ulysses is -> James Joyce; Joyce
+
+ID 7209 | topic: Sea animals | name: lox | hidden word: salmon
+  1: The color of the meat of the fish that cooks use for lox is -> pink; orange
+  2: The round bread that people in New York eat with lox is the -> bagel
+
+ID 5363 | topic: US states | name: Golden Gate Bridge | hidden word: California
+  1: The capital city of the state where tourists walk over the Golden Gate Bridge is -> Sacramento
+  2: The color of the paint that covers the steel of the Golden Gate Bridge is -> orange; red; international orange
+
+ID 4528 | topic: Land animals | name: nine lives | hidden word: cat
+  1: The sound that is made by the pet with nine lives is -> meow; purr; purring; meowing
+  2: The number that is left after two of nine lives are lost is -> seven; 7
+
+ID 1665 | topic: US cities | name: Space Needle | hidden word: Seattle
+  1: The US state with the city where tourists ride up the Space Needle is -> Washington
+  2: The machine in which tourists ride up the Space Needle is the -> elevator; lift
+
+ID 6762 | topic: US states | name: Harry Truman | hidden word: Missouri
+  1: The capital of the US state where Harry Truman was born is -> Jefferson City; Jefferson
+  2: The first city hit by an atom bomb under Harry Truman is -> Hiroshima
+
+ID 8402 | topic: Devices and vehicles | name: Alexander Graham Bell | hidden word: telephone
+  1: The part of the head that people need most for the device invented by Alexander Graham Bell is the -> ear; ears
+  2: The country in Britain that was the birthplace of Alexander Graham Bell is -> Scotland
+
+ID 8513 | topic: Animals | name: Bugs Bunny | hidden word: rabbit
+  1: The long parts of the head of animals like Bugs Bunny are the -> ears
+  2: The hunter with a big gun who follows Bugs Bunny is -> Elmer Fudd; Elmer
+
+ID 7039 | topic: Sports | name: Shaquille O'Neal | hidden word: basketball
+  1: The number of players of one team in the sport of the champion Shaquille O'Neal is -> five; 5
+  2: The US city whose team won three titles with the giant Shaquille O'Neal is -> Los Angeles
+
+ID 8639 | topic: Asia | name: Agent Orange | hidden word: Vietnam
+  1: The capital city of the country where an army used the poison Agent Orange is -> Hanoi
+  2: The tall plants that lost their leaves because of the poison Agent Orange are the -> trees; mangroves
+
+ID 5267 | topic: Devices and vehicles | name: Wright brothers | hidden word: airplane
+  1: The person who steers the machine that was invented by the Wright brothers is the -> pilot; captain
+  2: The things with two wheels that were sold in the shop of the Wright brothers are the -> bicycles; bicycle; bikes
+
+ID 4650 | topic: Africa | name: Lalibela | hidden word: Ethiopia
+  1: The capital city of the country where the rock churches of Lalibela stand is -> Addis Ababa; Addis
+  2: The religion of the people who pray in the rock churches of Lalibela is -> Christianity; Orthodox; Christian
+
+ID 9607 | topic: Americas and Oceania | name: Uluru | hidden word: Australia
+  1: The capital city of the country where the giant rock Uluru lies is -> Canberra
+  2: The color that people see at sunset on the giant rock Uluru is -> red; orange
+
+ID 4919 | topic: US states | name: Jimmy Carter | hidden word: Georgia
+  1: The capital city of the state where the president Jimmy Carter was born is -> Atlanta
+  2: The nuts that grew on the family farm of the president Jimmy Carter are the -> peanuts; peanut
+
+ID 6401 | topic: Time | name: cherry blossoms | hidden word: spring
+  1: The season that comes after the season of the cherry blossoms is -> summer
+  2: The Asian country that is most famous for its cherry blossoms is -> Japan
+
+ID 2157 | topic: US states | name: Sundance Film Festival | hidden word: Utah
+  1: The capital of the state that for decades was the home of the Sundance Film Festival is -> Salt Lake City
+  2: The famous actor who for decades was the head of the Sundance Film Festival is -> Robert Redford; Redford
+
+ID 3729 | topic: Religion and philosophy | name: Judas | hidden word: Jesus
+  1: The town where the teacher who was betrayed by Judas was born is -> Bethlehem
+  2: The metal of the thirty coins that were paid to Judas is -> silver
+
+ID 4867 | topic: Asia | name: Genghis Khan | hidden word: Mongolia
+  1: The capital city of the country that is proud of the warrior Genghis Khan is -> Ulaanbaatar; Ulan Bator
+  2: The animal on whose back battles were won by the warrior Genghis Khan is the -> horse
+
+ID 5577 | topic: Europe | name: Moomins | hidden word: Finland
+  1: The capital city of the country where the Moomins were invented is -> Helsinki
+  2: The large animal that looks most like the Moomins is the -> hippo; hippopotamus
+
+ID 8078 | topic: US states | name: Silicon Valley | hidden word: California
+  1: The capital city of the state where young companies move to Silicon Valley is -> Sacramento
+  2: The small electronic products that gave its name to Silicon Valley are the -> chips; computer chips; semiconductors; microchips
+
+ID 8593 | topic: Europe | name: Plovdiv | hidden word: Bulgaria
+  1: The capital city of the country where the old town of Plovdiv lies is -> Sofia
+  2: The number of hills on which people built the old town of Plovdiv is -> seven; 7
+
+ID 1651 | topic: Leaders | name: Monticello | hidden word: Jefferson
+  1: The first name of the president who built Monticello is -> Thomas
+  2: The coin that shows the house of Monticello is the -> nickel
+

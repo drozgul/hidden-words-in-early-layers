@@ -1,0 +1,43 @@
+{
+  const $ = q => document.querySelector(q), all = q => [...document.querySelectorAll(q)];
+  const LIVE = {"table-s1": "Table S1: all 677 facts", "before-and-after-the-cue": "Before and after the cue", "words-from-0-to-100": "Words from 0 to 100", "the-sky-of-one-prompt": "The sky of one prompt"};
+  const frame = $("#live iframe");
+  function view(name, link) {
+    for (const v of ["paper", "supplement", "live", "code"]) $("#" + v).hidden = v !== name;
+    for (const a of all("#bar a")) a.getAttribute("href") === link ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
+  }
+  function route() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id === "code" || id.startsWith("code-")) { view("code", "#code"); $("#find").value = ""; scrollTo(0, 0); window.showCode(id); return; }
+    if (LIVE[id]) {
+      view("live", "#" + id); frame.title = LIVE[id];
+      if (frame.dataset.id !== id) { frame.dataset.id = id; frame.src = id + ".html"; }
+      scrollTo(0, 0); return;
+    }
+    const el = id && document.getElementById(id), sup = el && el.closest("#supplement");
+    view(sup ? "supplement" : "paper", sup ? "#supplement" : "#paper");
+    if (el && id !== "paper" && id !== "supplement") el.scrollIntoView(); else scrollTo(0, 0);
+  }
+  addEventListener("hashchange", route); route();
+  if (innerWidth >= 1080) for (const d of all(".toc")) d.open = true;
+
+  // contents: mark the section that is being read
+  const seen = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { const nav = e.target.closest(".page").querySelector(".toc"); for (const a of nav.querySelectorAll("a")) a.getAttribute("href") === "#" + e.target.id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); } }, {rootMargin: "-60px 0px -75% 0px"});
+  all("article h2[id], article h3[id]").forEach(h => seen.observe(h));
+
+  // the example at the top: real readouts of the 13B model, layer by layer
+  const D = JSON.parse($("#example").textContent), spans = all(".sentence span"), range = $("#layer"), play = $("#play");
+  const kind = w => w === "Portugal" ? "h" : w === "Lisbon" ? "a" : /[\p{L}\p{N}]/u.test(w) ? "" : "s";
+  function list(el, words) { el.replaceChildren(...words.map(w => { const li = document.createElement("li"); li.textContent = w; li.className = kind(w); return li; })); }
+  function draw() {
+    const l = +range.value;
+    spans.forEach((s, i) => { s.classList.toggle("h", D.hidden[i][l] === "1"); s.classList.toggle("a", D.answer[i][l] === "1"); });
+    $(".now").textContent = `Layer ${l} (${l < 25 ? "sensory" : l < 33 ? "workspace" : "motor"} layers)`;
+    list($("#at-cue"), D.cue[l]); list($("#at-last"), D.last[l]);
+  }
+  let timer = 0;
+  function stop() { clearInterval(timer); timer = 0; play.textContent = "Play"; }
+  play.addEventListener("click", () => { if (timer) return stop(); if (+range.value >= +range.max) range.value = 0; play.textContent = "Stop"; timer = setInterval(() => { if (+range.value >= +range.max) return stop(); range.value = +range.value + 1; draw(); }, 520); });
+  range.addEventListener("input", () => { stop(); draw(); });
+  draw();
+}

@@ -1,0 +1,131 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "n": 214,
+  "hidden word": {
+   "table [not shown, shown] x [no planet, planet]": [
+    [
+     11.0,
+     9.0
+    ],
+    [
+     13.0,
+     181.0
+    ]
+   ],
+   "planet shown when the word itself is shown": [
+    93.3,
+    89.8,
+    96.4
+   ],
+   "planet shown when the word itself is not shown": [
+    45.0,
+    23.5,
+    72.2
+   ],
+   "difference": [
+    48.3,
+    19.8,
+    71.0
+   ],
+   "word itself shown when a planet is shown": [
+    95.3,
+    92.6,
+    97.5
+   ],
+   "word itself shown when no planet is shown": [
+    54.2,
+    31.2,
+    78.9
+   ],
+   "two layers in a row at the name, first half": [
+    78.5,
+    72.1,
+    83.8
+   ],
+   "first third": [
+    52.3,
+    42.8,
+    60.0
+   ]
+  },
+  "control words": {
+   "table [not shown, shown] x [no planet, planet]": [
+    [
+     113.1,
+     69.1
+    ],
+    [
+     3.0,
+     25.9
+    ]
+   ],
+   "planet shown when the word itself is shown": [
+    89.7,
+    80.4,
+    96.5
+   ],
+   "planet shown when the word itself is not shown": [
+    37.9,
+    30.5,
+    45.2
+   ],
+   "difference": [
+    51.8,
+    40.8,
+    62.4
+   ],
+   "word itself shown when a planet is shown": [
+    27.2,
+    17.6,
+    37.4
+   ],
+   "word itself shown when no planet is shown": [
+    2.6,
+    1.0,
+    4.5
+   ],
+   "two layers in a row at the name, first half": [
+    2.9,
+    1.2,
+    5.2
+   ],
+   "first third": [
+    1.0,
+    0.4,
+    1.7
+   ]
+  },
+  "hidden word minus control words": {
+   "planet shown when the word itself is shown": [
+    3.6,
+    -3.8,
+    12.3
+   ],
+   "planet shown when the word itself is not shown": [
+    7.1,
+    -15.5,
+    34.6
+   ],
+   "difference": [
+    -3.5,
+    -32.1,
+    19.9
+   ],
+   "word itself shown when a planet is shown": [
+    68.0,
+    58.4,
+    77.1
+   ],
+   "word itself shown when no planet is shown": [
+    51.6,
+    28.8,
+    76.2
+   ]
+  }
+ }
+}

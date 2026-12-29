@@ -1,0 +1,801 @@
+{
+ "names": 677,
+ "control": {
+  "7B": {
+   "10": 0.036,
+   "40": 0.146
+  },
+  "13B": {
+   "10": 0.036,
+   "40": 0.16
+  }
+ },
+ "7B": {
+  "1": 3,
+  "10": 13,
+  "40": 41,
+  "n": 677,
+  "share 10": [
+   1.9,
+   0.8,
+   3.2
+  ],
+  "share 40": [
+   6.1,
+   4.0,
+   8.4
+  ]
+ },
+ "13B": {
+  "1": 1,
+  "10": 5,
+  "40": 15,
+  "n": 677,
+  "share 10": [
+   0.7,
+   0.1,
+   1.7
+  ],
+  "share 40": [
+   2.2,
+   1.0,
+   3.7
+  ]
+ },
+ "ten": [
+  {
+   "name": "Red Sox",
+   "hidden": "Boston",
+   "topic": "us-cities",
+   "first": false,
+   "7B": {
+    "place": 1,
+    "token": "Sox",
+    "correct": true
+   },
+   "13B": {
+    "place": 3285,
+    "token": "Sox",
+    "correct": true
+   }
+  },
+  {
+   "name": "Elon Musk",
+   "hidden": "Tesla",
+   "topic": "scientists",
+   "first": false,
+   "7B": {
+    "place": 1,
+    "token": "Musk",
+    "correct": true
+   },
+   "13B": {
+    "place": 181,
+    "token": "Elon",
+    "correct": true
+   }
+  },
+  {
+   "name": "Anchorage",
+   "hidden": "Alaska",
+   "topic": "us-states",
+   "first": true,
+   "7B": {
+    "place": 1,
+    "token": "orage",
+    "correct": true
+   },
+   "13B": {
+    "place": 16,
+    "token": "orage",
+    "correct": true
+   }
+  },
+  {
+   "name": "roast turkey",
+   "hidden": "Thanksgiving",
+   "topic": "religion-philosophy",
+   "first": true,
+   "7B": {
+    "place": 183,
+    "token": "turkey",
+    "correct": true
+   },
+   "13B": {
+    "place": 1,
+    "token": "turkey",
+    "correct": false
+   }
+  },
+  {
+   "name": "Saddam Hussein",
+   "hidden": "Iraq",
+   "topic": "middle-east",
+   "first": false,
+   "7B": {
+    "place": 2,
+    "token": "Saddam",
+    "correct": true
+   },
+   "13B": {
+    "place": 18,
+    "token": "Saddam",
+    "correct": true
+   }
+  },
+  {
+   "name": "Erdogan",
+   "hidden": "Turkey",
+   "topic": "middle-east",
+   "first": false,
+   "7B": {
+    "place": 216,
+    "token": "Erdogan",
+    "correct": true
+   },
+   "13B": {
+    "place": 4,
+    "token": "Erdogan",
+    "correct": true
+   }
+  },
+  {
+   "name": "Dalai Lama",
+   "hidden": "Buddhism",
+   "topic": "religion-philosophy",
+   "first": false,
+   "7B": {
+    "place": 136,
+    "token": "Lama",
+    "correct": true
+   },
+   "13B": {
+    "place": 4,
+    "token": "Lama",
+    "correct": true
+   }
+  },
+  {
+   "name": "HIV",
+   "hidden": "AIDS",
+   "topic": "body-medicine",
+   "first": false,
+   "7B": {
+    "place": 20,
+    "token": "HIV",
+    "correct": false
+   },
+   "13B": {
+    "place": 4,
+    "token": "HIV",
+    "correct": false
+   }
+  },
+  {
+   "name": "Aspen",
+   "hidden": "Colorado",
+   "topic": "us-states",
+   "first": false,
+   "7B": {
+    "place": 5,
+    "token": "Aspen",
+    "correct": true
+   },
+   "13B": {
+    "place": 59,
+    "token": "Aspen",
+    "correct": true
+   }
+  },
+  {
+   "name": "cider",
+   "hidden": "apple",
+   "topic": "food-plants",
+   "first": false,
+   "7B": {
+    "place": 5,
+    "token": "cider",
+    "correct": true
+   },
+   "13B": {
+    "place": 216,
+    "token": "cider",
+    "correct": true
+   }
+  },
+  {
+   "name": "sandcastles",
+   "hidden": "beach",
+   "topic": "places-people",
+   "first": true,
+   "7B": {
+    "place": 5,
+    "token": "sand",
+    "correct": false
+   },
+   "13B": {
+    "place": 8,
+    "token": "sand",
+    "correct": false
+   }
+  },
+  {
+   "name": "Gaddafi",
+   "hidden": "Libya",
+   "topic": "africa",
+   "first": false,
+   "7B": {
+    "place": 7,
+    "token": "addafi",
+    "correct": true
+   },
+   "13B": {
+    "place": 21,
+    "token": "addafi",
+    "correct": true
+   }
+  },
+  {
+   "name": "Harvard",
+   "hidden": "Massachusetts",
+   "topic": "us-states",
+   "first": false,
+   "7B": {
+    "place": 7,
+    "token": "Harvard",
+    "correct": true
+   },
+   "13B": {
+    "place": 77,
+    "token": "Harvard",
+    "correct": false
+   }
+  },
+  {
+   "name": "Bugs Bunny",
+   "hidden": "rabbit",
+   "topic": "animals",
+   "first": false,
+   "7B": {
+    "place": 8,
+    "token": "Bunny",
+    "correct": true
+   },
+   "13B": {
+    "place": 86,
+    "token": "Bunny",
+    "correct": false
+   }
+  },
+  {
+   "name": "Savannah",
+   "hidden": "Georgia",
+   "topic": "us-states",
+   "first": true,
+   "7B": {
+    "place": 8,
+    "token": "Savannah",
+    "correct": false
+   },
+   "13B": {
+    "place": 15,
+    "token": "Savannah",
+    "correct": true
+   }
+  },
+  {
+   "name": "Grand Ole Opry",
+   "hidden": "Nashville",
+   "topic": "us-cities",
+   "first": true,
+   "7B": {
+    "place": 9,
+    "token": "Opr",
+    "correct": true
+   },
+   "13B": {
+    "place": 99,
+    "token": "Opr",
+    "correct": false
+   }
+  },
+  {
+   "name": "cocoa beans",
+   "hidden": "chocolate",
+   "topic": "food-made",
+   "first": true,
+   "7B": {
+    "place": 9,
+    "token": "cocoa",
+    "correct": true
+   },
+   "13B": {
+    "place": 1121,
+    "token": "cocoa",
+    "correct": true
+   }
+  }
+ ],
+ "forty": [
+  {
+   "name": "honey",
+   "hidden": "bee",
+   "topic": "animals",
+   "first": false,
+   "7B": {
+    "place": 13,
+    "token": "honey",
+    "correct": true
+   },
+   "13B": {
+    "place": 11,
+    "token": "honey",
+    "correct": true
+   }
+  },
+  {
+   "name": "Walk of Fame",
+   "hidden": "Hollywood",
+   "topic": "us-cities",
+   "first": true,
+   "7B": {
+    "place": 814,
+    "token": "Fame",
+    "correct": true
+   },
+   "13B": {
+    "place": 11,
+    "token": "Fame",
+    "correct": true
+   }
+  },
+  {
+   "name": "Luke Skywalker",
+   "hidden": "Vader",
+   "topic": "fiction-myth",
+   "first": true,
+   "7B": {
+    "place": 11,
+    "token": "Luke",
+    "correct": false
+   },
+   "13B": {
+    "place": 1608,
+    "token": "Luke",
+    "correct": false
+   }
+  },
+  {
+   "name": "nurses",
+   "hidden": "hospital",
+   "topic": "places-people",
+   "first": true,
+   "7B": {
+    "place": 107,
+    "token": "nurses",
+    "correct": true
+   },
+   "13B": {
+    "place": 11,
+    "token": "nurses",
+    "correct": true
+   }
+  },
+  {
+   "name": "Mount Fuji",
+   "hidden": "Japan",
+   "topic": "asia",
+   "first": true,
+   "7B": {
+    "place": 12,
+    "token": "Fuji",
+    "correct": true
+   },
+   "13B": {
+    "place": 13590,
+    "token": "Fuji",
+    "correct": true
+   }
+  },
+  {
+   "name": "hepatitis",
+   "hidden": "liver",
+   "topic": "body",
+   "first": true,
+   "7B": {
+    "place": 13,
+    "token": "hepatitis",
+    "correct": false
+   },
+   "13B": {
+    "place": 1797,
+    "token": "hepatitis",
+    "correct": false
+   }
+  },
+  {
+   "name": "kryptonite",
+   "hidden": "Superman",
+   "topic": "fiction-myth",
+   "first": true,
+   "7B": {
+    "place": 13,
+    "token": "rypton",
+    "correct": false
+   },
+   "13B": {
+    "place": 7379,
+    "token": "rypton",
+    "correct": false
+   }
+  },
+  {
+   "name": "snowmen",
+   "hidden": "winter",
+   "topic": "time",
+   "first": true,
+   "7B": {
+    "place": 15,
+    "token": "snow",
+    "correct": true
+   },
+   "13B": {
+    "place": 13,
+    "token": "snow",
+    "correct": true
+   }
+  },
+  {
+   "name": "Bordeaux",
+   "hidden": "wine",
+   "topic": "food-made",
+   "first": true,
+   "7B": {
+    "place": 14,
+    "token": "Bordeaux",
+    "correct": true
+   },
+   "13B": {
+    "place": 837,
+    "token": "Bordeaux",
+    "correct": true
+   }
+  },
+  {
+   "name": "French fries",
+   "hidden": "potato",
+   "topic": "food-plants",
+   "first": false,
+   "7B": {
+    "place": 17,
+    "token": "fries",
+    "correct": false
+   },
+   "13B": {
+    "place": 203,
+    "token": "fries",
+    "correct": false
+   }
+  },
+  {
+   "name": "blue jeans",
+   "hidden": "cotton",
+   "topic": "materials",
+   "first": true,
+   "7B": {
+    "place": 19,
+    "token": "jeans",
+    "correct": false
+   },
+   "13B": {
+    "place": 291,
+    "token": "jeans",
+    "correct": false
+   }
+  },
+  {
+   "name": "Benjamin Netanyahu",
+   "hidden": "Israel",
+   "topic": "middle-east",
+   "first": false,
+   "7B": {
+    "place": 21,
+    "token": "Benjamin",
+    "correct": true
+   },
+   "13B": {
+    "place": 33,
+    "token": "Netanyahu",
+    "correct": true
+   }
+  },
+  {
+   "name": "Apollo 11",
+   "hidden": "moon",
+   "topic": "earth-sky",
+   "first": false,
+   "7B": {
+    "place": 21,
+    "token": "Apollo",
+    "correct": false
+   },
+   "13B": {
+    "place": 2374,
+    "token": "Apollo",
+    "correct": true
+   }
+  },
+  {
+   "name": "Pixar",
+   "hidden": "Disney",
+   "topic": "companies",
+   "first": false,
+   "7B": {
+    "place": 22,
+    "token": "Pixar",
+    "correct": false
+   },
+   "13B": {
+    "place": 75,
+    "token": "Pixar",
+    "correct": false
+   }
+  },
+  {
+   "name": "YouTube",
+   "hidden": "Google",
+   "topic": "companies",
+   "first": false,
+   "7B": {
+    "place": 246,
+    "token": "YouTube",
+    "correct": true
+   },
+   "13B": {
+    "place": 23,
+    "token": "YouTube",
+    "correct": true
+   }
+  },
+  {
+   "name": "Lionel Messi",
+   "hidden": "Argentina",
+   "topic": "americas-oceania",
+   "first": true,
+   "7B": {
+    "place": 24,
+    "token": "Messi",
+    "correct": true
+   },
+   "13B": {
+    "place": 1122,
+    "token": "Messi",
+    "correct": true
+   }
+  },
+  {
+   "name": "Walmart",
+   "hidden": "Arkansas",
+   "topic": "us-states",
+   "first": true,
+   "7B": {
+    "place": 25,
+    "token": "Walmart",
+    "correct": true
+   },
+   "13B": {
+    "place": 446,
+    "token": "Walmart",
+    "correct": false
+   }
+  },
+  {
+   "name": "Dr. Watson",
+   "hidden": "Sherlock",
+   "topic": "films-games",
+   "first": false,
+   "7B": {
+    "place": 26,
+    "token": "Watson",
+    "correct": true
+   },
+   "13B": {
+    "place": 615,
+    "token": "Watson",
+    "correct": true
+   }
+  },
+  {
+   "name": "web",
+   "hidden": "spider",
+   "topic": "birds-insects",
+   "first": true,
+   "7B": {
+    "place": 26,
+    "token": "web",
+    "correct": true
+   },
+   "13B": {
+    "place": 10613,
+    "token": "web",
+    "correct": false
+   }
+  },
+  {
+   "name": "espresso",
+   "hidden": "coffee",
+   "topic": "food-made",
+   "first": false,
+   "7B": {
+    "place": 32,
+    "token": "espresso",
+    "correct": true
+   },
+   "13B": {
+    "place": 2546,
+    "token": "espresso",
+    "correct": true
+   }
+  },
+  {
+   "name": "Bashar al-Assad",
+   "hidden": "Syria",
+   "topic": "middle-east",
+   "first": true,
+   "7B": {
+    "place": 32,
+    "token": "-Assad",
+    "correct": true
+   },
+   "13B": {
+    "place": 567,
+    "token": "-Assad",
+    "correct": true
+   }
+  },
+  {
+   "name": "Ho Chi Minh",
+   "hidden": "Vietnam",
+   "topic": "asia",
+   "first": false,
+   "7B": {
+    "place": 33,
+    "token": "Minh",
+    "correct": true
+   },
+   "13B": {
+    "place": 3840,
+    "token": "Minh",
+    "correct": true
+   }
+  },
+  {
+   "name": "Bruce Banner",
+   "hidden": "Hulk",
+   "topic": "films-games",
+   "first": false,
+   "7B": {
+    "place": 33,
+    "token": "Banner",
+    "correct": true
+   },
+   "13B": {
+    "place": 871,
+    "token": "Bruce",
+    "correct": true
+   }
+  },
+  {
+   "name": "Neymar",
+   "hidden": "Brazil",
+   "topic": "americas-oceania",
+   "first": false,
+   "7B": {
+    "place": 34,
+    "token": "mar",
+    "correct": true
+   },
+   "13B": {
+    "place": 13655,
+    "token": "mar",
+    "correct": true
+   }
+  },
+  {
+   "name": "the Steelers",
+   "hidden": "Pittsburgh",
+   "topic": "us-cities",
+   "first": false,
+   "7B": {
+    "place": 34,
+    "token": "Steelers",
+    "correct": true
+   },
+   "13B": {
+    "place": 232,
+    "token": "Steelers",
+    "correct": true
+   }
+  },
+  {
+   "name": "Titan",
+   "hidden": "Saturn",
+   "topic": "earth-sky",
+   "first": false,
+   "7B": {
+    "place": 34,
+    "token": "Titan",
+    "correct": true
+   },
+   "13B": {
+    "place": 766,
+    "token": "Titan",
+    "correct": true
+   }
+  },
+  {
+   "name": "Yale",
+   "hidden": "Connecticut",
+   "topic": "us-states",
+   "first": true,
+   "7B": {
+    "place": 34,
+    "token": "Yale",
+    "correct": false
+   },
+   "13B": {
+    "place": 223,
+    "token": "Yale",
+    "correct": true
+   }
+  },
+  {
+   "name": "cowboy boots",
+   "hidden": "leather",
+   "topic": "materials",
+   "first": false,
+   "7B": {
+    "place": 38,
+    "token": "boots",
+    "correct": true
+   },
+   "13B": {
+    "place": 3591,
+    "token": "boots",
+    "correct": true
+   }
+  },
+  {
+   "name": "party balloons",
+   "hidden": "helium",
+   "topic": "materials",
+   "first": false,
+   "7B": {
+    "place": 39,
+    "token": "balloons",
+    "correct": true
+   },
+   "13B": {
+    "place": 162,
+    "token": "balloons",
+    "correct": true
+   }
+  },
+  {
+   "name": "Moulin Rouge",
+   "hidden": "Paris",
+   "topic": "world-cities",
+   "first": true,
+   "7B": {
+    "place": 40,
+    "token": "Mou",
+    "correct": true
+   },
+   "13B": {
+    "place": 686,
+    "token": "Rouge",
+    "correct": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+5959 | doubtful | ok | Winter begins in December only in the Northern Hemisphere, whereas in the Southern Hemisphere it begins in June.
+4648 | doubtful | ok | Easter falls in spring only in the Northern Hemisphere, whereas in the Southern Hemisphere it is celebrated in autumn.
+5792 | doubtful | ok | The country of the All Blacks whose capital is Wellington is New Zealand, whereas Zealand alone refers to a Danish island.
+9392 | doubtful | ok | Although frogs are stereotypically thought of as green, many or most frog species are actually brown, gray, or mottled.
+6669 | doubtful | ok | A hydrogen atom has one proton, whereas molecular hydrogen gas (H2) has two protons per molecule.
+6235 | wrong | ok | The Taj Mahal is in India, whose currency is the rupee, not in the Philippines (peso).
+4401 | doubtful | ok | Police uniform colors vary widely by country and agency (including green, khaki, brown, and gray) rather than being only blue or black.
+READ | 77 | 6584 | 5405

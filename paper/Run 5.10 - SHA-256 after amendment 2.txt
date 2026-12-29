@@ -1,0 +1,7 @@
+Run 5.10, SHA-256 after amendment 2, 2026-12-26 23:45:28 PST (one wording corrected, see Previous versions; no 13B result existed)
+d1cf69ed61c4bff5ab47551ae4af6403dd9ae9a3f759b674004732c6eebebe56  Run 5.10 - amendment 2 (13B).md
+ad68067f48604fc0b877f7befce8a4d2e89b21eee9d35611e63dad8477ab6397  scripts/p1_run510_amendment2.py
+bba0a8c9a2a706c418d037f79491639ed49c229930c5df638a7c1bb41b6aa36c  scripts/p1_run510_analyze.py
+f9fc1bb3a7f1271fe97e076068e6c75b5ecb72901638752a974e773490ff4b4e  data/p1-run510-all.json
+167c7d6627e2d881ad9d96d23cd2d750b69988670b0f5975849e298d971de0e8  Run 5.10 - test plan (frozen).md
+c93b60e05d1bd9095dbc3ed6617b8d113c41e31ea647f0452d57cddc0eec58cd  p1_run510_13B_colab.ipynb

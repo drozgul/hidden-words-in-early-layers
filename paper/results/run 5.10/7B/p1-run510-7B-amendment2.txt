@@ -1,0 +1,5 @@
+RUN 5.10, AMENDMENT 2 · OLMo-2-7B-Instruct · exploratory (the tests were found here) · 220 prompts completed correctly · 99% intervals
+TEST 7   from a planet to the hidden word, n 71: hidden word follows in 63.4%, the planet's other neighbors in 17.6%, +45.8 (+32.3 to +62.9)   PASS
+TEST 8   landmark at layer 8, hidden word not shown yet: it appears by layer 15 in 71.0% if a planet was shown (n 31), in 38.8% if not (n 67), +32.2 (+7.0 to +55.3)   PASS
+TEST 9   prompts with a wrong answer, n 127: hidden word itself early 68.5%, control words 3.0%, +65.0 (+57.3 to +74.6)   PASS
+TEST 10  at the name, one-word answers, n 171: hidden word first in 142, answer first in 12, +76.0 (+59.9 to +91.5)   PASS

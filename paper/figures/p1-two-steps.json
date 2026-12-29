@@ -1,0 +1,104 @@
+{
+ "n": 214,
+ "words on the map": 29479,
+ "planets per Sun (words with the Sun among their 10 nearest), middle value": 15.0,
+ "layers 0-6, the Sun itself is shown": {
+  "prompts": 95,
+  "percent": 44.4,
+  "same_topic": 1.5,
+  "other_topics": 0.2,
+  "words_in_the_area": 308,
+  "interval": [
+   35.9,
+   52.5
+  ]
+ },
+ "layers 0-6, or one step: from a planet": {
+  "prompts": 125,
+  "percent": 58.4,
+  "same_topic": 10.1,
+  "other_topics": 4.6,
+  "words_in_the_area": 2139,
+  "interval": [
+   50.0,
+   66.7
+  ]
+ },
+ "layers 0-6, or two steps: from a moon": {
+  "prompts": 147,
+  "percent": 68.7,
+  "same_topic": 39.2,
+  "other_topics": 30.9,
+  "words_in_the_area": 8622,
+  "interval": [
+   61.7,
+   75.7
+  ]
+ },
+ "layers 0-10, the Sun itself is shown": {
+  "prompts": 140,
+  "percent": 65.4,
+  "same_topic": 3.5,
+  "other_topics": 0.4,
+  "words_in_the_area": 385,
+  "interval": [
+   58.0,
+   71.9
+  ]
+ },
+ "layers 0-10, or one step: from a planet": {
+  "prompts": 167,
+  "percent": 78.0,
+  "same_topic": 16.7,
+  "other_topics": 6.5,
+  "words_in_the_area": 2620,
+  "interval": [
+   71.4,
+   83.3
+  ]
+ },
+ "layers 0-10, or two steps: from a moon": {
+  "prompts": 187,
+  "percent": 87.4,
+  "same_topic": 54.2,
+  "other_topics": 39.6,
+  "words_in_the_area": 10174,
+  "interval": [
+   83.1,
+   91.9
+  ]
+ },
+ "layers 0-15, the Sun itself is shown": {
+  "prompts": 173,
+  "percent": 80.8,
+  "same_topic": 6.0,
+  "other_topics": 0.7,
+  "words_in_the_area": 531,
+  "interval": [
+   75.1,
+   85.5
+  ]
+ },
+ "layers 0-15, or one step: from a planet": {
+  "prompts": 191,
+  "percent": 89.3,
+  "same_topic": 26.3,
+  "other_topics": 10.0,
+  "words_in_the_area": 3508,
+  "interval": [
+   84.2,
+   93.3
+  ]
+ },
+ "layers 0-15, or two steps: from a moon": {
+  "prompts": 202,
+  "percent": 94.4,
+  "same_topic": 67.8,
+  "other_topics": 49.9,
+  "words_in_the_area": 12519,
+  "interval": [
+   91.6,
+   97.1
+  ]
+ }
+}

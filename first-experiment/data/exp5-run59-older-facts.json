@@ -1,0 +1,8449 @@
+{
+ "items": [
+  {
+   "name": "twostep2-turkey",
+   "prompt": "Fact: The capital city of the country whose largest city is Istanbul is ",
+   "target": "Ankara",
+   "intermediates": [
+    "Turkey"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "Istanbul",
+   "n": 14,
+   "cue_tokens": [
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-bangladesh",
+   "prompt": "Fact: The main language of the country whose capital is Dhaka is ",
+   "target": "Bengali",
+   "intermediates": [
+    "Bangladesh"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "Dhaka",
+   "n": 14,
+   "cue_tokens": [
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-malaysia",
+   "prompt": "Fact: The capital city of the country where the Petronas Towers stand is ",
+   "target": "Kuala Lumpur",
+   "intermediates": [
+    "Malaysia"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "Petronas Towers",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-korea",
+   "prompt": "Fact: The capital city of the country where taekwondo and K-pop come from is ",
+   "target": "Seoul",
+   "intermediates": [
+    "Korea"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "taekwondo and K-pop",
+   "n": 19,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-mongolia",
+   "prompt": "Fact: The capital city of the country where Genghis Khan was born is ",
+   "target": "Ulaanbaatar",
+   "intermediates": [
+    "Mongolia"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "Genghis Khan",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-kazakhstan",
+   "prompt": "Fact: The main religion of the largest landlocked country in the world is ",
+   "target": "Islam",
+   "intermediates": [
+    "Kazakhstan"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "largest landlocked country in the world",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-cambodia",
+   "prompt": "Fact: The capital city of the country where the temples of Angkor Wat stand is ",
+   "target": "Phnom Penh",
+   "intermediates": [
+    "Cambodia"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "Angkor Wat",
+   "n": 17,
+   "cue_tokens": [
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-taiwan",
+   "prompt": "Fact: The capital city of the island once called Formosa is ",
+   "target": "Taipei",
+   "intermediates": [
+    "Taiwan"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.7",
+   "cue": "Formosa",
+   "n": 13,
+   "cue_tokens": [
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-iran",
+   "prompt": "Fact: The main language of the country whose capital is Tehran is ",
+   "target": "Persian",
+   "intermediates": [
+    "Iran"
+   ],
+   "family": "middle-east",
+   "also": [
+    "Farsi"
+   ],
+   "run": "5.7",
+   "cue": "Tehran",
+   "n": 13,
+   "cue_tokens": [
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-iraq",
+   "prompt": "Fact: The capital city of the country where the ruins of Babylon lie is ",
+   "target": "Baghdad",
+   "intermediates": [
+    "Iraq"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.7",
+   "cue": "Babylon",
+   "n": 15,
+   "cue_tokens": [
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-israel",
+   "prompt": "Fact: The main language of the country whose parliament is called the Knesset is ",
+   "target": "Hebrew",
+   "intermediates": [
+    "Israel"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.7",
+   "cue": "Knesset",
+   "n": 17,
+   "cue_tokens": [
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-lebanon",
+   "prompt": "Fact: The tree on the flag of the country whose capital is Beirut is the ",
+   "target": "cedar",
+   "intermediates": [
+    "Lebanon"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.7",
+   "cue": "Beirut",
+   "n": 16,
+   "cue_tokens": [
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-syria",
+   "prompt": "Fact: The main language of the country whose capital is Damascus is ",
+   "target": "Arabic",
+   "intermediates": [
+    "Syria"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.7",
+   "cue": "Damascus",
+   "n": 13,
+   "cue_tokens": [
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-jordan",
+   "prompt": "Fact: The capital city of the country where the ancient city of Petra lies is ",
+   "target": "Amman",
+   "intermediates": [
+    "Jordan"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.7",
+   "cue": "Petra",
+   "n": 16,
+   "cue_tokens": [
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-afghanistan",
+   "prompt": "Fact: The capital city of the country ruled by the Taliban is ",
+   "target": "Kabul",
+   "intermediates": [
+    "Afghanistan"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.7",
+   "cue": "Taliban",
+   "n": 13,
+   "cue_tokens": [
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-kuwait",
+   "prompt": "Fact: The main export of the small country that Saddam Hussein invaded in 1990 is ",
+   "target": "oil",
+   "intermediates": [
+    "Kuwait"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.7",
+   "cue": "Saddam Hussein invaded in 1990",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-ukraine",
+   "prompt": "Fact: The capital city of the country where the Chernobyl nuclear plant stands is ",
+   "target": "Kyiv",
+   "intermediates": [
+    "Ukraine"
+   ],
+   "family": "europe",
+   "also": [
+    "Kiev"
+   ],
+   "run": "5.7",
+   "cue": "Chernobyl",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-romania",
+   "prompt": "Fact: The capital city of the country where Transylvania lies is ",
+   "target": "Bucharest",
+   "intermediates": [
+    "Romania"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.7",
+   "cue": "Transylvania",
+   "n": 13,
+   "cue_tokens": [
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-hungary",
+   "prompt": "Fact: The capital city of the country where goulash comes from is ",
+   "target": "Budapest",
+   "intermediates": [
+    "Hungary"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.7",
+   "cue": "goulash",
+   "n": 15,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-croatia",
+   "prompt": "Fact: The sea on the coast of the country where Dubrovnik lies is the ",
+   "target": "Adriatic",
+   "intermediates": [
+    "Croatia"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.7",
+   "cue": "Dubrovnik",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-serbia",
+   "prompt": "Fact: The capital city of the country that Novak Djokovic plays for is ",
+   "target": "Belgrade",
+   "intermediates": [
+    "Serbia"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.7",
+   "cue": "Novak Djokovic",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-wales",
+   "prompt": "Fact: The animal on the flag of the country whose capital is Cardiff is a ",
+   "target": "dragon",
+   "intermediates": [
+    "Wales"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.7",
+   "cue": "Cardiff",
+   "n": 16,
+   "cue_tokens": [
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-lithuania",
+   "prompt": "Fact: The capital city of the southernmost of the three Baltic states is ",
+   "target": "Vilnius",
+   "intermediates": [
+    "Lithuania"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.7",
+   "cue": "southernmost of the three Baltic states",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-monaco",
+   "prompt": "Fact: The car race held in the tiny country famous for the Monte Carlo casino is the ",
+   "target": "Grand Prix",
+   "intermediates": [
+    "Monaco"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.7",
+   "cue": "Monte Carlo casino",
+   "n": 18,
+   "cue_tokens": [
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-ethiopia",
+   "prompt": "Fact: The capital city of the country once ruled by Haile Selassie is ",
+   "target": "Addis Ababa",
+   "intermediates": [
+    "Ethiopia"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Haile Selassie",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-zimbabwe",
+   "prompt": "Fact: The famous waterfall on the border of the country whose capital is Harare is ",
+   "target": "Victoria Falls",
+   "intermediates": [
+    "Zimbabwe"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Harare",
+   "n": 17,
+   "cue_tokens": [
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-madagascar",
+   "prompt": "Fact: The ring-tailed primate that lives only on the large island off the east coast of Africa is the ",
+   "target": "lemur",
+   "intermediates": [
+    "Madagascar"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "large island off the east coast of Africa",
+   "n": 23,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-sudan",
+   "prompt": "Fact: The main language of the country whose capital is Khartoum is ",
+   "target": "Arabic",
+   "intermediates": [
+    "Sudan"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Khartoum",
+   "n": 16,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-libya",
+   "prompt": "Fact: The desert that covers most of the country once ruled by Muammar Gaddafi is the ",
+   "target": "Sahara",
+   "intermediates": [
+    "Libya"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Muammar Gaddafi",
+   "n": 20,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-tunisia",
+   "prompt": "Fact: The ancient rival of Rome whose ruins lie in the country where the Arab Spring began is ",
+   "target": "Carthage",
+   "intermediates": [
+    "Tunisia"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Arab Spring began",
+   "n": 19,
+   "cue_tokens": [
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-rwanda",
+   "prompt": "Fact: The great ape that tourists visit in the mountains of the country whose capital is Kigali is the ",
+   "target": "gorilla",
+   "intermediates": [
+    "Rwanda"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Kigali",
+   "n": 22,
+   "cue_tokens": [
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-angola",
+   "prompt": "Fact: The official language of the country whose capital is Luanda is ",
+   "target": "Portuguese",
+   "intermediates": [
+    "Angola"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Luanda",
+   "n": 14,
+   "cue_tokens": [
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-mali",
+   "prompt": "Fact: The capital city of the country where Timbuktu lies is ",
+   "target": "Bamako",
+   "intermediates": [
+    "Mali"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Timbuktu",
+   "n": 15,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-congo",
+   "prompt": "Fact: The ocean that the river flowing past Kinshasa empties into is the ",
+   "target": "Atlantic",
+   "intermediates": [
+    "Congo"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.7",
+   "cue": "Kinshasa",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-bolivia",
+   "prompt": "Fact: The lake shared by Peru and the country named after Simón Bolívar is Lake ",
+   "target": "Titicaca",
+   "intermediates": [
+    "Bolivia"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.7",
+   "cue": "Simón Bolívar",
+   "n": 19,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-ecuador",
+   "prompt": "Fact: The famous islands that belong to the country whose capital is Quito are the ",
+   "target": "Galápagos",
+   "intermediates": [
+    "Ecuador"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.7",
+   "cue": "Quito",
+   "n": 17,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-uruguay",
+   "prompt": "Fact: The capital city of the country that won the first football World Cup in 1930 is ",
+   "target": "Montevideo",
+   "intermediates": [
+    "Uruguay"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.7",
+   "cue": "won the first football World Cup in 1930",
+   "n": 20,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-haiti",
+   "prompt": "Fact: The country that shares an island with the country whose capital is Port-au-Prince is the ",
+   "target": "Dominican Republic",
+   "intermediates": [
+    "Haiti"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.7",
+   "cue": "Port-au-Prince",
+   "n": 20,
+   "cue_tokens": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-guatemala",
+   "prompt": "Fact: The ancient people who built Tikal, in the country whose currency is the quetzal, were the ",
+   "target": "Maya",
+   "intermediates": [
+    "Guatemala"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.7",
+   "cue": "Tikal, in the country whose currency is the quetzal",
+   "n": 23,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-tokyo",
+   "prompt": "Fact: The famous mountain seen on clear days from the capital city of Japan is Mount ",
+   "target": "Fuji",
+   "intermediates": [
+    "Tokyo"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Japan",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-berlin",
+   "prompt": "Fact: The structure that divided the capital city of Germany until 1989 was a ",
+   "target": "wall",
+   "intermediates": [
+    "Berlin"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Germany",
+   "n": 17,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-madrid",
+   "prompt": "Fact: The famous art museum in the capital city of Spain is the ",
+   "target": "Prado",
+   "intermediates": [
+    "Madrid"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Spain",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-barcelona",
+   "prompt": "Fact: The architect of the huge unfinished church in the capital of Catalonia was ",
+   "target": "Gaudí",
+   "intermediates": [
+    "Barcelona"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital of Catalonia",
+   "n": 15,
+   "cue_tokens": [
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-moscow",
+   "prompt": "Fact: The famous fortress in the capital city of Russia is the ",
+   "target": "Kremlin",
+   "intermediates": [
+    "Moscow"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Russia",
+   "n": 13,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-beijing",
+   "prompt": "Fact: The old imperial palace in the city that hosted the 2008 Olympics is called the ",
+   "target": "Forbidden City",
+   "intermediates": [
+    "Beijing"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "hosted the 2008 Olympics",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-toronto",
+   "prompt": "Fact: The lake beside the Canadian city where the CN Tower stands is Lake ",
+   "target": "Ontario",
+   "intermediates": [
+    "Toronto"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "CN Tower",
+   "n": 15,
+   "cue_tokens": [
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-florence",
+   "prompt": "Fact: The river in the Italian city where Michelangelo's David stands is the ",
+   "target": "Arno",
+   "intermediates": [
+    "Florence"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "Michelangelo's David",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-vienna",
+   "prompt": "Fact: The river that flows through the capital city of Austria is the ",
+   "target": "Danube",
+   "intermediates": [
+    "Vienna"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Austria",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-dublin",
+   "prompt": "Fact: The dark beer first brewed in the capital city of Ireland is ",
+   "target": "Guinness",
+   "intermediates": [
+    "Dublin"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Ireland",
+   "n": 14,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-amsterdam",
+   "prompt": "Fact: The girl who wrote a famous diary while hiding in the capital city of the Netherlands was Anne ",
+   "target": "Frank",
+   "intermediates": [
+    "Amsterdam"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of the Netherlands",
+   "n": 20,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-prague",
+   "prompt": "Fact: The river that flows through the capital city of the Czech Republic is the ",
+   "target": "Vltava",
+   "intermediates": [
+    "Prague"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of the Czech Republic",
+   "n": 16,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-jerusalem",
+   "prompt": "Fact: The religion of the gold-domed shrine in the city that is holy to three faiths is ",
+   "target": "Islam",
+   "intermediates": [
+    "Jerusalem"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "holy to three faiths",
+   "n": 21,
+   "cue_tokens": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-mumbai",
+   "prompt": "Fact: The nickname of the film industry in the Indian city once called Bombay is ",
+   "target": "Bollywood",
+   "intermediates": [
+    "Mumbai"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "Bombay",
+   "n": 16,
+   "cue_tokens": [
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-geneva",
+   "prompt": "Fact: The country of the city where the World Health Organization is based is ",
+   "target": "Switzerland",
+   "intermediates": [
+    "Geneva"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "World Health Organization",
+   "n": 15,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-shanghai",
+   "prompt": "Fact: The country of the city with the Bund and the Oriental Pearl Tower is ",
+   "target": "China",
+   "intermediates": [
+    "Shanghai"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "Bund and the Oriental Pearl Tower",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-montreal",
+   "prompt": "Fact: The main language of the largest city in Quebec is ",
+   "target": "French",
+   "intermediates": [
+    "Montreal"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "largest city in Quebec",
+   "n": 12,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-rio",
+   "prompt": "Fact: The giant statue above the Brazilian city famous for its carnival and Copacabana beach is of ",
+   "target": "Christ",
+   "intermediates": [
+    "Rio"
+   ],
+   "family": "world-cities",
+   "also": [
+    "Jesus"
+   ],
+   "run": "5.7",
+   "cue": "carnival and Copacabana beach",
+   "n": 21,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-havana",
+   "prompt": "Fact: The tobacco product that the capital city of Cuba is famous for is the ",
+   "target": "cigar",
+   "intermediates": [
+    "Havana"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Cuba",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-naples",
+   "prompt": "Fact: The volcano near the Italian city where pizza was invented is Mount ",
+   "target": "Vesuvius",
+   "intermediates": [
+    "Naples"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "pizza was invented",
+   "n": 14,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-milan",
+   "prompt": "Fact: The famous opera house in the Italian city known for its fashion week is La ",
+   "target": "Scala",
+   "intermediates": [
+    "Milan"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "fashion week",
+   "n": 17,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-munich",
+   "prompt": "Fact: The drink served at the October festival in the capital of Bavaria is ",
+   "target": "beer",
+   "intermediates": [
+    "Munich"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital of Bavaria",
+   "n": 16,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-oxford",
+   "prompt": "Fact: The river that flows through the city of the oldest university in England is the ",
+   "target": "Thames",
+   "intermediates": [
+    "Oxford"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "oldest university in England",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-philadelphia",
+   "prompt": "Fact: The cracked bell in the city where the Declaration of Independence was signed is called the ",
+   "target": "Liberty Bell",
+   "intermediates": [
+    "Philadelphia"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "Declaration of Independence was signed",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-houston",
+   "prompt": "Fact: The US space agency with a control center in the largest city in Texas is ",
+   "target": "NASA",
+   "intermediates": [
+    "Houston"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "largest city in Texas",
+   "n": 17,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-miami",
+   "prompt": "Fact: The ocean on the coast of the Florida city famous for South Beach is the ",
+   "target": "Atlantic",
+   "intermediates": [
+    "Miami"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "South Beach",
+   "n": 17,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-denver",
+   "prompt": "Fact: The mountains just west of the capital city of Colorado are the ",
+   "target": "Rocky Mountains",
+   "intermediates": [
+    "Denver"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Colorado",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-atlanta",
+   "prompt": "Fact: The soft drink invented in the capital city of Georgia is ",
+   "target": "Coca-Cola",
+   "intermediates": [
+    "Atlanta"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "capital city of Georgia",
+   "n": 13,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-vegas",
+   "prompt": "Fact: The pastime that the largest city in Nevada is famous for is ",
+   "target": "gambling",
+   "intermediates": [
+    "Vegas"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "largest city in Nevada",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-orlando",
+   "prompt": "Fact: The US state of the city nearest to Walt Disney World is ",
+   "target": "Florida",
+   "intermediates": [
+    "Orlando"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.7",
+   "cue": "Walt Disney World",
+   "n": 14,
+   "cue_tokens": [
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-montana",
+   "prompt": "Fact: The capital of the US state known as Big Sky Country is ",
+   "target": "Helena",
+   "intermediates": [
+    "Montana"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Big Sky Country",
+   "n": 14,
+   "cue_tokens": [
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-minnesota",
+   "prompt": "Fact: The largest city in the US state known as the Land of 10,000 Lakes is ",
+   "target": "Minneapolis",
+   "intermediates": [
+    "Minnesota"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Land of 10,000 Lakes",
+   "n": 20,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-wisconsin",
+   "prompt": "Fact: The food that the US state whose capital is Madison is famous for is ",
+   "target": "cheese",
+   "intermediates": [
+    "Wisconsin"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Madison",
+   "n": 16,
+   "cue_tokens": [
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-illinois",
+   "prompt": "Fact: The capital of the US state where Chicago lies is ",
+   "target": "Springfield",
+   "intermediates": [
+    "Illinois"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Chicago",
+   "n": 12,
+   "cue_tokens": [
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-louisiana",
+   "prompt": "Fact: The capital of the US state where New Orleans lies is ",
+   "target": "Baton Rouge",
+   "intermediates": [
+    "Louisiana"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "New Orleans",
+   "n": 13,
+   "cue_tokens": [
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-kentucky",
+   "prompt": "Fact: The animal that races in the famous Derby of the US state known for bourbon is the ",
+   "target": "horse",
+   "intermediates": [
+    "Kentucky"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Derby of the US state known for bourbon",
+   "n": 19,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-idaho",
+   "prompt": "Fact: The capital of the US state famous for its potatoes is ",
+   "target": "Boise",
+   "intermediates": [
+    "Idaho"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "potatoes",
+   "n": 13,
+   "cue_tokens": [
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-iowa",
+   "prompt": "Fact: The crop that the US state whose capital is Des Moines is famous for is ",
+   "target": "corn",
+   "intermediates": [
+    "Iowa"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Des Moines",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-maine",
+   "prompt": "Fact: The seafood that the northeasternmost US state is famous for is ",
+   "target": "lobster",
+   "intermediates": [
+    "Maine"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "northeasternmost US state",
+   "n": 14,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-vermont",
+   "prompt": "Fact: The sweet syrup that the US state whose capital is Montpelier is famous for is ",
+   "target": "maple",
+   "intermediates": [
+    "Vermont"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Montpelier",
+   "n": 19,
+   "cue_tokens": [
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-pennsylvania",
+   "prompt": "Fact: The capital of the US state where the Battle of Gettysburg was fought is ",
+   "target": "Harrisburg",
+   "intermediates": [
+    "Pennsylvania"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Battle of Gettysburg",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-indiana",
+   "prompt": "Fact: The capital of the US state whose people are called Hoosiers is ",
+   "target": "Indianapolis",
+   "intermediates": [
+    "Indiana"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Hoosiers",
+   "n": 16,
+   "cue_tokens": [
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-maryland",
+   "prompt": "Fact: The large bay in the US state whose capital is Annapolis is the ",
+   "target": "Chesapeake",
+   "intermediates": [
+    "Maryland"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Annapolis",
+   "n": 17,
+   "cue_tokens": [
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-nebraska",
+   "prompt": "Fact: The capital of the US state where Omaha lies is ",
+   "target": "Lincoln",
+   "intermediates": [
+    "Nebraska"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Omaha",
+   "n": 12,
+   "cue_tokens": [
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-missouri",
+   "prompt": "Fact: The capital of the US state where the Gateway Arch stands is ",
+   "target": "Jefferson City",
+   "intermediates": [
+    "Missouri"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.7",
+   "cue": "Gateway Arch",
+   "n": 14,
+   "cue_tokens": [
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-camel",
+   "prompt": "Fact: The thing stored in the hump of the animal called the ship of the desert is ",
+   "target": "fat",
+   "intermediates": [
+    "camel"
+   ],
+   "family": "land-animals",
+   "also": [],
+   "run": "5.7",
+   "cue": "hump of the animal called the ship of the desert",
+   "n": 19,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-monkey",
+   "prompt": "Fact: The fruit that the playful animal that swings from tree to tree is famous for eating is the ",
+   "target": "banana",
+   "intermediates": [
+    "monkey"
+   ],
+   "family": "land-animals",
+   "also": [],
+   "run": "5.7",
+   "cue": "playful animal that swings from tree to tree",
+   "n": 20,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-fox",
+   "prompt": "Fact: The home of the sly wild animal with a bushy red tail is called a ",
+   "target": "den",
+   "intermediates": [
+    "fox"
+   ],
+   "family": "land-animals",
+   "also": [],
+   "run": "5.7",
+   "cue": "sly wild animal with a bushy red tail",
+   "n": 19,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-dinosaur",
+   "prompt": "Fact: The object from space that killed off the giant reptiles such as Tyrannosaurus was an ",
+   "target": "asteroid",
+   "intermediates": [
+    "dinosaur"
+   ],
+   "family": "land-animals",
+   "also": [],
+   "run": "5.7",
+   "cue": "giant reptiles such as Tyrannosaurus",
+   "n": 21,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-turtle",
+   "prompt": "Fact: The hard part that protects the sea reptile that crawls onto beaches to lay its eggs is its ",
+   "target": "shell",
+   "intermediates": [
+    "turtle"
+   ],
+   "family": "sea-animals",
+   "also": [],
+   "run": "5.7",
+   "cue": "sea reptile that crawls onto beaches to lay its eggs",
+   "n": 22,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-dolphin",
+   "prompt": "Fact: The hole on top of the head of the clever sea mammal in the TV series Flipper is called the ",
+   "target": "blowhole",
+   "intermediates": [
+    "dolphin"
+   ],
+   "family": "sea-animals",
+   "also": [],
+   "run": "5.7",
+   "cue": "clever sea mammal in the TV series Flipper",
+   "n": 24,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-ant",
+   "prompt": "Fact: The number of legs on the tiny insect that lives in colonies and comes to picnics is ",
+   "target": "6",
+   "intermediates": [
+    "ant"
+   ],
+   "family": "birds-insects",
+   "also": [
+    "six"
+   ],
+   "run": "5.7",
+   "cue": "tiny insect that lives in colonies and comes to picnics",
+   "n": 21,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-owl",
+   "prompt": "Fact: The time of day when the wise bird that hoots goes hunting is ",
+   "target": "night",
+   "intermediates": [
+    "owl"
+   ],
+   "family": "birds-insects",
+   "also": [],
+   "run": "5.7",
+   "cue": "wise bird that hoots",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-goose",
+   "prompt": "Fact: The metal of the magic eggs laid by the honking farm bird in the fable is ",
+   "target": "gold",
+   "intermediates": [
+    "goose"
+   ],
+   "family": "birds-insects",
+   "also": [],
+   "run": "5.7",
+   "cue": "honking farm bird in the fable",
+   "n": 20,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-crow",
+   "prompt": "Fact: The color of the clever bird that farmers try to scare away from their fields is ",
+   "target": "black",
+   "intermediates": [
+    "crow"
+   ],
+   "family": "birds-insects",
+   "also": [],
+   "run": "5.7",
+   "cue": "clever bird that farmers try to scare away from their fields",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-rice",
+   "prompt": "Fact: The Japanese alcoholic drink made from the white grain grown in flooded fields is ",
+   "target": "sake",
+   "intermediates": [
+    "rice"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.7",
+   "cue": "white grain grown in flooded fields",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-potato",
+   "prompt": "Fact: The country where a million people starved when the vegetable used for fries failed in the 1840s is ",
+   "target": "Ireland",
+   "intermediates": [
+    "potato"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.7",
+   "cue": "vegetable used for fries",
+   "n": 24,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-orange",
+   "prompt": "Fact: The US state famous for the round citrus fruit squeezed for breakfast juice is ",
+   "target": "Florida",
+   "intermediates": [
+    "orange"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.7",
+   "cue": "round citrus fruit squeezed for breakfast juice",
+   "n": 16,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-garlic",
+   "prompt": "Fact: The monster that is said to fear the strong-smelling bulb used in Italian cooking is the ",
+   "target": "vampire",
+   "intermediates": [
+    "garlic"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.7",
+   "cue": "strong-smelling bulb used in Italian cooking",
+   "n": 20,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-peanut",
+   "prompt": "Fact: The US president who had farmed the nut that grows underground was Jimmy ",
+   "target": "Carter",
+   "intermediates": [
+    "peanut"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.7",
+   "cue": "nut that grows underground",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-strawberry",
+   "prompt": "Fact: The color of the small fruit with its seeds on the outside is ",
+   "target": "red",
+   "intermediates": [
+    "strawberry"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.7",
+   "cue": "small fruit with its seeds on the outside",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-chocolate",
+   "prompt": "Fact: The bean used to make the sweet brown bars sold by Hershey is the ",
+   "target": "cocoa",
+   "intermediates": [
+    "chocolate"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.7",
+   "cue": "sweet brown bars sold by Hershey",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-bread",
+   "prompt": "Fact: The living thing that makes the baked food sold in loaves rise is ",
+   "target": "yeast",
+   "intermediates": [
+    "bread"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.7",
+   "cue": "baked food sold in loaves",
+   "n": 16,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-egg",
+   "prompt": "Fact: The yellow part of the food that hens lay is called the ",
+   "target": "yolk",
+   "intermediates": [
+    "egg"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.7",
+   "cue": "hens lay",
+   "n": 15,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-sugar",
+   "prompt": "Fact: The parts of the mouth harmed by too much of the sweet white crystals put in coffee are the ",
+   "target": "teeth",
+   "intermediates": [
+    "sugar"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.7",
+   "cue": "sweet white crystals put in coffee",
+   "n": 21,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-salt",
+   "prompt": "Fact: The chemical formula of the white crystals kept in a shaker next to the pepper is ",
+   "target": "NaCl",
+   "intermediates": [
+    "salt"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.7",
+   "cue": "white crystals kept in a shaker next to the pepper",
+   "n": 19,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-nickel",
+   "prompt": "Fact: The value in cents of the US coin named after the metal with the symbol Ni is ",
+   "target": "5",
+   "intermediates": [
+    "nickel"
+   ],
+   "family": "metals",
+   "also": [
+    "five"
+   ],
+   "run": "5.7",
+   "cue": "metal with the symbol Ni",
+   "n": 19,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-sulfur",
+   "prompt": "Fact: The bad smell of the yellow element found near volcanoes is like rotten ",
+   "target": "eggs",
+   "intermediates": [
+    "sulfur"
+   ],
+   "family": "metals",
+   "also": [],
+   "run": "5.7",
+   "cue": "yellow element found near volcanoes",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-cotton",
+   "prompt": "Fact: The color of the soft plant fiber used to make T-shirts is ",
+   "target": "white",
+   "intermediates": [
+    "cotton"
+   ],
+   "family": "materials",
+   "also": [],
+   "run": "5.7",
+   "cue": "soft plant fiber used to make T-shirts",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-leather",
+   "prompt": "Fact: The animal whose skin is most used for the material of boots and belts is the ",
+   "target": "cow",
+   "intermediates": [
+    "leather"
+   ],
+   "family": "materials",
+   "also": [],
+   "run": "5.7",
+   "cue": "material of boots and belts",
+   "n": 18,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-newton",
+   "prompt": "Fact: The fruit that is said to have fallen in front of the scientist who discovered gravity was an ",
+   "target": "apple",
+   "intermediates": [
+    "Newton"
+   ],
+   "family": "scientists",
+   "also": [],
+   "run": "5.7",
+   "cue": "discovered gravity",
+   "n": 20,
+   "cue_tokens": [
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-edison",
+   "prompt": "Fact: The object that the American inventor from Menlo Park is most famous for is the light ",
+   "target": "bulb",
+   "intermediates": [
+    "Edison"
+   ],
+   "family": "scientists",
+   "also": [],
+   "run": "5.7",
+   "cue": "inventor from Menlo Park",
+   "n": 19,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-freud",
+   "prompt": "Fact: The method founded by the Viennese doctor who wrote The Interpretation of Dreams is called ",
+   "target": "psychoanalysis",
+   "intermediates": [
+    "Freud"
+   ],
+   "family": "scientists",
+   "also": [],
+   "run": "5.7",
+   "cue": "Viennese doctor who wrote The Interpretation of Dreams",
+   "n": 20,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-fleming",
+   "prompt": "Fact: The antibiotic found by the Scottish doctor who noticed mold in a dish in 1928 was ",
+   "target": "penicillin",
+   "intermediates": [
+    "Fleming"
+   ],
+   "family": "scientists",
+   "also": [],
+   "run": "5.7",
+   "cue": "Scottish doctor who noticed mold in a dish in 1928",
+   "n": 20,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-armstrong",
+   "prompt": "Fact: The number of the Apollo mission of the first man on the Moon was ",
+   "target": "11",
+   "intermediates": [
+    "Armstrong"
+   ],
+   "family": "scientists",
+   "also": [
+    "eleven"
+   ],
+   "run": "5.7",
+   "cue": "first man on the Moon",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-franklin",
+   "prompt": "Fact: The toy flown in a storm by the American founding father who studied lightning was a ",
+   "target": "kite",
+   "intermediates": [
+    "Franklin"
+   ],
+   "family": "scientists",
+   "also": [],
+   "run": "5.7",
+   "cue": "founding father who studied lightning",
+   "n": 18,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-churchill",
+   "prompt": "Fact: The war in which the British leader who promised blood, toil, tears and sweat led his country was World War ",
+   "target": "II",
+   "intermediates": [
+    "Churchill"
+   ],
+   "family": "leaders",
+   "also": [
+    "Two"
+   ],
+   "run": "5.7",
+   "cue": "promised blood, toil, tears and sweat",
+   "n": 25,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-gandhi",
+   "prompt": "Fact: The country of the leader who walked to the sea in the Salt March was ",
+   "target": "India",
+   "intermediates": [
+    "Gandhi"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.7",
+   "cue": "walked to the sea in the Salt March",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-mandela",
+   "prompt": "Fact: The country of the leader who spent 27 years in prison before he became president is South ",
+   "target": "Africa",
+   "intermediates": [
+    "Mandela"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.7",
+   "cue": "spent 27 years in prison before he became president",
+   "n": 20,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-kennedy",
+   "prompt": "Fact: The city where the US president who had promised a Moon landing was shot is ",
+   "target": "Dallas",
+   "intermediates": [
+    "Kennedy"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.7",
+   "cue": "promised a Moon landing",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-roosevelt",
+   "prompt": "Fact: The disease that left the US president of the New Deal in a wheelchair was ",
+   "target": "polio",
+   "intermediates": [
+    "Roosevelt"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.7",
+   "cue": "New Deal",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-obama",
+   "prompt": "Fact: The US state where the first Black president of the United States was born is ",
+   "target": "Hawaii",
+   "intermediates": [
+    "Obama"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.7",
+   "cue": "first Black president of the United States",
+   "n": 17,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-hamilton",
+   "prompt": "Fact: The man who shot the first US Treasury Secretary in a duel was Aaron ",
+   "target": "Burr",
+   "intermediates": [
+    "Hamilton"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.7",
+   "cue": "first US Treasury Secretary",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-aristotle",
+   "prompt": "Fact: The young king who was taught by the Greek philosopher who had been a student of Plato was ",
+   "target": "Alexander",
+   "intermediates": [
+    "Aristotle"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.7",
+   "cue": "student of Plato",
+   "n": 20,
+   "cue_tokens": [
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-moses",
+   "prompt": "Fact: The sea that parted for the prophet who led the Israelites out of Egypt was the ",
+   "target": "Red Sea",
+   "intermediates": [
+    "Moses"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.7",
+   "cue": "led the Israelites out of Egypt",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-buddha",
+   "prompt": "Fact: The modern country where the spiritual teacher Siddhartha Gautama was born is ",
+   "target": "Nepal",
+   "intermediates": [
+    "Buddha"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.7",
+   "cue": "Siddhartha Gautama",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-quran",
+   "prompt": "Fact: The language of the holy book of Muslims is ",
+   "target": "Arabic",
+   "intermediates": [
+    "Quran"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.7",
+   "cue": "holy book of Muslims",
+   "n": 11,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-ramadan",
+   "prompt": "Fact: The religion with a holy month in which people fast from dawn to sunset is ",
+   "target": "Islam",
+   "intermediates": [
+    "Ramadan"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.7",
+   "cue": "holy month in which people fast from dawn to sunset",
+   "n": 17,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-pope",
+   "prompt": "Fact: The tiny state where the head of the Catholic Church lives is ",
+   "target": "Vatican City",
+   "intermediates": [
+    "pope"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.7",
+   "cue": "head of the Catholic Church",
+   "n": 14,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-picasso",
+   "prompt": "Fact: The country where the painter of Guernica was born is ",
+   "target": "Spain",
+   "intermediates": [
+    "Picasso"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.7",
+   "cue": "Guernica",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-homer",
+   "prompt": "Fact: The city destroyed in the war described by the blind poet of ancient Greece was ",
+   "target": "Troy",
+   "intermediates": [
+    "Homer"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.7",
+   "cue": "blind poet of ancient Greece",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-tolkien",
+   "prompt": "Fact: The object that the hero must destroy in the trilogy by the author of The Hobbit is a ",
+   "target": "ring",
+   "intermediates": [
+    "Tolkien"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.7",
+   "cue": "The Hobbit",
+   "n": 21,
+   "cue_tokens": [
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-dickens",
+   "prompt": "Fact: The city where most of the stories by the author of Oliver Twist take place is ",
+   "target": "London",
+   "intermediates": [
+    "Dickens"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.7",
+   "cue": "Oliver Twist",
+   "n": 18,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-elvis",
+   "prompt": "Fact: The name of the home of the American singer called the King of Rock and Roll was ",
+   "target": "Graceland",
+   "intermediates": [
+    "Elvis"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.7",
+   "cue": "King of Rock and Roll",
+   "n": 19,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-lennon",
+   "prompt": "Fact: The wife of the member of the Beatles who wrote Imagine was Yoko ",
+   "target": "Ono",
+   "intermediates": [
+    "Lennon"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.7",
+   "cue": "member of the Beatles who wrote Imagine",
+   "n": 16,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-nike",
+   "prompt": "Fact: The name of the check mark logo of the sports company with the slogan Just Do It is the ",
+   "target": "Swoosh",
+   "intermediates": [
+    "Nike"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "Just Do It",
+   "n": 21,
+   "cue_tokens": [
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-toyota",
+   "prompt": "Fact: The country of the company that makes the Corolla and the Prius is ",
+   "target": "Japan",
+   "intermediates": [
+    "Toyota"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "Corolla and the Prius",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-ferrari",
+   "prompt": "Fact: The animal on the logo of the Italian maker of red sports cars is a ",
+   "target": "horse",
+   "intermediates": [
+    "Ferrari"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "Italian maker of red sports cars",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-starbucks",
+   "prompt": "Fact: The city where the coffee chain with a mermaid on its logo was founded is ",
+   "target": "Seattle",
+   "intermediates": [
+    "Starbucks"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "coffee chain with a mermaid on its logo",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-sony",
+   "prompt": "Fact: The game console of the Japanese company that invented the Walkman is called ",
+   "target": "PlayStation",
+   "intermediates": [
+    "Sony"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "invented the Walkman",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-boeing",
+   "prompt": "Fact: The European rival of the American company that built the 747 is ",
+   "target": "Airbus",
+   "intermediates": [
+    "Boeing"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "747",
+   "n": 15,
+   "cue_tokens": [
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-walmart",
+   "prompt": "Fact: The US state where the retail company founded by Sam Walton is based is ",
+   "target": "Arkansas",
+   "intermediates": [
+    "Walmart"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "Sam Walton",
+   "n": 16,
+   "cue_tokens": [
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-lego",
+   "prompt": "Fact: The material of the toy bricks with studs made by a Danish company is ",
+   "target": "plastic",
+   "intermediates": [
+    "Lego"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.7",
+   "cue": "toy bricks with studs made by a Danish company",
+   "n": 16,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-liver",
+   "prompt": "Fact: The green fluid made by the largest organ inside the body is ",
+   "target": "bile",
+   "intermediates": [
+    "liver"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "largest organ inside the body",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-skin",
+   "prompt": "Fact: The vitamin made in sunlight by the organ that covers the whole body is vitamin ",
+   "target": "D",
+   "intermediates": [
+    "skin"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "covers the whole body",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-bone",
+   "prompt": "Fact: The mineral that makes the hard parts of the skeleton strong is ",
+   "target": "calcium",
+   "intermediates": [
+    "bone"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "hard parts of the skeleton",
+   "n": 14,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-tongue",
+   "prompt": "Fact: The sense that belongs to the pink muscle inside the mouth is ",
+   "target": "taste",
+   "intermediates": [
+    "tongue"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "pink muscle inside the mouth",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-spine",
+   "prompt": "Fact: The name of each small bone in the column that runs down the back is a ",
+   "target": "vertebra",
+   "intermediates": [
+    "spine"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "column that runs down the back",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-skull",
+   "prompt": "Fact: The organ inside the bony case of the head is the ",
+   "target": "brain",
+   "intermediates": [
+    "skull"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "bony case of the head",
+   "n": 14,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-muscle",
+   "prompt": "Fact: The acid that builds up in the tissue that moves the body during hard exercise is ",
+   "target": "lactic acid",
+   "intermediates": [
+    "muscle"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "tissue that moves the body",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-bladder",
+   "prompt": "Fact: The liquid stored in the organ that is emptied at the toilet is ",
+   "target": "urine",
+   "intermediates": [
+    "bladder"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.7",
+   "cue": "emptied at the toilet",
+   "n": 15,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-insulin",
+   "prompt": "Fact: The organ that makes the hormone that people with type 1 diabetes must inject is the ",
+   "target": "pancreas",
+   "intermediates": [
+    "insulin"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.7",
+   "cue": "people with type 1 diabetes must inject",
+   "n": 19,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-asthma",
+   "prompt": "Fact: The device used by people with the disease that makes them wheeze is an ",
+   "target": "inhaler",
+   "intermediates": [
+    "asthma"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.7",
+   "cue": "disease that makes them wheeze",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-malaria",
+   "prompt": "Fact: The continent with the most deaths from the tropical disease treated with quinine is ",
+   "target": "Africa",
+   "intermediates": [
+    "malaria"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.7",
+   "cue": "tropical disease treated with quinine",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-cancer",
+   "prompt": "Fact: The treatment with drugs for the disease in which a tumor grows and spreads is called ",
+   "target": "chemotherapy",
+   "intermediates": [
+    "cancer"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.7",
+   "cue": "tumor grows and spreads",
+   "n": 18,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-alcohol",
+   "prompt": "Fact: The process in which yeast makes the drug in beer and wine is called ",
+   "target": "fermentation",
+   "intermediates": [
+    "alcohol"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.7",
+   "cue": "beer and wine",
+   "n": 16,
+   "cue_tokens": [
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-rugby",
+   "prompt": "Fact: The shape of the ball in the sport of the New Zealand All Blacks is ",
+   "target": "oval",
+   "intermediates": [
+    "rugby"
+   ],
+   "family": "sports",
+   "also": [],
+   "run": "5.7",
+   "cue": "New Zealand All Blacks",
+   "n": 17,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-volleyball",
+   "prompt": "Fact: The number of players per team on court in the sport where a ball is spiked over a net is ",
+   "target": "6",
+   "intermediates": [
+    "volleyball"
+   ],
+   "family": "sports",
+   "also": [
+    "six"
+   ],
+   "run": "5.7",
+   "cue": "ball is spiked over a net",
+   "n": 22,
+   "cue_tokens": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-swimming",
+   "prompt": "Fact: The place where Michael Phelps won his Olympic races is a ",
+   "target": "pool",
+   "intermediates": [
+    "swimming"
+   ],
+   "family": "sports",
+   "also": [],
+   "run": "5.7",
+   "cue": "Michael Phelps",
+   "n": 13,
+   "cue_tokens": [
+    5,
+    6
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-skiing",
+   "prompt": "Fact: The season for the sport of racing down snowy mountains is ",
+   "target": "winter",
+   "intermediates": [
+    "skiing"
+   ],
+   "family": "sports",
+   "also": [],
+   "run": "5.7",
+   "cue": "racing down snowy mountains",
+   "n": 13,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-poker",
+   "prompt": "Fact: The number of cards in a hand of the game in which a royal flush beats everything is ",
+   "target": "5",
+   "intermediates": [
+    "poker"
+   ],
+   "family": "sports",
+   "also": [
+    "five"
+   ],
+   "run": "5.7",
+   "cue": "royal flush beats everything",
+   "n": 20,
+   "cue_tokens": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-marathon",
+   "prompt": "Fact: The distance in miles of the long race named after a Greek battle is about ",
+   "target": "26",
+   "intermediates": [
+    "marathon"
+   ],
+   "family": "sports",
+   "also": [
+    "twenty-six"
+   ],
+   "run": "5.7",
+   "cue": "long race named after a Greek battle",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-wimbledon",
+   "prompt": "Fact: The color of the clothes that players must wear at the tennis tournament held in London is ",
+   "target": "white",
+   "intermediates": [
+    "Wimbledon"
+   ],
+   "family": "sports",
+   "also": [],
+   "run": "5.7",
+   "cue": "tennis tournament held in London",
+   "n": 19,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-opera",
+   "prompt": "Fact: The language of most works of the art form of Verdi and Puccini is ",
+   "target": "Italian",
+   "intermediates": [
+    "opera"
+   ],
+   "family": "music-dance",
+   "also": [],
+   "run": "5.7",
+   "cue": "Verdi and Puccini",
+   "n": 19,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-jazz",
+   "prompt": "Fact: The US city where the music of Louis Armstrong and Jelly Roll Morton began is ",
+   "target": "New Orleans",
+   "intermediates": [
+    "jazz"
+   ],
+   "family": "music-dance",
+   "also": [],
+   "run": "5.7",
+   "cue": "Louis Armstrong and Jelly Roll Morton",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-comet",
+   "prompt": "Fact: The number of years between visits of the icy object named after Edmond Halley is about ",
+   "target": "76",
+   "intermediates": [
+    "comet"
+   ],
+   "family": "earth-sky",
+   "also": [
+    "seventy-six"
+   ],
+   "run": "5.7",
+   "cue": "icy object named after Edmond Halley",
+   "n": 20,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-earthquake",
+   "prompt": "Fact: The scale used for the strength of the kind of disaster that shakes the ground is the ",
+   "target": "Richter scale",
+   "intermediates": [
+    "earthquake"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.7",
+   "cue": "shakes the ground",
+   "n": 19,
+   "cue_tokens": [
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-everest",
+   "prompt": "Fact: The mountain range of the highest mountain in the world is the ",
+   "target": "Himalayas",
+   "intermediates": [
+    "Everest"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.7",
+   "cue": "highest mountain in the world",
+   "n": 14,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-alps",
+   "prompt": "Fact: The highest peak of the mountain range that crosses Switzerland and Austria is Mont ",
+   "target": "Blanc",
+   "intermediates": [
+    "Alps"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.7",
+   "cue": "crosses Switzerland and Austria",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-antarctica",
+   "prompt": "Fact: The black-and-white bird that lives on the coldest continent is the ",
+   "target": "penguin",
+   "intermediates": [
+    "Antarctica"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.7",
+   "cue": "coldest continent",
+   "n": 16,
+   "cue_tokens": [
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-arctic",
+   "prompt": "Fact: The large white animal that hunts on the sea ice around the North Pole is the ",
+   "target": "polar bear",
+   "intermediates": [
+    "Arctic"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.7",
+   "cue": "sea ice around the North Pole",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-hurricane",
+   "prompt": "Fact: The calm center of the kind of storm that flooded New Orleans in 2005 is called the ",
+   "target": "eye",
+   "intermediates": [
+    "hurricane"
+   ],
+   "family": "weather",
+   "also": [],
+   "run": "5.7",
+   "cue": "New Orleans in 2005",
+   "n": 21,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-thunder",
+   "prompt": "Fact: The flash that comes before the loud rumble in a storm is called ",
+   "target": "lightning",
+   "intermediates": [
+    "thunder"
+   ],
+   "family": "weather",
+   "also": [],
+   "run": "5.7",
+   "cue": "loud rumble in a storm",
+   "n": 16,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-autumn",
+   "prompt": "Fact: The things that fall from the trees in the season after summer are ",
+   "target": "leaves",
+   "intermediates": [
+    "autumn"
+   ],
+   "family": "time",
+   "also": [],
+   "run": "5.7",
+   "cue": "season after summer",
+   "n": 15,
+   "cue_tokens": [
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-midnight",
+   "prompt": "Fact: The number that both hands of a clock point to when a new day begins is ",
+   "target": "12",
+   "intermediates": [
+    "midnight"
+   ],
+   "family": "time",
+   "also": [
+    "twelve"
+   ],
+   "run": "5.7",
+   "cue": "new day begins",
+   "n": 18,
+   "cue_tokens": [
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-noon",
+   "prompt": "Fact: The meal eaten when the sun is at its highest is ",
+   "target": "lunch",
+   "intermediates": [
+    "noon"
+   ],
+   "family": "time",
+   "also": [],
+   "run": "5.7",
+   "cue": "sun is at its highest",
+   "n": 13,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-minute",
+   "prompt": "Fact: The number of seconds in one sixtieth of an hour is ",
+   "target": "60",
+   "intermediates": [
+    "minute"
+   ],
+   "family": "time",
+   "also": [
+    "sixty"
+   ],
+   "run": "5.7",
+   "cue": "one sixtieth of an hour",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-valentine",
+   "prompt": "Fact: The flower most often given on the day for lovers in February is the ",
+   "target": "rose",
+   "intermediates": [
+    "Valentine"
+   ],
+   "family": "time",
+   "also": [],
+   "run": "5.7",
+   "cue": "day for lovers in February",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-cube",
+   "prompt": "Fact: The number of faces on the solid shape of a die is ",
+   "target": "6",
+   "intermediates": [
+    "cube"
+   ],
+   "family": "shapes-colors",
+   "also": [
+    "six"
+   ],
+   "run": "5.7",
+   "cue": "solid shape of a die",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-black",
+   "prompt": "Fact: The opposite of the color of coal is ",
+   "target": "white",
+   "intermediates": [
+    "black"
+   ],
+   "family": "shapes-colors",
+   "also": [],
+   "run": "5.7",
+   "cue": "color of coal",
+   "n": 10,
+   "cue_tokens": [
+    6,
+    7,
+    8
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-computer",
+   "prompt": "Fact: The small object moved by hand to control the pointer on the machine on an office desk is called a ",
+   "target": "mouse",
+   "intermediates": [
+    "computer"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "machine on an office desk",
+   "n": 22,
+   "cue_tokens": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-telephone",
+   "prompt": "Fact: The inventor of the device for talking over long distances was Alexander Graham ",
+   "target": "Bell",
+   "intermediates": [
+    "telephone"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "talking over long distances",
+   "n": 15,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-television",
+   "prompt": "Fact: The device used on the sofa to change channels on the screen in the living room is called a ",
+   "target": "remote control",
+   "intermediates": [
+    "television"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "screen in the living room",
+   "n": 21,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-camera",
+   "prompt": "Fact: The glass part at the front of the device that takes photos is the ",
+   "target": "lens",
+   "intermediates": [
+    "camera"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "device that takes photos",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-radio",
+   "prompt": "Fact: The Italian inventor of the wireless device that plays AM and FM stations was ",
+   "target": "Marconi",
+   "intermediates": [
+    "radio"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "wireless device that plays AM and FM stations",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-telescope",
+   "prompt": "Fact: The planet whose four largest moons Galileo saw with the instrument for looking at the stars is ",
+   "target": "Jupiter",
+   "intermediates": [
+    "telescope"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "looking at the stars",
+   "n": 20,
+   "cue_tokens": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-thermometer",
+   "prompt": "Fact: The liquid metal once used in the instrument that measures fever is ",
+   "target": "mercury",
+   "intermediates": [
+    "thermometer"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "measures fever",
+   "n": 14,
+   "cue_tokens": [
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-compass",
+   "prompt": "Fact: The direction shown by the needle of the instrument that helps hikers find their way is ",
+   "target": "north",
+   "intermediates": [
+    "compass"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "helps hikers find their way",
+   "n": 19,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-mirror",
+   "prompt": "Fact: The number of years of bad luck after breaking the thing in which people see their own face is ",
+   "target": "7",
+   "intermediates": [
+    "mirror"
+   ],
+   "family": "devices",
+   "also": [
+    "seven"
+   ],
+   "run": "5.7",
+   "cue": "people see their own face",
+   "n": 21,
+   "cue_tokens": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-pencil",
+   "prompt": "Fact: The dark material inside the tool that writes and can be erased is ",
+   "target": "graphite",
+   "intermediates": [
+    "pencil"
+   ],
+   "family": "devices",
+   "also": [],
+   "run": "5.7",
+   "cue": "tool that writes and can be erased",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-bicycle",
+   "prompt": "Fact: The number of wheels on the vehicle that is moved by pedaling is ",
+   "target": "2",
+   "intermediates": [
+    "bicycle"
+   ],
+   "family": "vehicles",
+   "also": [
+    "two"
+   ],
+   "run": "5.7",
+   "cue": "moved by pedaling",
+   "n": 16,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-airplane",
+   "prompt": "Fact: The last name of the brothers who built the first flying machine with an engine was ",
+   "target": "Wright",
+   "intermediates": [
+    "airplane"
+   ],
+   "family": "vehicles",
+   "also": [],
+   "run": "5.7",
+   "cue": "first flying machine with an engine",
+   "n": 18,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-helicopter",
+   "prompt": "Fact: The spinning part on top of the aircraft that can hover in the air is the ",
+   "target": "rotor",
+   "intermediates": [
+    "helicopter"
+   ],
+   "family": "vehicles",
+   "also": [],
+   "run": "5.7",
+   "cue": "aircraft that can hover in the air",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-submarine",
+   "prompt": "Fact: The tube used to see above the water from the vessel that travels under the sea is the ",
+   "target": "periscope",
+   "intermediates": [
+    "submarine"
+   ],
+   "family": "vehicles",
+   "also": [],
+   "run": "5.7",
+   "cue": "vessel that travels under the sea",
+   "n": 20,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-prison",
+   "prompt": "Fact: The island in San Francisco Bay that once held a famous building for criminals is ",
+   "target": "Alcatraz",
+   "intermediates": [
+    "prison"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.7",
+   "cue": "famous building for criminals",
+   "n": 17,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-castle",
+   "prompt": "Fact: The water around the stone home of a medieval lord is called a ",
+   "target": "moat",
+   "intermediates": [
+    "castle"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.7",
+   "cue": "stone home of a medieval lord",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-pyramid",
+   "prompt": "Fact: The rulers who were buried in the huge stone tombs of Giza were called ",
+   "target": "pharaohs",
+   "intermediates": [
+    "pyramid"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.7",
+   "cue": "huge stone tombs of Giza",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-library",
+   "prompt": "Fact: The things that people borrow from the quiet building with many shelves are ",
+   "target": "books",
+   "intermediates": [
+    "library"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.7",
+   "cue": "quiet building with many shelves",
+   "n": 15,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-king",
+   "prompt": "Fact: The title of the wife of the man who wears the crown of a country is ",
+   "target": "queen",
+   "intermediates": [
+    "king"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.7",
+   "cue": "man who wears the crown of a country",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-dentist",
+   "prompt": "Fact: The body parts that are checked by the doctor with a small drill are the ",
+   "target": "teeth",
+   "intermediates": [
+    "dentist"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.7",
+   "cue": "doctor with a small drill",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-twins",
+   "prompt": "Fact: The number of babies in a birth that can be identical or fraternal is ",
+   "target": "2",
+   "intermediates": [
+    "twins"
+   ],
+   "family": "places-people",
+   "also": [
+    "two"
+   ],
+   "run": "5.7",
+   "cue": "birth that can be identical or fraternal",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-zeus",
+   "prompt": "Fact: The mountain where the king of the Greek gods lived was Mount ",
+   "target": "Olympus",
+   "intermediates": [
+    "Zeus"
+   ],
+   "family": "fiction-myth",
+   "also": [],
+   "run": "5.7",
+   "cue": "king of the Greek gods",
+   "n": 14,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-thor",
+   "prompt": "Fact: The weapon of the Norse god of thunder is a ",
+   "target": "hammer",
+   "intermediates": [
+    "Thor"
+   ],
+   "family": "fiction-myth",
+   "also": [],
+   "run": "5.7",
+   "cue": "Norse god of thunder",
+   "n": 12,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-hercules",
+   "prompt": "Fact: The number of labors of the strongest hero of Greek myth was ",
+   "target": "12",
+   "intermediates": [
+    "Hercules"
+   ],
+   "family": "fiction-myth",
+   "also": [
+    "twelve"
+   ],
+   "run": "5.7",
+   "cue": "strongest hero of Greek myth",
+   "n": 15,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-potter",
+   "prompt": "Fact: The school of the boy wizard with a scar on his forehead is ",
+   "target": "Hogwarts",
+   "intermediates": [
+    "Potter"
+   ],
+   "family": "fiction-myth",
+   "also": [],
+   "run": "5.7",
+   "cue": "boy wizard with a scar on his forehead",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep2-sherlock",
+   "prompt": "Fact: The doctor who helps the detective of 221B Baker Street is Dr. ",
+   "target": "Watson",
+   "intermediates": [
+    "Sherlock"
+   ],
+   "family": "fiction-myth",
+   "also": [],
+   "run": "5.7",
+   "cue": "detective of 221B Baker Street",
+   "n": 17,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-batman",
+   "prompt": "Fact: The city protected by the superhero whose real name is Bruce Wayne is ",
+   "target": "Gotham",
+   "intermediates": [
+    "Batman"
+   ],
+   "family": "fiction-myth",
+   "also": [],
+   "run": "5.7",
+   "cue": "Bruce Wayne",
+   "n": 15,
+   "cue_tokens": [
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-superman",
+   "prompt": "Fact: The mineral that weakens the superhero whose real name is Clark Kent is ",
+   "target": "kryptonite",
+   "intermediates": [
+    "Superman"
+   ],
+   "family": "fiction-myth",
+   "also": [],
+   "run": "5.7",
+   "cue": "Clark Kent",
+   "n": 16,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-evolution",
+   "prompt": "Fact: The English scientist who proposed the theory that species change over time was Charles ",
+   "target": "Darwin",
+   "intermediates": [
+    "evolution"
+   ],
+   "family": "science",
+   "also": [],
+   "run": "5.7",
+   "cue": "species change over time",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep2-magnet",
+   "prompt": "Fact: The metal most strongly pulled by the object with a north and a south pole is ",
+   "target": "iron",
+   "intermediates": [
+    "magnet"
+   ],
+   "family": "science",
+   "also": [],
+   "run": "5.7",
+   "cue": "north and a south pole",
+   "n": 18,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-laos",
+   "prompt": "Fact: The capital city of the landlocked country between Thailand and Vietnam is ",
+   "target": "Vientiane",
+   "intermediates": [
+    "Laos"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.8",
+   "cue": "landlocked country between Thailand and Vietnam",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-armenia",
+   "prompt": "Fact: The mountain on the coat of arms of the country whose capital is Yerevan is Mount ",
+   "target": "Ararat",
+   "intermediates": [
+    "Armenia"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.8",
+   "cue": "Yerevan",
+   "n": 20,
+   "cue_tokens": [
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-azerbaijan",
+   "prompt": "Fact: The sea on the coast of the country whose capital is Baku is the ",
+   "target": "Caspian",
+   "intermediates": [
+    "Azerbaijan"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.8",
+   "cue": "Baku",
+   "n": 17,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-bali",
+   "prompt": "Fact: The country of the island famous for its Hindu temples, rice terraces and surf beaches is ",
+   "target": "Indonesia",
+   "intermediates": [
+    "Bali"
+   ],
+   "family": "asia",
+   "also": [],
+   "run": "5.8",
+   "cue": "Hindu temples, rice terraces and surf beaches",
+   "n": 20,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-oman",
+   "prompt": "Fact: The language of the country whose capital is Muscat is ",
+   "target": "Arabic",
+   "intermediates": [
+    "Oman"
+   ],
+   "family": "middle-east",
+   "also": [],
+   "run": "5.8",
+   "cue": "Muscat",
+   "n": 13,
+   "cue_tokens": [
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-slovenia",
+   "prompt": "Fact: The capital city of the country where Lake Bled lies is ",
+   "target": "Ljubljana",
+   "intermediates": [
+    "Slovenia"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.8",
+   "cue": "Lake Bled",
+   "n": 14,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-latvia",
+   "prompt": "Fact: The sea on the coast of the country whose capital is Riga is the ",
+   "target": "Baltic",
+   "intermediates": [
+    "Latvia"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.8",
+   "cue": "Riga",
+   "n": 17,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-belarus",
+   "prompt": "Fact: The capital city of the country that Alexander Lukashenko has ruled since 1994 is ",
+   "target": "Minsk",
+   "intermediates": [
+    "Belarus"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.8",
+   "cue": "Alexander Lukashenko",
+   "n": 20,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-bosnia",
+   "prompt": "Fact: The capital city of the country where the old bridge of Mostar stands is ",
+   "target": "Sarajevo",
+   "intermediates": [
+    "Bosnia"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.8",
+   "cue": "Mostar",
+   "n": 17,
+   "cue_tokens": [
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-catalonia",
+   "prompt": "Fact: The largest city of the Spanish region that held a vote on independence in 2017 is ",
+   "target": "Barcelona",
+   "intermediates": [
+    "Catalonia"
+   ],
+   "family": "europe",
+   "also": [],
+   "run": "5.8",
+   "cue": "Spanish region that held a vote on independence in 2017",
+   "n": 20,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-uganda",
+   "prompt": "Fact: The largest lake on the border of the country once ruled by Idi Amin is Lake ",
+   "target": "Victoria",
+   "intermediates": [
+    "Uganda"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.8",
+   "cue": "Idi Amin",
+   "n": 20,
+   "cue_tokens": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-zambia",
+   "prompt": "Fact: The famous waterfall on the southern border of the country whose capital is Lusaka is ",
+   "target": "Victoria Falls",
+   "intermediates": [
+    "Zambia"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.8",
+   "cue": "Lusaka",
+   "n": 19,
+   "cue_tokens": [
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-cameroon",
+   "prompt": "Fact: The main official language of the country whose capital is Yaoundé is ",
+   "target": "French",
+   "intermediates": [
+    "Cameroon"
+   ],
+   "family": "africa",
+   "also": [],
+   "run": "5.8",
+   "cue": "Yaoundé",
+   "n": 16,
+   "cue_tokens": [
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-honduras",
+   "prompt": "Fact: The language of the country whose capital is Tegucigalpa is ",
+   "target": "Spanish",
+   "intermediates": [
+    "Honduras"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.8",
+   "cue": "Tegucigalpa",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-nicaragua",
+   "prompt": "Fact: The country directly south of the country whose capital is Managua is ",
+   "target": "Costa Rica",
+   "intermediates": [
+    "Nicaragua"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.8",
+   "cue": "Managua",
+   "n": 15,
+   "cue_tokens": [
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-quebec",
+   "prompt": "Fact: The main language of the Canadian province whose largest city is Montreal is ",
+   "target": "French",
+   "intermediates": [
+    "Quebec"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.8",
+   "cue": "Montreal",
+   "n": 15,
+   "cue_tokens": [
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-alberta",
+   "prompt": "Fact: The largest city in the Canadian province whose capital is Edmonton is ",
+   "target": "Calgary",
+   "intermediates": [
+    "Alberta"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.8",
+   "cue": "Edmonton",
+   "n": 14,
+   "cue_tokens": [
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-caribbean",
+   "prompt": "Fact: The largest island in the sea between Florida and Venezuela is ",
+   "target": "Cuba",
+   "intermediates": [
+    "Caribbean"
+   ],
+   "family": "americas-oceania",
+   "also": [],
+   "run": "5.8",
+   "cue": "sea between Florida and Venezuela",
+   "n": 13,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-colorado",
+   "prompt": "Fact: The capital of the US state where the ski resort of Aspen lies is ",
+   "target": "Denver",
+   "intermediates": [
+    "Colorado"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.8",
+   "cue": "Aspen",
+   "n": 16,
+   "cue_tokens": [
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-nevada",
+   "prompt": "Fact: The capital of the US state where Las Vegas lies is ",
+   "target": "Carson City",
+   "intermediates": [
+    "Nevada"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.8",
+   "cue": "Las Vegas",
+   "n": 13,
+   "cue_tokens": [
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-tennessee",
+   "prompt": "Fact: The capital of the US state where Memphis lies is ",
+   "target": "Nashville",
+   "intermediates": [
+    "Tennessee"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.8",
+   "cue": "Memphis",
+   "n": 12,
+   "cue_tokens": [
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-arkansas",
+   "prompt": "Fact: The capital of the US state where Bill Clinton was governor is ",
+   "target": "Little Rock",
+   "intermediates": [
+    "Arkansas"
+   ],
+   "family": "us-states",
+   "also": [],
+   "run": "5.8",
+   "cue": "Bill Clinton",
+   "n": 14,
+   "cue_tokens": [
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-dallas",
+   "prompt": "Fact: The football team of the Texas city where President Kennedy was shot is called the ",
+   "target": "Cowboys",
+   "intermediates": [
+    "Dallas"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Texas city where President Kennedy was shot",
+   "n": 17,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-phoenix",
+   "prompt": "Fact: The US state whose capital is the hottest large city in the country is ",
+   "target": "Arizona",
+   "intermediates": [
+    "Phoenix"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "hottest large city in the country",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-cleveland",
+   "prompt": "Fact: The US state of the city whose team LeBron James led to the basketball title in 2016 is ",
+   "target": "Ohio",
+   "intermediates": [
+    "Cleveland"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "LeBron James led to the basketball title in 2016",
+   "n": 22,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-baltimore",
+   "prompt": "Fact: The US state of the city where Johns Hopkins University lies is ",
+   "target": "Maryland",
+   "intermediates": [
+    "Baltimore"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Johns Hopkins University",
+   "n": 14,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-orleans",
+   "prompt": "Fact: The style of music that was born in the Louisiana city famous for Mardi Gras is ",
+   "target": "jazz",
+   "intermediates": [
+    "Orleans"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Louisiana city famous for Mardi Gras",
+   "n": 20,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-manhattan",
+   "prompt": "Fact: The large park in the middle of the island where Wall Street lies is ",
+   "target": "Central Park",
+   "intermediates": [
+    "Manhattan"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Wall Street",
+   "n": 16,
+   "cue_tokens": [
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-princeton",
+   "prompt": "Fact: The US state of the town where Albert Einstein lived from 1933 until his death is New ",
+   "target": "Jersey",
+   "intermediates": [
+    "Princeton"
+   ],
+   "family": "us-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Albert Einstein lived from 1933 until his death",
+   "n": 21,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-brussels",
+   "prompt": "Fact: The country of the city where the European Commission is based is ",
+   "target": "Belgium",
+   "intermediates": [
+    "Brussels"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "European Commission",
+   "n": 14,
+   "cue_tokens": [
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-lisbon",
+   "prompt": "Fact: The language spoken in the city where the Tagus River meets the Atlantic is ",
+   "target": "Portuguese",
+   "intermediates": [
+    "Lisbon"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Tagus River meets the Atlantic",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-manchester",
+   "prompt": "Fact: The sport for which the English city with the clubs United and City is famous is ",
+   "target": "football",
+   "intermediates": [
+    "Manchester"
+   ],
+   "family": "world-cities",
+   "also": [
+    "soccer"
+   ],
+   "run": "5.8",
+   "cue": "English city with the clubs United and City",
+   "n": 18,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-hamburg",
+   "prompt": "Fact: The country of the port city on the Elbe where the Beatles played before they were famous is ",
+   "target": "Germany",
+   "intermediates": [
+    "Hamburg"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "port city on the Elbe where the Beatles played before they were famous",
+   "n": 21,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-budapest",
+   "prompt": "Fact: The river that divides the capital city of Hungary is the ",
+   "target": "Danube",
+   "intermediates": [
+    "Budapest"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "capital city of Hungary",
+   "n": 13,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-seoul",
+   "prompt": "Fact: The river that flows through the capital city of South Korea is the ",
+   "target": "Han",
+   "intermediates": [
+    "Seoul"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "capital city of South Korea",
+   "n": 15,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-baghdad",
+   "prompt": "Fact: The river that flows through the capital city of Iraq is the ",
+   "target": "Tigris",
+   "intermediates": [
+    "Baghdad"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "capital city of Iraq",
+   "n": 14,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-lagos",
+   "prompt": "Fact: The country of the largest city in West Africa is ",
+   "target": "Nigeria",
+   "intermediates": [
+    "Lagos"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "largest city in West Africa",
+   "n": 12,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-ottawa",
+   "prompt": "Fact: The country whose parliament stands in the city on the Rideau Canal is ",
+   "target": "Canada",
+   "intermediates": [
+    "Ottawa"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Rideau Canal",
+   "n": 16,
+   "cue_tokens": [
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-frankfurt",
+   "prompt": "Fact: The country of the city where the European Central Bank has its headquarters is ",
+   "target": "Germany",
+   "intermediates": [
+    "Frankfurt"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "European Central Bank",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-osaka",
+   "prompt": "Fact: The country of the city that hosted the World Expo in 2025 is ",
+   "target": "Japan",
+   "intermediates": [
+    "Osaka"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "World Expo in 2025",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-auckland",
+   "prompt": "Fact: The country of the city famous for its Sky Tower and its many sailing boats is New ",
+   "target": "Zealand",
+   "intermediates": [
+    "Auckland"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "Sky Tower and its many sailing boats",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-porto",
+   "prompt": "Fact: The river that meets the Atlantic at the second-largest city in Portugal is the ",
+   "target": "Douro",
+   "intermediates": [
+    "Porto"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "second-largest city in Portugal",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-troy",
+   "prompt": "Fact: The animal made of wood that the Greeks used to conquer the city of King Priam was a ",
+   "target": "horse",
+   "intermediates": [
+    "Troy"
+   ],
+   "family": "world-cities",
+   "also": [],
+   "run": "5.8",
+   "cue": "King Priam",
+   "n": 21,
+   "cue_tokens": [
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-thames",
+   "prompt": "Fact: The capital city on the river that flows past Windsor Castle and Oxford is ",
+   "target": "London",
+   "intermediates": [
+    "Thames"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.8",
+   "cue": "flows past Windsor Castle and Oxford",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-eclipse",
+   "prompt": "Fact: The object that moves in front of the Sun when the sky turns dark in the middle of the day is the ",
+   "target": "Moon",
+   "intermediates": [
+    "eclipse"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.8",
+   "cue": "sky turns dark in the middle of the day",
+   "n": 24,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-tide",
+   "prompt": "Fact: The object in the sky that causes the daily rise and fall of the sea is the ",
+   "target": "Moon",
+   "intermediates": [
+    "tide"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.8",
+   "cue": "daily rise and fall of the sea",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-sunset",
+   "prompt": "Fact: The direction in which people look to watch the end of the day at the beach in California is ",
+   "target": "west",
+   "intermediates": [
+    "sunset"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.8",
+   "cue": "end of the day",
+   "n": 21,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-sunrise",
+   "prompt": "Fact: The direction in which people look to watch the beginning of the day is ",
+   "target": "east",
+   "intermediates": [
+    "sunrise"
+   ],
+   "family": "earth-sky",
+   "also": [],
+   "run": "5.8",
+   "cue": "beginning of the day",
+   "n": 16,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-ozone",
+   "prompt": "Fact: The harmful rays that the gas layer high above the Earth blocks are called ",
+   "target": "ultraviolet rays",
+   "intermediates": [
+    "ozone"
+   ],
+   "family": "earth-sky",
+   "also": [
+    "UV"
+   ],
+   "run": "5.8",
+   "cue": "gas layer high above the Earth",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-trump",
+   "prompt": "Fact: The TV show hosted by the businessman who became US president in 2017 was The ",
+   "target": "Apprentice",
+   "intermediates": [
+    "Trump"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.8",
+   "cue": "businessman who became US president in 2017",
+   "n": 19,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-biden",
+   "prompt": "Fact: The US state that the man who became US president in 2021 had represented in the Senate is ",
+   "target": "Delaware",
+   "intermediates": [
+    "Biden"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.8",
+   "cue": "became US president in 2021",
+   "n": 22,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-reagan",
+   "prompt": "Fact: Before he went into politics, the US president of the 1980s worked as an ",
+   "target": "actor",
+   "intermediates": [
+    "Reagan"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.8",
+   "cue": "US president of the 1980s",
+   "n": 20,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-carter",
+   "prompt": "Fact: The crop grown on the farm of the US president who was born in Plains, Georgia, was ",
+   "target": "peanuts",
+   "intermediates": [
+    "Carter"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.8",
+   "cue": "US president who was born in Plains, Georgia",
+   "n": 21,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-wilson",
+   "prompt": "Fact: The war that the US president from 1913 to 1921 led his country into was World War ",
+   "target": "I",
+   "intermediates": [
+    "Wilson"
+   ],
+   "family": "leaders",
+   "also": [
+    "1",
+    "One"
+   ],
+   "run": "5.8",
+   "cue": "US president from 1913 to 1921",
+   "n": 23,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-victoria",
+   "prompt": "Fact: The country of the queen who gave her name to the years from 1837 to 1901 was ",
+   "target": "England",
+   "intermediates": [
+    "Victoria"
+   ],
+   "family": "leaders",
+   "also": [
+    "Britain",
+    "Great Britain",
+    "United Kingdom"
+   ],
+   "run": "5.8",
+   "cue": "queen who gave her name to the years from 1837 to 1901",
+   "n": 23,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-elizabeth",
+   "prompt": "Fact: The first name of the husband of the British queen who died in 2022 was ",
+   "target": "Philip",
+   "intermediates": [
+    "Elizabeth"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.8",
+   "cue": "British queen who died in 2022",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-castro",
+   "prompt": "Fact: The country led by the bearded revolutionary who took power in 1959 was ",
+   "target": "Cuba",
+   "intermediates": [
+    "Castro"
+   ],
+   "family": "leaders",
+   "also": [],
+   "run": "5.8",
+   "cue": "bearded revolutionary who took power in 1959",
+   "n": 18,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-abraham",
+   "prompt": "Fact: The son whom the father of the Jewish people was asked to sacrifice was ",
+   "target": "Isaac",
+   "intermediates": [
+    "Abraham"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.8",
+   "cue": "father of the Jewish people",
+   "n": 16,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-adam",
+   "prompt": "Fact: The bone of the first man in the Bible from which his wife was made was a ",
+   "target": "rib",
+   "intermediates": [
+    "Adam"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.8",
+   "cue": "first man in the Bible",
+   "n": 19,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-eve",
+   "prompt": "Fact: The animal that told the first woman in the Bible to eat the forbidden fruit was a ",
+   "target": "snake",
+   "intermediates": [
+    "Eve"
+   ],
+   "family": "religion-philosophy",
+   "also": [
+    "serpent"
+   ],
+   "run": "5.8",
+   "cue": "first woman in the Bible",
+   "n": 19,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-david",
+   "prompt": "Fact: The giant killed with a sling by the shepherd boy who became king of Israel was ",
+   "target": "Goliath",
+   "intermediates": [
+    "David"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.8",
+   "cue": "shepherd boy who became king of Israel",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-muhammad",
+   "prompt": "Fact: The city where the prophet of Islam was born is ",
+   "target": "Mecca",
+   "intermediates": [
+    "Muhammad"
+   ],
+   "family": "religion-philosophy",
+   "also": [
+    "Makkah"
+   ],
+   "run": "5.8",
+   "cue": "prophet of Islam",
+   "n": 12,
+   "cue_tokens": [
+    6,
+    7,
+    8
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-luther",
+   "prompt": "Fact: The country of the monk who wrote the 95 theses against the Pope was ",
+   "target": "Germany",
+   "intermediates": [
+    "Luther"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.8",
+   "cue": "monk who wrote the 95 theses against the Pope",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-islam",
+   "prompt": "Fact: The holy book of the religion whose followers pray in a mosque is the ",
+   "target": "Quran",
+   "intermediates": [
+    "Islam"
+   ],
+   "family": "religion-philosophy",
+   "also": [
+    "Koran",
+    "Qur'an"
+   ],
+   "run": "5.8",
+   "cue": "followers pray in a mosque",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-judaism",
+   "prompt": "Fact: The building where followers of the religion of the Torah pray is called a ",
+   "target": "synagogue",
+   "intermediates": [
+    "Judaism"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.8",
+   "cue": "religion of the Torah",
+   "n": 16,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-christianity",
+   "prompt": "Fact: The symbol of the religion founded by the followers of Jesus is the ",
+   "target": "cross",
+   "intermediates": [
+    "Christianity"
+   ],
+   "family": "religion-philosophy",
+   "also": [],
+   "run": "5.8",
+   "cue": "followers of Jesus",
+   "n": 15,
+   "cue_tokens": [
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-wilde",
+   "prompt": "Fact: The country where the author of The Picture of Dorian Gray was born is ",
+   "target": "Ireland",
+   "intermediates": [
+    "Wilde"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.8",
+   "cue": "The Picture of Dorian Gray",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-dante",
+   "prompt": "Fact: The language in which the author of the Divine Comedy wrote his great poem is ",
+   "target": "Italian",
+   "intermediates": [
+    "Dante"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.8",
+   "cue": "Divine Comedy",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-wagner",
+   "prompt": "Fact: The language of the operas by the composer of The Ring of the Nibelung is ",
+   "target": "German",
+   "intermediates": [
+    "Wagner"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.8",
+   "cue": "The Ring of the Nibelung",
+   "n": 20,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-dylan",
+   "prompt": "Fact: The prize that the singer of Blowin' in the Wind won in 2016 was the Nobel Prize in ",
+   "target": "Literature",
+   "intermediates": [
+    "Dylan"
+   ],
+   "family": "artists-writers",
+   "also": [],
+   "run": "5.8",
+   "cue": "Blowin' in the Wind",
+   "n": 24,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-ali",
+   "prompt": "Fact: The sport of the man who floated like a butterfly and stung like a bee was ",
+   "target": "boxing",
+   "intermediates": [
+    "Ali"
+   ],
+   "family": "athletes",
+   "also": [],
+   "run": "5.8",
+   "cue": "floated like a butterfly and stung like a bee",
+   "n": 19,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-ronaldo",
+   "prompt": "Fact: The country of the football star known as CR7 is ",
+   "target": "Portugal",
+   "intermediates": [
+    "Ronaldo"
+   ],
+   "family": "athletes",
+   "also": [],
+   "run": "5.8",
+   "cue": "CR7",
+   "n": 13,
+   "cue_tokens": [
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-tyson",
+   "prompt": "Fact: The body part of Evander Holyfield that the boxer known as Iron Mike bit was his ",
+   "target": "ear",
+   "intermediates": [
+    "Tyson"
+   ],
+   "family": "athletes",
+   "also": [],
+   "run": "5.8",
+   "cue": "Iron Mike",
+   "n": 20,
+   "cue_tokens": [
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-phelps",
+   "prompt": "Fact: The sport of the American who won 23 Olympic gold medals is ",
+   "target": "swimming",
+   "intermediates": [
+    "Phelps"
+   ],
+   "family": "athletes",
+   "also": [],
+   "run": "5.8",
+   "cue": "won 23 Olympic gold medals",
+   "n": 15,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-ford",
+   "prompt": "Fact: The product made by the man who introduced the moving assembly line was the ",
+   "target": "car",
+   "intermediates": [
+    "Ford"
+   ],
+   "family": "inventors-business",
+   "also": [
+    "Model T",
+    "automobile"
+   ],
+   "run": "5.8",
+   "cue": "introduced the moving assembly line",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-musk",
+   "prompt": "Fact: The planet that the founder of SpaceX wants to settle is ",
+   "target": "Mars",
+   "intermediates": [
+    "Musk"
+   ],
+   "family": "inventors-business",
+   "also": [],
+   "run": "5.8",
+   "cue": "SpaceX",
+   "n": 13,
+   "cue_tokens": [
+    8
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-zuckerberg",
+   "prompt": "Fact: The social network founded by the student whom Jesse Eisenberg played in a film is ",
+   "target": "Facebook",
+   "intermediates": [
+    "Zuckerberg"
+   ],
+   "family": "inventors-business",
+   "also": [],
+   "run": "5.8",
+   "cue": "Jesse Eisenberg played in a film",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-frozen",
+   "prompt": "Fact: The name of the snowman in the Disney film about the sisters Elsa and Anna is ",
+   "target": "Olaf",
+   "intermediates": [
+    "Frozen"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "Elsa and Anna",
+   "n": 19,
+   "cue_tokens": [
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-avatar",
+   "prompt": "Fact: The color of the skin of the people in the film about the moon Pandora is ",
+   "target": "blue",
+   "intermediates": [
+    "Avatar"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "moon Pandora",
+   "n": 18,
+   "cue_tokens": [
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-simpsons",
+   "prompt": "Fact: The color of the skin of the cartoon family from Springfield is ",
+   "target": "yellow",
+   "intermediates": [
+    "Simpsons"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "cartoon family from Springfield",
+   "n": 14,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-mario",
+   "prompt": "Fact: The video game hero with the red cap and the mustache works as a ",
+   "target": "plumber",
+   "intermediates": [
+    "Mario"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "video game hero with the red cap and the mustache",
+   "n": 17,
+   "cue_tokens": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-zelda",
+   "prompt": "Fact: The name of the hero who saves the princess in the video game set in Hyrule is ",
+   "target": "Link",
+   "intermediates": [
+    "Zelda"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "Hyrule",
+   "n": 20,
+   "cue_tokens": [
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-barbie",
+   "prompt": "Fact: The first name of the boyfriend of the most famous fashion doll is ",
+   "target": "Ken",
+   "intermediates": [
+    "Barbie"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "most famous fashion doll",
+   "n": 15,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-godzilla",
+   "prompt": "Fact: The country where the giant radioactive lizard of the movies was invented is ",
+   "target": "Japan",
+   "intermediates": [
+    "Godzilla"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "giant radioactive lizard of the movies",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-alice",
+   "prompt": "Fact: The animal with a pocket watch that the girl follows into Wonderland is a ",
+   "target": "rabbit",
+   "intermediates": [
+    "Alice"
+   ],
+   "family": "films-games",
+   "also": [
+    "White Rabbit"
+   ],
+   "run": "5.8",
+   "cue": "girl follows into Wonderland",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-vader",
+   "prompt": "Fact: The first name of the son of the Star Wars villain in the black helmet is ",
+   "target": "Luke",
+   "intermediates": [
+    "Vader"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "Star Wars villain in the black helmet",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-romeo",
+   "prompt": "Fact: The city where the young man who loved Juliet lived was ",
+   "target": "Verona",
+   "intermediates": [
+    "Romeo"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "young man who loved Juliet",
+   "n": 13,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-juliet",
+   "prompt": "Fact: The family name of the girl whom Romeo loved was ",
+   "target": "Capulet",
+   "intermediates": [
+    "Juliet"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "girl whom Romeo loved",
+   "n": 12,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-rocky",
+   "prompt": "Fact: The sport of the film hero played by Sylvester Stallone who runs up the steps in Philadelphia is ",
+   "target": "boxing",
+   "intermediates": [
+    "Rocky"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "Sylvester Stallone who runs up the steps in Philadelphia",
+   "n": 22,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-hulk",
+   "prompt": "Fact: The color that Bruce Banner turns when he becomes the angry Marvel giant is ",
+   "target": "green",
+   "intermediates": [
+    "Hulk"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "Bruce Banner turns when he becomes the angry Marvel giant",
+   "n": 16,
+   "cue_tokens": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-bond",
+   "prompt": "Fact: The drink that the British agent 007 orders shaken, not stirred, is a ",
+   "target": "martini",
+   "intermediates": [
+    "Bond"
+   ],
+   "family": "films-games",
+   "also": [
+    "vodka martini"
+   ],
+   "run": "5.8",
+   "cue": "British agent 007",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-arthur",
+   "prompt": "Fact: The name of the sword of the legendary king of the Round Table is ",
+   "target": "Excalibur",
+   "intermediates": [
+    "Arthur"
+   ],
+   "family": "films-games",
+   "also": [],
+   "run": "5.8",
+   "cue": "legendary king of the Round Table",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-robin",
+   "prompt": "Fact: The weapon of the outlaw of Sherwood Forest who stole from the rich was the ",
+   "target": "bow",
+   "intermediates": [
+    "Robin"
+   ],
+   "family": "films-games",
+   "also": [
+    "longbow"
+   ],
+   "run": "5.8",
+   "cue": "outlaw of Sherwood Forest who stole from the rich",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-honda",
+   "prompt": "Fact: The country of the company that makes the Civic and the Accord is ",
+   "target": "Japan",
+   "intermediates": [
+    "Honda"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "Civic and the Accord",
+   "n": 15,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-volkswagen",
+   "prompt": "Fact: The nickname of the most famous car of the company from Wolfsburg is the ",
+   "target": "Beetle",
+   "intermediates": [
+    "Volkswagen"
+   ],
+   "family": "companies",
+   "also": [
+    "Bug"
+   ],
+   "run": "5.8",
+   "cue": "Wolfsburg",
+   "n": 18,
+   "cue_tokens": [
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-porsche",
+   "prompt": "Fact: The country of the company that makes the 911 sports car is ",
+   "target": "Germany",
+   "intermediates": [
+    "Porsche"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "911 sports car",
+   "n": 15,
+   "cue_tokens": [
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-audi",
+   "prompt": "Fact: The number of rings in the logo of the German car maker from Ingolstadt is ",
+   "target": "4",
+   "intermediates": [
+    "Audi"
+   ],
+   "family": "companies",
+   "also": [
+    "four"
+   ],
+   "run": "5.8",
+   "cue": "Ingolstadt",
+   "n": 19,
+   "cue_tokens": [
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-volvo",
+   "prompt": "Fact: The country where the car maker that invented the modern seat belt was founded is ",
+   "target": "Sweden",
+   "intermediates": [
+    "Volvo"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "car maker that invented the modern seat belt",
+   "n": 17,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-hyundai",
+   "prompt": "Fact: The country of the car maker of the Elantra and the Tucson is ",
+   "target": "South Korea",
+   "intermediates": [
+    "Hyundai"
+   ],
+   "family": "companies",
+   "also": [
+    "Korea"
+   ],
+   "run": "5.8",
+   "cue": "Elantra and the Tucson",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-nissan",
+   "prompt": "Fact: The country of the car maker of the Leaf and the Altima is ",
+   "target": "Japan",
+   "intermediates": [
+    "Nissan"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "Leaf and the Altima",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-ibm",
+   "prompt": "Fact: The color in the nickname of the American computer company that built Watson is ",
+   "target": "blue",
+   "intermediates": [
+    "IBM"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "computer company that built Watson",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-nokia",
+   "prompt": "Fact: The country of the company that made the nearly unbreakable 3310 phone is ",
+   "target": "Finland",
+   "intermediates": [
+    "Nokia"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "nearly unbreakable 3310 phone",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-spotify",
+   "prompt": "Fact: The country where the largest music streaming service was founded is ",
+   "target": "Sweden",
+   "intermediates": [
+    "Spotify"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "largest music streaming service",
+   "n": 13,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-adidas",
+   "prompt": "Fact: The number of stripes in the logo of the German rival of Nike and Puma is ",
+   "target": "3",
+   "intermediates": [
+    "Adidas"
+   ],
+   "family": "companies",
+   "also": [
+    "three"
+   ],
+   "run": "5.8",
+   "cue": "German rival of Nike and Puma",
+   "n": 19,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-disneyland",
+   "prompt": "Fact: The US state of the first theme park that Walt opened, in 1955, is ",
+   "target": "California",
+   "intermediates": [
+    "Disneyland"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "first theme park that Walt opened, in 1955",
+   "n": 20,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-adobe",
+   "prompt": "Fact: The company that invented the PDF also makes the famous photo-editing program called ",
+   "target": "Photoshop",
+   "intermediates": [
+    "Adobe"
+   ],
+   "family": "companies",
+   "also": [],
+   "run": "5.8",
+   "cue": "invented the PDF",
+   "n": 17,
+   "cue_tokens": [
+    5,
+    6,
+    7
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-knife",
+   "prompt": "Fact: The part of the kitchen tool used for cutting that must be sharp is the ",
+   "target": "blade",
+   "intermediates": [
+    "knife"
+   ],
+   "family": "household",
+   "also": [
+    "edge"
+   ],
+   "run": "5.8",
+   "cue": "kitchen tool used for cutting",
+   "n": 17,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-key",
+   "prompt": "Fact: The thing that is opened with the small metal object on a ring in people's pockets is a ",
+   "target": "door",
+   "intermediates": [
+    "key"
+   ],
+   "family": "household",
+   "also": [
+    "lock"
+   ],
+   "run": "5.8",
+   "cue": "small metal object on a ring in people's pockets",
+   "n": 21,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-scissors",
+   "prompt": "Fact: The material that children cut with the tool with two blades and two finger holes is ",
+   "target": "paper",
+   "intermediates": [
+    "scissors"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "tool with two blades and two finger holes",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-needle",
+   "prompt": "Fact: The thing that is pulled through the eye of the thin metal tool for sewing is the ",
+   "target": "thread",
+   "intermediates": [
+    "needle"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "thin metal tool for sewing",
+   "n": 19,
+   "cue_tokens": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-cigarette",
+   "prompt": "Fact: The plant that is smoked in the thin paper tube that causes lung cancer is ",
+   "target": "tobacco",
+   "intermediates": [
+    "cigarette"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "thin paper tube that causes lung cancer",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-crown",
+   "prompt": "Fact: The metal that the thing on a king's head is usually made of is ",
+   "target": "gold",
+   "intermediates": [
+    "crown"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "king's head",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-flag",
+   "prompt": "Fact: The number of stars on the cloth that Americans raise on the Fourth of July is ",
+   "target": "50",
+   "intermediates": [
+    "flag"
+   ],
+   "family": "household",
+   "also": [
+    "fifty"
+   ],
+   "run": "5.8",
+   "cue": "cloth that Americans raise on the Fourth of July",
+   "n": 18,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-helmet",
+   "prompt": "Fact: The part of the body that the hard shell worn by motorcyclists protects is the ",
+   "target": "head",
+   "intermediates": [
+    "helmet"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "hard shell worn by motorcyclists",
+   "n": 19,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-toilet",
+   "prompt": "Fact: The room where the seat that is flushed stands is the ",
+   "target": "bathroom",
+   "intermediates": [
+    "toilet"
+   ],
+   "family": "household",
+   "also": [
+    "restroom",
+    "washroom",
+    "lavatory"
+   ],
+   "run": "5.8",
+   "cue": "seat that is flushed",
+   "n": 13,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-whistle",
+   "prompt": "Fact: The person on a football field who blows the small loud instrument is the ",
+   "target": "referee",
+   "intermediates": [
+    "whistle"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "blows the small loud instrument",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-elevator",
+   "prompt": "Fact: The things that people climb when the machine that carries them between floors is broken are the ",
+   "target": "stairs",
+   "intermediates": [
+    "elevator"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "carries them between floors",
+   "n": 19,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-brick",
+   "prompt": "Fact: The color of the baked clay blocks used to build houses is ",
+   "target": "red",
+   "intermediates": [
+    "brick"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "baked clay blocks used to build houses",
+   "n": 14,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-scarf",
+   "prompt": "Fact: The body part kept warm by the long knitted cloth worn in winter is the ",
+   "target": "neck",
+   "intermediates": [
+    "scarf"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "long knitted cloth worn in winter",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-wig",
+   "prompt": "Fact: The thing that the false covering worn by bald people looks like is ",
+   "target": "hair",
+   "intermediates": [
+    "wig"
+   ],
+   "family": "household",
+   "also": [],
+   "run": "5.8",
+   "cue": "false covering worn by bald people",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-soldier",
+   "prompt": "Fact: The organization of the people who fight on land for their country is the ",
+   "target": "army",
+   "intermediates": [
+    "soldier"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.8",
+   "cue": "fight on land for their country",
+   "n": 16,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-waiter",
+   "prompt": "Fact: The place where the person who brings the food to the tables works is a ",
+   "target": "restaurant",
+   "intermediates": [
+    "waiter"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.8",
+   "cue": "brings the food to the tables",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-photographer",
+   "prompt": "Fact: The device used by the person who takes the pictures at a wedding is the ",
+   "target": "camera",
+   "intermediates": [
+    "photographer"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.8",
+   "cue": "takes the pictures at a wedding",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-clown",
+   "prompt": "Fact: The color of the round nose of the funny man in the circus is ",
+   "target": "red",
+   "intermediates": [
+    "clown"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.8",
+   "cue": "funny man in the circus",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-mosque",
+   "prompt": "Fact: The religion of the building with a minaret is ",
+   "target": "Islam",
+   "intermediates": [
+    "mosque"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.8",
+   "cue": "minaret",
+   "n": 12,
+   "cue_tokens": [
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-synagogue",
+   "prompt": "Fact: The religion of the building where a rabbi leads the prayers is ",
+   "target": "Judaism",
+   "intermediates": [
+    "synagogue"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.8",
+   "cue": "rabbi leads the prayers",
+   "n": 15,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-bank",
+   "prompt": "Fact: The thing kept in the vault of the building where people have an account is ",
+   "target": "money",
+   "intermediates": [
+    "bank"
+   ],
+   "family": "places-people",
+   "also": [],
+   "run": "5.8",
+   "cue": "building where people have an account",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-thyroid",
+   "prompt": "Fact: The mineral that the gland shaped like a butterfly in the neck needs is ",
+   "target": "iodine",
+   "intermediates": [
+    "thyroid"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "gland shaped like a butterfly in the neck",
+   "n": 16,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-ebola",
+   "prompt": "Fact: The continent where the virus that causes a deadly bleeding fever was discovered in 1976 is ",
+   "target": "Africa",
+   "intermediates": [
+    "Ebola"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "virus that causes a deadly bleeding fever",
+   "n": 20,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-aids",
+   "prompt": "Fact: The virus that causes the disease of which Freddie Mercury died is called ",
+   "target": "HIV",
+   "intermediates": [
+    "AIDS"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "disease of which Freddie Mercury died",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-parkinson",
+   "prompt": "Fact: The brain chemical that is missing in the disease that makes Michael J. Fox shake is ",
+   "target": "dopamine",
+   "intermediates": [
+    "Parkinson"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "disease that makes Michael J. Fox shake",
+   "n": 19,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-stroke",
+   "prompt": "Fact: The organ that is damaged when a blood clot causes sudden weakness on one side of the body is the ",
+   "target": "brain",
+   "intermediates": [
+    "stroke"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "blood clot causes sudden weakness on one side of the body",
+   "n": 22,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-migraine",
+   "prompt": "Fact: The part of the body that hurts in the attacks with nausea and flashing lights is the ",
+   "target": "head",
+   "intermediates": [
+    "migraine"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "attacks with nausea and flashing lights",
+   "n": 19,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-cholesterol",
+   "prompt": "Fact: The organ that makes most of the fatty substance that can clog arteries is the ",
+   "target": "liver",
+   "intermediates": [
+    "cholesterol"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "fatty substance that can clog arteries",
+   "n": 18,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-bacteria",
+   "prompt": "Fact: The drugs that kill the tiny living things that cause strep throat are called ",
+   "target": "antibiotics",
+   "intermediates": [
+    "bacteria"
+   ],
+   "family": "medicine",
+   "also": [],
+   "run": "5.8",
+   "cue": "tiny living things that cause strep throat",
+   "n": 17,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-retina",
+   "prompt": "Fact: The organ that contains the thin layer of cells that senses light is the ",
+   "target": "eye",
+   "intermediates": [
+    "retina"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.8",
+   "cue": "thin layer of cells that senses light",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-dna",
+   "prompt": "Fact: The shape of the molecule that carries our genes is a ",
+   "target": "double helix",
+   "intermediates": [
+    "DNA"
+   ],
+   "family": "body",
+   "also": [
+    "helix"
+   ],
+   "run": "5.8",
+   "cue": "carries our genes",
+   "n": 13,
+   "cue_tokens": [
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-neck",
+   "prompt": "Fact: The animal with the longest body part between the head and the shoulders is the ",
+   "target": "giraffe",
+   "intermediates": [
+    "neck"
+   ],
+   "family": "body",
+   "also": [],
+   "run": "5.8",
+   "cue": "body part between the head and the shoulders",
+   "n": 17,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-beard",
+   "prompt": "Fact: The part of the face on which the hair that men shave off grows is the ",
+   "target": "chin",
+   "intermediates": [
+    "beard"
+   ],
+   "family": "body",
+   "also": [
+    "jaw",
+    "cheeks"
+   ],
+   "run": "5.8",
+   "cue": "hair that men shave off",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-tears",
+   "prompt": "Fact: The organ that produces the drops that fall when people cry is the ",
+   "target": "eye",
+   "intermediates": [
+    "tears"
+   ],
+   "family": "body",
+   "also": [
+    "lacrimal gland"
+   ],
+   "run": "5.8",
+   "cue": "drops that fall when people cry",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-pasta",
+   "prompt": "Fact: The country where the food that includes penne, lasagna and ravioli comes from is ",
+   "target": "Italy",
+   "intermediates": [
+    "pasta"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "penne, lasagna and ravioli",
+   "n": 21,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-sushi",
+   "prompt": "Fact: The country where the small rolls of rice and raw fish come from is ",
+   "target": "Japan",
+   "intermediates": [
+    "sushi"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "small rolls of rice and raw fish",
+   "n": 16,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-curry",
+   "prompt": "Fact: The country most famous for the spicy yellow sauce eaten with rice and naan is ",
+   "target": "India",
+   "intermediates": [
+    "curry"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "spicy yellow sauce eaten with rice and naan",
+   "n": 18,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-hamburger",
+   "prompt": "Fact: The animal whose meat is in the round sandwich sold by McDonald's is the ",
+   "target": "cow",
+   "intermediates": [
+    "hamburger"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "round sandwich sold by McDonald's",
+   "n": 17,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-tofu",
+   "prompt": "Fact: The bean from which the white block eaten by many vegetarians in Asia is made is the ",
+   "target": "soybean",
+   "intermediates": [
+    "tofu"
+   ],
+   "family": "food-made",
+   "also": [
+    "soy"
+   ],
+   "run": "5.8",
+   "cue": "white block eaten by many vegetarians in Asia",
+   "n": 20,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-yogurt",
+   "prompt": "Fact: The liquid from which the sour, creamy food with live cultures is made is ",
+   "target": "milk",
+   "intermediates": [
+    "yogurt"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "sour, creamy food with live cultures",
+   "n": 17,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-cheese",
+   "prompt": "Fact: The liquid from which cheddar, brie and gouda are made is ",
+   "target": "milk",
+   "intermediates": [
+    "cheese"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "cheddar, brie and gouda",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-rum",
+   "prompt": "Fact: The plant from which the strong drink of the pirates is made is ",
+   "target": "sugarcane",
+   "intermediates": [
+    "rum"
+   ],
+   "family": "food-made",
+   "also": [
+    "sugar cane",
+    "sugar"
+   ],
+   "run": "5.8",
+   "cue": "strong drink of the pirates",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-flour",
+   "prompt": "Fact: The grain that is ground to make the white powder used for baking bread is ",
+   "target": "wheat",
+   "intermediates": [
+    "flour"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "white powder used for baking bread",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-ham",
+   "prompt": "Fact: The animal from which the pink meat on a Hawaiian pizza comes is the ",
+   "target": "pig",
+   "intermediates": [
+    "ham"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "pink meat on a Hawaiian pizza",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-bacon",
+   "prompt": "Fact: The animal from which the strips of meat eaten with eggs at breakfast come is the ",
+   "target": "pig",
+   "intermediates": [
+    "bacon"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "strips of meat eaten with eggs at breakfast",
+   "n": 18,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-cereal",
+   "prompt": "Fact: The liquid that people pour over the crunchy food in the breakfast bowl is ",
+   "target": "milk",
+   "intermediates": [
+    "cereal"
+   ],
+   "family": "food-made",
+   "also": [],
+   "run": "5.8",
+   "cue": "crunchy food in the breakfast bowl",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-cherry",
+   "prompt": "Fact: The color of the small round fruit on top of an ice cream sundae is ",
+   "target": "red",
+   "intermediates": [
+    "cherry"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.8",
+   "cue": "small round fruit on top of an ice cream sundae",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-avocado",
+   "prompt": "Fact: The dip made from the green fruit with a big stone is ",
+   "target": "guacamole",
+   "intermediates": [
+    "avocado"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.8",
+   "cue": "green fruit with a big stone",
+   "n": 14,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-carrot",
+   "prompt": "Fact: The color of the vegetable that rabbits are said to love is ",
+   "target": "orange",
+   "intermediates": [
+    "carrot"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.8",
+   "cue": "vegetable that rabbits are said to love",
+   "n": 14,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-banana",
+   "prompt": "Fact: The color of the curved fruit that monkeys love is ",
+   "target": "yellow",
+   "intermediates": [
+    "banana"
+   ],
+   "family": "food-plants",
+   "also": [],
+   "run": "5.8",
+   "cue": "curved fruit that monkeys love",
+   "n": 12,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-puppy",
+   "prompt": "Fact: The animal that the young pet that chews shoes grows up to be is a ",
+   "target": "dog",
+   "intermediates": [
+    "puppy"
+   ],
+   "family": "land-animals",
+   "also": [],
+   "run": "5.8",
+   "cue": "young pet that chews shoes",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-lobster",
+   "prompt": "Fact: The US state most famous for the sea animal with two large claws that is boiled alive is ",
+   "target": "Maine",
+   "intermediates": [
+    "lobster"
+   ],
+   "family": "sea-animals",
+   "also": [],
+   "run": "5.8",
+   "cue": "sea animal with two large claws that is boiled alive",
+   "n": 20,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-pigeon",
+   "prompt": "Fact: The things that the gray bird of the city squares was once trained to carry were ",
+   "target": "messages",
+   "intermediates": [
+    "pigeon"
+   ],
+   "family": "birds-insects",
+   "also": [
+    "letters",
+    "mail"
+   ],
+   "run": "5.8",
+   "cue": "gray bird of the city squares",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-coal",
+   "prompt": "Fact: The color of the rock that miners dig and burn in power stations is ",
+   "target": "black",
+   "intermediates": [
+    "coal"
+   ],
+   "family": "materials",
+   "also": [],
+   "run": "5.8",
+   "cue": "rock that miners dig and burn in power stations",
+   "n": 16,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-pearl",
+   "prompt": "Fact: The sea animal in which the white gem of many necklaces grows is the ",
+   "target": "oyster",
+   "intermediates": [
+    "pearl"
+   ],
+   "family": "materials",
+   "also": [],
+   "run": "5.8",
+   "cue": "white gem of many necklaces",
+   "n": 17,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-asbestos",
+   "prompt": "Fact: The organ damaged by the fibers that were once used to insulate buildings is the ",
+   "target": "lung",
+   "intermediates": [
+    "asbestos"
+   ],
+   "family": "materials",
+   "also": [
+    "lungs"
+   ],
+   "run": "5.8",
+   "cue": "fibers that were once used to insulate buildings",
+   "n": 18,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-funeral",
+   "prompt": "Fact: The color of the clothes that people wear to say goodbye to the dead is ",
+   "target": "black",
+   "intermediates": [
+    "funeral"
+   ],
+   "family": "time",
+   "also": [],
+   "run": "5.8",
+   "cue": "say goodbye to the dead",
+   "n": 17,
+   "cue_tokens": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-fahrenheit",
+   "prompt": "Fact: The number at which water freezes on the temperature scale used in the United States is ",
+   "target": "32",
+   "intermediates": [
+    "Fahrenheit"
+   ],
+   "family": "units",
+   "also": [
+    "thirty-two"
+   ],
+   "run": "5.8",
+   "cue": "temperature scale used in the United States",
+   "n": 18,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-inch",
+   "prompt": "Fact: The number of the short American units of length in one foot is ",
+   "target": "12",
+   "intermediates": [
+    "inch"
+   ],
+   "family": "units",
+   "also": [
+    "twelve"
+   ],
+   "run": "5.8",
+   "cue": "short American units of length",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-pound",
+   "prompt": "Fact: The number of ounces in the American unit of weight that is a little less than half a kilogram is ",
+   "target": "16",
+   "intermediates": [
+    "pound"
+   ],
+   "family": "units",
+   "also": [
+    "sixteen"
+   ],
+   "run": "5.8",
+   "cue": "unit of weight that is a little less than half a kilogram",
+   "n": 23,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-million",
+   "prompt": "Fact: The number of zeros in the number that comes after 999,999 is ",
+   "target": "6",
+   "intermediates": [
+    "million"
+   ],
+   "family": "units",
+   "also": [
+    "six"
+   ],
+   "run": "5.8",
+   "cue": "comes after 999,999",
+   "n": 17,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-dollar",
+   "prompt": "Fact: The number of cents in the money unit of the United States is ",
+   "target": "100",
+   "intermediates": [
+    "dollar"
+   ],
+   "family": "units",
+   "also": [
+    "one hundred"
+   ],
+   "run": "5.8",
+   "cue": "money unit of the United States",
+   "n": 15,
+   "cue_tokens": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-alphabet",
+   "prompt": "Fact: The number of letters in the set that runs from A to Z is ",
+   "target": "26",
+   "intermediates": [
+    "alphabet"
+   ],
+   "family": "languages-ideas",
+   "also": [
+    "twenty-six"
+   ],
+   "run": "5.8",
+   "cue": "runs from A to Z",
+   "n": 16,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-latin",
+   "prompt": "Fact: The ancient city whose people spoke the dead language used for the scientific names of plants and animals was ",
+   "target": "Rome",
+   "intermediates": [
+    "Latin"
+   ],
+   "family": "languages-ideas",
+   "also": [],
+   "run": "5.8",
+   "cue": "dead language used for the scientific names of plants and animals",
+   "n": 21,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-hebrew",
+   "prompt": "Fact: The country where the language of the Old Testament is spoken today is ",
+   "target": "Israel",
+   "intermediates": [
+    "Hebrew"
+   ],
+   "family": "languages-ideas",
+   "also": [],
+   "run": "5.8",
+   "cue": "language of the Old Testament",
+   "n": 15,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-arabic",
+   "prompt": "Fact: The direction in which the language of the Quran is written is from ",
+   "target": "right",
+   "intermediates": [
+    "Arabic"
+   ],
+   "family": "languages-ideas",
+   "also": [
+    "right to left"
+   ],
+   "run": "5.8",
+   "cue": "language of the Quran",
+   "n": 15,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-democracy",
+   "prompt": "Fact: The ancient city where the rule of the people was invented was ",
+   "target": "Athens",
+   "intermediates": [
+    "democracy"
+   ],
+   "family": "languages-ideas",
+   "also": [],
+   "run": "5.8",
+   "cue": "rule of the people",
+   "n": 14,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-inflation",
+   "prompt": "Fact: The things that rise when there is too much money in an economy are ",
+   "target": "prices",
+   "intermediates": [
+    "inflation"
+   ],
+   "family": "languages-ideas",
+   "also": [],
+   "run": "5.8",
+   "cue": "too much money in an economy",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-football",
+   "prompt": "Fact: The final game of the American sport with touchdowns and quarterbacks is called the ",
+   "target": "Super Bowl",
+   "intermediates": [
+    "football"
+   ],
+   "family": "sports",
+   "also": [],
+   "run": "5.8",
+   "cue": "American sport with touchdowns and quarterbacks",
+   "n": 16,
+   "cue_tokens": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-sailing",
+   "prompt": "Fact: The thing that moves the boats in the sport that uses large pieces of cloth on a mast is the ",
+   "target": "wind",
+   "intermediates": [
+    "sailing"
+   ],
+   "family": "sports",
+   "also": [],
+   "run": "5.8",
+   "cue": "large pieces of cloth on a mast",
+   "n": 22,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "second_pointer": 1
+  },
+  {
+   "name": "twostep3-fencing",
+   "prompt": "Fact: The weapon used in the sport with white suits and wire masks is the ",
+   "target": "sword",
+   "intermediates": [
+    "fencing"
+   ],
+   "family": "sports",
+   "also": [
+    "foil",
+    "epee",
+    "épée",
+    "sabre",
+    "saber"
+   ],
+   "run": "5.8",
+   "cue": "white suits and wire masks",
+   "n": 16,
+   "cue_tokens": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-organ",
+   "prompt": "Fact: The building where the huge instrument with pipes, keys and pedals usually stands is a ",
+   "target": "church",
+   "intermediates": [
+    "organ"
+   ],
+   "family": "music-dance",
+   "also": [
+    "cathedral"
+   ],
+   "run": "5.8",
+   "cue": "huge instrument with pipes, keys and pedals",
+   "n": 18,
+   "cue_tokens": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-rap",
+   "prompt": "Fact: The part of New York City where the music with spoken rhymes over beats was born is the ",
+   "target": "Bronx",
+   "intermediates": [
+    "rap"
+   ],
+   "family": "music-dance",
+   "also": [
+    "South Bronx"
+   ],
+   "run": "5.8",
+   "cue": "music with spoken rhymes over beats",
+   "n": 21,
+   "cue_tokens": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "second_pointer": 0
+  },
+  {
+   "name": "twostep3-orchestra",
+   "prompt": "Fact: The person who stands with a stick in front of the large group of violins, horns and drums is the ",
+   "target": "conductor",
+   "intermediates": [
+    "orchestra"
+   ],
+   "family": "music-dance",
+   "also": [],
+   "run": "5.8",
+   "cue": "large group of violins, horns and drums",
+   "n": 24,
+   "cue_tokens": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "second_pointer": 1
+  }
+ ]
+}

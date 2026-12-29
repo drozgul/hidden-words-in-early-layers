@@ -1,0 +1,21 @@
+{
+ "run": "5.13",
+ "inputs_sha256": "fbf1a4365390aa9dc4bb12bcb3f9d95db263e7b0edc1620b2f9647c27a0194f2",
+ "plan_sha256": "e546c972066bcc933cd0681b9c97a8e8b8d8b301ee19a6975cdc3d7e5935bb2e",
+ "started": "2026-12-28 21:11:15 UTC",
+ "models": {
+  "7B": {
+   "tokens": 22103,
+   "pairs": 1057698,
+   "seconds": 216,
+   "gpu_memory_gb": 17.4
+  },
+  "13B": {
+   "tokens": 22103,
+   "pairs": 1057698,
+   "seconds": 304,
+   "gpu_memory_gb": 30.7
+  }
+ },
+ "finished": "2026-12-28 21:20:57 UTC"
+}

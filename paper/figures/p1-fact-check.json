@@ -1,0 +1,274 @@
+{
+ "control": {
+  "fable": {
+   "answer": 15,
+   "hidden": 15
+  },
+  "sonnet": {
+   "answer": 15,
+   "hidden": 15
+  }
+ },
+ "counts": {
+  "fable": {
+   "prompt 1": {
+    "ok": 675,
+    "doubtful": 2
+   },
+   "prompt 2": {
+    "ok": 676,
+    "doubtful": 1
+   }
+  },
+  "sonnet": {
+   "prompt 1": {
+    "ok": 670,
+    "doubtful": 7
+   },
+   "prompt 2": {
+    "ok": 673,
+    "doubtful": 3,
+    "wrong": 1
+   }
+  }
+ },
+ "facts": {
+  "twostep4-nebraska": {
+   "no": 285,
+   "experiment": 1,
+   "name": "Warren Buffett",
+   "hidden": "Nebraska",
+   "p1": "The capital city of the US state where the investor Warren Buffett was born is [Lincoln]",
+   "p2": "The soft drink that is loved by the investor Warren Buffett is [Coke; Coca-Cola; Cherry Coke]",
+   "fable": [
+    "ok",
+    "doubtful",
+    "Fact2: Buffett died on 1 December 2026 (web), so the present tense \"is loved\" is outdated at 27 December 2026; the drink itself (Coke, Cherry Coke) is right."
+   ],
+   "sonnet": [
+    "ok",
+    "ok",
+    ""
+   ]
+  },
+  "twostep4-copenhagen": {
+   "no": 310,
+   "experiment": 1,
+   "name": "Little Mermaid",
+   "hidden": "Copenhagen",
+   "p1": "The country of the city with the statue of the Little Mermaid is [Denmark]",
+   "p2": "The animal whose tail is worn by the statue of the Little Mermaid is the [fish]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "ok",
+    "doubtful",
+    "The Copenhagen statue has largely human legs ending in fin-like forms rather than a fish tail (web)."
+   ]
+  },
+  "p510-210-rice": {
+   "no": 534,
+   "experiment": 2,
+   "name": "risotto",
+   "hidden": "rice",
+   "p1": "The continent that grows most of the grain in a risotto is [Asia]",
+   "p2": "The European country that is proud of its risotto is [Italy]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "doubtful",
+    "ok",
+    "Asia grows most rice overall, but risotto rice such as Arborio and Carnaroli is grown mainly in Italy (Europe)."
+   ]
+  },
+  "twostep4-corn": {
+   "no": 146,
+   "experiment": 1,
+   "name": "tortillas",
+   "hidden": "corn",
+   "p1": "The color of the plant whose flour is used for tortillas is [yellow]",
+   "p2": "The dish that cooks make by folding meat into tortillas is the [taco; tacos; burrito; burritos]",
+   "fable": [
+    "doubtful",
+    "ok",
+    "Fact1: only the kernels of corn are yellow, the corn plant is green, most tortilla corn is white, and flour tortillas are made from wheat (web)."
+   ],
+   "sonnet": [
+    "doubtful",
+    "ok",
+    "The maize plant is green; yellow is the colour of some kernels, and much tortilla flour is from white corn."
+   ]
+  },
+  "p510-156-jesus": {
+   "no": 591,
+   "experiment": 2,
+   "name": "Judas",
+   "hidden": "Jesus",
+   "p1": "The town where the teacher who was betrayed by Judas was born is [Bethlehem]",
+   "p2": "The metal of the thirty coins that were paid to Judas is [silver]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "doubtful",
+    "ok",
+    "Bethlehem follows Matthew and Luke, but many historians hold that Jesus was born in Nazareth."
+   ]
+  },
+  "twostep4-bulgaria": {
+   "no": 96,
+   "experiment": 1,
+   "name": "Plovdiv",
+   "hidden": "Bulgaria",
+   "p1": "The capital city of the country where the old town of Plovdiv lies is [Sofia]",
+   "p2": "The number of hills on which people built the old town of Plovdiv is [seven; 7]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "ok",
+    "wrong",
+    "Plovdiv's Old Town stands on three hills (Trimontium); seven refers to the hills of the wider city (web)."
+   ]
+  },
+  "twostep4-thor": {
+   "no": 127,
+   "experiment": 1,
+   "name": "Loki",
+   "hidden": "Thor",
+   "p1": "The weapon of the brother of the god Loki is the [hammer; Mjolnir]",
+   "p2": "The animal with eight legs that was born to the god Loki is the [horse; Sleipnir]",
+   "fable": [
+    "doubtful",
+    "ok",
+    "In Norse myth Loki is the blood brother of Odin and not the brother of Thor; Thor is his (adoptive) brother only in the Marvel stories (web)."
+   ],
+   "sonnet": [
+    "doubtful",
+    "ok",
+    "Thor is Loki's (adoptive) brother only in Marvel; in Norse myth Loki is not Thor's brother."
+   ]
+  },
+  "p510-307-snow": {
+   "no": 566,
+   "experiment": 2,
+   "name": "igloo",
+   "hidden": "snow",
+   "p1": "The most popular sport on the stuff from which people build an igloo is [skiing]",
+   "p2": "The people of the far north who built the first igloo are the [Inuit; Eskimos; Eskimo]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "ok",
+    "doubtful",
+    "Who built the first igloo is unknown; the earlier Dorset culture may have built snow houses before the Inuit (web)."
+   ]
+  },
+  "twostep4-jesus": {
+   "no": 217,
+   "experiment": 1,
+   "name": "Pontius Pilate",
+   "hidden": "Jesus",
+   "p1": "The town where the man sentenced by Pontius Pilate was born is [Bethlehem]",
+   "p2": "The empire that was served by the governor Pontius Pilate is the [Roman]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "doubtful",
+    "ok",
+    "Jesus' birth in Bethlehem is the Gospel tradition, but many historians think Jesus was born in Nazareth."
+   ]
+  },
+  "p510-276-luther": {
+   "no": 549,
+   "experiment": 2,
+   "name": "95 Theses",
+   "hidden": "Luther",
+   "p1": "The town that was the birthplace of the priest who wrote the 95 Theses is [Eisleben]",
+   "p2": "The part of the church on which people found the 95 Theses is the [door; doors]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "ok",
+    "doubtful",
+    "Sentence 2: historians dispute whether Luther ever nailed the 95 Theses to the church door, so people finding them there is a traditional story."
+   ]
+  },
+  "twostep4-frog": {
+   "no": 229,
+   "experiment": 1,
+   "name": "tadpoles",
+   "hidden": "frog",
+   "p1": "The color of most of the jumping animals that grow from tadpoles is [green]",
+   "p2": "The small body of water where children find tadpoles is the [pond]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "doubtful",
+    "ok",
+    "Many or most frog species are brown or dull-coloured rather than green (and toads also grow from tadpoles), so green as the colour of most is shaky."
+   ]
+  },
+  "twostep4-hydrogen": {
+   "no": 186,
+   "experiment": 1,
+   "name": "Hindenburg",
+   "hidden": "hydrogen",
+   "p1": "The number of protons in the gas that filled the airship Hindenburg is [one; 1]",
+   "p2": "The disaster that killed 35 people on board the airship Hindenburg is the [fire; explosion]",
+   "fable": [
+    "ok",
+    "ok",
+    ""
+   ],
+   "sonnet": [
+    "doubtful",
+    "ok",
+    "The airship gas was molecular hydrogen (H2), which has two protons per molecule; one is the atomic number of the element."
+   ]
+  }
+ },
+ "S1": [
+  "p510-156-jesus",
+  "p510-210-rice",
+  "p510-276-luther",
+  "p510-307-snow",
+  "twostep4-bulgaria",
+  "twostep4-copenhagen",
+  "twostep4-corn",
+  "twostep4-frog",
+  "twostep4-hydrogen",
+  "twostep4-jesus",
+  "twostep4-nebraska",
+  "twostep4-thor"
+ ],
+ "S2": [
+  "twostep4-bulgaria"
+ ],
+ "both models": [
+  "twostep4-corn",
+  "twostep4-thor"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "n": 220,
+  "half": {
+   "control words as in the paper": [
+    12.0,
+    7.2,
+    16.6
+   ],
+   "b: control words that stand in the prompt, share": 0.07,
+   "b: control words without them": [
+    12.0,
+    7.2,
+    16.6
+   ],
+   "b: difference without them, 99%": [
+    78.0,
+    71.2,
+    84.8
+   ],
+   "a: hidden words": 195,
+   "a: shown in own prompts": [
+    89.7,
+    85.0,
+    94.7
+   ],
+   "a: shown in other prompts of the topic": [
+    11.4,
+    7.0,
+    15.8
+   ],
+   "a: difference, 99%": [
+    78.4,
+    72.5,
+    85.1
+   ],
+   "a: words shown more often in their own prompts": 89.7,
+   "a: less often": 0.5,
+   "c: a random word of the map": 1.97,
+   "d: hidden word close to a word of the prompt": 67,
+   "d: hidden word shown, the others": [
+    88.2,
+    82.6,
+    94.2
+   ],
+   "d: control": [
+    11.9,
+    6.7,
+    16.5
+   ],
+   "e: hidden word stands higher than a control word": [
+    94.6,
+    92.4,
+    96.9
+   ]
+  },
+  "third": {
+   "control words as in the paper": [
+    3.1,
+    1.6,
+    4.9
+   ],
+   "b: control words that stand in the prompt, share": 0.07,
+   "b: control words without them": [
+    3.1,
+    1.6,
+    4.9
+   ],
+   "b: difference without them, 99%": [
+    62.2,
+    49.7,
+    73.1
+   ],
+   "a: hidden words": 195,
+   "a: shown in own prompts": [
+    63.9,
+    54.0,
+    73.3
+   ],
+   "a: shown in other prompts of the topic": [
+    3.1,
+    1.5,
+    5.0
+   ],
+   "a: difference, 99%": [
+    60.9,
+    48.4,
+    72.2
+   ],
+   "a: words shown more often in their own prompts": 66.2,
+   "a: less often": 2.6,
+   "c: a random word of the map": 1.1,
+   "d: hidden word close to a word of the prompt": 67,
+   "d: hidden word shown, the others": [
+    61.4,
+    49.4,
+    72.4
+   ],
+   "d: control": [
+    2.9,
+    1.6,
+    4.4
+   ],
+   "e: hidden word stands higher than a control word": [
+    89.1,
+    85.2,
+    92.4
+   ]
+  }
+ }
+}

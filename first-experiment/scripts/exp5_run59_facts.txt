@@ -1,0 +1,366 @@
+# hidden word | cue | sentence | answer | also accepted | twin | the twin's answer | also accepted | flags
+# flags (before any run): pointer = words outside the cue help to find the hidden word or the answer; direct = the cue leads straight to the answer without the hidden word;
+#         city = the question asks for the country or state of a city, so the model can skip the city. Marked by the CV chat (pointer, direct) and by rule (city).
+== asia
+Japan | Mount Fuji | The currency of the country where Mount Fuji stands is the | yen |  | The kind of mountain to which Mount Fuji belongs is the | volcano | stratovolcano |
+India | Mother Teresa | The capital city of the country where Mother Teresa helped the poor is | New Delhi | Delhi | The famous prize won in 1979 by Mother Teresa is the | Nobel |  |
+China | Terracotta Army | The currency of the country where farmers found the Terracotta Army is the | yuan | renminbi, RMB | The material from which workers made the Terracotta Army is | clay |  |
+Thailand | Phuket | The main religion of the country where Phuket lies is | Buddhism |  | The disaster of 2004 that destroyed many hotels in Phuket is the | tsunami |  |
+Vietnam | Ha Long Bay | The capital city of the country where Ha Long Bay lies is | Hanoi |  | The kind of rock that forms the islands in Ha Long Bay is | limestone |  |
+Nepal | Lumbini | The capital city of the country where pilgrims visit Lumbini is | Kathmandu |  | The holy man whose birth brought fame to Lumbini is | Buddha | the Buddha, Siddhartha, Gautama |
+Indonesia | Borobudur | The capital city of the country where Borobudur stands is | Jakarta |  | The religion of the monks who used Borobudur is | Buddhism |  |
+Mongolia | Ulaanbaatar | The desert in the south of the country whose capital is Ulaanbaatar is the | Gobi |  | The conqueror whose giant statue on a horse stands near Ulaanbaatar is | Genghis Khan | Genghis, Chinggis |
+Philippines | Manny Pacquiao | The capital city of the country where Manny Pacquiao was born is | Manila |  | The sport that made the fighter Manny Pacquiao rich is | boxing |  |
+Korea | BTS | The capital city of the country where the band BTS was formed is | Seoul |  | The number of young men who sing in the band BTS is | seven | 7 |
+Pakistan | Malala | The national language of the country where the girl Malala was born is | Urdu |  | The famous prize that was won by the girl Malala is the | Nobel |  |
+Cambodia | Pol Pot | The capital city of the country once ruled by Pol Pot is | Phnom Penh |  | The political idea that was followed with terror by Pol Pot is | communism |  |
+Taiwan | TSMC | The capital city of the island where the company TSMC has its home is | Taipei |  | The small electronic products that are made by the company TSMC are the | chips | semiconductors, microchips |
+Singapore | Marina Bay Sands | The language in which schools teach in the country with the hotel Marina Bay Sands is | English |  | The thing on the roof for which guests love the hotel Marina Bay Sands is the | pool | infinity pool, swimming pool |
+Malaysia | Penang | The capital city of the country where the island of Penang lies is | Kuala Lumpur |  | The thing for which hungry tourists love the island of Penang is the | food | street food |
+Bangladesh | Cox's Bazar | The capital city of the country where the beach of Cox's Bazar lies is | Dhaka |  | The people who fled to the camps near the beach of Cox's Bazar are the | Rohingya |  |
+Kazakhstan | Borat | The capital city of the country from which the film hero Borat comes is | Astana | Nur-Sultan | The first name of the English actor who played the film hero Borat is | Sacha | Sasha |
+Myanmar | Aung San Suu Kyi | The main religion of the country once led by Aung San Suu Kyi is | Buddhism |  | The famous prize that was given in 1991 to Aung San Suu Kyi is the | Nobel |  |
+== middle-east
+Iran | Persepolis | The currency of the country where the ruins of Persepolis lie is the | rial |  | The conqueror whose soldiers burned the palaces of Persepolis is | Alexander |  |
+Turkey | Cappadocia | The currency of the country where Cappadocia lies is the | lira |  | The colorful things in the sky above Cappadocia are the | balloons | hot air balloons, hot-air balloons |
+Israel | Tel Aviv | The language of most people in the country where Tel Aviv lies is | Hebrew |  | The sea on whose coast people built Tel Aviv is the | Mediterranean |  |
+Saudi | Kaaba | The capital city of the country where the Kaaba stands is | Riyadh |  | The color of the cloth that covers the Kaaba is | black |  |
+Iraq | Nineveh | The capital city of the country where the ruins of Nineveh lie is | Baghdad |  | The prophet who was sent after the whale to the people of Nineveh is | Jonah |  |
+Jordan | Wadi Rum | The capital city of the country where the desert of Wadi Rum lies is | Amman |  | The planet that film makers show with pictures from the desert of Wadi Rum is | Mars |  |
+Syria | Bashar al-Assad | The capital city of the country ruled for years by Bashar al-Assad is | Damascus |  | The job in medicine that was first learned by Bashar al-Assad is | eye doctor | ophthalmology, ophthalmologist, eye surgeon, doctor |
+Qatar | Al Jazeera | The capital city of the small country where Al Jazeera has its studios is | Doha |  | The language of the first programs that were sent by Al Jazeera is | Arabic |  |
+Afghanistan | Bamiyan Buddhas | The capital city of the country where bombs destroyed the Bamiyan Buddhas is | Kabul |  | The material from which monks carved the Bamiyan Buddhas is | stone | sandstone, rock |
+== africa
+Egypt | Tutankhamun | The capital city of the country where Tutankhamun ruled is | Cairo |  | The metal from which the mask of Tutankhamun was made is | gold |  |
+Morocco | Marrakesh | The capital city of the country where Marrakesh lies is | Rabat |  | The color of the old walls that made Marrakesh famous is | red |  |
+Kenya | Maasai Mara | The capital city of the country where the Maasai Mara lies is | Nairobi |  | The striped animals that cross the rivers of the Maasai Mara are the | zebras |  |
+Ethiopia | Lalibela | The capital city of the country where the rock churches of Lalibela stand is | Addis Ababa | Addis | The religion of the people who pray in the rock churches of Lalibela is | Christianity | Orthodox, Christian |
+Ghana | Kofi Annan | The capital city of the country where Kofi Annan was born is | Accra |  | The organization that was led for ten years by Kofi Annan is the | United Nations | UN |
+Nigeria | Fela Kuti | The capital city of the country where Fela Kuti was born is | Abuja |  | The kind of music that was made famous by Fela Kuti is | Afrobeat |  |
+Zimbabwe | Robert Mugabe | The capital city of the country ruled for 37 years by Robert Mugabe is | Harare |  | The age in years that was reached by Robert Mugabe is | 95 | ninety-five |
+Tanzania | Zanzibar | The capital city of the country to which the island of Zanzibar belongs is | Dodoma |  | The ocean in which ships find the island of Zanzibar is the | Indian |  |
+Madagascar | Antananarivo | The language most people speak in the country whose capital is Antananarivo is | Malagasy |  | The ocean that lies nearest to the people who live in Antananarivo is the | Indian |  |
+Sudan | Omar al-Bashir | The capital city of the country ruled for 30 years by Omar al-Bashir is | Khartoum |  | The crime for which The Hague wanted to try Omar al-Bashir is | genocide | war crimes, crimes against humanity |
+Tunisia | Carthage | The language most people speak in the country with the ruins of Carthage is | Arabic |  | The general who crossed the Alps with the army of Carthage is | Hannibal |  |
+Libya | Benghazi | The capital city of the country where the port of Benghazi lies is | Tripoli |  | The sea that ships cross to reach the port of Benghazi is the | Mediterranean |  |
+Algeria | Albert Camus | The capital city of the country where Albert Camus was born is | Algiers |  | The famous prize that was given in 1957 to Albert Camus is the | Nobel |  |
+Rwanda | genocide of 1994 | The capital city of the African country of the genocide of 1994 is | Kigali |  | The number of days that people count for the genocide of 1994 is | 100 | one hundred, hundred |
+Somalia | Mogadishu | The ocean next to the country whose capital is Mogadishu is the | Indian |  | The kind of aircraft that was shot down over Mogadishu is the | helicopter | Black Hawk |
+Congo | Virunga | The capital city of the country where the park of Virunga lies is | Kinshasa |  | The great apes for which tourists visit the park of Virunga are the | gorillas | mountain gorillas |
+Cameroon | Samuel Eto'o | The capital city of the country where Samuel Eto'o was born is | Yaounde | Yaoundé | The sport that is linked with the name Samuel Eto'o is | soccer | football |
+== europe
+France | Mont Saint-Michel | The capital city of the country where Mont Saint-Michel lies is | Paris |  | The religious men who lived for centuries on Mont Saint-Michel are the | monks |  |
+Spain | Alhambra | The capital city of the country where the Alhambra stands is | Madrid |  | The religion of the kings who built the Alhambra is | Islam |  |
+Italy | Tower of Pisa | The capital city of the country where the Tower of Pisa stands is | Rome |  | The metal things that hang at the top of the Tower of Pisa are the | bells |  |
+Greece | Parthenon | The currency of the country where the Parthenon stands is the | euro |  | The goddess for whom people built the Parthenon is | Athena |  |
+Germany | Neuschwanstein | The capital city of the country where Neuschwanstein stands is | Berlin |  | The king who paid for the castle of Neuschwanstein is | Ludwig | King Ludwig |
+Portugal | Vasco da Gama | The capital city of the country where Vasco da Gama was born is | Lisbon |  | The spice that was brought home by the ships of Vasco da Gama is | pepper | cinnamon |
+Poland | Krakow | The capital city of the country where the old town of Krakow lies is | Warsaw |  | The river that flows past the old town of Krakow is the | Vistula |  |
+Russia | Lake Baikal | The alphabet used in the country where Lake Baikal lies is the | Cyrillic |  | The sea animal that surprisingly lives in Lake Baikal is the | seal | Baikal seal | pointer
+Norway | Edvard Munch | The capital city of the country where Edvard Munch was born is | Oslo |  | The most famous painting made by the artist Edvard Munch is the | Scream |  |
+Sweden | IKEA | The capital city of the country where IKEA was founded is | Stockholm |  | The kind of goods that most people buy at IKEA is | furniture |  |
+Denmark | Hans Christian Andersen | The capital city of the country where Hans Christian Andersen was born is | Copenhagen |  | The kind of stories written by Hans Christian Andersen is the | fairy tale | fairy |
+Finland | Moomins | The capital city of the country where the Moomins were invented is | Helsinki |  | The large animal that looks most like the Moomins is the | hippo | hippopotamus |
+Iceland | Bjork | The capital city of the country where the singer Bjork was born is | Reykjavik |  | The white bird worn as a dress by the singer Bjork is the | swan |  |
+Ireland | Cliffs of Moher | The capital city of the country with the Cliffs of Moher is | Dublin |  | The ocean that beats against the Cliffs of Moher is the | Atlantic |  |
+Scotland | Loch Ness | The capital city of the country where Loch Ness lies is | Edinburgh |  | The creature that tourists hope to see in Loch Ness is the | monster | Loch Ness Monster |
+Switzerland | Roger Federer | The capital city of the country where Roger Federer was born is | Bern |  | The sport that was played for a living by Roger Federer is | tennis |  |
+Austria | Arnold Schwarzenegger | The capital city of the country where Arnold Schwarzenegger was born is | Vienna |  | The US state that was governed by Arnold Schwarzenegger is | California |  |
+Hungary | Rubik's Cube | The capital city of the country where the Rubik's Cube was invented is | Budapest |  | The number of different colors on the Rubik's Cube is | six | 6 |
+Romania | Nadia Comaneci | The capital city of the country where Nadia Comaneci was born is | Bucharest |  | The sport that brought gold medals to Nadia Comaneci is | gymnastics |  |
+Croatia | Luka Modric | The capital city of the country where Luka Modric was born is | Zagreb |  | The sport that made a star of Luka Modric is | soccer | football |
+Serbia | Nikola Jokic | The capital city of the country where Nikola Jokic was born is | Belgrade |  | The sport that is played for a living by Nikola Jokic is | basketball |  |
+Ukraine | Zelensky | The capital city of the country led by the president Zelensky is | Kyiv | Kiev | The job on television that came first for the president Zelensky is | comedian | actor, comedy, acting |
+Belgium | Tintin | The capital city of the country where the comic hero Tintin was created is | Brussels |  | The kind of animal that is the best friend of the comic hero Tintin is the | dog |  |
+Netherlands | Vincent van Gogh | The capital city of the country where Vincent van Gogh was born is | Amsterdam |  | The part of the body that was cut off by Vincent van Gogh is the | ear |  |
+Czech | Franz Kafka | The capital city of the present-day republic where Franz Kafka was born is | Prague |  | The language of the novels and stories written by Franz Kafka is | German |  | direct
+Bulgaria | Plovdiv | The capital city of the country where the old town of Plovdiv lies is | Sofia |  | The number of hills on which people built the old town of Plovdiv is | seven | 7 |
+Wales | Anthony Hopkins | The capital city of the country where the actor Anthony Hopkins was born is | Cardiff |  | The film killer who was played by the actor Anthony Hopkins is | Hannibal |  |
+Estonia | Skype | The capital city of the country where programmers wrote the first Skype is | Tallinn |  | The thing that people could do for free with the first Skype is | call | calls, make calls, video call, video calls |
+Lithuania | Arvydas Sabonis | The capital city of the country where Arvydas Sabonis was born is | Vilnius |  | The sport that was played for a living by Arvydas Sabonis is | basketball |  |
+Slovenia | Melania Trump | The capital city of the country where Melania Trump was born is | Ljubljana |  | The famous building that twice became the home of Melania Trump is the | White House |  |
+Albania | Enver Hoxha | The capital city of the country once ruled by Enver Hoxha is | Tirana |  | The small round buildings of concrete that were ordered by Enver Hoxha are the | bunkers |  |
+Monaco | Grace Kelly | The language of the country whose princess was Grace Kelly is | French |  | The job in Hollywood that came first for Grace Kelly is | actress | acting | pointer
+England | Stonehenge | The capital city of the country where Stonehenge stands is | London |  | The day in June when crowds visit Stonehenge is the | summer solstice | solstice, longest day, 21st |
+== americas-oceania
+Peru | Nazca Lines | The capital city of the country where the Nazca Lines lie is | Lima |  | The best place from which tourists can see the Nazca Lines is the | air | sky, airplane, plane |
+Brazil | Pele | The language of the country where the player Pele was born is | Portuguese |  | The number on the shirt that was worn by the player Pele is | 10 | ten |
+Argentina | Lionel Messi | The dance that comes from the country where Lionel Messi was born is the | tango |  | The Spanish city where fans cheered for years for Lionel Messi is | Barcelona |  |
+Mexico | Frida Kahlo | The language of the country where Frida Kahlo was born is | Spanish |  | The part of the face that looks special on Frida Kahlo is the | eyebrows | eyebrow, unibrow |
+Canada | Justin Bieber | The capital city of the country where Justin Bieber was born is | Ottawa |  | The website that brought early fame to Justin Bieber is | YouTube |  |
+Cuba | Guantanamo Bay | The capital city of the country where Guantanamo Bay lies is | Havana |  | The kind of building for which people know Guantanamo Bay is the | prison | detention |
+Jamaica | Bob Marley | The capital city of the country where Bob Marley was born is | Kingston |  | The kind of music that was made famous by Bob Marley is | reggae |  |
+Colombia | Shakira | The capital city of the country where the singer Shakira was born is | Bogota | Bogotá | The body parts in a famous song by the singer Shakira are the | hips |  |
+Chile | Easter Island | The capital city of the country that owns Easter Island is | Santiago |  | The material from which people cut the statues on Easter Island is | stone | rock, volcanic, tuff |
+Australia | Uluru | The capital city of the country where the giant rock Uluru lies is | Canberra |  | The color that people see at sunset on the giant rock Uluru is | red | orange |
+Venezuela | Hugo Chavez | The capital city of the country once ruled by Hugo Chavez is | Caracas |  | The color of the beret worn by Hugo Chavez is | red |  |
+Bolivia | Uyuni | The seat of government of the country with the salt flat of Uyuni is | La Paz |  | The light metal for batteries that lies under the salt flat of Uyuni is | lithium |  |
+Ecuador | Galapagos | The capital city of the country that owns the Galapagos is | Quito |  | The giant slow animals that live on the Galapagos are the | tortoises | turtles, giant tortoises |
+Zealand | Hobbiton | The capital city of the country where tourists visit Hobbiton is | Wellington |  | The writer who invented the small people of Hobbiton is | Tolkien | J.R.R. Tolkien, J. R. R. Tolkien |
+Haiti | Toussaint Louverture | The capital city of the country where Toussaint Louverture was born is | Port-au-Prince |  | The people in chains who were led by Toussaint Louverture are the | slaves | enslaved |
+Nicaragua | Daniel Ortega | The capital city of the country where Daniel Ortega was born is | Managua |  | The party of rebels that won in 1979 with Daniel Ortega is the | Sandinistas | Sandinista, FSLN |
+== us-states
+Arizona | Tombstone | The capital city of the US state where the town of Tombstone lies is | Phoenix |  | The famous gunfight that took place in the town of Tombstone is the | O.K. Corral | OK Corral, Gunfight at the O.K. Corral |
+Hawaii | Pearl Harbor | The capital city of the US state where Pearl Harbor lies is | Honolulu |  | The country whose planes attacked the ships in Pearl Harbor is | Japan |  |
+Florida | Kennedy Space Center | The capital city of the US state where the Kennedy Space Center lies is | Tallahassee |  | The vehicles that are launched from the Kennedy Space Center are the | rockets | space shuttles, shuttles |
+California | Alcatraz | The capital city of the US state where the island of Alcatraz lies is | Sacramento |  | The kind of building that made the island of Alcatraz famous is the | prison |  |
+Texas | Alamo | The capital city of the US state where the fort called the Alamo stands is | Austin |  | The country whose army attacked the fort called the Alamo is | Mexico |  |
+Georgia | Savannah | The capital city of the US state where the port of Savannah lies is | Atlanta |  | The ocean that ships reach from the port of Savannah is the | Atlantic |  |
+Utah | Great Salt Lake | The largest faith in the US state with the Great Salt Lake is | Mormonism | Mormon, Latter-day Saints, The Church of Jesus Christ, LDS | The tiny animals that live in the water of the Great Salt Lake are the | shrimp | brine shrimp |
+Nevada | Burning Man | The capital of the US state of the Burning Man festival is | Carson City |  | The material of the figure that is set on fire at the Burning Man festival is | wood |  |
+Alaska | Anchorage | The capital city of the US state where the port of Anchorage lies is | Juneau |  | The ocean that ships reach from the port of Anchorage is the | Pacific |  |
+Massachusetts | Salem witch trials | The capital city of the US state of the Salem witch trials is | Boston |  | The writer whose play The Crucible shows the Salem witch trials is | Arthur Miller | Miller |
+Pennsylvania | Liberty Bell | The capital city of the US state where the Liberty Bell hangs is | Harrisburg |  | The kind of damage that everyone sees on the Liberty Bell is the | crack |  |
+Tennessee | Graceland | The capital city of the US state with the mansion called Graceland is | Nashville |  | The singer who is buried at the mansion called Graceland is | Elvis Presley | Elvis |
+Kentucky | Fort Knox | The capital city of the US state where Fort Knox lies is | Frankfort |  | The metal that fills the vaults of Fort Knox is | gold |  |
+Louisiana | Superdome | The capital city of the US state where the Superdome stands is | Baton Rouge |  | The sport that is played most often in the Superdome is | football |  |
+Illinois | Willis Tower | The capital city of the US state where the Willis Tower stands is | Springfield |  | The store chain that built the skyscraper now called the Willis Tower is | Sears |  |
+Michigan | Henry Ford | The capital city of the US state where Henry Ford was born is | Lansing |  | The product that brought great wealth to Henry Ford is the | car | automobile, Model T |
+Virginia | Mount Vernon | The capital city of the US state where the house of Mount Vernon stands is | Richmond |  | The president who lived in the house of Mount Vernon is | George Washington | Washington |
+Oregon | Crater Lake | The capital city of the US state where Crater Lake lies is | Salem |  | The color that visitors admire in the water of Crater Lake is | blue |  |
+Colorado | Pikes Peak | The capital city of the US state where Pikes Peak stands is | Denver |  | The unit in which Americans give the height of Pikes Peak is the | foot | feet |
+Ohio | Cedar Point | The capital city of the US state where the park Cedar Point lies is | Columbus |  | The fast rides for which people love the park Cedar Point are the | roller coasters | rollercoasters, coasters |
+Missouri | Harry Truman | The capital of the US state where Harry Truman was born is | Jefferson City | Jefferson | The first city hit by an atom bomb under Harry Truman is | Hiroshima |  |
+Montana | Glacier National Park | The capital city of the US state where Glacier National Park lies is | Helena |  | The large animal that hikers fear most in Glacier National Park is the | bear | grizzly |
+Kansas | Dorothy in The Wizard of Oz | The capital city of the US state that is home to Dorothy in The Wizard of Oz is | Topeka |  | The name of the small dog that belongs to Dorothy in The Wizard of Oz is | Toto |  |
+Wyoming | Old Faithful | The capital city of the US state where Old Faithful lies is | Cheyenne |  | The hot liquid that shoots into the air from Old Faithful is | water | steam |
+Maine | Stephen King | The capital city of the US state where Stephen King was born is | Augusta |  | The feeling that readers want from the books of Stephen King is | fear | horror, terror |
+Minnesota | singer Prince | The capital city of the US state where the singer Prince was born is | Saint Paul | St. Paul | The color of the rain in a hit by the singer Prince is | purple |  |
+Wisconsin | Green Bay Packers | The capital city of the US state of the Green Bay Packers is | Madison |  | The sport that is played for money by the Green Bay Packers is | football |  |
+Alabama | Forrest Gump | The capital city of the US state where the film hero Forrest Gump was born is | Montgomery |  | The sweet thing in a box that is like life for the film hero Forrest Gump is | chocolate | chocolates |
+Mississippi | Tupelo | The capital city of the US state where the town of Tupelo lies is | Jackson |  | The King of Rock and Roll who was born in the town of Tupelo is | Elvis Presley | Elvis |
+Arkansas | Walmart | The capital city of the US state where Walmart was founded is | Little Rock |  | The man who opened the first store of Walmart is | Sam Walton | Walton |
+Connecticut | Yale | The capital city of the US state where the university of Yale lies is | Hartford |  | The animal that is the mascot of the university of Yale is the | bulldog |  |
+Delaware | Joe Biden | The capital city of the US state of the former senator Joe Biden is | Dover |  | The first name of the wife of the former senator Joe Biden is | Jill |  |
+Nebraska | Warren Buffett | The capital city of the US state where the investor Warren Buffett was born is | Lincoln |  | The soft drink that is loved by the investor Warren Buffett is | Coke | Coca-Cola, Cherry Coke |
+Jersey | Bruce Springsteen | The capital city of the US state where the singer Bruce Springsteen was born is | Trenton |  | The nickname that fans gave to the singer Bruce Springsteen is the | Boss |  |
+== us-cities
+Chicago | Al Capone | The US state of the city that was ruled by the gangster Al Capone is | Illinois |  | The drink that was sold against the law by the gangster Al Capone is | alcohol | beer, whiskey, liquor, booze | city
+Boston | Fenway Park | The basketball team of the city where Fenway Park stands is the | Celtics |  | The color of the high wall in the stadium called Fenway Park is | green |  |
+Seattle | Pike Place | The US state of the city with the market called Pike Place is | Washington |  | The sea animals that sellers throw at the market called Pike Place are the | fish | salmon | city
+Atlanta | Coca-Cola | The US state of the city where a druggist invented Coca-Cola is | Georgia |  | The color of the cans in which stores sell Coca-Cola is | red |  | city
+Philadelphia | film Rocky | The US state of the city where the boxer in the film Rocky runs is | Pennsylvania |  | The actor who plays the boxer in the film Rocky is | Sylvester Stallone | Stallone | city
+Memphis | Beale Street | The US state of the city where tourists walk down Beale Street is | Tennessee |  | The kind of music that comes from the clubs on Beale Street is the | blues |  | city
+Detroit | Eminem | The US state of the city where the rapper Eminem grew up is | Michigan |  | The color of the hair that made fans know the rapper Eminem is | blond | blonde, bleached, platinum | city
+Houston | Astros | The US state of the city where the Astros play is | Texas |  | The sport that is played for money by the Astros is | baseball |  | city
+Dallas | Dealey Plaza | The US state of the city where Dealey Plaza lies is | Texas |  | The president who was shot in his car on Dealey Plaza is | Kennedy | John F. Kennedy, JFK | city
+Miami | Little Havana | The US state of the city with the quarter called Little Havana is | Florida |  | The island from which people came to the quarter called Little Havana is | Cuba |  | city
+Vegas | Bellagio | The US state of the city where the hotel Bellagio stands is | Nevada |  | The attraction with dancing water in front of the hotel Bellagio is the | fountain | fountains | city
+Nashville | Grand Ole Opry | The US state of the city that is home to the Grand Ole Opry is | Tennessee |  | The kind of music that fans hear at the Grand Ole Opry is | country |  | city
+Hollywood | Walk of Fame | The US state of the place where tourists find the Walk of Fame is | California |  | The shape of the signs in the ground along the Walk of Fame is the | star |  | city
+== world-cities
+London | Harrods | The river that flows through the city where Harrods stands is the | Thames |  | The kind of shop that tourists see when they visit Harrods is the | department store |  |
+Paris | Moulin Rouge | The river that flows through the city of the Moulin Rouge is the | Seine |  | The dance that made the name of the Moulin Rouge is the | cancan | can-can, can can |
+Rome | Trevi Fountain | The river that flows through the city of the Trevi Fountain is the | Tiber |  | The small things that tourists throw into the Trevi Fountain are the | coins |  |
+Berlin | Brandenburg Gate | The river that flows through the city of the Brandenburg Gate is the | Spree |  | The animals that stand on top of the Brandenburg Gate are the | horses |  |
+Moscow | Bolshoi Theater | The country of the city where the Bolshoi Theater stands is | Russia |  | The kind of dance that made the name of the Bolshoi Theater is | ballet |  | city
+Sydney | Bondi Beach | The country of the city where people swim at Bondi Beach is | Australia |  | The sport on a board that is most popular at Bondi Beach is | surfing |  | city
+Tokyo | Shibuya | The country of the city where people use the crossing of Shibuya is | Japan |  | The people who walk by the thousands over the crossing of Shibuya are the | pedestrians |  | city
+Dubai | Burj Khalifa | The currency of the city where the Burj Khalifa stands is the | dirham |  | The film star who climbed on the outside of the Burj Khalifa is | Tom Cruise |  |
+Istanbul | Hagia Sophia | The country of the city where the Hagia Sophia stands is | Turkey |  | The religion for which builders made the Hagia Sophia is | Christianity |  | city
+Venice | Bridge of Sighs | The country of the city with the Bridge of Sighs is | Italy |  | The kind of building that people entered over the Bridge of Sighs is the | prison |  | city
+Florence | Uffizi | The river that flows through the city of the Uffizi is the | Arno |  | The family of bankers whose art fills the Uffizi is the | Medici |  |
+Liverpool | Anfield | The country of the city where fans sing at Anfield is | England |  | The sport that fans watch at Anfield is | soccer | football | city
+Dublin | Ulysses | The country of the city that is described in the novel Ulysses is | Ireland |  | The writer who took seven years for the novel Ulysses is | James Joyce | Joyce | city
+Geneva | Red Cross | The country of the city with the main office of the Red Cross is | Switzerland |  | The color of the cloth around the sign of the Red Cross is | white |  | city
+Jerusalem | Wailing Wall | The country that controls the city with the Wailing Wall is | Israel |  | The things that visitors push into the cracks of the Wailing Wall are the | notes | prayers, papers | pointer city
+Copenhagen | Little Mermaid | The country of the city with the statue of the Little Mermaid is | Denmark |  | The animal whose tail is worn by the statue of the Little Mermaid is the | fish |  | city
+Vienna | Sigmund Freud | The river that flows through the city where Sigmund Freud had his office is the | Danube |  | The piece of furniture that was used by the patients of Sigmund Freud is the | couch |  |
+Cairo | Tahrir Square | The river that flows through the city where Tahrir Square lies is the | Nile |  | The president who lost his power after the protests on Tahrir Square is | Mubarak | Hosni Mubarak |
+Amsterdam | Rijksmuseum | The country of the city where visitors find the Rijksmuseum is the | Netherlands |  | The painter of the famous Night Watch in the Rijksmuseum is | Rembrandt |  | city
+Barcelona | Sagrada Familia | The country of the city where the Sagrada Familia stands is | Spain |  | The architect who planned the towers of the Sagrada Familia is | Gaudi | Antoni Gaudi, Antoni Gaudí, Gaudí | city
+Athens | Socrates | The country of the city where Socrates taught is | Greece |  | The poison that ended the life of Socrates is | hemlock |  | city
+Prague | Charles Bridge | The country of the city with the Charles Bridge is the | Czech Republic | Czech, Czechia | The holy men whose statues stand on the Charles Bridge are the | saints |  | city
+Milan | La Scala | The country of the city where the theater La Scala stands is | Italy |  | The kind of music that people hear in the theater La Scala is | opera |  | city
+Rio | Ipanema | The country of the city where people swim at Ipanema is | Brazil |  | The person who goes walking in the famous song about Ipanema is the | girl |  | city
+Madrid | Prado | The country of the city where visitors find the Prado is | Spain |  | The painter whose Las Meninas hangs in the Prado is | Velázquez | Velazquez, Diego | city
+Beijing | Tiananmen Square | The country of the city where Tiananmen Square lies is | China |  | The young people who protested in 1989 on Tiananmen Square are the | students |  | city
+Brussels | Manneken Pis | The country of the city where the little Manneken Pis stands is | Belgium |  | The liquid that comes out of the little Manneken Pis is | water |  | city
+Budapest | Szechenyi | The river that flows through the city of the Szechenyi baths is the | Danube |  | The board game that men play in the water of the Szechenyi baths is | chess |  |
+Mumbai | Slumdog Millionaire | The country of the city in the film Slumdog Millionaire is | India |  | The kind of TV program in the film Slumdog Millionaire is the | quiz show | game show, quiz | city
+== scientists
+Einstein | E=mc2 | The country where the man behind the equation E=mc2 was born is | Germany |  | The thing that the letter c means in the equation E=mc2 is the | speed of light | speed | pointer
+Darwin | Beagle | The country where the scientist on the ship called the Beagle was born is | England |  | The continent that was mapped by the ship called the Beagle is | South America |  | pointer
+Edison | phonograph | The US state where the man who invented the phonograph was born is | Ohio |  | The animal in the first rhyme that was recorded on the phonograph is the | lamb |  |
+Franklin | kite in a thunderstorm | The US bill with the face of the man who flew a kite in a thunderstorm is the | 100 | $100, hundred, one hundred | The danger from the sky for a person who flies a kite in a thunderstorm is | lightning | electrocution |
+Nobel | dynamite | The country where the man who invented dynamite was born is | Sweden |  | The people underground who break rock with dynamite are the | miners |  |
+Freud | Oedipus complex | The country where the doctor who described the Oedipus complex lived is | Austria |  | The parent whom a boy loves too much in the Oedipus complex is the | mother |  |
+== leaders
+Columbus | voyage of 1492 | The city where the leader of the voyage of 1492 was born is | Genoa |  | The number of ships that took part in the voyage of 1492 is | three | 3 | pointer
+Lincoln | Gettysburg Address | The kind of building in which the man who gave the Gettysburg Address was shot is the | theater | theatre | The number of minutes that were needed for the Gettysburg Address is | two | 2, three | pointer
+Napoleon | Josephine | The country ruled by the emperor who married Josephine is | France |  | The flowers that were grown in the garden of the empress Josephine are the | roses |  |
+Hitler | Eva Braun | The country where the man who married Eva Braun was born is | Austria |  | The city where a bunker hid the last days of Eva Braun is | Berlin |  |
+Mandela | Robben Island | The first name of the president who was once a prisoner on Robben Island is | Nelson |  | The ocean around the cells of the prisoners on Robben Island is the | Atlantic |  |
+Obama | Sasha and Malia | The US state where the father of Sasha and Malia was born is | Hawaii |  | The famous building that was the home of Sasha and Malia is the | White House |  |
+Washington | cherry tree | The first name of the president in the story of the cherry tree is | George |  | The tool that the boy used in the story of the cherry tree is the | axe | ax, hatchet |
+Jefferson | Monticello | The first name of the president who built Monticello is | Thomas |  | The coin that shows the house of Monticello is the | nickel |  |
+Lenin | October Revolution | The first name of the leader of the October Revolution is | Vladimir |  | The month in which Russians celebrated the October Revolution is | November |  |
+Nixon | Watergate | The first name of the president who fell over Watergate is | Richard |  | The newspaper whose reporters uncovered Watergate is the | Washington Post | Post | pointer
+Thatcher | Falklands War | The first name of the prime minister who won the Falklands War is | Margaret |  | The South American country beaten in the Falklands War is | Argentina |  |
+Alexander | Bucephalus | The kingdom of the conqueror who rode Bucephalus is | Macedonia | Macedon | The kind of animal that people called Bucephalus is the | horse |  | pointer
+== religion-philosophy
+Jesus | Pontius Pilate | The town where the man sentenced by Pontius Pilate was born is | Bethlehem |  | The empire that was served by the governor Pontius Pilate is the | Roman |  | pointer
+Noah | ark | The number of sons of the man who built the ark is | three | 3 | The kind of material that people used to build the ark is | wood | gopher | pointer
+Buddha | Bodhi tree | The present-day country where the man who sat under the Bodhi tree was born is | Nepal |  | The fruit that belongs to the same family as the Bodhi tree is the | fig |  |
+Christmas | mistletoe | The month of the holiday when people kiss under the mistletoe is | December |  | The color of the poisonous berries of the mistletoe is | white |  | pointer
+Halloween | trick or treat | The month of the holiday when children say trick or treat is | October |  | The sweet thing that children want when they say trick or treat is | candy |  | pointer
+Thanksgiving | roast turkey | The month of the American holiday when families eat roast turkey is | November |  | The red berry sauce that people eat with roast turkey is | cranberry |  | pointer
+Hindu | Diwali | The country with the most followers of the religion that celebrates Diwali is | India |  | The small things that people light in their homes for Diwali are the | lamps | oil lamps, diyas, candles | direct
+Santa | Rudolph | The color of the coat of the man whose sled is pulled by Rudolph is | red |  | The color of the shiny nose that made other reindeer laugh at Rudolph is | red |  | pointer
+David | Goliath | The musical instrument of the boy who killed Goliath is the | harp | lyre | The thing that hit the head of the giant Goliath is the | stone | rock | pointer
+Judaism | menorah | The country where most people follow the religion of the menorah is | Israel |  | The small lights that burn on the arms of the menorah are the | candles |  | direct
+pope | white smoke | The city that is home to the leader whose election is shown by white smoke is | Rome | Vatican City, Vatican | The chapel with the chimney from which people see the white smoke is the | Sistine |  | pointer
+== artists-writers
+Shakespeare | Macbeth | The country where the writer of the play Macbeth was born is | England |  | The country whose crown is stolen by the hero of the play Macbeth is | Scotland |  | direct
+Leonardo | Vitruvian Man | The country where the artist who drew the Vitruvian Man was born is | Italy |  | The two shapes around the body of the Vitruvian Man are the | circle | square, circle and square, circle and the square |
+Picasso | Blue Period | The country where the painter known for the Blue Period was born is | Spain |  | The feeling that is shown in the paintings of the Blue Period is | sadness | melancholy |
+Elvis | Love Me Tender | The home of the singer who had a hit with Love Me Tender is | Graceland | Memphis | The number of words in the title of the song Love Me Tender is | three | 3 | pointer
+Madonna | Like a Virgin | The US state where the singer of the hit Like a Virgin was born is | Michigan |  | The color of the wedding dress in the video of the hit Like a Virgin is | white |  |
+Mozart | Don Giovanni | The country where the composer of the opera Don Giovanni was born is | Austria |  | The language of the songs in the opera Don Giovanni is | Italian |  |
+Tolkien | Gollum | The country where the writer who invented Gollum lived is | England |  | The small thing of gold that is loved by Gollum is the | ring | One Ring |
+Dante | nine circles of hell | The country where the poet who described the nine circles of hell was born is | Italy |  | The dog with three heads in the nine circles of hell is | Cerberus |  |
+Lennon | Mark David Chapman | The US city where the singer shot by Mark David Chapman died is | New York |  | The novel that was loved by the killer Mark David Chapman is | The Catcher in the Rye | Catcher in the Rye | pointer
+Spielberg | E.T. | The first name of the director who made the film E.T. is | Steven |  | The place that the small alien wants to phone in the film E.T. is | home |  | pointer
+== land-animals
+panda | WWF | The country that is home to the animal on the logo of the WWF is | China |  | The thing in danger that is protected by the people of the WWF is | nature | wildlife, animals, the environment |
+elephant | Dumbo | The color of the skin of the animal in the film Dumbo is | gray | grey | The big body parts that make flying possible in the film Dumbo are the | ears |  |
+lion | mane | The continent that is home to most of the big cats with a mane is | Africa |  | The farm animal with hooves that a rider holds by a mane is the | horse |  | pointer
+tiger | Life of Pi | The continent that is home to the big cat in the book Life of Pi is | Asia |  | The thing that carries the boy across the ocean in the book Life of Pi is the | boat | lifeboat | pointer
+sheep | Dolly | The meat of the young of the kind of animal called Dolly is | lamb |  | The method by which scientists in Scotland made the animal called Dolly is | cloning |  | pointer
+horse | Kentucky Derby | The name for the young of the animal that runs in the Kentucky Derby is the | foal | colt | The flowers that are given to the winner of the Kentucky Derby are the | roses |  | pointer
+mouse | cartoon cat Tom | The food that is loved by the animal hunted by the cartoon cat Tom is | cheese |  | The color of the fur on the back of the cartoon cat Tom is | gray | grey, blue |
+cat | nine lives | The sound that is made by the pet with nine lives is | meow | purr, purring, meowing | The number that is left after two of nine lives are lost is | seven | 7 | pointer
+bat | Dracula | The sense that guides the animal into which Dracula turns is | hearing | echolocation, sound | The country that today includes the castle of Dracula is | Romania |  |
+camel | Lawrence of Arabia | The thing on the back of the animal that was ridden by Lawrence of Arabia is the | hump | humps | The country whose army sent out the young officer called Lawrence of Arabia is | Britain | England, Great Britain, United Kingdom, the United Kingdom |
+deer | Bambi | The things on the head of a grown male of the animal in the film Bambi are the | antlers |  | The danger from people that kills the mother in the film Bambi is the | hunter | hunters, gun, hunting | pointer
+== birds-insects
+spider | web | The number of legs of the small hunter that waits in a web is | eight | 8 | The insects that are caught most often in a web are the | flies |  | pointer
+eagle | American coat of arms | The color of the head of the bird on the American coat of arms is | white |  | The number of stripes on the shield of the American coat of arms is | 13 | thirteen | pointer
+butterfly | caterpillar | The number of wings of the insect that grows from a caterpillar is | four | 4 | The green parts of a plant that are eaten by a caterpillar are the | leaves |  |
+swan | ugly duckling | The color of the bird that grew from the ugly duckling is | white |  | The writer from Denmark who invented the ugly duckling is | Hans Christian Andersen | Andersen |
+== sea-animals
+whale | Moby Dick | The class of animals to which the giant in the book Moby Dick belongs is the | mammals | mammal | The writer who created the captain in the book Moby Dick is | Herman Melville | Melville | pointer
+frog | tadpoles | The color of most of the jumping animals that grow from tadpoles is | green |  | The small body of water where children find tadpoles is the | pond |  | pointer
+salmon | lox | The color of the meat of the fish that cooks use for lox is | pink | orange | The round bread that people in New York eat with lox is the | bagel |  | direct
+== food-made
+wine | Bordeaux | The fruit that is needed for the drink from the hills of Bordeaux is the | grape | grapes | The country where tourists walk through the hills of Bordeaux is | France |  | pointer
+beer | Guinness | The grain that is needed for the drink made by Guinness is | barley |  | The city on the river Liffey that is home to Guinness is | Dublin |  | pointer
+tea | Earl Grey | The country that grows most of the plant used for a cup of Earl Grey is | China |  | The citrus fruit that gives its smell to a cup of Earl Grey is the | bergamot |  | pointer
+cheese | Roquefort | The animal that in cartoons loves the food called Roquefort is the | mouse |  | The color of the mold that runs through the food called Roquefort is | blue | green | pointer
+chocolate | cocoa beans | The color of the sweet that people make from cocoa beans is | brown |  | The continent that grows most of the cocoa beans is | Africa |  | direct
+sugar | cotton candy | The body parts that are damaged by the white stuff in cotton candy are the | teeth |  | The color that most people think of for cotton candy is | pink |  | pointer
+bread | baguette | The shop that sells the food that the French call a baguette is the | bakery |  | The shape for which everyone knows the food called a baguette is | long |  | direct
+butter | croissant | The animal that gives the fat for the layers of a croissant is the | cow |  | The thing in the sky that looks like a croissant is the | moon | crescent moon | pointer
+vodka | Bloody Mary | The country that is famous for the strong drink in a Bloody Mary is | Russia |  | The red juice that a barman pours into a Bloody Mary is | tomato |  | pointer
+rum | mojito | The plant that gives the strong drink in a mojito is | sugarcane | sugar cane, the sugarcane | The green leaves that a barman puts into a mojito are the | mint |  |
+sushi | wasabi | The country that invented the rolls that people eat with wasabi is | Japan |  | The color of the hot paste called wasabi is | green |  | direct
+== food-plants
+corn | tortillas | The color of the plant whose flour is used for tortillas is | yellow |  | The dish that cooks make by folding meat into tortillas is the | taco | tacos, burrito, burritos |
+tomato | ketchup | The color of the fruit that is cooked for a bottle of ketchup is | red |  | The American company that sells the best-known bottle of ketchup is | Heinz |  | direct
+rice | sake | The continent that grows most of the grain used for the drink sake is | Asia |  | The country where people first brewed the drink sake is | Japan |  | pointer
+avocado | guacamole | The color of the fruit that is mashed for guacamole is | green |  | The country where people first ate guacamole is | Mexico |  | direct
+grape | raisins | The drink that is made from the fruit that dries into raisins is | wine |  | The breakfast food that often has bran and raisins is | cereal | Raisin Bran | pointer
+lemon | limoncello | The taste of the fruit used for the drink limoncello is | sour | tart | The country where people first made the drink limoncello is | Italy |  |
+cucumber | pickles | The color of the vegetable that becomes pickles is | green |  | The sour liquid in the jar with the pickles is | vinegar | brine | direct
+== body
+kidney | dialysis | The liquid that is made by the organ that dialysis replaces is | urine |  | The number of times a week that most patients need dialysis is | three | 3 |
+liver | hepatitis | The liquid that is made by the organ that hepatitis attacks is | bile |  | The kind of germ that causes most cases of hepatitis is the | virus |  |
+teeth | braces | The number in an adult of the body parts that are moved by braces is | 32 | thirty-two | The people of a certain age who most often go to school with braces are the | teenagers | teens, children, adolescents |
+hair | shampoo | The tool that brings order to the thing that people wash with shampoo is the | comb | brush | The room of the house in which people keep their bottle of shampoo is the | bathroom | shower | pointer
+nose | Pinocchio | The sense that belongs to the body part that grew on Pinocchio is | smell |  | The material from which an old man carved Pinocchio is | wood | pine |
+skin | tattoo | The doctor for the organ that is decorated by a tattoo is the | dermatologist |  | The colored liquid that is needed for a tattoo is | ink |  | pointer
+blood | leeches | The color of the liquid that is drunk by leeches is | red |  | The wet places where hikers meet leeches are the | swamps | ponds, rivers, wetlands, marshes, streams | pointer
+== medicine
+insulin | Frederick Banting | The organ that makes the hormone found by Frederick Banting is the | pancreas |  | The country that honors the birthplace of Frederick Banting is | Canada |  | pointer
+alcohol | hangover | The organ that suffers most from the drug that causes a hangover is the | liver |  | The time of day when people feel a hangover most is the | morning |  | pointer
+== sports
+tennis | Serena Williams | The color of the ball in the sport of Serena Williams is | yellow | green | The first name of the older sister of Serena Williams is | Venus |  |
+basketball | Michael Jordan | The number of players of one team in the sport of Michael Jordan is | five | 5 | The company that sells the famous red and black shoes of Michael Jordan is | Nike |  |
+baseball | Babe Ruth | The number of players of one team in the sport of Babe Ruth is | nine | 9 | The US city whose team sold the young star Babe Ruth is | Boston |  |
+boxing | Mike Tyson | The place where two people meet in the sport of Mike Tyson is the | ring |  | The part of the body that was bitten by Mike Tyson is the | ear |  | pointer
+hockey | Wayne Gretzky | The object that goes into the goal in the sport of Wayne Gretzky is the | puck |  | The number on the back of the star Wayne Gretzky is | 99 | ninety-nine |
+cycling | Lance Armstrong | The number of wheels on the vehicle in the sport of Lance Armstrong is | two | 2 | The disease that was beaten in the 1990s by Lance Armstrong is | cancer | testicular |
+swimming | Katie Ledecky | The place where athletes race in the sport of Katie Ledecky is the | pool | water | The metal of most of the medals of the champion Katie Ledecky is | gold |  |
+football | Tom Brady | The unit in which people measure the field in the sport of Tom Brady is the | yard | yards | The first name of the top model who married Tom Brady is | Gisele |  | pointer
+skiing | Lindsey Vonn | The season of the year for the sport of Lindsey Vonn is | winter |  | The golf star who was once the partner of Lindsey Vonn is | Tiger Woods | Tiger |
+== music-dance
+guitar | Eric Clapton | The number of strings on the instrument of Eric Clapton is | six | 6 | The place with tears in a sad song by Eric Clapton is | heaven |  |
+violin | Paganini | The number of strings on the instrument of the virtuoso Paganini is | four | 4 | The country that is proud of the virtuoso Paganini is | Italy |  | pointer
+ballet | Nutcracker | The language of most of the terms in the art form of The Nutcracker is | French |  | The winter holiday for which many theaters show The Nutcracker is | Christmas |  | pointer
+jazz | Duke Ellington | The US city where the kind of music played by Duke Ellington was born is | New Orleans |  | The musical instrument with keys that was played by Duke Ellington is the | piano |  | pointer
+== fiction-myth
+Superman | kryptonite | The job of the hero who is weakened by kryptonite is | reporter | journalist | The color in which people draw the glowing stone kryptonite is | green |  |
+Zeus | Hera | The weapon that is thrown by the husband of the goddess Hera is the | lightning bolt | thunderbolt, lightning, bolt | The bird with the many eyes that is holy to the goddess Hera is the | peacock |  | pointer
+Thor | Loki | The weapon of the brother of the god Loki is the | hammer | Mjolnir | The animal with eight legs that was born to the god Loki is the | horse | Sleipnir | pointer
+Vader | Luke Skywalker | The color of the mask of the father of Luke Skywalker is | black |  | The desert planet that was the childhood home of Luke Skywalker is | Tatooine |  | pointer
+== films-games
+Jedi | Yoda | The weapon that is carried by the knights trained by Yoda is the | lightsaber | light saber | The color of the skin of the small old master Yoda is | green |  |
+Disney | Donald Duck | The US state with the largest park of the company that owns Donald Duck is | Florida |  | The color of the jacket that is worn by the sailor Donald Duck is | blue |  | pointer
+Mario | Princess Peach | The job of the hero who saves Princess Peach is | plumber | plumbing | The color of the long dress of Princess Peach is | pink |  |
+Pokemon | Pikachu | The country where artists invented the game world of Pikachu is | Japan |  | The color of the fur of the little Pikachu is | yellow |  | pointer
+== companies
+Microsoft | Xbox | The first name of the founder of the company behind the Xbox is | Bill |  | The color of the bright logo that stands for the Xbox is | green |  |
+Amazon | Alexa | The first name of the founder of the company behind the speaker Alexa is | Jeff |  | The thing that people use to give orders to the speaker Alexa is the | voice |  |
+Facebook | Mark Zuckerberg | The main color of the website that was founded by Mark Zuckerberg is | blue |  | The university that was left without a degree by Mark Zuckerberg is | Harvard |  | pointer
+Google | Android | The US state of the company that makes the Android system is | California |  | The color of the robot that stands for the Android system is | green |  | direct
+Nintendo | Zelda | The country of the company that sells the games about Zelda is | Japan |  | The young hero who fights in the games about Zelda is | Link |  | pointer
+Netflix | Squid Game | The color of the letters in the logo of the company that shows Squid Game is | red |  | The country whose actors play to the death in Squid Game is | South Korea | Korea |
+Apple | Siri | The US state of the company that gave the world Siri is | California |  | The thing that people use instead of their fingers to control Siri is the | voice |  | direct
+Tesla | Cybertruck | The first name of the boss of the company that makes the Cybertruck is | Elon |  | The metal that covers the outside of the Cybertruck is | steel | stainless steel |
+Toyota | Camry | The country of the company that builds the Camry is | Japan |  | The number of doors that most buyers get with the Camry is | four | 4 |
+Boeing | Dreamliner | The US city where the maker of the Dreamliner was founded is | Seattle |  | The number of engines on the wings of the Dreamliner is | two | 2 |
+Nike | Air Jordan | The US state of the company that sells the Air Jordan is | Oregon |  | The sport for which people first made the Air Jordan is | basketball |  |
+Starbucks | Frappuccino | The US city of the company that sells the Frappuccino is | Seattle |  | The cold thing that is crushed for the Frappuccino is | ice |  |
+Twitter | Jack Dorsey | The animal in the old logo of the company founded by Jack Dorsey is the | bird |  | The payment company that was later founded by Jack Dorsey is | Square | Block | pointer
+== metals
+silver | werewolves | The chemical symbol of the metal that is used in bullets against werewolves is | Ag |  | The round thing in the night sky that wakes the werewolves is the | moon | full moon | pointer
+copper | Statue of Liberty | The chemical symbol of the metal that covers the Statue of Liberty is | Cu |  | The country that gave America the Statue of Liberty is | France |  |
+mercury | old thermometers | The state at room temperature of the metal in old thermometers is | liquid |  | The thing that doctors measured with old thermometers is the | fever | temperature, body temperature | pointer
+steel | Pittsburgh | The main metal in the product that made the city of Pittsburgh rich is | iron |  | The US state that includes the city of Pittsburgh is | Pennsylvania |  |
+hydrogen | Hindenburg | The number of protons in the gas that filled the airship Hindenburg is | one | 1 | The disaster that killed 35 people on board the airship Hindenburg is the | fire | explosion | pointer
+uranium | Little Boy | The country that digs the most of the metal used in the bomb Little Boy is | Kazakhstan |  | The Japanese city where thousands of people were killed by the bomb Little Boy is | Hiroshima |  | pointer
+== materials
+glass | Murano | The raw material that workers melt for the product of Murano is | sand | silica | The Italian city that lies next to the island of Murano is | Venice |  | pointer
+paper | origami | The country where people invented the material that is folded for origami is | China |  | The bird that people fold most often in origami is the | crane |  | pointer
+wood | carpenter | The natural source of the material that is cut by a carpenter is the | tree | trees, forest | The tool that is used for nails by a carpenter is the | hammer |  | pointer
+oil | Saudi Arabia | The unit in which traders count the main export of Saudi Arabia is the | barrel | barrels | The holy city that pilgrims visit in Saudi Arabia is | Mecca |  | pointer
+silk | kimono | The country where people first made the fine material of a kimono is | China |  | The wide belt that holds together a kimono is the | obi |  |
+rubber | Charles Goodyear | The continent with the home of the tree that gives the material of Charles Goodyear is | South America |  | The part of a car that today has the name of Charles Goodyear is the | tire | tires | pointer
+cotton | blue jeans | The color of the plant fiber needed for blue jeans is | white |  | The company that first sold its blue jeans with rivets is | Levi Strauss | Levi's, Levi | pointer
+== devices
+umbrella | Mary Poppins | The weather for the thing that carries Mary Poppins through the air is | rain | rainy | The job with children that is done by Mary Poppins is | nanny |  |
+camera | paparazzi | The product of the device carried by the paparazzi is the | photo | photograph, picture, photos | The famous people who are hunted by the paparazzi are the | celebrities | stars | direct
+mirror | Snow White | The material of the thing that speaks to the queen in Snow White is | glass |  | The number of dwarfs who work in the mine in Snow White is | seven | 7 | pointer
+== vehicles
+bicycle | Tour de France | The number of wheels on the vehicle that people ride in the Tour de France is | two | 2 | The color of the shirt of the leader of the Tour de France is | yellow |  | pointer
+rocket | Cape Canaveral | The people who sit inside the kind of vehicle that starts from Cape Canaveral are the | astronauts |  | The US state that includes the coast at Cape Canaveral is | Florida |  | pointer
+balloon | Montgolfier brothers | The thing that lifts the invention of the Montgolfier brothers is | hot air | air, heat | The country that was the home of the Montgolfier brothers is | France |  | pointer
+tractor | John Deere | The person who drives the machine made by John Deere is the | farmer |  | The color that stands for the company of John Deere is | green |  | direct
+== places-people
+hospital | nurses | The vehicle that brings people to the building where nurses work is the | ambulance |  | The color of the old uniform of nurses is | white |  | pointer
+church | sermon | The instrument that is played in the building where people hear a sermon is the | organ |  | The day of the week when most Christians hear a sermon is | Sunday |  | pointer
+beach | sandcastles | The water next to the place where children build sandcastles is the | sea | ocean | The tool that children use to dig for sandcastles is the | shovel | spade | pointer
+doctor | stethoscope | The building where people find the person with a stethoscope is the | hospital | clinic | The organ that people hear with a stethoscope is the | heart | lungs | direct
+police | handcuffs | The color of the uniform of the people who carry handcuffs is | blue | black | The part of the body that is held by handcuffs is the | wrist | wrists, hands | pointer
+queen | Buckingham Palace | The thing on the head of the woman who long lived in Buckingham Palace is the | crown |  | The city where tourists watch the guards march in front of Buckingham Palace is | London |  | pointer
+astronaut | space suit | The vehicle that lifts the person in a space suit into the sky is the | rocket |  | The gas that people need to breathe in a space suit is | oxygen |  | pointer
+lawyer | bar exam | The building where a person who has passed the bar exam speaks is the | court | courthouse, courtroom | The number of days that most US states need for the bar exam is | two | 2 |
+== earth-sky
+moon | Neil Armstrong | The color of the dust at the place where Neil Armstrong walked is | gray | grey | The US state that was the birthplace of the pilot Neil Armstrong is | Ohio |  | pointer
+Jupiter | Great Red Spot | The gas that makes up most of the planet with the Great Red Spot is | hydrogen |  | The kind of weather that forms the Great Red Spot is the | storm | storms | pointer
+island | Robinson Crusoe | The thing all around the kind of place where Robinson Crusoe lived is | water | sea, ocean, the ocean, the sea | The weekday that gave its name to the friend of Robinson Crusoe is | Friday |  | pointer
+Everest | Edmund Hillary | The country where climbers find the mountain of Edmund Hillary is | Nepal |  | The country that put on its money the face of Edmund Hillary is | New Zealand |  | pointer
+== weather
+rain | rubber boots | The month that Americans link with the weather for rubber boots is | April |  | The body parts that stay dry in rubber boots are the | feet |  |
+snow | skis | The color of the stuff that people need under their skis is | white |  | The body parts that people tie to their skis are the | feet |  |
+== time
+winter | snowmen | The month that starts the season when children build snowmen is | December |  | The vegetable that children use as a nose for snowmen is the | carrot |  |
+spring | cherry blossoms | The season that comes after the season of the cherry blossoms is | summer |  | The Asian country that is most famous for its cherry blossoms is | Japan |  |
+night | owls | The opposite of the time when owls hunt is the | day | daytime | The small gray animals that are eaten by owls are the | mice | mouse |
+Sunday | Super Bowl | The day that comes after the weekday of the Super Bowl is | Monday |  | The sport that is played in the Super Bowl is | football |  |
+summer | sunscreen | The season after the one when people need sunscreen is | autumn | fall | The part of the body that is protected by sunscreen is the | skin |  |
+July | Bastille Day | The month after the month of Bastille Day is | August |  | The country that celebrates with fireworks on Bastille Day is | France |  |
+February | Groundhog Day | The number of days in the month of Groundhog Day is | 28 | 29, twenty-eight | The actor who plays the main role in the film Groundhog Day is | Bill Murray | Murray |
+September | Twin Towers | The season that begins in the month of the attack on the Twin Towers is | autumn | fall | The US city with a deep hole in the ground after the attack on the Twin Towers is | New York |  | pointer
+== languages-ideas
+Russian | War and Peace | The alphabet of the language of the novel War and Peace is the | Cyrillic |  | The writer who created the heroes of the novel War and Peace is | Leo Tolstoy | Tolstoy | pointer

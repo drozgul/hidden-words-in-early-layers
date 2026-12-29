@@ -1,0 +1,52 @@
+{
+ "run": "5.10",
+ "model": "allenai/OLMo-2-1124-7B-Instruct",
+ "inputs_sha256": {
+  "ALL": "f9fc1bb3a7f1271fe97e076068e6c75b5ecb72901638752a974e773490ff4b4e",
+  "V1": "fb05ccfbf31d7b3ad31cb640708a9f08742028daa3e7c2a27a98d69514a76adb",
+  "WORDS": "a2d18333acd4a8ca6e8218fe115804b85dafb8b0b0e48a9c79f03ef5d48018db",
+  "CORPUS": "494b05d4e45a786b2b3671ea94bf6e12aa8cdca3df3167bd5d4d6f0765e993e9"
+ },
+ "plan_sha256": "167c7d6627e2d881ad9d96d23cd2d750b69988670b0f5975849e298d971de0e8",
+ "started": "2026-12-27 05:56:51 UTC",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "transformers": "5.24.1",
+ "torch": "2.14.1+cu130",
+ "finished": "2026-12-27 06:22:35 UTC",
+ "gpu_gb": 30.8,
+ "checks": {
+  "lens_numeric_ratio": [
+   0.934,
+   0.944,
+   0.968,
+   0.913,
+   1.124,
+   0.974,
+   1.012,
+   1.0,
+   1.015,
+   1.011,
+   0.98,
+   0.941,
+   1.039,
+   0.958,
+   0.97,
+   1.0,
+   0.999,
+   0.991,
+   0.988,
+   0.977,
+   0.947,
+   1.017,
+   0.996,
+   0.989,
+   0.989,
+   1.015,
+   0.99
+  ],
+  "lens_numeric_median": 0.989,
+  "R_rules_change_the_model": 0.0,
+  "same_top25_as_run_5.8": 0.9884903225806452
+ },
+ "sentences": 1041
+}

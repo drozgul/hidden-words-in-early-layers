@@ -1,0 +1,307 @@
+ID 1754 | topic: World cities | name: Anfield | hidden word: Liverpool
+  1: The country of the city where fans sing at Anfield is -> England
+  2: The sport that fans watch at Anfield is -> soccer; football
+
+ID 3155 | topic: Americas and Oceania | name: Hobbiton | hidden word: Zealand
+  1: The capital city of the country where tourists visit Hobbiton is -> Wellington
+  2: The writer who invented the small people of Hobbiton is -> Tolkien; J.R.R. Tolkien; J. R. R. Tolkien
+
+ID 4760 | topic: Materials | name: party balloons | hidden word: helium
+  1: The chemical symbol of the gas that shops put into party balloons is -> He
+  2: The thin thing with which children hold party balloons is the -> string; ribbon
+
+ID 4433 | topic: Sports | name: Kobe Bryant | hidden word: basketball
+  1: The number of players of one team in the sport of Kobe Bryant is -> five; 5
+  2: The US city whose team in yellow won many games with Kobe Bryant is -> Los Angeles
+
+ID 4038 | topic: Companies | name: iPod | hidden word: Apple
+  1: The first name of the famous founder of the company that sold the iPod is -> Steve
+  2: The thing that people played with a tiny computer called the iPod is -> music; songs
+
+ID 1811 | topic: Europe | name: Dubrovnik | hidden word: Croatia
+  1: The capital city of the country where tourists walk on the walls of Dubrovnik is -> Zagreb
+  2: The TV series with dragons that was filmed on the walls of Dubrovnik is -> Game of Thrones
+
+ID 6031 | topic: Middle East | name: Bamiyan Buddhas | hidden word: Afghanistan
+  1: The capital city of the country where bombs destroyed the Bamiyan Buddhas is -> Kabul
+  2: The material from which monks carved the Bamiyan Buddhas is -> stone; sandstone; rock
+
+ID 1606 | topic: Metals | name: Little Boy | hidden word: uranium
+  1: The country that digs the most of the metal used in the bomb Little Boy is -> Kazakhstan
+  2: The Japanese city where thousands of people were killed by the bomb Little Boy is -> Hiroshima
+
+ID 1270 | topic: Africa | name: Mobutu | hidden word: Congo
+  1: The capital city of the country once ruled by the dictator Mobutu is -> Kinshasa
+  2: The wild cat whose fur made the hat of the dictator Mobutu is the -> leopard
+
+ID 1438 | topic: Africa | name: Carthage | hidden word: Tunisia
+  1: The language most people speak in the country with the ruins of Carthage is -> Arabic
+  2: The general who crossed the Alps with the army of Carthage is -> Hannibal
+
+ID 4758 | topic: Scientists | name: Menlo Park | hidden word: Edison
+  1: The first name of the man with the laboratory in Menlo Park is -> Thomas
+  2: The US state where in 1876 workers built the laboratory of Menlo Park is -> New Jersey; Jersey
+
+ID 5275 | topic: Leaders | name: Robben Island | hidden word: Mandela
+  1: The first name of the president who was once a prisoner on Robben Island is -> Thomas
+  2: The ocean around the cells of the prisoners on Robben Island is the -> Atlantic
+
+ID 6704 | topic: Americas and Oceania | name: Justin Bieber | hidden word: Canada
+  1: The capital city of the country where Justin Bieber was born is -> Ottawa
+  2: The website that brought early fame to Justin Bieber is -> YouTube
+
+ID 5624 | topic: Religion and philosophy | name: minaret | hidden word: mosque
+  1: The day of the week on which most people visit a building with a minaret is -> Friday
+  2: The man whose loud voice calls the people of the city to prayer from a minaret is the -> muezzin; muadhin
+
+ID 1917 | topic: Animals | name: Nemo | hidden word: fish
+  1: The parts of the body with which animals like Nemo breathe are the -> gills; gill
+  2: The main color of the body of the little hero Nemo is -> orange
+
+ID 8746 | topic: Vehicles | name: Montgolfier brothers | hidden word: balloon
+  1: The thing that lifts the invention of the Montgolfier brothers is -> hot air; air; heat
+  2: The country that was the home of the Montgolfier brothers is -> France
+
+ID 3008 | topic: Food and drinks | name: baguette | hidden word: bread
+  1: The shop that sells the food that the French call a baguette is the -> bakery
+  2: The shape for which everyone knows the food called a baguette is -> long
+
+ID 3682 | topic: World cities | name: Tiananmen Square | hidden word: Beijing
+  1: The country of the city where Tiananmen Square lies is -> China
+  2: The young people who protested in 1989 on Tiananmen Square are the -> students
+
+ID 5489 | topic: Scientists | name: Mileva Maric | hidden word: Einstein
+  1: The country where was born the famous husband of Mileva Maric is -> Germany
+  2: The subject that was studied in Zurich by Mileva Maric is -> physics; mathematics; math
+
+ID 2814 | topic: Earth and sky | name: solar eclipse | hidden word: sun
+  1: The color in most children's pictures of the thing that disappears in a solar eclipse is -> yellow
+  2: The thing in the sky that throws its shadow on us in a solar eclipse is the -> moon
+
+ID 3378 | topic: Religion and philosophy | name: Gutenberg | hidden word: Bible
+  1: The first part of the book that made famous the man Gutenberg is -> Genesis; Old Testament
+  2: The country that was the home of the printer Gutenberg is -> Germany; Holy Roman Empire
+
+ID 2169 | topic: Africa | name: Robert Mugabe | hidden word: Zimbabwe
+  1: The capital city of the country ruled for 37 years by Robert Mugabe is -> Harare
+  2: The age in years that was reached by Robert Mugabe is -> 95; ninety-five
+
+ID 5162 | topic: Religion and philosophy | name: Ramadan | hidden word: Islam
+  1: The holy building of the religion whose followers celebrate Ramadan is the -> mosque
+  2: The thing in the night sky that marks the first day of Ramadan is the -> moon; new moon; crescent moon
+
+ID 3107 | topic: Leaders | name: Guinevere | hidden word: Arthur
+  1: The famous piece of furniture of the king who married Guinevere is the -> Round Table; table
+  2: The knight who fell in love with the queen Guinevere is -> Lancelot; Sir Lancelot
+
+ID 9601 | topic: World cities | name: La Scala | hidden word: Milan
+  1: The country of the city where the theater La Scala stands is -> Italy
+  2: The kind of music that people hear in the theater La Scala is -> opera
+
+ID 5389 | topic: Materials | name: kimono | hidden word: silk
+  1: The country where people first made the fine material of a kimono is -> China
+  2: The wide belt that holds together a kimono is the -> obi
+
+ID 7546 | topic: Materials | name: origami | hidden word: paper
+  1: The country where people invented the material that is folded for origami is -> China
+  2: The bird that people fold most often in origami is the -> crane
+
+ID 2243 | topic: Religion and philosophy | name: Dalai Lama | hidden word: Buddhism
+  1: The highest goal in the religion of the Dalai Lama is -> nirvana; enlightenment
+  2: The high land from which in 1959 had to flee the Dalai Lama is -> Tibet
+
+ID 9928 | topic: Americas and Oceania | name: Nazca Lines | hidden word: Peru
+  1: The capital city of the country where the Nazca Lines lie is -> Lima
+  2: The best place from which tourists can see the Nazca Lines is the -> air; sky; airplane; plane
+
+ID 5653 | topic: Europe | name: Hans Christian Andersen | hidden word: Denmark
+  1: The capital city of the country where Hans Christian Andersen was born is -> Copenhagen
+  2: The kind of stories written by Hans Christian Andersen is the -> fairy tale; fairy
+
+ID 6482 | topic: Leaders | name: Prince Philip | hidden word: Elizabeth
+  1: The kind of dogs that were loved by the wife of Prince Philip is the -> corgi; corgis
+  2: The Greek island that was the birthplace of Prince Philip is -> Corfu
+
+ID 1189 | topic: Food and drinks | name: Heineken | hidden word: beer
+  1: The grain from which people make the drink sold by Heineken is -> barley; malt
+  2: The color of the glass bottles of Heineken is -> green
+
+ID 7750 | topic: US cities | name: Dealey Plaza | hidden word: Dallas
+  1: The US state of the city where Dealey Plaza lies is -> Texas
+  2: The president who was shot in his car on Dealey Plaza is -> Kennedy; John F. Kennedy; JFK
+
+ID 1180 | topic: Leaders | name: cherry tree | hidden word: Washington
+  1: The first name of the president in the story of the cherry tree is -> George
+  2: The tool that the boy used in the story of the cherry tree is the -> axe; ax; hatchet
+
+ID 4879 | topic: Leaders | name: 95 Theses | hidden word: Luther
+  1: The town that was the birthplace of the priest who wrote the 95 Theses is -> Eisleben
+  2: The part of the church on which people found the 95 Theses is the -> door; doors
+
+ID 4674 | topic: Europe | name: U2 | hidden word: Ireland
+  1: The color that is the symbol of the country where the rock band U2 was formed is -> green
+  2: The stage name of the singer in the rock band U2 is -> Bono
+
+ID 6242 | topic: Earth and sky | name: Edmond Halley | hidden word: comet
+  1: The most famous part of the object that is named after Edmond Halley is the -> tail
+  2: The country that was the home of the astronomer Edmond Halley is -> England; Britain; Great Britain
+
+ID 3637 | topic: Scientists | name: Principia | hidden word: Newton
+  1: The first name of the scientist who wrote the Principia is -> Isaac
+  2: The old language in which readers first saw the Principia is -> Latin
+
+ID 3218 | topic: Food and drinks | name: Bordeaux | hidden word: wine
+  1: The fruit that is needed for the drink from the hills of Bordeaux is the -> grape; grapes
+  2: The country where tourists walk through the hills of Bordeaux is -> France
+
+ID 9699 | topic: US states | name: Mar-a-Lago | hidden word: Florida
+  1: The capital city of the state where rich guests eat at Mar-a-Lago is -> Tallahassee
+  2: The US president who owns the club of Mar-a-Lago is -> Trump; Donald Trump
+
+ID 8248 | topic: Asia | name: Petronas Towers | hidden word: Malaysia
+  1: The currency of the country where tourists admire the Petronas Towers is the -> ringgit
+  2: The number of tall buildings that together form the Petronas Towers is -> two; 2
+
+ID 6471 | topic: Materials | name: OPEC | hidden word: oil
+  1: The color of the raw material whose price depends on OPEC is -> black; dark brown; brown
+  2: The Austrian city that is the home of the offices of OPEC is -> Vienna
+
+ID 5196 | topic: Europe | name: Zelensky | hidden word: Ukraine
+  1: The capital city of the country led by the president Zelensky is -> Kyiv; Kiev
+  2: The job on television that came first for the president Zelensky is -> comedian; actor; comedy; acting
+
+ID 5234 | topic: Films and games | name: Donald Duck | hidden word: Disney
+  1: The US state with the largest park of the company that owns Donald Duck is -> Florida
+  2: The color of the jacket that is worn by the sailor Donald Duck is -> blue
+
+ID 9911 | topic: Sports | name: Kelly Slater | hidden word: surfing
+  1: The thing that athletes wait for in the sport of the champion Kelly Slater is the -> wave; waves
+  2: The US state that was the birthplace of the champion Kelly Slater is -> Florida
+
+ID 9568 | topic: US states | name: Mount Vernon | hidden word: Virginia
+  1: The capital city of the US state where the house of Mount Vernon stands is -> Richmond
+  2: The president who lived in the house of Mount Vernon is -> George Washington; Washington
+
+ID 9692 | topic: Americas and Oceania | name: Bay of Pigs | hidden word: Cuba
+  1: The capital city of the country where tourists swim in the Bay of Pigs is -> Havana
+  2: The US president who in 1961 sent an army to the Bay of Pigs is -> Kennedy; John F. Kennedy; JFK; John Kennedy
+
+ID 2219 | topic: Animals | name: Hedwig | hidden word: owl
+  1: The sound that is made by animals like Hedwig is the -> hoot; hooting
+  2: The boy with a scar who is the owner of Hedwig is -> Harry Potter; Harry
+
+ID 2398 | topic: Food and drinks | name: martini | hidden word: gin
+  1: The plant that gives its taste to the strong drink in a classic martini is the -> juniper; juniper berry; juniper berries
+  2: The small green fruit that swims in a classic martini is the -> olive; green olive
+
+ID 8892 | topic: Metals | name: old thermometers | hidden word: mercury
+  1: The state at room temperature of the metal in old thermometers is -> liquid
+  2: The thing that doctors measured with old thermometers is the -> fever; temperature; body temperature
+
+ID 7410 | topic: Body and medicine | name: Alzheimer's | hidden word: brain
+  1: The part of the body in which lies the organ that is slowly destroyed by Alzheimer's is the -> head; skull
+  2: The ability that patients slowly lose with Alzheimer's is -> memory; remembering
+
+ID 8256 | topic: Food and drinks | name: Gouda | hidden word: cheese
+  1: The main thing from which people make the food called Gouda is -> milk
+  2: The European country that is proud of its Gouda is the -> Netherlands; Holland
+
+ID 5772 | topic: Land animals | name: Dumbo | hidden word: elephant
+  1: The color of the skin of the animal in the film Dumbo is -> gray; grey
+  2: The big body parts that make flying possible in the film Dumbo are the -> ears
+
+ID 8682 | topic: Companies | name: Instagram | hidden word: Facebook
+  1: The first name of the founder of the company that bought Instagram is -> Mark
+  2: The things that most users share with friends on Instagram are the -> photos; pictures; images; videos
+
+ID 8258 | topic: Religion and philosophy | name: Prometheus | hidden word: fire
+  1: The cloud that rises from the thing that was given to people by Prometheus is -> smoke
+  2: The big bird that came back every day to eat the liver of Prometheus is the -> eagle; vulture
+
+ID 1234 | topic: Americas and Oceania | name: Uyuni | hidden word: Bolivia
+  1: The seat of government of the country with the salt flat of Uyuni is -> La Paz
+  2: The light metal for batteries that lies under the salt flat of Uyuni is -> lithium
+
+ID 4815 | topic: Food and drinks | name: mojito | hidden word: rum
+  1: The plant that gives the strong drink in a mojito is -> sugarcane; sugar cane; the sugarcane
+  2: The green leaves that a barman puts into a mojito are the -> mint
+
+ID 8295 | topic: Leaders | name: Bucephalus | hidden word: Alexander
+  1: The kingdom of the conqueror who rode Bucephalus is -> Macedonia; Macedon
+  2: The kind of animal that people called Bucephalus is the -> horse
+
+ID 3878 | topic: Americas and Oceania | name: Neymar | hidden word: Brazil
+  1: The language of the country where the player Neymar was born is -> Portuguese
+  2: The French city whose team paid a record price for the player Neymar is -> Paris
+
+ID 4388 | topic: Sports | name: Serena Williams | hidden word: tennis
+  1: The color of the ball in the sport of Serena Williams is -> yellow; green
+  2: The first name of the older sister of Serena Williams is -> Venus
+
+ID 1734 | topic: Leaders | name: Watergate | hidden word: Nixon
+  1: The first name of the president who fell over Watergate is -> Richard
+  2: The newspaper whose reporters uncovered Watergate is the -> Washington Post; Post
+
+ID 3266 | topic: Americas and Oceania | name: Luis Suarez | hidden word: Uruguay
+  1: The capital city of the country where the former Liverpool player Luis Suarez was born is -> Montevideo
+  2: The Spanish city whose team bought in 2014 the player Luis Suarez is -> Barcelona
+
+ID 9746 | topic: Devices and vehicles | name: Rolex | hidden word: watch
+  1: The part of the body on which people wear the thing sold by Rolex is the -> wrist
+  2: The European country that is the home of the brand Rolex is -> Switzerland
+
+ID 2447 | topic: Metals | name: King Midas | hidden word: gold
+  1: The chemical symbol of the metal that was loved by King Midas is -> Au
+  2: The sense with which everything was changed by King Midas is -> touch; the touch
+
+ID 7747 | topic: US cities | name: Caesars Palace | hidden word: Vegas
+  1: The US state with the city where tourists take photos of Caesars Palace is -> Nevada
+  2: The card game in which guests try to reach 21 at Caesars Palace is -> blackjack
+
+ID 6040 | topic: Religion and philosophy | name: Hanukkah | hidden word: Judaism
+  1: The holy building of the religion whose followers light candles at Hanukkah is the -> synagogue; temple; shul
+  2: The number of nights on which families light candles at Hanukkah is -> eight; 8
+
+ID 4946 | topic: Companies | name: Big Mac | hidden word: McDonald
+  1: The color of the letter on the sign of the company that sells the Big Mac is -> yellow; gold; golden
+  2: The number of pieces of meat in a Big Mac is -> two; 2
+
+ID 5357 | topic: Africa | name: genocide of 1994 | hidden word: Rwanda
+  1: The capital city of the African country of the genocide of 1994 is -> Kigali
+  2: The number of days that people count for the genocide of 1994 is -> 100; one hundred; hundred
+
+ID 1862 | topic: Fiction and myth | name: kryptonite | hidden word: Superman
+  1: The job of the hero who is weakened by kryptonite is -> reporter; journalist
+  2: The color in which people draw the glowing stone kryptonite is -> green
+
+ID 7397 | topic: Sports | name: Wayne Gretzky | hidden word: hockey
+  1: The object that goes into the goal in the sport of Wayne Gretzky is the -> puck
+  2: The number on the back of the star Wayne Gretzky is -> 99; ninety-nine
+
+ID 4269 | topic: Europe | name: Vincent van Gogh | hidden word: Netherlands
+  1: The capital city of the country where Vincent van Gogh was born is -> Amsterdam
+  2: The part of the body that was cut off by Vincent van Gogh is the -> ear
+
+ID 4962 | topic: Europe | name: Magellan | hidden word: Portugal
+  1: The capital city of the country where the sailor Magellan was born is -> Lisbon
+  2: The ocean that got its peaceful name from the sailor Magellan is the -> Pacific; Pacific Ocean
+
+ID 5219 | topic: Animals | name: honey | hidden word: bee
+  1: The number of legs of the animal that makes honey is -> six; 6
+  2: The hot drink into which many people put honey is -> tea; milk
+
+ID 2418 | topic: Devices and vehicles | name: cuckoo | hidden word: clock
+  1: The thing that people read on the wooden device with a cuckoo is the -> time
+  2: The class of animals with feathers and a beak that includes the cuckoo is the -> birds; bird
+
+ID 9755 | topic: Devices and vehicles | name: Hogwarts Express | hidden word: train
+  1: The place where people wait for the kind of vehicle like the Hogwarts Express is the -> station; platform
+  2: The color of the old steam engine at the front of the Hogwarts Express is -> red
+
+ID 5457 | topic: Africa | name: Fela Kuti | hidden word: Nigeria
+  1: The capital city of the country where Fela Kuti was born is -> Abuja
+  2: The kind of music that was made famous by Fela Kuti is -> Afrobeat
+
+ID 1494 | topic: Music and dance | name: Nutcracker | hidden word: ballet
+  1: The language of most of the terms in the art form of The Nutcracker is -> French
+  2: The winter holiday for which many theaters show The Nutcracker is -> Christmas

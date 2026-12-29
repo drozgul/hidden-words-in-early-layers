@@ -1,0 +1,38 @@
+"""
+Paper 1 (28 Dec 2026; question of the author: how far behind the first ten words are Portugal and Lisbon in layer 5?). J-lens values of one prompt (Vasco da Gama) in layers 0 to 6 of OLMo-2-13B-Instruct, calculated on the Mac without a GPU. The runs on Colab saved only the first 40 words and the place of the hidden word.
+The first six blocks (3.8 GB, model-00001) and the output vectors (1.03 GB, model-00006) are read from Hugging Face into memory, one table after the other; nothing large is written to the disk. Lens: results/run 5.10/13B/lens (own file of run 5.10).
+Same formulas as in the notebook of run 5.10: layer l = state after l blocks (layer 0 = token embedding); value = softmax input W_U norm(J h); place = 1 + number of tokens with a higher value than the best token of the word. Check: the places of Portugal must be those of run 5.10.
+Every state is kept in the cache folder, and a second start continues there. All 100,278 values of layers 0 to 6 are saved (16-bit numbers).
+Run it with:  <python> -I scripts/p1_values_one_prompt.py       Writes results/values of one prompt/vasco-da-gama-13B-layers-0-6.npz
+"""
+import json, os, struct, subprocess, time
+from concurrent.futures import ThreadPoolExecutor
+import numpy as np
+from tokenizers import Tokenizer
+P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); BASE = "https://huggingface.co/allenai/OLMo-2-1124-13B-Instruct/resolve/main/"; HEAD = os.path.join(P1, "results", "cache", "sky-one-map", "hf", "head-00001.bin"); LAST, T0 = 6, time.time(); f32 = lambda q: (q.astype(np.uint32) << 16).view(np.float32)
+def part(name, a, b):
+    for k in range(4):
+        r = subprocess.run(["curl", "-s", "-L", "--fail", "-r", f"{a}-{b}", BASE + name], capture_output=True)
+        if r.returncode == 0 and len(r.stdout) == b - a + 1: return np.frombuffer(r.stdout, np.uint16)
+        time.sleep(2 + 3 * k)
+    raise SystemExit(f"could not read {name} {a}-{b}: {r.returncode}, {len(r.stdout)} bytes")
+b = open(HEAD, "rb").read(); n = struct.unpack("<Q", b[:8])[0]; H = json.loads(b[8:8 + n]); at = lambda k: (8 + n + H[k]["data_offsets"][0], 8 + n + H[k]["data_offsets"][1] - 1); rd = lambda k: part("model-00001-of-00006.safetensors", *at(k)).reshape(H[k]["shape"])
+z = np.load(os.path.join(P1, "results", "run 5.10", "13B", "p1-run510-13B.npz")); i = int(np.flatnonzero((z["name"] == "twostep4-portugal") & (z["cond"] == 0))[0]); a_, b_ = z["offsets"][i], z["offsets"][i + 1]; ids = [100257] + [int(t) for t in z["token_ids"][a_:b_]]; saved_place, saved_top = z["place"][a_:b_, :LAST + 1], z["top_token"][a_:b_, :LAST + 1]; E = at("model.embed_tokens.weight")[0]
+rms = lambda y, g: y / np.sqrt((y ** 2).mean(-1, keepdims=True) + 1e-6) * g; x = np.stack([f32(part("model-00001-of-00006.safetensors", E + t * 10240, E + t * 10240 + 10239)) for t in ids]); T, W, NH = len(ids), 5120, 40; CACHE = os.path.join(P1, "results", "cache", "portugal-13B"); os.makedirs(CACHE, exist_ok=True); S = [x.copy()]
+def mm(y, w): return np.concatenate([y @ f32(w[a:a + 1024]).T for a in range(0, len(w), 1024)], -1)          # y times a table, 1,024 rows at a time (little memory)
+while os.path.exists(f"{CACHE}/state{len(S)}.npy") and len(S) <= LAST: S.append(np.load(f"{CACHE}/state{len(S)}.npy"))
+x = S[-1].copy(); print("states already there:", len(S) - 1, "| tokens", T, "| embeddings read", flush=True)
+th = 1.0 / 500000 ** (np.arange(0, 128, 2, dtype=np.float32) / 128); an = np.outer(np.arange(T, dtype=np.float32), th); cs, sn = np.cos(np.concatenate([an, an], 1)), np.sin(np.concatenate([an, an], 1)); rot = lambda q: q * cs + np.concatenate([-q[..., 64:], q[..., :64]], -1) * sn; hd = lambda q: q.reshape(T, NH, 128).transpose(1, 0, 2); mask = np.triu(np.full((T, T), -np.inf, np.float32), 1)
+with ThreadPoolExecutor(2) as ex:
+    NAMES = ("self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj", "mlp.gate_proj", "mlp.up_proj", "mlp.down_proj", "self_attn.q_norm", "self_attn.k_norm", "post_attention_layernorm", "post_feedforward_layernorm"); job = lambda l: {q: ex.submit(rd, f"model.layers.{l}.{q}.weight") for q in NAMES}; J = job(len(S) - 1) if len(S) <= LAST else None
+    for l in range(len(S) - 1, LAST):
+        r = lambda q: J.pop(q).result(); g = lambda q: f32(r(q)); q_, k_, v_ = (mm(x, r("self_attn." + c + "_proj")) for c in "qkv"); q_, k_ = rot(hd(rms(q_, g("self_attn.q_norm")))), rot(hd(rms(k_, g("self_attn.k_norm")))); A = q_ @ k_.transpose(0, 2, 1) / np.sqrt(128) + mask; A = np.exp(A - A.max(-1, keepdims=True)); A /= A.sum(-1, keepdims=True); o = (A @ hd(v_)).transpose(1, 0, 2).reshape(T, W); o = mm(o, r("self_attn.o_proj")); x = x + rms(o, g("post_attention_layernorm"))
+        u = mm(x, r("mlp.gate_proj")); u = u / (1 + np.exp(-u)); u = u * mm(x, r("mlp.up_proj")); u = mm(u, r("mlp.down_proj")); x = x + rms(u, g("post_feedforward_layernorm")); S.append(x.copy()); np.save(f"{CACHE}/state{l + 1}.npy", x); print(f"block {l} done, {time.time() - T0:.0f} s", flush=True); J = job(l + 1) if l + 1 < LAST else None
+M = np.load(os.path.join(P1, "results", "run 5.10", "13B", "lens", "p1-run510-13B-J-lens-average-f16.npy"), mmap_mode="r"); GF = f32(part("model-00006-of-00006.safetensors", 2721160504, 2721170743)); Y = np.stack([S[l][1:] @ np.asarray(M[l], np.float32).T for l in range(LAST + 1)]); Y = rms(Y, GF); 
+lut = np.load(os.path.join(os.path.dirname(P1), "first-experiment", "data", "exp5-run59-words.npz"))["lut"]; V, STEP = len(lut), 12544          # the output vectors in pieces of 128 MB
+def piece(a): e = min(a + STEP, V); w = part("model-00006-of-00006.safetensors", 3384 + a * 10240, 3384 + e * 10240 - 1).reshape(e - a, W); return np.concatenate([Y @ f32(w[c:c + 2048]).T for c in range(0, e - a, 2048)], -1)
+with ThreadPoolExecutor(2) as ex: L = np.concatenate(list(ex.map(piece, range(0, V, STEP))), -1)
+print("values", L.shape, flush=True)
+F = list(z["forms"].astype(str)); tk = Tokenizer.from_file(os.path.join(os.path.dirname(P1), "OLMo-2-7B tokenizer", "tokenizer.json")); toks = lambda w: np.flatnonzero(lut == F.index(w)); best = lambda w: L[..., toks(w)].max(-1); place = lambda w: 1 + (L > best(w)[..., None]).sum(-1); p = place("portugal"); same = (p == saved_place.T); top = np.argsort(-L, -1)[..., :1000]; print("PLACES OF PORTUGAL EQUAL TO COLAB:", int(same.sum()), "of", same.size, "| largest relative difference", float(np.max(np.abs(p - saved_place.T) / saved_place.T)).__round__(4), "| the same first 10 words:", round(float(np.mean([len(set(top[l, t, :10]) & set(saved_top[t, l, :10])) / 10 for l in range(LAST + 1) for t in range(T - 1)])), 3))
+WORDS = ["portugal", "lisbon", "portuguese", "portug", "spain", "brazil", "goa", "india", "mumbai", "sailor", "maritime", "sailing", "madrid", "vinci", "italy", "france", "athens", "tennis"]; out = os.path.join(P1, "results", "values of one prompt"); os.makedirs(out, exist_ok=True); np.savez_compressed(os.path.join(out, "vasco-da-gama-13B-layers-0-6, all values.npz"), value=L.astype(np.float16), tokens=np.array([tk.decode([t]) for t in ids[1:]]))          # layers x tokens x 100,278 words
+np.savez_compressed(os.path.join(out, "vasco-da-gama-13B-layers-0-6.npz"), tokens=np.array([tk.decode([t]) for t in ids[1:]]), words=np.array(WORDS), value=np.stack([best(w) for w in WORDS], -1).astype(np.float32), place=np.stack([place(w) for w in WORDS], -1).astype(np.int32), top_token=top[..., :200].astype(np.int32), top_value=np.take_along_axis(L, top, -1).astype(np.float32), mean=L.mean(-1), sd=L.std(-1), logsum=np.log(np.exp(L.astype(np.float64)).sum(-1))); print(f"saved, {time.time() - T0:.0f} s", flush=True)

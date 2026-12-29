@@ -1,0 +1,44 @@
+{
+ "run510-7B.npz": {
+  "path": "paper/results/run 5.10/7B/p1-run510-7B.npz",
+  "sha256": "90d92088d31b36086e6a44c2e2fa4ee3f4ec775fa54dc04410f3f01c581f5944",
+  "bytes": 80848135
+ },
+ "run510-13B.npz": {
+  "path": "paper/results/run 5.10/13B/p1-run510-13B.npz",
+  "sha256": "74039a3b8d3d380f780910150918acc4cea684bab7fb6b7e354f6fffd60e114b",
+  "bytes": 139769800
+ },
+ "run513-7B.npz": {
+  "path": "paper/results/run 5.13/p1-run513-7B.npz",
+  "sha256": "ad1f848692e6defbbf9ce145edce64dd8e7194d0b5fa80909fb3a730230a8ed2",
+  "bytes": 115499533
+ },
+ "run513-13B.npz": {
+  "path": "paper/results/run 5.13/p1-run513-13B.npz",
+  "sha256": "50092094d57a092757a2c8bc473f6d1f2272792c6c82716cab479368ac8d861f",
+  "bytes": 143820450
+ },
+ "first-experiment-7B.npz": {
+  "path": "paper/results/run 5.9 with the program of run 5.10/p1-run510-7B.npz",
+  "sha256": "259a015d375636269e32393fa80b3e537a4f12e9f8e312f7a83126b241a797ac",
+  "bytes": 61543176
+ },
+ "first-experiment-reading.npz": {
+  "path": "first-experiment/results/run 5.9/exp5-run5.9-reading.npz",
+  "sha256": "1d3ae379a4f3852dc4d136de5500b4f5985e4e85ad352afae42cae243546256f",
+  "bytes": 63031208
+ },
+ "J-lens-7B-f16.npy": {
+  "path": "first-experiment/results/run 5.8/lens/exp5-lens-average-f16.npy",
+  "sha256": "97cf1ae8de9749b54eed3b8629bdfe5b5df80a46e8b7bda424e7225a5a640803",
+  "bytes": 1040187520,
+  "lens": true
+ },
+ "J-lens-13B-f16.npy": {
+  "path": "paper/results/run 5.10/13B/lens/p1-run510-13B-J-lens-average-f16.npy",
+  "sha256": "90667e7294cc0d8a4d554a5fe97e362c9c25149ba0b2fef3be14287a843856ec",
+  "bytes": 2044723328,
+  "lens": true
+ }
+}

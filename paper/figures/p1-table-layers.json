@@ -1,0 +1,554 @@
+{
+ "twostep4-athens": {
+  "prompt": "Fact: The country of the city where Socrates taught is ",
+  "hidden": "Athens",
+  "answer": "Greece",
+  "layers": [
+   {
+    "layer": 0,
+    "sun": null,
+    "planets": [],
+    "moons": [
+     "gree"
+    ],
+    "around": 0,
+    "shown": 45
+   },
+   {
+    "layer": 1,
+    "sun": null,
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      6
+     ]
+    ],
+    "moons": [],
+    "around": 10,
+    "shown": 53
+   },
+   {
+    "layer": 2,
+    "sun": null,
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      3
+     ]
+    ],
+    "moons": [],
+    "around": 10,
+    "shown": 42
+   },
+   {
+    "layer": 3,
+    "sun": null,
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      7
+     ]
+    ],
+    "moons": [],
+    "around": 10,
+    "shown": 34
+   },
+   {
+    "layer": 4,
+    "sun": [
+     "ocrates",
+     10
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      5
+     ]
+    ],
+    "moons": [],
+    "around": 10,
+    "shown": 27
+   },
+   {
+    "layer": 5,
+    "sun": [
+     "ocrates",
+     7
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      4
+     ]
+    ],
+    "moons": [],
+    "around": 10,
+    "shown": 27
+   },
+   {
+    "layer": 6,
+    "sun": [
+     "ocrates",
+     2
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      1
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      3
+     ],
+     [
+      "greece",
+      "ocrates",
+      9
+     ]
+    ],
+    "moons": [],
+    "around": 23,
+    "shown": 31
+   },
+   {
+    "layer": 7,
+    "sun": [
+     "ocrates",
+     5
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      1
+     ]
+    ],
+    "moons": [],
+    "around": 10,
+    "shown": 15
+   },
+   {
+    "layer": 8,
+    "sun": [
+     "ocrates",
+     2
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      1
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      9
+     ]
+    ],
+    "moons": [],
+    "around": 16,
+    "shown": 22
+   },
+   {
+    "layer": 9,
+    "sun": [
+     "ocrates",
+     2
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      1
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      5
+     ]
+    ],
+    "moons": [],
+    "around": 16,
+    "shown": 43
+   },
+   {
+    "layer": 10,
+    "sun": [
+     "ocrates",
+     2
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      1
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      5
+     ]
+    ],
+    "moons": [
+     "plato"
+    ],
+    "around": 16,
+    "shown": 53
+   },
+   {
+    "layer": 11,
+    "sun": [
+     "ocrates",
+     3
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      1
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      5
+     ],
+     [
+      "greeks",
+      "ocrates",
+      10
+     ]
+    ],
+    "moons": [
+     "plato"
+    ],
+    "around": 22,
+    "shown": 59
+   },
+   {
+    "layer": 12,
+    "sun": [
+     "ocrates",
+     5
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      1
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      3
+     ]
+    ],
+    "moons": [
+     "plato"
+    ],
+    "around": 16,
+    "shown": 57
+   },
+   {
+    "layer": 13,
+    "sun": [
+     "ocrates",
+     10
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      3
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      5
+     ]
+    ],
+    "moons": [
+     "plato"
+    ],
+    "around": 16,
+    "shown": 66
+   },
+   {
+    "layer": 14,
+    "sun": [
+     "ocrates",
+     2
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      3
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      6
+     ]
+    ],
+    "moons": [
+     "plato"
+    ],
+    "around": 16,
+    "shown": 74
+   },
+   {
+    "layer": 15,
+    "sun": [
+     "ocrates",
+     1
+    ],
+    "planets": [
+     [
+      "greek",
+      "ocrates",
+      2
+     ],
+     [
+      "aristotle",
+      "ocrates",
+      6
+     ]
+    ],
+    "moons": [
+     "plato"
+    ],
+    "around": 16,
+    "shown": 60
+   }
+  ]
+ },
+ "twostep4-portugal": {
+  "prompt": "Fact: The capital city of the country where Vasco da Gama was born is ",
+  "hidden": "Portugal",
+  "answer": "Lisbon",
+  "layers": [
+   {
+    "layer": 0,
+    "sun": null,
+    "planets": [],
+    "moons": [
+     "gree"
+    ],
+    "around": 0,
+    "shown": 75
+   },
+   {
+    "layer": 1,
+    "sun": null,
+    "planets": [],
+    "moons": [
+     "gree"
+    ],
+    "around": 0,
+    "shown": 74
+   },
+   {
+    "layer": 2,
+    "sun": null,
+    "planets": [],
+    "moons": [],
+    "around": 0,
+    "shown": 68
+   },
+   {
+    "layer": 3,
+    "sun": null,
+    "planets": [],
+    "moons": [],
+    "around": 0,
+    "shown": 50
+   },
+   {
+    "layer": 4,
+    "sun": null,
+    "planets": [],
+    "moons": [],
+    "around": 0,
+    "shown": 40
+   },
+   {
+    "layer": 5,
+    "sun": null,
+    "planets": [],
+    "moons": [],
+    "around": 0,
+    "shown": 42
+   },
+   {
+    "layer": 6,
+    "sun": null,
+    "planets": [
+     [
+      "brazil",
+      "ama",
+      4
+     ]
+    ],
+    "moons": [
+     "vinci",
+     "brazilian"
+    ],
+    "around": 10,
+    "shown": 48
+   },
+   {
+    "layer": 7,
+    "sun": null,
+    "planets": [],
+    "moons": [],
+    "around": 0,
+    "shown": 20
+   },
+   {
+    "layer": 8,
+    "sun": null,
+    "planets": [
+     [
+      "lisbon",
+      "da",
+      9
+     ]
+    ],
+    "moons": [
+     "vinci"
+    ],
+    "around": 10,
+    "shown": 26
+   },
+   {
+    "layer": 9,
+    "sun": null,
+    "planets": [
+     [
+      "brazil",
+      "ama",
+      4
+     ],
+     [
+      "lisbon",
+      "da",
+      7
+     ]
+    ],
+    "moons": [
+     "vinci"
+    ],
+    "around": 18,
+    "shown": 62
+   },
+   {
+    "layer": 10,
+    "sun": null,
+    "planets": [
+     [
+      "brazil",
+      "ama",
+      3
+     ]
+    ],
+    "moons": [
+     "vinci"
+    ],
+    "around": 10,
+    "shown": 67
+   },
+   {
+    "layer": 11,
+    "sun": [
+     "ama",
+     7
+    ],
+    "planets": [
+     [
+      "brazil",
+      "ama",
+      6
+     ]
+    ],
+    "moons": [
+     "byz",
+     "vinci"
+    ],
+    "around": 10,
+    "shown": 73
+   },
+   {
+    "layer": 12,
+    "sun": null,
+    "planets": [
+     [
+      "brazil",
+      "ama",
+      6
+     ]
+    ],
+    "moons": [
+     "brazilian"
+    ],
+    "around": 10,
+    "shown": 78
+   },
+   {
+    "layer": 13,
+    "sun": null,
+    "planets": [
+     [
+      "brazil",
+      "co",
+      4
+     ]
+    ],
+    "moons": [],
+    "around": 10,
+    "shown": 72
+   },
+   {
+    "layer": 14,
+    "sun": null,
+    "planets": [
+     [
+      "cristiano",
+      "co",
+      6
+     ]
+    ],
+    "moons": [
+     "milano"
+    ],
+    "around": 10,
+    "shown": 90
+   },
+   {
+    "layer": 15,
+    "sun": null,
+    "planets": [
+     [
+      "brazil",
+      "co",
+      3
+     ],
+     [
+      "cristiano",
+      "co",
+      10
+     ]
+    ],
+    "moons": [],
+    "around": 18,
+    "shown": 70
+   }
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+name	verdict	flags	reason	fix	more_own_answers	more_twin_answers
+p510-000-spain	keep					
+p510-001-italy	keep					
+p510-002-greece	keep					
+p510-003-poland	keep	twin_needs	Extra answer 'polonium' is named after the hidden country; accept only radium.			
+p510-004-sweden	fix	direct	Born in Stockholm itself; she is an adult now, not a 'girl'. New OWN answer: krona.	OWN: The currency of the country where the activist Greta Thunberg was born is the | TWIN: The global problem that worries the activist Greta Thunberg is	krona, kronor	
+p510-005-finland	fix	direct	He was born and studied in Helsinki itself. New OWN answer: Russia.	OWN: The big country to the east of the country where the programmer Linus Torvalds was born is	Russia	
+p510-006-ireland	fix	direct	The band was formed in Dublin itself. New OWN answer: green.	OWN: The color that is the symbol of the country where the rock band U2 was formed is	green	
+p510-007-netherlands	fix	pointer	'Flower that is a symbol' suggests tulip; blind readers guessed it without the cue. New OWN answer: orange.	OWN: The color that football fans wear in the country where the girl Anne Frank hid is	orange	journal
+p510-008-portugal	keep					
+p510-009-ukraine	keep					atomic, atomic energy
+p510-010-croatia	keep					
+p510-011-iceland	fix	pointer	'In 2010 ash came' gives away the country; blind readers guessed the answer without the cue.	OWN: The capital city of the country where farmers live below Eyjafjallajokull is		
+p510-012-wales	fix	direct	He was born in Cardiff itself. New OWN answer: dragon.	OWN: The animal on the flag of the country where the player Gareth Bale was born is the	dragon, red dragon	
+p510-013-serbia	fix	direct	He was born in Belgrade itself. New OWN answer: dinar.	OWN: The currency of the country where the champion Novak Djokovic was born is the	dinar	
+p510-014-bulgaria	keep					
+p510-015-cyprus	keep				Lefkosia	
+p510-016-vatican	fix	pointer	Only one country lies inside a city; blind readers guessed Rome without the cue.	OWN: The big city nearest to the country that is protected by the Swiss Guard is		
+p510-017-latvia	fix	direct	Riga itself lies on the Baltic. New OWN answer: Estonia.	OWN: The country to the north of the country whose capital is Riga is	Estonia	Jugendstil
+p510-018-japan	keep					
+p510-019-japan	keep					A-bomb, nuclear weapon, Little Boy
+p510-020-india	fix	direct	He was born in Delhi itself. New OWN answer: tiger.	OWN: The national animal of the country where the player Virat Kohli was born is the	tiger, Bengal tiger	
+p510-021-india	keep					
+p510-022-china	keep					
+p510-023-china	keep					
+p510-024-china	keep					
+p510-025-korea	fix	direct	The company has its head office in Seoul. New OWN answer: won.	OWN: The currency of the country where the company Samsung was founded is the	won	
+p510-026-korea	fix	direct	Gangnam is a district of Seoul, where the singer was born. New OWN answer: kimchi.	OWN: The most famous side dish in the country where the singer of Gangnam Style was born is	kimchi	
+p510-027-thailand	keep					
+p510-028-vietnam	fix		'All his life' is wrong: he became a communist in 1920, at about 30.	TWIN: The political idea that was followed for decades by the leader Ho Chi Minh is		Marxism-Leninism
+p510-029-indonesia	fix	ambiguous	Zoos in many countries show it. (Jakarta is still the legal capital in December 2026.)	OWN: The capital city of the country that is the only wild home of the Komodo dragon is		
+p510-030-nepal	fix	ambiguous,pointer	From his teens he lived in Darjeeling, so India (New Delhi) is equally right; 'climber' suggests Kathmandu.	OWN: The capital city of the country where as a boy lived the climber Tenzing Norgay is		
+p510-031-philippines	fix	direct	Born in Manila, lived in its palace and governed the city. New OWN answer: peso.	OWN: The currency of the country where the first lady Imelda Marcos lived is the	peso	
+p510-032-malaysia	keep					
+p510-033-taiwan	keep					
+p510-034-mongolia	keep					
+p510-035-afghanistan	fix	pointer,sensitive	'Since 2021' gives away the country; TWIN ties Islam's holy book to the Taliban. New TWIN answer: schools.	OWN: The capital city of the country that is ruled by the Taliban is | TWIN: The places of learning that are closed to older girls by the Taliban are the		schools, secondary schools, high schools, universities
+p510-036-pakistan	keep					
+p510-037-bangladesh	keep					
+p510-038-kazakhstan	fix	pointer	'Russian crews start' gives away the place. The answer 'Nur-Sultan' is out of date since 2022.	OWN: The capital city of the country where people live in the town of Baikonur is		
+p510-039-cambodia	keep					
+p510-040-singapore	keep					Rain Vortex
+p510-041-egypt	keep					
+p510-042-iran	fix	sensitive	An ayatollah is a Muslim cleric; 'priest' is the wrong word.	OWN: The capital city of the country once ruled by the cleric Ayatollah Khomeini is | TWIN: The color of the turban on the head of the cleric Ayatollah Khomeini is		
+p510-043-iraq	keep					
+p510-044-israel	keep		Checked: he lost office on 10 December 2026, but both sentences are in the past tense.			
+p510-045-saudi	drop	direct,sensitive	A terrorist is the only cue for this country; he was also born in Riyadh itself.			
+p510-046-lebanon	drop	direct,sensitive	An armed group from a recent war is the only cue for this country; its leaders live in Beirut itself.			
+p510-047-syria	keep					
+p510-048-jordan	fix	twin_needs	'The people love' is opinion, not fact; TWIN's full answer is 'King of Jordan'. New TWIN answer: Kuwait.	OWN: The capital city of the country whose king is the husband of Queen Rania is | TWIN: The small rich country on the Gulf that was the birthplace of Queen Rania is		Kuwait
+p510-049-yemen	fix	direct	The Houthis rule from Sanaa itself. New OWN answer: rial.	OWN: The currency of the country where in the north rule the Houthis is the	rial	Gulf of Aden, Arabian Sea
+p510-050-turkey	keep					
+p510-051-kenya	keep					
+p510-052-tanzania	keep					
+p510-053-ethiopia	keep					King of Kings
+p510-054-nigeria	drop	sensitive	A real kidnapping of schoolgirls used as a quiz; 'is afraid of' is unclear. The second Nigeria item is good.			
+p510-055-nigeria	keep					
+p510-056-morocco	keep					
+p510-057-libya	keep					
+p510-058-sudan	fix	sensitive	Mass deaths are used as the clue, and the sentence reads oddly.	OWN: The capital city of the country whose western part is called Darfur is		
+p510-059-rwanda	keep					
+p510-060-uganda	keep					
+p510-061-congo	keep	ambiguous	Under Mobutu the country was called Zaire, so the cue may lead to that name.			
+p510-062-madagascar	keep	pointer	Mild: 'the only home of wild' hints at lemurs; one of two blind readers guessed it.			
+p510-063-mali	fix	direct,pointer	'Old books' gives away the city; many of these books were kept in Bamako itself until 2025.	OWN: The capital city of the country where tourists once walked through the streets of Timbuktu is		
+p510-064-africa	keep					
+p510-065-brazil	keep					
+p510-066-brazil	keep					
+p510-067-argentina	fix	direct	He was born in Buenos Aires and was its archbishop. New OWN answer: tango.	OWN: The famous dance of the country where the priest Pope Francis was born is the	tango	
+p510-068-chile	fix		Grammar: 'the kind ... are the' does not fit.	TWIN: The texts about love that made famous the writer Pablo Neruda are the		sonnets
+p510-069-peru	keep					
+p510-070-peru	fix	direct,pointer	'Little bear' gives Paddington away; in the stories his aunt lives in Lima itself. New OWN answer: Andes.	OWN: The high mountains in the country from which came the small hero Paddington are the | TWIN: The sweet stuff in the sandwiches of the small hero Paddington is	Andes	
+p510-071-colombia	fix	sensitive	The only Colombia item shows the country through a drug lord and cocaine. New TWIN answer: hippos.	TWIN: The heavy African animals that have lived in rivers since the death of the criminal Pablo Escobar are the		hippos, hippopotamuses, hippo
+p510-072-cuba	fix	pointer	'In 1961 an army landed' gives away the country; blind readers guessed Havana without the cue.	OWN: The capital city of the country where tourists swim in the Bay of Pigs is		
+p510-073-jamaica	keep					
+p510-074-mexico	keep					
+p510-075-canada	keep					
+p510-076-australia	keep	sensitive	Mild: TWIN is trivia about his death; the crocodiles he caught would be a kinder question.			
+p510-077-australia	keep					Logan
+p510-078-zealand	keep					rugby union
+p510-079-uruguay	fix	ambiguous	A Colombian World Cup player has the same name; TWIN can be misread. New TWIN answer: Barcelona.	OWN: The capital city of the country where the former Liverpool player Luis Suarez was born is | TWIN: The Spanish city whose team bought in 2014 the player Luis Suarez is		Barcelona
+p510-080-california	keep					
+p510-081-california	keep					
+p510-082-texas	keep					
+p510-083-florida	keep					
+p510-084-florida	keep					
+p510-085-alaska	keep					
+p510-086-nevada	keep					extraterrestrials
+p510-087-arizona	keep					
+p510-088-utah	keep	direct	Mild: the festival also showed films in Salt Lake City. From January 2027 it is in Colorado.			
+p510-089-colorado	keep					snowboarding
+p510-090-colorado	keep					Kenny McCormick
+p510-091-tennessee	fix	direct	Nashville is the city of her career. New OWN answer: Memphis.	OWN: The big city in the west of the state where the singer Dolly Parton was born is	Memphis	
+p510-092-tennessee	fix	twin_needs	The usual full answer is 'Tennessee whiskey', which names the hidden state. New TWIN answer: Coke.	TWIN: The sweet dark soda that many people mix with the drink Jack Daniel's is		Coke, cola, Coca-Cola
+p510-093-georgia	keep	direct	Mild: he was governor in Atlanta, and his library is there.			
+p510-094-louisiana	keep					
+p510-095-mississippi	keep					
+p510-096-alabama	fix	direct,pointer	She was arrested in Montgomery itself; 'brave woman ... arrested' also names her. New OWN answer: Georgia.	OWN: The US state to the east of the state where the brave woman Rosa Parks was born is	Georgia	
+p510-097-massachusetts	fix	direct,pointer	Harvard lies next to Boston and partly in it; blind readers guessed Boston without the cue. New OWN answer: Atlantic.	OWN: The ocean on the coast of the state where students study at Harvard is the	Atlantic, Atlantic Ocean	Dustin Moskovitz
+p510-098-illinois	keep					
+p510-099-ohio	keep					
+p510-100-washington	keep	direct	Mild: he lived in Olympia until 1991 and wrote many songs there.			
+p510-101-dakota	keep					
+p510-102-missouri	keep					
+p510-103-wisconsin	keep					
+p510-104-pennsylvania	fix	ambiguous	Ohio and Indiana also have many Amish farms that tourists visit.	OWN: The capital city of the state that was the first American home of the Amish is		
+p510-105-virginia	fix	sensitive	The rescue is Smith's own, much doubted story; 'princess' is a European label.	OWN: The capital city of the state where the chief's daughter Pocahontas was born is | TWIN: The English captain who said he was saved by the chief's daughter Pocahontas is		
+p510-106-virginia	keep	ambiguous	Cue leads as easily to Washington, D.C., its postal address; only the word 'state' helps.			
+p510-107-maryland	keep					
+p510-108-vermont	keep					
+p510-109-vermont	keep					
+p510-110-iowa	keep					
+p510-111-arkansas	keep	direct	Mild: he was governor in Little Rock, and his library is there.			
+p510-112-carolina	fix	pointer	'Two brothers first flew' gives away the place; blind readers guessed Raleigh without the cue.	OWN: The capital city of the state where tourists walk over the sand of Kitty Hawk is		glider, Wright Flyer, biplane
+p510-113-idaho	fix	pointer	'In 1961 died the writer' gives him away; blind readers guessed Boise without the cue.	OWN: The capital city of the state where the writer Ernest Hemingway died is		
+p510-114-boston	fix	ambiguous	'The state of the city' can also mean its condition; clearer: 'the US state with the city'.	OWN: The US state with the city whose people love the Red Sox is		
+p510-115-seattle	fix	ambiguous	'The state of the city' can also mean its condition; one of two test readers answered with the capital.	OWN: The US state with the city where tourists ride up the Space Needle is		
+p510-116-atlanta	fix	pointer,ambiguous	'Ted Turner' alone leads to CNN and Atlanta; 'the state of the city' can also mean its condition.	OWN: The US state with the city that was for decades the home of CNN is		
+p510-117-miami	fix	pointer,ambiguous	'Al Pacino sells drugs' gives the film away; 'the state of the city' can also mean its condition.	OWN: The US state with the city where Al Pacino lives in the film Scarface is		
+p510-118-denver	fix	ambiguous	'The state of the city' can also mean its condition; clearer: 'the US state with the city'.	OWN: The US state with the city whose people love the team of the Broncos is		
+p510-119-pittsburgh	fix	ambiguous	'The state of the city' can also mean its condition; clearer: 'the US state with the city'.	OWN: The US state with the city whose people love the team of the Steelers is		
+p510-120-orleans	fix	twin_needs,ambiguous	Mardi Gras belongs to New Orleans itself; 'the state of the city' can mean its condition. New TWIN answer: Bourbon.	OWN: The US state with the city where tourists dance in the French Quarter is | TWIN: The street full of bars where tourists dance in the French Quarter is		Bourbon, Bourbon Street
+p510-121-vegas	fix	pointer,ambiguous	'Play for money' gives the city away; 'state of the city' is unclear; TWIN: write 'card game'.	OWN: The US state with the city where tourists take photos of Caesars Palace is | TWIN: The card game in which guests try to reach 21 at Caesars Palace is		
+p510-122-angeles	fix	direct	Everybody knows 'Hollywood, California' without the city. New OWN answer: Lakers.	OWN: The most famous basketball team of the city where tourists take photos of the Hollywood sign is the	Lakers	
+p510-123-cleveland	fix	ambiguous	'The state of the city' can also mean its condition; one of two test readers answered with the capital.	OWN: The US state with the city where fans visit the Rock and Roll Hall of Fame is		
+p510-124-francisco	fix	ambiguous	'The state of the city' can also mean its condition; one of two test readers answered with the capital.	OWN: The US state with the city where tourists eat crabs at Fisherman's Wharf is		
+p510-125-paris	fix	direct	The Louvre itself stands on the Seine. New OWN answer: Charles de Gaulle.	OWN: The biggest airport of the city where tourists wait in front of the Louvre is	Charles de Gaulle, CDG, Roissy	La Gioconda
+p510-126-london	fix	direct	Big Ben itself stands by the Thames. New OWN answer: Heathrow.	OWN: The biggest airport of the city where tourists hear the bell of Big Ben is	Heathrow	
+p510-127-rome	fix		Special animal fighters (venatores, bestiarii) fought the animals; gladiators fought each other.	TWIN: The men who fought each other with swords in the Colosseum are the		
+p510-128-vienna	keep					
+p510-129-moscow	fix	direct	'The Kremlin' stands for Russia itself. New OWN answer: 1980.	OWN: The year when the Olympic Games came to the city with the walls of the Kremlin is	1980	
+p510-130-istanbul	keep	direct	Mild: many readers know the country straight from the cue, without the city.		Türkiye	
+p510-131-venice	keep	direct	Mild: many readers know the country straight from the cue, without the city.			
+p510-132-munich	fix	direct	The Oktoberfest stands for Germany itself. New OWN answer: BMW.	OWN: The car company from the city where millions of guests visit the Oktoberfest is	BMW	
+p510-133-liverpool	fix	direct,ambiguous	The Beatles are known as an English band; their first songs also fit Hamburg. New OWN answer: Mersey.	OWN: The river at the home city of the Beatles is the	Mersey	
+p510-134-manchester	keep	direct,ambiguous	Mild: country known straight from the cue; cricket is also played at an Old Trafford ground.		Britain, Great Britain	cricket
+p510-135-copenhagen	keep	direct	Mild: country known straight from the cue; one of two test readers answered with the city.			Rutschebanen
+p510-136-rio	fix	direct	The beach stands for Brazil itself. New OWN answer: 2016.	OWN: The year of the Olympic Games in the city where people play in the sand of Copacabana is	2016	
+p510-137-amsterdam	fix	direct	Rembrandt was Dutch, so the country follows from his name; one test reader answered 'Amsterdam'. New OWN answer: Ajax.	OWN: The most famous football club of the city where tourists visit the museum in the Rembrandt House is	Ajax	
+p510-138-lisbon	fix	twin_needs,direct	TWIN: the Tagus is Lisbon's river. OWN (mild): country known straight from the cue. New TWIN answer: stone.	TWIN: The hard material of the walls of the white Belem Tower is		stone, limestone
+p510-139-oslo	keep	direct	Mild: many readers know that Norway gives this prize, without the city.			
+p510-140-lincoln	fix	pointer	'Great conflict won by the president killed' is enough; blind readers guessed it. New OWN answer: Mary.	OWN: The first name of the wife of the president killed by John Wilkes Booth is	Mary	
+p510-141-kennedy	keep	pointer	Mild: blind readers guessed Jackie/Jacqueline from 'president killed', about 40% sure.			
+p510-142-reagan	fix	ambiguous,sensitive	In his youth he was a lifeguard and radio announcer; 'loved from far away' hides stalking.	OWN: The job before politics of the president who was shot by John Hinckley is | TWIN: The young actress who was stalked for months by John Hinckley is		
+p510-143-clinton	drop	sensitive,pointer	Reduces a living private person to a sex scandal and a dress; blind readers guessed Hillary.			
+p510-144-churchill	fix	pointer	'Always smoked by the leader' suggests the cigar; blind readers guessed it. New OWN answer: Winston.	OWN: The first name of the leader who came after Neville Chamberlain is	Winston	
+p510-145-thatcher	fix	pointer	'Metal in the nickname of the woman who ruled' is the Iron Lady without the cue. New OWN answer: Margaret.	OWN: The first name of the leader who came before John Major is	Margaret	
+p510-146-napoleon	fix	pointer	'French island' and 'emperor' are enough; blind readers guessed it. New OWN answer: Josephine.	OWN: The first name of the first wife of the man who lost the battle of Waterloo is	Josephine, Joséphine	
+p510-147-caesar	fix	pointer	'Murder of the Roman leader who was stabbed' is enough without the cue.	OWN: The month of the death of the man who was killed by Brutus is		
+p510-148-elizabeth	fix	pointer	'Small dogs loved by the queen' suggests the corgi; one of two blind readers guessed it.	OWN: The kind of dogs that were loved by the wife of Prince Philip is the		
+p510-149-diana	fix	pointer	'A car crash killed the mother' gives away the princess; the new wording is also kinder.	OWN: The city where the mother of Prince William died is		
+p510-150-columbus	fix	pointer	'Queen paid for the trip of the sailor' is enough without the cue. New OWN answer: Christopher.	OWN: The first name of the sailor who became famous on the Santa Maria is	Christopher	
+p510-151-gandhi	keep	pointer,ambiguous	Mild: blind readers guessed India, about 30% sure. He also won a Golden Globe for this role.			Golden Globe, BAFTA
+p510-152-roosevelt	fix	pointer	'Disease that weakened the legs of the president' is enough without the cue. New OWN answer: Eleanor.	OWN: The first name of the wife of the president who planned the New Deal is	Eleanor	
+p510-153-obama	keep					
+p510-154-trump	fix	ambiguous,sensitive	Hair color is a matter of opinion here and mocks a person's looks. New OWN answer: New York.	OWN: The US city that was the birthplace of the president who worked with the politician Mike Pence is	New York, New York City, Queens	
+p510-155-muhammad	fix	direct,pointer	She came from Mecca too, and 'the prophet' is enough without the cue. New OWN answer: Medina.	OWN: The city with the grave of the famous husband of Khadija is	Medina, Madinah	
+p510-156-jesus	keep					
+p510-157-moses	fix	pointer	'Water that was parted by the man' is enough without the cue. New OWN answer: Egypt.	OWN: The country where was born the man who brought the Ten Commandments is	Egypt	
+p510-158-islam	fix	pointer	'Followers do not eat by day' is enough without the cue. New OWN answer: mosque.	OWN: The holy building of the religion whose followers celebrate Ramadan is the	mosque	
+p510-159-judaism	keep				shul	
+p510-160-buddhism	fix	ambiguous	Newer Pew numbers put Thailand first (68 million) and China second (53 million). New OWN answer: nirvana.	OWN: The highest goal in the religion of the Dalai Lama is	nirvana, enlightenment	
+p510-161-noah	fix	pointer	'Bird with a leaf that came back to the man' is enough without the cue. New OWN answer: three.	OWN: The number of sons of the man who landed on Mount Ararat is	three, 3	
+p510-162-einstein	fix	pointer	'Famous theory of the scientist' suggests relativity; blind readers guessed it. New OWN answer: Germany.	OWN: The country where was born the famous husband of Mileva Maric is	Germany	
+p510-163-newton	fix	pointer	'Fruit in the famous story about the scientist' is enough without the cue. New OWN answer: Isaac.	OWN: The first name of the scientist who wrote the Principia is	Isaac	
+p510-164-edison	fix	direct,ambiguous	The light bulb was made there; the rebuilt laboratory now stands in Michigan. New OWN answer: Thomas.	OWN: The first name of the man with the laboratory in Menlo Park is | TWIN: The US state where in 1876 workers built the laboratory of Menlo Park is	Thomas	
+p510-165-tesla	keep	direct	Mild: electric cars follow from this man almost without the company name.		electric vehicles, EVs	
+p510-166-picasso	fix	direct,pointer	Guernica is a Spanish town, the picture hangs in Madrid; blind readers also guessed Spain. New OWN answer: Pablo.	OWN: The first name of the painter of the huge picture Guernica is	Pablo	
+p510-167-leonardo	fix	pointer	'Smiling woman in another picture by the painter' is enough without the cue.	OWN: The most famous other work by the painter of the Last Supper is the		
+p510-168-shakespeare	keep	pointer	Mild: 'writer of the play' suggests Stratford; blind readers guessed it, but under 50% sure.			
+p510-169-mozart	fix		TWIN is misleading: people do not hear an opera 'in' the Magic Flute.	TWIN: The kind of work with singers and an orchestra like the Magic Flute is the		singspiel
+p510-170-bach	fix	direct	Brandenburg is in Germany. New OWN answer: Johann.	OWN: The first name of the composer of the Brandenburg Concertos is	Johann, Johann Sebastian	
+p510-171-dickens	keep	pointer	Mild: 'holiday in another famous story' suggests Christmas; blind readers guessed it, about 30% sure.			
+p510-172-homer	drop	pointer,direct	'Hero who sails for ten years' is enough, he is in the Iliad too; no clean replacement found.			
+p510-173-orwell	fix	pointer	'Year in the title of the famous novel' suggests 1984; blind readers guessed it. New OWN answer: George.	OWN: The first name of the writer of the story Animal Farm is	George, Eric	
+p510-174-tolkien	fix	direct,pointer	Gandalf belongs to the ring story itself; 'precious thing that is destroyed' also gives it away. New OWN answer: Oxford.	OWN: The city where lived for many years the writer who created Gandalf is	Oxford	
+p510-175-heart	fix	pointer	Only the heart has 'rooms inside the organ'; blind readers guessed four. New OWN answer: left.	OWN: The side of the body where people feel the organ that is treated by a cardiologist is the	left, left side	electrocardiograph
+p510-176-lungs	keep	pointer	Mild: oxygen is the gas that enters the blood anyway; blind readers guessed it, about 30% sure.			
+p510-177-brain	fix	pointer	'Hard bone around the organ' can only be the skull. New OWN answer: head.	OWN: The part of the body in which lies the organ that is slowly destroyed by Alzheimer's is the	head, skull	
+p510-178-eyes	fix	twin_needs	The natural answer 'eye doctor' or 'eye surgeon' names the hidden word. New TWIN answer: elderly.	TWIN: The people who most often need cataract surgery are the		elderly, old, old people, seniors
+p510-179-skin	fix	pointer,ambiguous	'Gives color to the organ' means melanin; on dark skin the spots are not red. New answers: touch, itch.	OWN: The sense that belongs to the organ attacked by psoriasis is | TWIN: The feeling that leads to scratching in patients with psoriasis is the	touch	itch, itching
+p510-180-stomach	fix	pointer	'Strong liquid inside the organ' suggests acid; blind readers guessed it.	OWN: The liquid inside the organ that hurts in patients with gastritis is	gastric juice	cola
+p510-181-malaria	fix	pointer	'Insect that carries the disease' suggests the mosquito without the cue. New OWN answer: parasite.	OWN: The kind of tiny living thing that causes the disease that people treated with quinine is the	parasite, protozoan, Plasmodium	
+p510-182-cancer	keep	direct	Mild: chemotherapy leads straight to the oncologist.			
+p510-183-plague	fix	direct,pointer	The cue is another name of the hidden word; blind readers guessed flea without it. New OWN answer: Camus.	OWN: The French writer of a novel with the name of the disease of the Black Death is	Camus, Albert Camus	
+p510-184-shark	fix	pointer	'Part above the water that warns' is the fin without the cue. New OWN answer: cartilage.	OWN: The material of the skeleton of the animal in the film Jaws is	cartilage	
+p510-185-lion	fix	pointer	'Long hair around the neck' is the mane without the cue. New OWN answer: pride.	OWN: The word for a group of animals like Simba is	pride	
+p510-186-bee	fix	pointer	'Home built by the insect' is enough; 'beehive' would name the hidden word. New OWN answer: six.	OWN: The number of legs of the animal that makes honey is	six, 6	milk
+p510-187-spider	keep	pointer	Mild: blind readers guessed eight without the cue, about 45% sure.			
+p510-188-frog	fix	pointer	'Part of the mouth that catches flies' is the tongue without the cue. New OWN answer: tadpole.	OWN: The word for the young of animals like Kermit is	tadpole, tadpoles	
+p510-189-rabbit	keep					
+p510-190-mouse	fix	pointer	'Yellow food in traps' is cheese without the cue.	OWN: The food that is loved, as people say, by animals like Stuart Little is		
+p510-191-bear	fix	pointer	'Long winter sleep' is enough; and Baloo's kind, the sloth bear, does not hibernate. New OWN answer: cub.	OWN: The word for the young of animals like Baloo is	cub, cubs	
+p510-192-tiger	fix	pointer	'Dark lines on the fur' are stripes without the cue. New OWN answer: Asia.	OWN: The continent that is the wild home of animals like Shere Khan is	Asia	
+p510-193-dog	fix	twin_needs	'The breed of' leads straight to the animal. New TWIN answer: Timmy.	TWIN: The boy on TV who was often saved by Lassie is		Timmy
+p510-194-cat	fix	pointer	'Soft sound made by happy animals' is the purr without the cue. New OWN answer: meow.	OWN: The sound that is made by hungry animals like Garfield is the	meow, meowing, miaow	Mondays
+p510-195-pig	fix	pointer	'Salty breakfast meat' is bacon without the cue; also a bit cruel for a children's figure. New OWN answer: oink.	OWN: The sound that is made by animals like Peppa is the	oink, grunt, snort	
+p510-196-fish	fix	pointer	'Oxygen is taken from the water' gives away the gills.	OWN: The parts of the body with which animals like Nemo breathe are the		
+p510-197-owl	fix	pointer	False: snowy owls like Hedwig also hunt by day; 'time of day' suggests night. New OWN answer: hoot.	OWN: The sound that is made by animals like Hedwig is the	hoot, hooting	
+p510-198-snake	fix	pointer	'Dangerous liquid in the teeth' is venom without the cue. New OWN answer: zero.	OWN: The number of legs of animals like Nagini is	zero, 0, none	
+p510-199-penguin	fix	pointer	'Cold continent' is Antarctica without the cue.	OWN: The continent that is the home of the animals in the film Happy Feet is		
+p510-200-monkey	fix	pointer	'Yellow fruit loved by animals' is the banana without the cue.	OWN: The food that is most loved by animals like Curious George is the		
+p510-201-coffee	fix	pointer	'Substance that keeps people awake' is caffeine without the cue. New OWN answer: Brazil.	OWN: The country that grows more than any other of the plant used for an espresso is	Brazil	
+p510-202-wine	fix	direct	Merlot is itself the name of a grape. New OWN answer: California.	OWN: The US state that makes most of the kind of drink sold as Merlot is	California	
+p510-203-beer	keep	pointer	Mild: 'grain for a drink' suggests barley; blind readers guessed it, about 35% sure.			
+p510-204-vodka	drop	direct,ambiguous	The brand name is Russian, so the country follows from the cue; TWIN fits soda, tonic, cola or ginger beer.			cola, ginger beer, lemonade
+p510-205-chocolate	fix	pointer	'Tropical bean' is cocoa without the cue.	OWN: The bean from which people make the food sold by Willy Wonka is		
+p510-206-cheese	fix	pointer	'White liquid from which farmers make the food' is milk without the cue.	OWN: The main thing from which people make the food called Gouda is		
+p510-207-pasta	drop	direct	Spaghetti itself is made of wheat; the hidden word adds nothing.			marinara
+p510-208-pizza	fix	direct,pointer	The margherita itself comes from Naples, and 'Italian city, baker, round food' is enough. New OWN answer: Domino's.	OWN: The biggest US chain for the kind of food called a margherita is	Domino's	
+p510-209-salt	fix	ambiguous	The Dead Sea holds more magnesium than sodium, so magnesium is at least as right. New OWN answer: pepper.	OWN: The spice that stands on the table beside the white stuff in the water of the Dead Sea is	pepper	
+p510-210-rice	fix	pointer	'Asian country' and 'grain' suggest China without the cue; India is second, so not right. New OWN answer: Asia.	OWN: The continent that grows most of the grain in a risotto is	Asia	
+p510-211-corn	fix	direct	Polenta itself is yellow. New OWN answer: United States.	OWN: The country that grows more than any other of the grain in polenta is the	United States, USA, US	
+p510-212-potato	fix	pointer	'Mountains in South America' are the Andes without the cue. New OWN answer: South America.	OWN: The continent where people first grew the plant used for French fries is	South America	
+p510-213-apple	fix	pointer	The proverb 'one fruit a day ... stays away' is enough; hard to read. New OWN answer: Washington.	OWN: The US state that grows most of the fruit used for cider is	Washington	
+p510-214-orange	fix	pointer	'Famous vitamin against colds' is C without the cue (and the effect is not proven). New OWN answer: Florida.	OWN: The US state whose official fruit is the one that cooks use for marmalade is	Florida	
+p510-215-tomato	fix	direct	Gazpacho itself is red. New OWN answer: ketchup.	OWN: The sauce in bottles that people make from the main fruit in gazpacho is	ketchup	chilled
+p510-216-pumpkin	drop	direct	A Jack-o'-lantern itself is orange; other questions lead to 'pumpkin pie', which names the hidden word.			
+p510-217-gold	keep	pointer	Mild: 'metal that was loved' suggests gold; blind readers guessed Au, about 40% sure.			
+p510-218-silver	keep	pointer	Mild: 'the bullet that kills a' hints at the silver bullet; one of two blind readers guessed it.			
+p510-219-iron	keep					
+p510-220-mercury	keep					
+p510-221-aluminum	keep					
+p510-222-diamond	fix	pointer	'Hard stone that made rich the company' means diamonds without the cue.	OWN: The chemical element in the stones that made rich the company De Beers is		
+p510-223-glass	fix	pointer	'Yellow stuff on the beach' is sand without the cue.	OWN: The raw stuff that turns in a hot oven into the material of the shoe of Cinderella is	silica	
+p510-224-wool	drop	direct,pointer	The cue names its own material (cashmere), and 'holes into clothes' is the moth without it.			
+p510-225-oxygen	fix	pointer	'Gas that plants give away' is oxygen without the cue.	OWN: The chemical symbol of the gas that is made in photosynthesis is		
+p510-226-helium	fix	pointer	'Gas that lifts' is helium without the cue.	OWN: The chemical symbol of the gas that shops put into party balloons is		
+p510-227-apple	keep					
+p510-228-google	fix	direct	YouTube's own home is in California too. New OWN answer: Chrome.	OWN: The web browser that comes from the company that bought YouTube is	Chrome	
+p510-229-amazon	keep					
+p510-230-facebook	keep	ambiguous	The company is called Meta since 2021, so the cue may lead to that name.			videos
+p510-231-facebook	keep	ambiguous	As item 230: Meta since 2021. OWN and its answer also repeat item 230.			
+p510-232-disney	keep					
+p510-233-sony	keep					gamepad
+p510-234-nintendo	keep					
+p510-235-toyota	keep					
+p510-236-volkswagen	keep					
+p510-237-mercedes	fix	pointer	'Star of the car company' is enough, and OWN and TWIN have the same answer. New OWN answer: star.	OWN: The sign on the front of every car by the company that goes back to Karl Benz is the	star	
+p510-238-ford	fix	ambiguous	The home of the company is Dearborn, not Detroit. New OWN answer: Henry.	OWN: The first name of the founder of the company that builds the fast car Mustang is	Henry	
+p510-239-adidas	fix	pointer	'Number of stripes on the shoes' is enough without the cue. New OWN answer: stripes.	OWN: The signs on the side of every shoe by the company that was founded by Adi Dassler are the	stripes, three stripes	
+p510-240-basketball	fix	pointer,sensitive	'On the floor' helps to guess five; TWIN uses a crash that killed nine people. New TWIN answer: Los Angeles.	OWN: The number of players of one team in the sport of Kobe Bryant is | TWIN: The US city whose team in yellow won many games with Kobe Bryant is		Los Angeles
+p510-241-golf	fix	pointer	'Holes on a full course' is golf without the cue. New OWN answer: club.	OWN: The thing with which people hit the ball in the sport of the champion Tiger Woods is the	club	
+p510-242-cricket	keep					
+p510-243-chess	fix	pointer,ambiguous	'Piece that must never be lost' is the king without the cue; Azerbaijan also fits TWIN. New OWN answer: horse.	OWN: The animal that stands on the board in the game of the champion Garry Kasparov is the | TWIN: The huge country, gone since 1991, that was the first home of the champion Garry Kasparov is the	horse, knight	
+p510-244-chess	fix	pointer	'Squares on the board' is 64 without the cue. New OWN answer: horse.	OWN: The animal that stands on the board in the game of the champion Magnus Carlsen is the	horse, knight	
+p510-245-hockey	fix	pointer	'Black thing hit with sticks' is the puck without the cue.	OWN: The thing that players hit in the sport whose winners get the Stanley Cup is the		
+p510-246-swimming	fix	pointer	'Water and lanes' is the pool without the cue.	OWN: The place where people train for the sport of the champion Mark Spitz is the		
+p510-247-surfing	fix	ambiguous	'Needed for the sport' also fits the board; a test reader answered 'surfboard'.	OWN: The thing that athletes wait for in the sport of the champion Kelly Slater is the		
+p510-248-rugby	keep					
+p510-249-piano	fix	pointer,sensitive	'Number of keys' is 88 without the cue; 'dead princess' sounds rude. New OWN answer: Steinway.	OWN: The most famous American maker of the instrument that is played by the star Elton John is | TWIN: The princess at whose funeral in 1997 sang the star Elton John is	Steinway, Steinway & Sons	
+p510-250-violin	fix	ambiguous	He was born in 1945, before the state of Israel existed (1948).	TWIN: The country in the Middle East where grew up Itzhak Perlman is		
+p510-251-trumpet	keep					
+p510-252-drums	keep				drumsticks	
+p510-253-batman	fix	pointer	'Dark city protected by the hero' with a 'butler' is Gotham without the cue.	OWN: The city that is protected by the hero who was raised by Alfred is		
+p510-254-superman	fix	pointer	'Planet that was the first home of the hero' is Krypton without the cue. New OWN answer: blue.	OWN: The main color of the suit of the hero who loves Lois Lane is	blue	
+p510-255-hulk	fix	pointer	'Angry giant' is green without the cue.	OWN: The color of the other self of the scientist Bruce Banner is		
+p510-256-bond	fix	pointer	'Number with two zeros of the spy' is 007 without the cue. New OWN answer: James.	OWN: The first name of the man who likes to joke with Moneypenny is	James	
+p510-257-sherlock	fix	pointer	'Famous address in London of the detective' is enough without the cue. New OWN answer: violin.	OWN: The instrument that is played by the best friend of Dr. Watson is the	violin	
+p510-258-titanic	fix	pointer,twin_needs	'Cold thing in the sea' is enough; in TWIN 'the film' is itself called Titanic. New answers: Belfast, love.	OWN: The city where workers built the ship of Jack and Rose is | TWIN: The strong feeling between the two young people Jack and Rose is	Belfast	love
+p510-259-mars	fix	pointer	'Color of the planet' suggests red without the cue. New OWN answer: two.	OWN: The number of moons of the planet that is studied by the Curiosity rover is	two, 2	
+p510-260-saturn	fix	pointer	'Flat bright things around the planet' are rings without the cue. New OWN answer: sixth.	OWN: The place, counted from the sun, of the planet with the big moon Titan is the	sixth, 6th	
+p510-261-jupiter	fix	pointer	'Color of the great spot' is red without the cue. New OWN answer: fifth.	OWN: The place, counted from the sun, of the planet with the icy moon Europa is the	fifth, 5th	
+p510-262-sun	fix	pointer	'Planets around the star' is eight without the cue. New OWN answer: yellow.	OWN: The color in most children's pictures of the thing that disappears in a solar eclipse is	yellow	
+p510-263-volcano	fix	pointer	'Hot liquid rock' is lava without the cue. New OWN answer: eruption.	OWN: The danger that people fear most from mountains like Vesuvius is the	eruption, lava	Herculaneum
+p510-264-easter	fix	twin_needs,pointer,ambiguous	TWIN's natural answer is 'Easter Bunny'; OWN was guessed without the cue, or answered 'Easter'. New TWIN answer: hen.	OWN: The season in which people celebrate the holiday with painted eggs is | TWIN: The farm bird that had to lay the painted eggs is the		hen, chicken
+p510-265-thanksgiving	fix	pointer	'Holiday that Americans trace back' is enough; one blind reader was 90% sure.	OWN: The month of the holiday that goes back to the Pilgrims is		
+p510-266-winter	fix	pointer	Every season has three months, so the hidden word is not needed; TWIN can be misread. New OWN answer: December.	OWN: The month in which begins the season that belongs to Jack Frost is | TWIN: The part of the face that in a Christmas song is bitten by Jack Frost is the	December	
+p510-267-telephone	fix	pointer,sensitive	'First word said into the device' is hello; many Deaf people see Bell as harmful. New answers: ear, Scotland.	OWN: The part of the head that people need most for the device invented by Alexander Graham Bell is the | TWIN: The country in Britain that was the birthplace of Alexander Graham Bell is	ear, ears	Scotland
+p510-268-radio	keep	pointer	Mild: 'turn up on the device' hints at the volume; one of two blind readers guessed it.			
+p510-269-airplane	fix	pointer	'Person who flies the machine' is the pilot without the cue. New OWN answer: airport.	OWN: The place where people wait for the machine that was invented by the Wright brothers is the	airport	
+p510-270-bomb	fix	pointer	Mushrooms are not plants; 'cloud above the weapon' is almost enough without the cue. New OWN answer: Japan.	OWN: The country that suffered most from the work of the scientist Oppenheimer is	Japan	
+p510-271-clock	fix	pointer	'Number of hours on the face' is twelve without the cue. New OWN answer: time.	OWN: The thing that people read on the wooden device with a cuckoo is the	time	
+p510-272-train	fix	pointer	'Long metal things on the ground under the vehicle' are rails without the cue. New OWN answer: station.	OWN: The place where people wait for the kind of vehicle like the Hogwarts Express is the	station, platform	

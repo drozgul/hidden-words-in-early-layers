@@ -1,0 +1,237 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "n": 220,
+  "order, all tokens": {
+   "planet first": 63,
+   "planet only": 15,
+   "same layer": 36,
+   "hidden word first": 69,
+   "hidden word only": 30,
+   "neither": 7,
+   "middle first layer planet": 7.0,
+   "middle first layer hidden word": 6.5
+  },
+  "order, from the name on": {
+   "planet first": 54,
+   "planet only": 18,
+   "same layer": 33,
+   "hidden word first": 74,
+   "hidden word only": 34,
+   "neither": 7,
+   "middle first layer planet": 8.0,
+   "middle first layer hidden word": 7.0
+  },
+  "mirror: hidden word first, a planet follows in the first half": [
+   99,
+   69.7
+  ],
+  "planet first, the hidden word follows in the first half": [
+   78,
+   80.8
+  ],
+  "landmark": {
+   "best place of the hidden word at the landmark layer 11 to 40": {
+    "planet shown": [
+     21,
+     85.7
+    ],
+    "no planet": [
+     14,
+     92.9
+    ]
+   },
+   "best place of the hidden word at the landmark layer 41 to 1000": {
+    "planet shown": [
+     10,
+     70.0
+    ],
+    "no planet": [
+     47,
+     74.5
+    ]
+   },
+   "best place of the hidden word at the landmark layer 1001 to 1000000": {
+    "planet shown": [
+     0,
+     null
+    ],
+    "no planet": [
+     6,
+     50.0
+    ]
+   }
+  },
+  "last token": {
+   "answer and hidden word are near each other": {
+    "n": 97,
+    "needed": 96.9,
+    "not needed": 43.3,
+    "difference": [
+     53.6,
+     42.9,
+     63.0
+    ]
+   },
+   "not near": {
+    "n": 74,
+    "needed": 86.5,
+    "not needed": 37.8,
+    "difference": [
+     48.6,
+     37.0,
+     61.9
+    ]
+   },
+   "question alone shows the hidden word (any layer)": {
+    "n": 106,
+    "needed": 94.3,
+    "not needed": 43.4,
+    "difference": [
+     50.9,
+     39.6,
+     61.4
+    ]
+   },
+   "question alone does not show it": {
+    "n": 114,
+    "needed": 93.0,
+    "not needed": 43.0,
+    "difference": [
+     50.0,
+     40.6,
+     59.1
+    ]
+   }
+  },
+  "depth: needed minus not needed at the name, by layer": [
+   0.0,
+   0.5,
+   0.0,
+   0.0,
+   0.5,
+   1.8,
+   -3.2,
+   3.6,
+   4.5,
+   1.4,
+   5.5,
+   8.2,
+   5.9,
+   5.0,
+   3.2,
+   1.8,
+   6.8,
+   5.0,
+   5.0,
+   0.9,
+   3.2,
+   -0.5,
+   4.5,
+   5.5,
+   -1.4,
+   3.6,
+   5.5,
+   3.2,
+   5.5,
+   -1.4,
+   -2.7
+  ],
+  "name, first third: needed, not needed, difference": [
+   [
+    63.6,
+    53.2,
+    73.3
+   ],
+   [
+    63.6,
+    55.4,
+    71.2
+   ],
+   [
+    0.0,
+    -4.0,
+    3.7
+   ]
+  ],
+  "strict: two layers in a row at the same token of the name, first half, first third": [
+   [
+    81.8,
+    76.1,
+    87.1
+   ],
+   [
+    49.1,
+    39.2,
+    58.6
+   ]
+  ],
+  "length": {
+   "one token": {
+    "n": 24,
+    "itself at the name, first half": 87.5,
+    "first third": 62.5,
+    "planet at the name": 70.8
+   },
+   "two": {
+    "n": 81,
+    "itself at the name, first half": 86.4,
+    "first third": 58.0,
+    "planet at the name": 74.1
+   },
+   "three or more": {
+    "n": 115,
+    "itself at the name, first half": 87.8,
+    "first third": 67.8,
+    "planet at the name": 84.3
+   }
+  },
+  "twin": {
+   "n": 171,
+   "answer of the first question at the name, first prompt": [
+    30.4,
+    22.6,
+    37.5
+   ],
+   "the same answer at the name, second prompt": [
+    25.1,
+    17.5,
+    32.1
+   ],
+   "planet at the name, first": [
+    79.1,
+    70.1,
+    86.1
+   ],
+   "planet at the name, second": [
+    76.4,
+    67.0,
+    83.5
+   ]
+  },
+  "topics": {
+   "itself, first half, every topic left out once": [
+    88.8,
+    91.0
+   ],
+   "itself, first third": [
+    61.7,
+    67.0
+   ],
+   "place topics": 122
+  },
+  "test10": {
+   "one-word answers": 171,
+   "both shown at the name": 60,
+   "hidden word first": 44,
+   "same layer": 7,
+   "answer first": 9,
+   "hidden word only": 98,
+   "answer only": 3
+  }
+ }
+}

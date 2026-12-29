@@ -1,0 +1,20 @@
+Run 5.12 frozen on 27 December 2026, 16:56:02 (Pacific time), before the run
+e192016ec2bb425b175e27799e8a6ab19fdcdd2f3c96a5961f37c19c465bae59  Run 5.12 - test plan (layer groups).md
+01d82e32c543d4c3ac9c13104803349f526a84e6b699e0912648e384874253e1  p1_run512_colab.ipynb
+e8ae8e27e3f9d6ef52a1d258c3c50f87e77510b914c0bfb9ca741029aa17bb51  scripts/p1_layer_groups_texts.py
+4a33d79d81db1d7972a5ae4e38078b4ee379f3c9d4de47b0d32ce830bf196e67  scripts/p1_make_run512_notebook.py
+e22e2fea9f3d55e1932c00b9f5c54116aec9dd34ae562e0e2bda5b17c35bd784  scripts/p1_test_run512_cpu.py
+0e969f85ac025dcceee664f4722af05a4b16ee782e501c30dc955c306037ddac  scripts/p1_run512_analyze.py
+cda388efc2b1766faed42c8bf3b94fddb02387ee6fe5343e016505db6b5fd92b  scripts/p1_run512_test_synthetic.py
+8ec315fd93e3ee0d5bfba3337054132a2d3a4b0e09317f1a91b08662162959d4  data/p1-run512-texts.npz
+ea9f51649d5449d2a7623e75af3be7df7afe97c133db4dd642c5a4fdaa1dc9b4  data/p1-run512-prompts.json
+97cf1ae8de9749b54eed3b8629bdfe5b5df80a46e8b7bda424e7225a5a640803  ../Exp #5 - J-lens tool/results/run 5.8/lens/exp5-lens-average-f16.npy
+90667e7294cc0d8a4d554a5fe97e362c9c25149ba0b2fef3be14287a843856ec  results/run 5.10/13B/lens/p1-run510-13B-J-lens-average-f16.npy
+amendment 1 on 27 December 2026, 17:11:20 (Pacific time)
+3281b2f302b8feb50c0510d918058f2172636243f605567d522d8db21e46ba37  Run 5.12 - amendment 1 (lens files from Drive).md
+1b2ca03b65ceb57ef0c9b12b6d616bf20bb9e1c5ca3143374240b1d1f95992ba  p1_run512_colab (Drive).ipynb
+f682772dde07f405e022a97827798a8d0c7cf224b9e070720bcbeb0cf5b51271  scripts/p1_run512_second.py
+2dc4e7da502697c2ec37ba65a5a99895a828ed155c52973c2cb673969fb61a70  Run 5.12 - amendment 2 (word map for every token).md
+496f34fb917eb6bc0017e63c1f3b72d1e4d6cf091ec9a4975b0a594cb26fc9a3  p1_run512_colab (Drive, map).ipynb
+37919f71de27774e48d03f447b086e00d3275fc1c6f7e64145a0df0393d89752  scripts/p1_make_run512_token_map.py
+4bf8842e8d295a4e603141745bb269f76b202dcbf9e970262c2cb00304234e5f  scripts/p1_run512_token_map_analyze.py

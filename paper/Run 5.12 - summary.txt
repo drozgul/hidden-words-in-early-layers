@@ -1,0 +1,52 @@
+RUN 5.12: WHERE ARE THE SENSORY, WORKSPACE AND MOTOR LAYERS IN OUR TWO MODELS?
+27 December 2026, 21:04 to 21:19 (Colab, A100, 15 minutes; machine deleted at 21:21)
+
+WHAT WE RAN
+Both models (OLMo-2 7B and 13B) read 200 new web texts and our 677 prompts. In every layer, we measured three things with the J-lens:
+1. Sharpness: does the lens clearly favor a few words?
+2. Persistence: does the first word stay the same from one token to the next?
+3. Next word: is the first word already the word that the model writes next?
+The rule, two tests and all guesses were saved before the run.
+Extra test (idea of the investigator): are there meaningful words around the words without meaning on the word map?
+
+RESULTS
+                          7B (32 layers)    13B (40 layers)
+Sensory (early)           0 to 21           0 to 24
+Workspace (middle)        22 to 28          25 to 32
+Motor (late)              29 to 31          33 to 39
+First workspace layer     22 to 22          23 to 25          (95% interval)
+Test 1: begins after our first third (10 / 12)     PASSED     PASSED
+Test 2: begins after our first half (15 / 19)      PASSED     PASSED
+
+- In our first third, the average readout is not sharp (at most 10% and 12% of the maximum). In the same layers, the name shows the hidden word in 63.6% and 57.5% of the prompts. An average over all tokens hides these words.
+- The borders are gradual. The persistence rises much earlier than the sharpness: alone, it would put the beginning in layer 9 (7B) and layer 13 (13B).
+- At the name, the lens is sharper than at other tokens in the 7B model, but less sharp in the 13B model. Sharpness does not show where a hidden word stands.
+- Extra test: no. In the 57 and 113 lists in which all ten words have no meaning, the neighbors on the word map never include the hidden word. Signs such as "..." always have the same neighbors ("the", "and", "for"). The meaningful words stand further down in the same list (63% and 54% of these lists).
+
+GUESSES
+                                        Investigator     Claude              Result
+Workspace of the 13B model              15 to 33         24 to 34            25 to 32
+First third before the workspace?       yes, both        yes, both (95%)     yes, both
+Lens sharper at the name?               yes              yes (75%)           only in the 7B
+Border sharper in the 13B?              yes              not sure (45%)      sharpness yes, persistence no clear difference
+Words around the words without meaning? maybe yes        no (80%)            no on the map, yes in the list
+The end of the workspace (33) was a good guess of the investigator (interval 30 to 33). The guess for the beginning (15) fits the persistence alone (13 to 32), but not the rule with both values.
+
+WHAT WENT WRONG
+- First start at 17:02 stopped by hand: the lens files (3 GB) would have needed one hour from the Mac. They were uploaded to Google Drive by the investigator.
+- At 21:04, the notebook waited only two minutes for the access to the Drive and stopped. The step was started again after the access had been given. Nothing was lost.
+
+WHAT WE CHANGED
+- Amendment 1: lens files from the Drive. Amendment 2: one extra cell for the word map of every token. The rule and the tests were not changed.
+- After the results were seen, we added descriptions only: the persistence alone, and the persistence from log probabilities as in the J-lens paper (the beginning stays in layers 22 and 25).
+
+CHECKS
+Zip file complete (SHA-256 as in Colab); all frozen files unchanged; second program: 16 of 16 comparisons equal; first words at our prompts 98.7% and 98.2% the same as in run 5.10.
+
+FILES
+results/run 5.12/ (data, p1-run512-analysis.txt, p1-run512-tokenmap-analysis.json), figures/Figure S5 (draft v2).png, figures/p1-layer-groups.json, Manuscript v6.23 (Methods and Results "Groups of layers", Table 2, Discussion), Supplementary information v3.17 (sections 20 and 22, Table S24, Figure S5)
+
+ADDED AT 21:58 (it was in the plan, but missing in the first version of this summary)
+Similarity of the lens vectors between the layers (CKA): neighboring layers are always very similar (0.95 or more), the change is gradual. If the layers are divided into two blocks, the second block begins in layer 17 (7B) and layer 20 (13B); two methods give the same borders. Our first third and our first half lie completely in the first block in both models. No separate block of late layers.
+Number of dimensions that hold 90% of the variance of the lens vectors: first third 10 to 19% (7B) and 5 to 17% (13B); workspace 42 to 53% and 42 to 49%.
+Now in supplement 3.18 (section 22, Table S24) and in version 6.24.

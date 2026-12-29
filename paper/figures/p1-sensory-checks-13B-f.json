@@ -1,0 +1,802 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  24
+ ],
+ "result": {
+  "n": 433,
+  "all | as before": {
+   "half, itself": {
+    "hidden": [
+     91.7,
+     87.5,
+     95.1
+    ],
+    "control": [
+     24.7,
+     17.5,
+     30.6
+    ],
+    "minus": [
+     67.1,
+     58.8,
+     76.2
+    ]
+   },
+   "half, planet": {
+    "hidden": [
+     91.5,
+     87.2,
+     94.6
+    ],
+    "control": [
+     60.2,
+     47.3,
+     68.9
+    ],
+    "minus": [
+     31.4,
+     22.3,
+     44.9
+    ]
+   },
+   "half, either": {
+    "hidden": [
+     97.2,
+     95.2,
+     98.8
+    ],
+    "control": [
+     62.9,
+     49.7,
+     71.7
+    ],
+    "minus": [
+     34.6,
+     23.9,
+     51.0
+    ]
+   },
+   "third, itself": {
+    "hidden": [
+     59.1,
+     47.3,
+     69.2
+    ],
+    "control": [
+     3.8,
+     2.1,
+     5.9
+    ],
+    "minus": [
+     55.6,
+     40.5,
+     67.2
+    ]
+   },
+   "third, either": {
+    "hidden": [
+     70.2,
+     60.3,
+     78.9
+    ],
+    "control": [
+     20.3,
+     14.5,
+     27.1
+    ],
+    "minus": [
+     49.8,
+     38.2,
+     58.6
+    ]
+   },
+   "test 7": {
+    "n": 167,
+    "hidden": 85.62874251497006,
+    "others": 30.253540537971674,
+    "difference": [
+     55.4,
+     47.3,
+     63.7
+    ],
+    "first_planet_only_before_the_name": 59,
+    "first_planet_is_the_answer": 16
+   },
+   "not shown itself: planet": {
+    "n": 35,
+    "hidden": [
+     68.6,
+     52.4,
+     82.6
+    ],
+    "control": [
+     56.4,
+     43.4,
+     69.4
+    ],
+    "minus": [
+     12.2,
+     -5.1,
+     30.5
+    ]
+   },
+   "landmark": {
+    "layer": 10,
+    "n_planet": 46,
+    "n_none": 153,
+    "planet": 95.65217391304348,
+    "none": 77.77777777777779,
+    "difference": [
+     17.8743961352657,
+     3.508103915075427,
+     32.46769480519478
+    ]
+   },
+   "shown words per prompt, first half": 625.8521939953811,
+   "at least one control word itself": 80.41958041958041,
+   "at least one control word or planet": 95.57109557109557
+  },
+  "from the name on | as before": {
+   "half, itself": {
+    "hidden": [
+     90.3,
+     85.5,
+     94.2
+    ],
+    "control": [
+     9.9,
+     6.4,
+     13.9
+    ],
+    "minus": [
+     80.8,
+     74.7,
+     86.4
+    ]
+   },
+   "half, planet": {
+    "hidden": [
+     86.4,
+     79.7,
+     91.2
+    ],
+    "control": [
+     32.6,
+     24.7,
+     39.5
+    ],
+    "minus": [
+     53.9,
+     45.7,
+     60.9
+    ]
+   },
+   "half, either": {
+    "hidden": [
+     94.7,
+     91.4,
+     97.2
+    ],
+    "control": [
+     34.0,
+     26.0,
+     40.9
+    ],
+    "minus": [
+     60.9,
+     52.4,
+     70.0
+    ]
+   },
+   "third, itself": {
+    "hidden": [
+     57.7,
+     45.3,
+     68.0
+    ],
+    "control": [
+     2.3,
+     0.8,
+     4.0
+    ],
+    "minus": [
+     55.8,
+     40.4,
+     67.5
+    ]
+   },
+   "third, either": {
+    "hidden": [
+     66.1,
+     54.1,
+     75.5
+    ],
+    "control": [
+     12.2,
+     6.9,
+     17.7
+    ],
+    "minus": [
+     54.0,
+     42.3,
+     62.8
+    ]
+   },
+   "test 7": {
+    "n": 128,
+    "hidden": 85.15625,
+    "others": 25.322420634920633,
+    "difference": [
+     59.8,
+     49.2,
+     71.2
+    ],
+    "first_planet_only_before_the_name": 0,
+    "first_planet_is_the_answer": 12
+   },
+   "not shown itself: planet": {
+    "n": 40,
+    "hidden": [
+     45.0,
+     29.6,
+     59.0
+    ],
+    "control": [
+     21.5,
+     14.8,
+     28.1
+    ],
+    "minus": [
+     23.5,
+     6.8,
+     38.9
+    ]
+   },
+   "landmark": {
+    "layer": 10,
+    "n_planet": 35,
+    "n_none": 171,
+    "planet": 97.14285714285714,
+    "none": 76.0233918128655,
+    "difference": [
+     21.119465329991648,
+     7.9847920972111,
+     34.53624156802849
+    ]
+   },
+   "shown words per prompt, first half": 191.189376443418,
+   "at least one control word itself": 59.44055944055944,
+   "at least one control word or planet": 85.08158508158508
+  },
+  "before the name | as before": {
+   "half, itself": {
+    "hidden": [
+     32.3,
+     25.0,
+     39.7
+    ],
+    "control": [
+     19.0,
+     12.8,
+     24.3
+    ],
+    "minus": [
+     13.2,
+     7.6,
+     21.5
+    ]
+   },
+   "half, planet": {
+    "hidden": [
+     59.8,
+     47.4,
+     69.1
+    ],
+    "control": [
+     50.7,
+     38.1,
+     60.2
+    ],
+    "minus": [
+     8.9,
+     3.0,
+     16.8
+    ]
+   },
+   "half, either": {
+    "hidden": [
+     64.9,
+     52.8,
+     74.1
+    ],
+    "control": [
+     53.9,
+     40.6,
+     63.6
+    ],
+    "minus": [
+     10.9,
+     4.0,
+     20.7
+    ]
+   },
+   "third, itself": {
+    "hidden": [
+     6.7,
+     3.2,
+     12.3
+    ],
+    "control": [
+     1.6,
+     0.6,
+     3.2
+    ],
+    "minus": [
+     5.1,
+     1.7,
+     11.3
+    ]
+   },
+   "third, either": {
+    "hidden": [
+     14.5,
+     8.8,
+     23.9
+    ],
+    "control": [
+     9.2,
+     5.5,
+     14.7
+    ],
+    "minus": [
+     4.8,
+     1.0,
+     11.3
+    ]
+   },
+   "test 7": {
+    "n": 216,
+    "hidden": 34.72222222222222,
+    "others": 15.978652263374485,
+    "difference": [
+     18.7,
+     10.4,
+     29.0
+    ],
+    "first_planet_only_before_the_name": 216,
+    "first_planet_is_the_answer": 12
+   },
+   "not shown itself: planet": {
+    "n": 291,
+    "hidden": [
+     48.1,
+     33.7,
+     59.5
+    ],
+    "control": [
+     47.3,
+     33.6,
+     58.3
+    ],
+    "minus": [
+     0.8,
+     -4.5,
+     6.9
+    ]
+   },
+   "landmark": {
+    "layer": 10,
+    "n_planet": 34,
+    "n_none": 377,
+    "planet": 61.76470588235294,
+    "none": 25.72944297082228,
+    "difference": [
+     36.035262911530666,
+     9.976246565364768,
+     63.18680723634081
+    ]
+   },
+   "shown words per prompt, first half": 481.5704387990762,
+   "at least one control word itself": 72.96037296037296,
+   "at least one control word or planet": 93.00699300699301
+  },
+  "all | without the answer": {
+   "half, itself": {
+    "hidden": [
+     91.7,
+     87.5,
+     95.1
+    ],
+    "control": [
+     24.7,
+     17.5,
+     30.6
+    ],
+    "minus": [
+     67.1,
+     58.8,
+     76.2
+    ]
+   },
+   "half, planet": {
+    "hidden": [
+     90.8,
+     86.1,
+     94.2
+    ],
+    "control": [
+     60.1,
+     47.2,
+     68.8
+    ],
+    "minus": [
+     30.8,
+     22.0,
+     43.8
+    ]
+   },
+   "half, either": {
+    "hidden": [
+     96.8,
+     94.4,
+     98.5
+    ],
+    "control": [
+     62.8,
+     49.7,
+     71.7
+    ],
+    "minus": [
+     34.2,
+     23.7,
+     50.4
+    ]
+   },
+   "third, itself": {
+    "hidden": [
+     59.1,
+     47.3,
+     69.2
+    ],
+    "control": [
+     3.8,
+     2.1,
+     5.9
+    ],
+    "minus": [
+     55.6,
+     40.5,
+     67.2
+    ]
+   },
+   "third, either": {
+    "hidden": [
+     69.7,
+     59.8,
+     78.3
+    ],
+    "control": [
+     20.2,
+     14.5,
+     26.8
+    ],
+    "minus": [
+     49.5,
+     37.9,
+     58.0
+    ]
+   },
+   "test 7": {
+    "n": 160,
+    "hidden": 86.25,
+    "others": 29.9327876984127,
+    "difference": [
+     56.3,
+     48.2,
+     64.5
+    ],
+    "first_planet_only_before_the_name": 54,
+    "first_planet_is_the_answer": 0
+   },
+   "not shown itself: planet": {
+    "n": 35,
+    "hidden": [
+     62.9,
+     47.4,
+     78.1
+    ],
+    "control": [
+     56.2,
+     43.1,
+     69.3
+    ],
+    "minus": [
+     6.7,
+     -8.0,
+     23.9
+    ]
+   },
+   "landmark": {
+    "layer": 10,
+    "n_planet": 44,
+    "n_none": 155,
+    "planet": 95.45454545454545,
+    "none": 78.06451612903226,
+    "difference": [
+     17.3900293255132,
+     2.7420052406875275,
+     31.90209460195299
+    ]
+   },
+   "shown words per prompt, first half": 625.8521939953811,
+   "at least one control word itself": 80.41958041958041,
+   "at least one control word or planet": 95.57109557109557
+  },
+  "all | without the answer and the same three letters": {
+   "half, itself": {
+    "hidden": [
+     91.7,
+     87.5,
+     95.1
+    ],
+    "control": [
+     24.7,
+     17.5,
+     30.6
+    ],
+    "minus": [
+     67.1,
+     58.8,
+     76.2
+    ]
+   },
+   "half, planet": {
+    "hidden": [
+     89.8,
+     85.1,
+     93.3
+    ],
+    "control": [
+     59.9,
+     47.2,
+     68.7
+    ],
+    "minus": [
+     30.0,
+     21.6,
+     42.6
+    ]
+   },
+   "half, either": {
+    "hidden": [
+     96.8,
+     94.4,
+     98.5
+    ],
+    "control": [
+     62.7,
+     49.6,
+     71.6
+    ],
+    "minus": [
+     34.3,
+     23.8,
+     50.5
+    ]
+   },
+   "third, itself": {
+    "hidden": [
+     59.1,
+     47.3,
+     69.2
+    ],
+    "control": [
+     3.8,
+     2.1,
+     5.9
+    ],
+    "minus": [
+     55.6,
+     40.5,
+     67.2
+    ]
+   },
+   "third, either": {
+    "hidden": [
+     68.8,
+     58.9,
+     77.5
+    ],
+    "control": [
+     20.0,
+     14.4,
+     26.7
+    ],
+    "minus": [
+     48.7,
+     37.3,
+     57.1
+    ]
+   },
+   "test 7": {
+    "n": 149,
+    "hidden": 85.23489932885906,
+    "others": 28.577554064131245,
+    "difference": [
+     56.7,
+     49.3,
+     64.1
+    ],
+    "first_planet_only_before_the_name": 54,
+    "first_planet_is_the_answer": 0
+   },
+   "not shown itself: planet": {
+    "n": 35,
+    "hidden": [
+     62.9,
+     47.4,
+     78.1
+    ],
+    "control": [
+     56.2,
+     43.1,
+     69.3
+    ],
+    "minus": [
+     6.7,
+     -8.0,
+     23.9
+    ]
+   },
+   "landmark": {
+    "layer": 10,
+    "n_planet": 41,
+    "n_none": 158,
+    "planet": 95.1219512195122,
+    "none": 78.48101265822784,
+    "difference": [
+     16.640938561284347,
+     1.5146812175607978,
+     31.63297163443496
+    ]
+   },
+   "shown words per prompt, first half": 625.8521939953811,
+   "at least one control word itself": 80.41958041958041,
+   "at least one control word or planet": 95.57109557109557
+  },
+  "from the name on | without the answer and the same three letters": {
+   "half, itself": {
+    "hidden": [
+     90.3,
+     85.5,
+     94.2
+    ],
+    "control": [
+     9.9,
+     6.4,
+     13.9
+    ],
+    "minus": [
+     80.8,
+     74.7,
+     86.4
+    ]
+   },
+   "half, planet": {
+    "hidden": [
+     83.8,
+     76.7,
+     89.3
+    ],
+    "control": [
+     32.1,
+     24.3,
+     38.9
+    ],
+    "minus": [
+     51.8,
+     44.1,
+     58.8
+    ]
+   },
+   "half, either": {
+    "hidden": [
+     94.2,
+     90.7,
+     96.9
+    ],
+    "control": [
+     33.8,
+     25.8,
+     40.7
+    ],
+    "minus": [
+     60.6,
+     52.2,
+     69.6
+    ]
+   },
+   "third, itself": {
+    "hidden": [
+     57.7,
+     45.3,
+     68.0
+    ],
+    "control": [
+     2.3,
+     0.8,
+     4.0
+    ],
+    "minus": [
+     55.8,
+     40.4,
+     67.5
+    ]
+   },
+   "third, either": {
+    "hidden": [
+     65.1,
+     53.4,
+     74.5
+    ],
+    "control": [
+     11.9,
+     6.7,
+     17.4
+    ],
+    "minus": [
+     53.3,
+     41.9,
+     61.9
+    ]
+   },
+   "test 7": {
+    "n": 111,
+    "hidden": 84.68468468468468,
+    "others": 23.21929071929072,
+    "difference": [
+     61.5,
+     51.6,
+     71.4
+    ],
+    "first_planet_only_before_the_name": 0,
+    "first_planet_is_the_answer": 0
+   },
+   "not shown itself: planet": {
+    "n": 40,
+    "hidden": [
+     40.0,
+     26.2,
+     52.9
+    ],
+    "control": [
+     21.2,
+     14.0,
+     28.0
+    ],
+    "minus": [
+     18.8,
+     3.7,
+     32.6
+    ]
+   },
+   "landmark": {
+    "layer": 10,
+    "n_planet": 32,
+    "n_none": 174,
+    "planet": 96.875,
+    "none": 76.4367816091954,
+    "difference": [
+     20.438218390804597,
+     6.650564401788637,
+     34.35917948717945
+    ]
+   },
+   "shown words per prompt, first half": 191.189376443418,
+   "at least one control word itself": 59.44055944055944,
+   "at least one control word or planet": 85.08158508158508
+  }
+ }
+}

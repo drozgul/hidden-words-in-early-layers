@@ -1,0 +1,33 @@
+{
+ "run": "5.12",
+ "inputs_sha256": {
+  "TEXTS": "8ec315fd93e3ee0d5bfba3337054132a2d3a4b0e09317f1a91b08662162959d4",
+  "PROMPTS": "ea9f51649d5449d2a7623e75af3be7df7afe97c133db4dd642c5a4fdaa1dc9b4"
+ },
+ "plan_sha256": "e192016ec2bb425b175e27799e8a6ab19fdcdd2f3c96a5961f37c19c465bae59",
+ "started": "2026-12-28 05:04:28 UTC",
+ "models": {
+  "7B": {
+   "model": "allenai/OLMo-2-1124-7B-Instruct",
+   "blocks": 32,
+   "width": 4096,
+   "texts": 200,
+   "prompts": 677,
+   "minutes": 4.1,
+   "gpu_gb": 17.7
+  },
+  "13B": {
+   "model": "allenai/OLMo-2-1124-13B-Instruct",
+   "blocks": 40,
+   "width": 5120,
+   "texts": 200,
+   "prompts": 677,
+   "minutes": 6.2,
+   "gpu_gb": 31.6
+  }
+ },
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "transformers": "5.24.1",
+ "torch": "2.14.1+cu130",
+ "finished": "2026-12-28 05:19:43 UTC"
+}

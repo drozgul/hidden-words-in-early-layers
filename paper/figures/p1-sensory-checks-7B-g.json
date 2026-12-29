@@ -1,0 +1,117 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "7B": {
+   "countries": {
+    "n": 86,
+    "topics": 6,
+    "hidden": [
+     91.9,
+     85.5,
+     98.7
+    ],
+    "control": [
+     16.8,
+     8.8,
+     23.7
+    ]
+   },
+   "US states": {
+    "n": 11,
+    "topics": 1,
+    "hidden": [
+     90.9
+    ],
+    "control": [
+     7.1
+    ]
+   },
+   "other topics": {
+    "n": 123,
+    "topics": 22,
+    "hidden": [
+     88.6,
+     81.6,
+     95.2
+    ],
+    "control": [
+     9.0,
+     4.6,
+     14.6
+    ]
+   },
+   "all": {
+    "n": 220,
+    "topics": 25,
+    "hidden": [
+     90.0,
+     85.4,
+     94.8
+    ],
+    "control": [
+     12.0,
+     7.2,
+     16.6
+    ]
+   }
+  },
+  "13B": {
+   "countries": {
+    "n": 166,
+    "topics": 6,
+    "hidden": [
+     98.2,
+     96.2,
+     99.5
+    ],
+    "control": [
+     32.6,
+     26.7,
+     39.1
+    ]
+   },
+   "US states": {
+    "n": 41,
+    "topics": 2,
+    "hidden": [
+     87.8
+    ],
+    "control": [
+     36.9
+    ]
+   },
+   "other topics": {
+    "n": 226,
+    "topics": 33,
+    "hidden": [
+     87.6,
+     81.6,
+     92.3
+    ],
+    "control": [
+     16.5,
+     10.0,
+     25.3
+    ]
+   },
+   "all": {
+    "n": 433,
+    "topics": 35,
+    "hidden": [
+     91.7,
+     87.5,
+     95.1
+    ],
+    "control": [
+     24.7,
+     17.5,
+     30.6
+    ]
+   }
+  }
+ }
+}

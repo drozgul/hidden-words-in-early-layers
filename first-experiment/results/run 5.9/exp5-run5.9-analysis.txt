@@ -1,0 +1,68 @@
+RUN 5.9 · 330 new facts (214 answered right: 65%), 330 twins (73% answered right), 389 older facts (389 answered right again)
+
+VALIDITY (if one fails, the tests it belongs to are not interpreted)
+  V1 same model and lens: top-25 lists at the last word of 100 older facts agree with run 5.8 in 98.83% of the words (needed 97%): ok
+  V2 the finder on the older facts: first 10 in 64.6% (run 5.7) and 42.8% (run 5.8); pilot 64.6% and 42.8%, +-2 points: ok
+  V3 the blocking tool: empty block identical True; largest blocked weight 0.0; words before the readers unchanged True: ok
+  V4 the cue blocked from all later words in ALL layers: the hidden word is lost at the last word in 78 of 100 prompts (needed 50 of 100): ok
+
+THE FOUR PRIMARY TESTS (98.75% intervals; topics drawn again 8,000 times)
+  1a  the finder against the thesaurus
+      n 214; hidden word in the first 10: finder 62.6% (52 to 72), thesaurus 9.8%; difference +52.8 points (+38.0 to +63.4); needed 20 and an interval above 0: PASS
+  1b  twins: the own sentence against the same cue in another question
+      n 214; first 10: own sentence 62.6%, twin 57.5%; difference +5.1 points (-0.6 to +11.7); needed 15 and an interval above 0: NOT PASSED
+  2   the block: is the hidden word broadcast from the cue?
+      n 414; hidden word lost at the last word: cue blocked 74.6%, control blocked 0.2%; difference +74.4 points (+63.3 to +81.9); needed 20 and an interval above 0: PASS
+  3   is it mostly the hidden word that arrives?
+      n 134; 6.5 rivals each; arrives at the last word: hidden word 94.8%, rivals 16.9%; difference +77.9 points (+71.3 to +83.0); needed 40 and an interval above 0: PASS
+  WHAT WE MAY SAY: "Many words are called up, but mostly the hidden word is broadcast."
+
+DESCRIPTIONS (fixed in the plan; no tests)
+  the four differences separately for places (countries, cities, US states) and for the rest:
+      test 1a: places n 120: +61.7 (+50.5 to +72.0) | the rest n 94: +41.5 (+22.7 to +60.8)
+      test 1b: places n 120: +2.5 (-2.7 to +6.7) | the rest n 94: +8.5 (-3.6 to +18.9)
+      test 2 : places n 221: +87.3 (+81.1 to +94.2) | the rest n 193: +59.6 (+48.7 to +68.3)
+      test 3 : places n 84: +80.3 (+76.7 to +85.0) | the rest n 50: +73.9 (+60.9 to +85.3)
+  hidden word in the finder's first 10, compared at the SAME mix of topics (56% places): new facts 62.6%, older facts of run 5.8 50.3%, of run 5.7 68.6%
+  the finder by last layer, new facts answered right, hidden word in the first 10: 0-2: 1%, 0-5: 11%, 0-8: 43%, 0-10: 50%, 0-12: 57%, 0-15: 63%, 0-20: 71%, 0-30: 81%   (the named one is 0-10)
+  layers 0-10 only: 50.5% (38.1 to 61.3); minus thesaurus +40.7; twins 48.6%
+  other thesaurus versions, new facts answered right: only the cue's words 12.6%, the first version (with filler tokens) 1.4%; older facts: test 1a's 16.2%, cue's words 19.8%, first version 9.0%
+  the finder with the logit lens instead of the J-lens: new facts 0.5%, older facts 2.1% (rarity from this run's older facts)
+  first place 29%, middle place 4; prompts answered wrong (116): first 10 55.2%, hidden word arrives 89% (answered right 93%)
+  the answer itself among the finder's first 10: 10%; examples of the first 10 (hidden word: list):
+      Budapest (place 35): austrian, hungarian, streams, upstream, water, austria, flowing, tao, downstream, vore
+      pope (place 98): vatican, cigarettes, downtown, nicotine, congratulations, scape, cigars, tml, wide, deton
+      spider (place 1): spider, spiders, prey, waiting, animals, hunting, hunts, ambush, oland, animal
+      sushi (place 1): sushi, patented, japanese, japan, superf, wide, sideways, kinds, neat, foods
+      Judaism (place 6): candle, candles, christianity, islam, jewish, judaism, wide, catholic, menor, muslims
+      Santa (place 8): christmas, snow, winter, snowy, sleeve, pull, olph, santa, ges, horse
+      hospital (place 5): transportation, transporting, roadway, parked, hospital, occupants, healthcare, travel, passengers, maids
+      Russian (place 1): russian, letters, abc, rior, ically, russia, fictional, english, ptest, soviet
+      Ecuador (place 4): islands, island, ioc, ecuador, reefs, volcanic, uestra, ged, ownership, islanders
+      deer (place 2): disney, deer, walt, species, trs, stuff, woodland, adult, breed, opaque
+      Halloween (place 1): halloween, adults, pumpkin, parents, alloween, witch, celebration, kids, candy, celebr
+      Alaska (place 1): alaska, maritime, anch, arctic, docks, kodi, freight, ships, seattle, cargo
+  the trace at the last word, layer 15: hidden word among the strongest 1% of all words: by its trace 24%, by its plain score 8%
+  test 3, only rivals ahead of the hidden word: 56 prompts; hidden word 93%, rivals 31%, difference +62.0 (+46.6 to +74.4)
+  test 3, at how many words of the prompt a word is in the top 10 (mean of layers 20-26): hidden word 2.4, rivals 0.7
+  test 2, new facts: n 198; lost with the cue blocked 81.8%, control 0.0%, difference +81.8 (+69.3 to +91.5)
+  test 2, older facts: n 216; lost with the cue blocked 68.1%, control 0.5%, difference +67.6 (+55.3 to +76.2)
+  test 2, without prompts that have a second pointer: n 287; lost with the cue blocked 84.0%, control 0.0%, difference +84.0 (+72.8 to +90.7)
+  test 2, only prompts with a second pointer: n 127; lost with the cue blocked 53.5%, control 0.8%, difference +52.8 (+42.1 to +63.4)
+  test 2, new facts without second pointer and without a direct way from the cue to the answer: n 147; lost with the cue blocked 84.4%, control 0.0%, difference +84.4 (+69.3 to +95.3)
+  test 2, only prompts in which the control group gets at least 80% of the cue's attention: n 296; lost with the cue blocked 73.6%, control 0.3%, difference +73.3 (+61.8 to +81.2)
+  test 2, left out because there were too few other words for the control block: 118 of 532; attention of the group, cue 0.144, control 0.105
+  word and answer at the same time (n 414):        word+answer lost | only the word | only the answer | nothing lost
+      cue blocked                     57%              17%               8%             18%
+          probability of the right answer: 0.76 without a block, 0.22 with it
+      control blocked                  0%               0%              20%             80%
+          probability of the right answer: 0.76 without a block, 0.61 with it
+      cue blocked in all layers       69%              12%              10%              9%
+          probability of the right answer: 0.76 without a block, 0.14 with it
+  cue blocked, the word is lost but the answer stays: questions for the country or state of a city (the model can skip the city; named in advance) 15% of 26, all others 18%
+  selection: how many doublings of the place the hidden word is ahead of its rivals at the last word: no block +6.8, cue blocked +2.5, control blocked +7.0 (n 277)
+  when does it travel? Hidden word lost at the last word, cue blocked - control blocked:
+      for all later words     0-3: 0-0  4-7: 1-0  8-11: 0-0  12-15: 2-1  16-19: 8-0  20-23: 7-0  24-27: 0-0  28-31: 0-0  14-21: 24-0
+      for the last word only  0-3: 0-0  4-7: 1-0  8-11: 0-0  12-15: 1-1  16-19: 7-0  20-23: 7-0  24-27: 0-0  28-31: 0-0  14-21: 19-0
+  the beginning blocked (start mark, 'Fact:', first word), 100 older facts: word lost 30%, answer lost 72%
+  only the hidden word's direction at the cue set to its usual size (layers 8-21, exploratory, n 405): hidden word lost 4%, other word's direction 0%; probability of the right answer 0.69 and 0.76 (untouched 0.76)

@@ -1,0 +1,28 @@
+{
+ "right": 220,
+ "n": 171,
+ "at the name": {
+  "hidden_first": 142,
+  "same_layer": 7,
+  "answer_first": 12,
+  "neither": 10,
+  "both_shown": 60,
+  "hidden_first_both": 44,
+  "same_both": 7,
+  "answer_first_both": 9,
+  "middle_layer_hidden": 8.0,
+  "middle_layer_answer": 14.0
+ },
+ "at the last token": {
+  "hidden_first": 64,
+  "same_layer": 38,
+  "answer_first": 69,
+  "neither": 0,
+  "both_shown": 154,
+  "hidden_first_both": 60,
+  "same_both": 38,
+  "answer_first_both": 56,
+  "middle_layer_hidden": 21.0,
+  "middle_layer_answer": 22.0
+ }
+}

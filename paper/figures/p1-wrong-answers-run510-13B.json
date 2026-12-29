@@ -1,0 +1,166 @@
+{
+ "right": {
+  "n": 433,
+  "early": [
+   85.0,
+   78.2,
+   90.5
+  ],
+  "arrives": [
+   89.6,
+   84.7,
+   93.4
+  ],
+  "arrives_if_early": [
+   93.5,
+   88.1,
+   96.8
+  ],
+  "first_layer_of_arrival_middle": 24.0,
+  "right_answer_shown_at_the_end": [
+   96.1,
+   92.1,
+   98.7
+  ],
+  "n_with_word_answer": 335,
+  "not_early": 65,
+  "early_but_not_arrived": 24,
+  "early_and_arrived": 344,
+  "not_early_but_arrived": 44
+ },
+ "wrong": {
+  "n": 244,
+  "early": [
+   79.9,
+   72.0,
+   87.0
+  ],
+  "arrives": [
+   68.4,
+   58.3,
+   77.3
+  ],
+  "arrives_if_early": [
+   71.8,
+   61.4,
+   81.3
+  ],
+  "first_layer_of_arrival_middle": 24.0,
+  "right_answer_shown_at_the_end": [
+   85.0,
+   79.4,
+   90.1
+  ],
+  "n_with_word_answer": 220,
+  "not_early": 49,
+  "early_but_not_arrived": 55,
+  "early_and_arrived": 140,
+  "not_early_but_arrived": 27
+ },
+ "alone": {
+  "n": 5,
+  "examples": [
+   [
+    "brain",
+    "head",
+    "brain.\n\nMyth: Alzheimer's disease"
+   ],
+   [
+    "pizza",
+    "Domino's",
+    "Pizza Hut.\n\nFact: Pizza Hut is"
+   ],
+   [
+    "golf",
+    "club",
+    "golf ball.\n\nWhat is the question?"
+   ],
+   [
+    "radio",
+    "volume",
+    "radio.\n\nFact: The thing that people"
+   ],
+   [
+    "queen",
+    "crown",
+    "Queen's hat.\n\nFact: The Queen"
+   ]
+  ]
+ },
+ "wrong: the model wrote the hidden word itself": {
+  "n": 14,
+  "of": 244,
+  "examples": [
+   [
+    "heart",
+    "left",
+    "most common side for heart attacks.\n\nMy"
+   ],
+   [
+    "brain",
+    "head",
+    "brain.\n\nMyth: Alzheimer's disease"
+   ],
+   [
+    "pizza",
+    "Domino's",
+    "Pizza Hut.\n\nFact: Pizza Hut is"
+   ],
+   [
+    "salt",
+    "pepper",
+    "not salt.\n\nFact: The Dead Sea"
+   ],
+   [
+    "tomato",
+    "ketchup",
+    "often tomato-based.\n\nAnswer this questio"
+   ],
+   [
+    "Volkswagen",
+    "Germany",
+    "the same country where the Volkswagen Po"
+   ],
+   [
+    "golf",
+    "club",
+    "golf ball.\n\nWhat is the question?"
+   ],
+   [
+    "radio",
+    "volume",
+    "radio.\n\nFact: The thing that people"
+   ],
+   [
+    "Bible",
+    "Genesis",
+    "the Gutenberg Bible. It was printed in"
+   ],
+   [
+    "gin",
+    "juniper",
+    "same plant that gives gin its name."
+   ],
+   [
+    "Nobel",
+    "Sweden",
+    "home to a Nobel Prize-winning author."
+   ],
+   [
+    "spider",
+    "eight",
+    "double the number of legs of a spider"
+   ],
+   [
+    "balloon",
+    "hot air",
+    "called a balloon.\n\nFact: The Mont"
+   ],
+   [
+    "queen",
+    "crown",
+    "Queen's hat.\n\nFact: The Queen"
+   ]
+  ]
+ }
+}

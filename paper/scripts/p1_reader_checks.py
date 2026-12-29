@@ -1,0 +1,42 @@
+"""
+Paper 1 (27 Dec 2026, description, after the run): checks after the independent reading of manuscript version 4. First prompt of every fact completed correctly.
+  a  words shown per prompt in the first half; prompts with at least one control word (itself / itself or planet)
+  b  tests 1 to 3 with only the tokens FROM THE NAME ON (before the name the model cannot know the hidden word), and with only the tokens BEFORE the name (chance level)
+  c  tests 2 and 3 with stricter planets: the expected answer is no planet; also no word with the same first three letters as the hidden word (Spanish for Spain)
+  d  test 7 with the same variants, and where the first planet stands
+Run it with:  <python> -I scripts/p1_reader_checks.py 7B|13B "<run folder>"       Writes figures/p1-reader-checks-run510-<model>.json.   With "all tokens, planets as before" it must give the frozen results.
+"""
+import json, os, re, sys, types
+import numpy as np
+from tokenizers import Tokenizer
+model, run = sys.argv[1:3]; P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); an = types.ModuleType("an"); an.__file__ = os.path.join(P1, "scripts", "p1_run510_analyze.py"); exec(compile(open(an.__file__, encoding="utf8").read().replace('if __name__ == "__main__":', "if False:"), "an", "exec"), an.__dict__); tk = Tokenizer.from_file(os.path.join(os.path.dirname(P1), "OLMo-2-7B tokenizer", "tokenizer.json")); memo = {}; dec = lambda k: memo.setdefault(k, tk.decode([k]))
+z = {k: v for k, v in np.load(os.path.join(run, f"p1-run510-{model}.npz")).items()}; items = an.load_items(os.path.join(P1, "data", "p1-run510-all.json")); n = int(z["n_layers"]); half, third = n // 2, round(n / 3); forms = [str(f) for f in z["forms"]]; num = {f: i for i, f in enumerate(forms)}; stem = np.array([f[:4] for f in forms]); stem3 = np.array([f[:3] for f in forms]); NN = z["near20"][:, :10]; on = NN[:, 0] >= 0; row = {(str(a), int(c)): i for i, (a, c) in enumerate(zip(z["name"], z["cond"]))}
+R = [x for x in items if (x["name"], 0) in row and z["ok"][row[(x["name"], 0)]] == 1]; H = np.array([num[an.plain(x["hidden"])] for x in R]); T = np.array([x["family"] for x in R]); B = []
+for x, h in zip(R, H):
+    i = row[(x["name"], 0)]; a, b = z["offsets"][i], z["offsets"][i + 1]; ban = np.zeros(len(forms), bool); ban[[num[v] for q in re.findall(r"[A-Za-z]+", x["sentences"][0].lower()) for v in (q, q + "s", q.rstrip("s")) if v in num]] = True; pc = {dec(int(t)).strip().lower() for t in z["token_ids"][a:b]}; ban |= np.isin(stem, [w[:4] for w in pc if w.isalpha() and w in num]); ban[h] = False
+    ans = np.zeros(len(forms), bool); ans[[num[q.lower()] for A in x["answers"] for t in A for q in re.findall(r"[A-Za-z]+", str(t)) if q.lower() in num]] = True; B.append((z["top"][a:b, :, :10], ban, ban | (stem == stem[h]), ans, stem3 == stem3[h], int(np.min(x["cue_tokens"][0]))))
+def measure(tokens, planets):
+    out = np.full((len(R), 2, 6), np.nan); fol, stand, first_ans, SP, any_ = [], [], 0, np.full((len(R), 2), 99), np.full((len(R), 3), np.nan)
+    for i, (L, ban, no, ans, s3, start) in enumerate(B):
+        M = L[start:] if tokens == "from the name on" else L[:start] if tokens == "before the name" else L; src_ok = ~no & on & (~ans if planets != "as before" else True) & (~s3 if planets == "without the answer and the same three letters" else True); h = int(H[i]); ctl = [int(k) for k in H[(T == T[i]) & (H != h)]]
+        for j, top in ((0, half), (3, third)):
+            w = np.unique(M[:, :top]) if len(M) else np.array([], int); w = w[w >= 0]; near = np.unique(NN[w[src_ok[w]]]) if len(w) else w; near = near[near >= 0]; S, P = set(w[~ban[w]].tolist()), set(near[~ban[near]].tolist()); f = lambda k: (k in S, k in P, k in S or k in P); out[i, 0, j:j + 3] = f(h)
+            if ctl: v = np.array([f(k) for k in ctl], float); out[i, 1, j:j + 3] = v.mean(0)
+            if j == 0: any_[i] = (len(w), v[:, 0].max() if ctl else np.nan, v[:, 2].max() if ctl else np.nan)
+        if not len(M): continue
+        sets = [set(u[u >= 0].tolist()) for u in (np.unique(M[:, l]) for l in range(n - 1))]; pl = (NN == h).any(1) & src_ok; sun = next((l for l, s in enumerate(sets) if h in s), 99); hit = next((l for l, s in enumerate(sets[:half]) if any(pl[k] for k in s)), 99)
+        SP[i] = (sun, next((l for l, s in enumerate(sets) if any(pl[k] for k in s)), 99))
+        if hit < min(half, sun):
+            w = min(k for k in sets[hit] if pl[k]); seen = set().union(*sets[:hit + 1]); oth = [int(k) for k in NN[w] if k >= 0 and k != h and not no[k] and int(k) not in seen]; later = set().union(set(), *sets[hit + 1:half])
+            if oth: fol.append((i, float(h in later), float(np.mean([k in later for k in oth])))); at = np.flatnonzero((M[:, hit] == w).any(1)) + (start if tokens == "from the name on" else 0); stand.append(bool((at < start).all())); first_ans += bool(ans[w])
+    q = lambda k: (lambda c: dict(hidden=an.interval(out[:, 0, k], T, 95), control=an.interval(out[c, 1, k], T[c], 95), minus=an.interval((out[:, 0, k] - out[:, 1, k])[c], T[c], 99)))(~np.isnan(out[:, 1, k])); r = {lab: q(k) for k, lab in ((0, "half, itself"), (1, "half, planet"), (2, "half, either"), (3, "third, itself"), (5, "third, either"))}
+    V = np.array(fol); t = T[V[:, 0].astype(int)] if len(V) else None; r["test 7"] = dict(n=len(V), hidden=100 * V[:, 1].mean(), others=100 * V[:, 2].mean(), difference=an.interval(V[:, 1] - V[:, 2], t, 99), first_planet_only_before_the_name=int(sum(stand)), first_planet_is_the_answer=first_ans) if len(V) >= 10 else dict(n=len(V))
+    c = ~np.isnan(out[:, 1, 1]) & (out[:, 0, 0] == 0); r["not shown itself: planet"] = dict(n=int(c.sum()), hidden=an.interval(out[c, 0, 1], T[c], 95), control=an.interval(out[c, 1, 1], T[c], 95), minus=an.interval((out[:, 0, 1] - out[:, 1, 1])[c], T[c], 95))
+    names = sorted(set(T)); at_ = {k: np.flatnonzero(T == k) for k in names}; rng = np.random.default_rng(510); mark = round(8 * n / 32)
+    def two(ix): r_, g_, s_ = SP[ix, 0] > mark, SP[ix, 1] <= mark, SP[ix, 0] < half; return (s_[r_ & g_].mean() if (r_ & g_).any() else np.nan), (s_[r_ & ~g_].mean() if (r_ & ~g_).any() else np.nan)
+    a_, b_ = two(np.arange(len(R))); D_ = [np.subtract(*two(np.concatenate([at_[names[k]] for k in rng.integers(0, len(names), len(names))]))) for _ in range(10000)]; r["landmark"] = dict(layer=mark, n_planet=int(((SP[:, 0] > mark) & (SP[:, 1] <= mark)).sum()), n_none=int(((SP[:, 0] > mark) & (SP[:, 1] > mark)).sum()), planet=100 * a_, none=100 * b_, difference=[100 * (a_ - b_), *(100 * np.nanpercentile(D_, [.5, 99.5])).tolist()])
+    r["shown words per prompt, first half"] = float(np.mean(any_[:, 0])); r["at least one control word itself"] = float(100 * np.nanmean(any_[:, 1])); r["at least one control word or planet"] = float(100 * np.nanmean(any_[:, 2])); return r
+O = {"n": len(R)}; g = lambda d: f"{d['hidden'][0]:.1f} / {d['control'][0]:.1f}, {d['minus'][0]:+.1f} ({d['minus'][1]:+.1f} to {d['minus'][2]:+.1f})"
+for tokens, planets in (("all", "as before"), ("from the name on", "as before"), ("before the name", "as before"), ("all", "without the answer"), ("all", "without the answer and the same three letters"), ("from the name on", "without the answer and the same three letters")):
+    k = f"{tokens} | {planets}"; O[k] = r = measure(tokens, planets); print(f"\n{model}, tokens: {tokens}, planets: {planets} | words shown {r['shown words per prompt, first half']:.0f}, at least one control word itself {r['at least one control word itself']:.1f}%, or planet {r['at least one control word or planet']:.1f}%"); print("  not shown itself:", {a: (np.round(b, 1).tolist() if isinstance(b, list) else b) for a, b in r["not shown itself: planet"].items()}, "| landmark", {a: (np.round(b, 1).tolist() if isinstance(b, (list, float)) else b) for a, b in r["landmark"].items()}); print("  itself, half", g(r["half, itself"]), "| planet, half", g(r["half, planet"]), "\n  either, half", g(r["half, either"]), "| either, third", g(r["third, either"]), "\n  test 7", {a: (round(b, 1) if isinstance(b, float) else b) for a, b in r["test 7"].items()})
+F = json.load(open(os.path.join(run, f"p1-run510-{model}-tests.json")))["main"]; a = O["all | as before"]; assert all(abs(a[k]["minus"][0] - F[k]["minus"][0]) < .051 for k in ("half, itself", "half, planet", "half, either", "third, itself", "third, either")); print("\nall tokens, planets as before = the frozen results: yes"); json.dump(O, open(os.path.join(P1, "figures", f"p1-reader-checks-run510-{model}.json"), "w"), indent=1)

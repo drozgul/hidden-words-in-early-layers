@@ -1,0 +1,22 @@
+{
+ "7B": {
+  "n": 171,
+  "hidden_first": 64,
+  "answer_first": 69,
+  "difference": [
+   -2.9,
+   -17.9,
+   13.4
+  ]
+ },
+ "13B": {
+  "n": 321,
+  "hidden_first": 153,
+  "answer_first": 120,
+  "difference": [
+   10.3,
+   -5.8,
+   23.5
+  ]
+ }
+}

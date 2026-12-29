@@ -1,0 +1,2592 @@
+{
+ "7B": {
+  "center": {
+   "related": 206,
+   "hidden word": {
+    "n": 48,
+    "share": [
+     23.3,
+     15.3,
+     30.1
+    ]
+   },
+   "planet": {
+    "n": 37,
+    "share": [
+     18.0,
+     11.0,
+     25.3
+    ]
+   },
+   "moon": {
+    "n": 12,
+    "share": [
+     5.8,
+     1.8,
+     11.5
+    ]
+   },
+   "satellite": {
+    "n": 109,
+    "share": [
+     52.9,
+     40.8,
+     65.5
+    ]
+   },
+   "satellites_that_are_the_answer": 1,
+   "prompts_with_satellite": 40
+  },
+  "periphery": {
+   "related": 465,
+   "hidden word": {
+    "n": 59,
+    "share": [
+     12.7,
+     9.4,
+     15.9
+    ]
+   },
+   "planet": {
+    "n": 80,
+    "share": [
+     17.2,
+     11.9,
+     22.8
+    ]
+   },
+   "moon": {
+    "n": 61,
+    "share": [
+     13.1,
+     8.9,
+     17.9
+    ]
+   },
+   "satellite": {
+    "n": 265,
+    "share": [
+     57.0,
+     47.5,
+     66.1
+    ]
+   },
+   "satellites_that_are_the_answer": 4,
+   "prompts_with_satellite": 54
+  },
+  "first 40 words": {
+   "related": 518,
+   "hidden word": {
+    "n": 81,
+    "share": [
+     15.6,
+     12.4,
+     18.6
+    ]
+   },
+   "planet": {
+    "n": 89,
+    "share": [
+     17.2,
+     11.8,
+     23.0
+    ]
+   },
+   "moon": {
+    "n": 61,
+    "share": [
+     11.8,
+     8.0,
+     15.9
+    ]
+   },
+   "satellite": {
+    "n": 287,
+    "share": [
+     55.4,
+     45.9,
+     64.6
+    ]
+   },
+   "satellites_that_are_the_answer": 4,
+   "prompts_with_satellite": 55
+  },
+  "examples": [
+   [
+    "Shere Khan",
+    "India",
+    92.5
+   ],
+   [
+    "Mar-a-Lago",
+    "FL",
+    88.5
+   ],
+   [
+    "Erdogan",
+    "Tür",
+    85.0
+   ],
+   [
+    "Klondike",
+    "Yuk",
+    85.0
+   ],
+   [
+    "Shere Khan",
+    "Indian",
+    82.5
+   ],
+   [
+    "Shere Khan",
+    "Bengal",
+    82.5
+   ],
+   [
+    "Red Sox",
+    "baseball",
+    82.5
+   ],
+   [
+    "Angkor Wat",
+    "temple",
+    82.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "volcano",
+    82.5
+   ],
+   [
+    "Notre-Dame",
+    "Catholic",
+    80.0
+   ],
+   [
+    "Angkor Wat",
+    "temples",
+    80.0
+   ],
+   [
+    "bauxite",
+    "ore",
+    77.5
+   ],
+   [
+    "Merlot",
+    "red",
+    77.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "volcanic",
+    77.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "volcan",
+    77.5
+   ],
+   [
+    "Red Sox",
+    "MLB",
+    75.0
+   ],
+   [
+    "Yao Ming",
+    "basketball",
+    75.0
+   ],
+   [
+    "Elon Musk",
+    "hybrid",
+    72.5
+   ],
+   [
+    "Guernica",
+    "art",
+    72.5
+   ],
+   [
+    "Muhammad Yunus",
+    "Nobel",
+    72.5
+   ],
+   [
+    "Sachin Tendulkar",
+    "India",
+    72.5
+   ],
+   [
+    "Gouda",
+    "Dutch",
+    72.5
+   ],
+   [
+    "Kitty Hawk",
+    "Wright",
+    70.0
+   ],
+   [
+    "Novak Djokovic",
+    "tennis",
+    70.0
+   ],
+   [
+    "Miles Davis",
+    "Music",
+    70.0
+   ],
+   [
+    "Notre-Dame",
+    "Paris",
+    70.0
+   ],
+   [
+    "YouTube",
+    "video",
+    70.0
+   ],
+   [
+    "Darfur",
+    "Africa",
+    70.0
+   ],
+   [
+    "Paphos",
+    "island",
+    70.0
+   ],
+   [
+    "Paphos",
+    "Mediterr",
+    70.0
+   ],
+   [
+    "Gareth Bale",
+    "football",
+    70.0
+   ],
+   [
+    "rhinoplasty",
+    "surgery",
+    70.0
+   ],
+   [
+    "bauxite",
+    "mineral",
+    70.0
+   ],
+   [
+    "bauxite",
+    "minerals",
+    70.0
+   ],
+   [
+    "Samuel Colt",
+    "chamber",
+    70.0
+   ],
+   [
+    "Neville Chamberlain",
+    "British",
+    70.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Indian",
+    70.0
+   ],
+   [
+    "Merlot",
+    "Reds",
+    70.0
+   ],
+   [
+    "Oliver Twist",
+    "merry",
+    70.0
+   ],
+   [
+    "Gouda",
+    "Holland",
+    70.0
+   ],
+   [
+    "Eyjafjallajokull",
+    "glacier",
+    70.0
+   ],
+   [
+    "YouTube",
+    "videos",
+    67.5
+   ],
+   [
+    "Darfur",
+    "African",
+    67.5
+   ],
+   [
+    "Darfur",
+    "region",
+    67.5
+   ],
+   [
+    "Kilimanjaro",
+    "mountain",
+    67.5
+   ],
+   [
+    "Paphos",
+    "beach",
+    67.5
+   ],
+   [
+    "Paphos",
+    "beaches",
+    67.5
+   ],
+   [
+    "Mar-a-Lago",
+    "resort",
+    67.5
+   ],
+   [
+    "Guernica",
+    "artworks",
+    67.5
+   ],
+   [
+    "Klondike",
+    "Canada",
+    67.5
+   ],
+   [
+    "Klondike",
+    "Alaska",
+    67.5
+   ],
+   [
+    "Aristotle Onassis",
+    "billionaire",
+    67.5
+   ],
+   [
+    "Neville Chamberlain",
+    "Britain",
+    67.5
+   ],
+   [
+    "John Major",
+    "British",
+    67.5
+   ],
+   [
+    "samba",
+    "Carnival",
+    67.5
+   ],
+   [
+    "Merlot",
+    "-red",
+    67.5
+   ],
+   [
+    "Oliver Twist",
+    "tales",
+    67.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "glaciers",
+    67.5
+   ],
+   [
+    "Mar-a-Lago",
+    "Trump",
+    66.5
+   ],
+   [
+    "Guernica",
+    "Spanish",
+    66.5
+   ],
+   [
+    "bauxite",
+    "mining",
+    66.5
+   ],
+   [
+    "Kitty Hawk",
+    "beach",
+    65.0
+   ],
+   [
+    "Mar-a-Lago",
+    "resorts",
+    65.0
+   ],
+   [
+    "Mar-a-Lago",
+    "-Trump",
+    65.0
+   ],
+   [
+    "Elon Musk",
+    "CEO",
+    65.0
+   ],
+   [
+    "Salma Hayek",
+    "Hola",
+    65.0
+   ],
+   [
+    "Salma Hayek",
+    "Spain",
+    65.0
+   ],
+   [
+    "Neymar",
+    "football",
+    65.0
+   ],
+   [
+    "party balloons",
+    "filled",
+    65.0
+   ],
+   [
+    "party balloons",
+    "fill",
+    65.0
+   ],
+   [
+    "John Major",
+    "Britain",
+    65.0
+   ],
+   [
+    "John Major",
+    "UK",
+    65.0
+   ],
+   [
+    "Merlot",
+    "tasting",
+    65.0
+   ],
+   [
+    "Vesuvius",
+    "Naples",
+    65.0
+   ],
+   [
+    "Klondike",
+    "Canadian",
+    64.0
+   ],
+   [
+    "Simba",
+    "roar",
+    62.5
+   ],
+   [
+    "Miles Davis",
+    "color",
+    62.5
+   ],
+   [
+    "Paphos",
+    "coastal",
+    62.5
+   ],
+   [
+    "Stuart Little",
+    "chew",
+    62.5
+   ],
+   [
+    "Mar-a-Lago",
+    "beach",
+    62.5
+   ],
+   [
+    "Mar-a-Lago",
+    "billionaire",
+    62.5
+   ],
+   [
+    "Mar-a-Lago",
+    "billionaires",
+    62.5
+   ],
+   [
+    "Mar-a-Lago",
+    "Donald",
+    62.5
+   ],
+   [
+    "Elon Musk",
+    "billionaire",
+    62.5
+   ],
+   [
+    "tequila",
+    "liquor",
+    62.5
+   ],
+   [
+    "tequila",
+    "alcoholic",
+    62.5
+   ],
+   [
+    "rhinoplasty",
+    "surgical",
+    62.5
+   ],
+   [
+    "party balloons",
+    "inflatable",
+    62.5
+   ],
+   [
+    "party balloons",
+    "air",
+    62.5
+   ],
+   [
+    "Sachin Tendulkar",
+    "Indians",
+    62.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "mountain",
+    62.5
+   ],
+   [
+    "Vesuvius",
+    "Pompe",
+    62.5
+   ],
+   [
+    "rhinoplasty",
+    "surgeon",
+    61.5
+   ],
+   [
+    "Gareth Bale",
+    "Soccer",
+    61.0
+   ],
+   [
+    "Kitty Hawk",
+    "coast",
+    60.0
+   ],
+   [
+    "minaret",
+    "-Isl",
+    60.0
+   ],
+   [
+    "Shere Khan",
+    "predator",
+    60.0
+   ],
+   [
+    "Darfur",
+    "regions",
+    60.0
+   ],
+   [
+    "Darfur",
+    "-region",
+    60.0
+   ],
+   [
+    "Kilimanjaro",
+    "Mount",
+    60.0
+   ],
+   [
+    "Paphos",
+    "seaside",
+    60.0
+   ],
+   [
+    "Mar-a-Lago",
+    "President",
+    60.0
+   ],
+   [
+    "tequila",
+    "booze",
+    60.0
+   ],
+   [
+    "tequila",
+    "cocktail",
+    60.0
+   ],
+   [
+    "rhinoplasty",
+    "cosmetic",
+    60.0
+   ],
+   [
+    "rhinoplasty",
+    "surgeons",
+    60.0
+   ],
+   [
+    "Samsung",
+    "electronics",
+    60.0
+   ],
+   [
+    "Muhammad Yunus",
+    "credit",
+    60.0
+   ],
+   [
+    "Muhammad Yunus",
+    "micro",
+    60.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Mumbai",
+    60.0
+   ],
+   [
+    "John Major",
+    "Brit",
+    60.0
+   ],
+   [
+    "Angkor Wat",
+    "Hindu",
+    60.0
+   ],
+   [
+    "Angkor Wat",
+    "Southeast",
+    60.0
+   ],
+   [
+    "Merlot",
+    "blend",
+    60.0
+   ],
+   [
+    "Eyjafjallajokull",
+    "mountains",
+    60.0
+   ],
+   [
+    "Swan Lake",
+    "performance",
+    60.0
+   ],
+   [
+    "Simba",
+    "roaring",
+    57.5
+   ],
+   [
+    "Shere Khan",
+    "beast",
+    57.5
+   ],
+   [
+    "Shere Khan",
+    "Forest",
+    57.5
+   ],
+   [
+    "YouTube",
+    "online",
+    57.5
+   ],
+   [
+    "YouTube",
+    "platform",
+    57.5
+   ],
+   [
+    "Kilimanjaro",
+    "summit",
+    57.5
+   ],
+   [
+    "Mar-a-Lago",
+    "luxury",
+    57.5
+   ],
+   [
+    "Elon Musk",
+    "tech",
+    57.5
+   ],
+   [
+    "Elon Musk",
+    "billionaires",
+    57.5
+   ],
+   [
+    "Gareth Bale",
+    "rugby",
+    57.5
+   ],
+   [
+    "Scrat",
+    "paw",
+    57.5
+   ],
+   [
+    "bauxite",
+    "mines",
+    57.5
+   ],
+   [
+    "party balloons",
+    "neon",
+    57.5
+   ],
+   [
+    "party balloons",
+    "aire",
+    57.5
+   ],
+   [
+    "Aristotle Onassis",
+    "yacht",
+    57.5
+   ],
+   [
+    "John Major",
+    "Labour",
+    57.5
+   ],
+   [
+    "samba",
+    "rhythm",
+    57.5
+   ],
+   [
+    "Swan Lake",
+    "Russian",
+    57.5
+   ],
+   [
+    "Simba",
+    "Africa",
+    55.0
+   ],
+   [
+    "minaret",
+    "tower",
+    55.0
+   ],
+   [
+    "Miles Davis",
+    "Blues",
+    55.0
+   ],
+   [
+    "Notre-Dame",
+    "Saint",
+    55.0
+   ],
+   [
+    "Shere Khan",
+    "roar",
+    55.0
+   ],
+   [
+    "Mar-a-Lago",
+    "estate",
+    55.0
+   ],
+   [
+    "Mar-a-Lago",
+    "elite",
+    55.0
+   ],
+   [
+    "Kodak",
+    "Rochester",
+    55.0
+   ],
+   [
+    "Hello Kitty",
+    "mascot",
+    55.0
+   ],
+   [
+    "Gareth Bale",
+    "Tottenham",
+    55.0
+   ],
+   [
+    "rhinoplasty",
+    "remodeling",
+    55.0
+   ],
+   [
+    "Scrat",
+    "claw",
+    55.0
+   ],
+   [
+    "Scrat",
+    "cartoon",
+    55.0
+   ],
+   [
+    "Salma Hayek",
+    "French",
+    55.0
+   ],
+   [
+    "Neville Chamberlain",
+    "England",
+    55.0
+   ],
+   [
+    "Oliver Twist",
+    "London",
+    55.0
+   ],
+   [
+    "Swan Lake",
+    "theatre",
+    55.0
+   ],
+   [
+    "Swan Lake",
+    "theater",
+    55.0
+   ],
+   [
+    "Kitty Hawk",
+    "seaside",
+    52.5
+   ],
+   [
+    "Simba",
+    "Disney",
+    52.5
+   ],
+   [
+    "Simba",
+    "African",
+    52.5
+   ],
+   [
+    "Hiroshima",
+    "bomb",
+    52.5
+   ],
+   [
+    "Notre-Dame",
+    "France",
+    52.5
+   ],
+   [
+    "Shere Khan",
+    "Delhi",
+    52.5
+   ],
+   [
+    "Dubrovnik",
+    "coastline",
+    52.5
+   ],
+   [
+    "Dubrovnik",
+    "Coastal",
+    52.5
+   ],
+   [
+    "Darfur",
+    "tribes",
+    52.5
+   ],
+   [
+    "Yao Ming",
+    "Houston",
+    52.5
+   ],
+   [
+    "Mar-a-Lago",
+    "luxe",
+    52.5
+   ],
+   [
+    "Mar-a-Lago",
+    "estates",
+    52.5
+   ],
+   [
+    "Hello Kitty",
+    "cute",
+    52.5
+   ],
+   [
+    "Gareth Bale",
+    "Sports",
+    52.5
+   ],
+   [
+    "Scrat",
+    "nuts",
+    52.5
+   ],
+   [
+    "Scrat",
+    "cartoons",
+    52.5
+   ],
+   [
+    "Samsung",
+    "Galaxy",
+    52.5
+   ],
+   [
+    "John Major",
+    "England",
+    52.5
+   ],
+   [
+    "Petronas Towers",
+    "tallest",
+    52.5
+   ],
+   [
+    "Oliver Twist",
+    "British",
+    52.5
+   ],
+   [
+    "Oliver Twist",
+    "England",
+    52.5
+   ],
+   [
+    "Gouda",
+    "farmers",
+    52.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "crater",
+    52.5
+   ],
+   [
+    "Vesuvius",
+    "Italy",
+    52.5
+   ],
+   [
+    "Swan Lake",
+    "Russia",
+    52.5
+   ],
+   [
+    "Kitty Hawk",
+    "flight",
+    50.0
+   ],
+   [
+    "Miles Davis",
+    "Artist",
+    50.0
+   ],
+   [
+    "Notre-Dame",
+    "French",
+    50.0
+   ],
+   [
+    "Shere Khan",
+    "Bhar",
+    50.0
+   ],
+   [
+    "Dubrovnik",
+    "seaside",
+    50.0
+   ],
+   [
+    "Dubrovnik",
+    "Mediterr",
+    50.0
+   ],
+   [
+    "Dubrovnik",
+    "medieval",
+    50.0
+   ],
+   [
+    "Alfred",
+    "Penny",
+    50.0
+   ],
+   [
+    "YouTube",
+    "Silicon",
+    50.0
+   ],
+   [
+    "Darfur",
+    "Egyptian",
+    50.0
+   ],
+   [
+    "Kilimanjaro",
+    "trek",
+    50.0
+   ],
+   [
+    "Kilimanjaro",
+    "hiking",
+    50.0
+   ],
+   [
+    "Luis Suarez",
+    "Klopp",
+    50.0
+   ],
+   [
+    "Belem Tower",
+    "architectural",
+    50.0
+   ],
+   [
+    "Belem Tower",
+    "maritime",
+    50.0
+   ],
+   [
+    "Mar-a-Lago",
+    "golf",
+    50.0
+   ],
+   [
+    "Mar-a-Lago",
+    "Presidents",
+    50.0
+   ],
+   [
+    "Elon Musk",
+    "founder",
+    50.0
+   ],
+   [
+    "tequila",
+    "shot",
+    50.0
+   ],
+   [
+    "Kodak",
+    "products",
+    50.0
+   ],
+   [
+    "Scrat",
+    "nut",
+    50.0
+   ],
+   [
+    "Neymar",
+    "FIFA",
+    50.0
+   ],
+   [
+    "Neymar",
+    "Messi",
+    50.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Bombay",
+    50.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "umbai",
+    50.0
+   ],
+   [
+    "John Major",
+    "Sir",
+    50.0
+   ],
+   [
+    "Merlot",
+    "tast",
+    50.0
+   ],
+   [
+    "Oliver Twist",
+    "Britain",
+    50.0
+   ],
+   [
+    "Vesuvius",
+    "Roman",
+    50.0
+   ],
+   [
+    "Swan Lake",
+    "theatrical",
+    50.0
+   ],
+   [
+    "Swan Lake",
+    "princess",
+    50.0
+   ],
+   [
+    "Kitty Hawk",
+    "flying",
+    47.5
+   ],
+   [
+    "Simba",
+    "frica",
+    47.5
+   ],
+   [
+    "Notre-Dame",
+    "medieval",
+    47.5
+   ],
+   [
+    "Dubrovnik",
+    "beaches",
+    47.5
+   ],
+   [
+    "YouTube",
+    "digital",
+    47.5
+   ],
+   [
+    "Red Sox",
+    "America",
+    47.5
+   ],
+   [
+    "Kilimanjaro",
+    "expedition",
+    47.5
+   ],
+   [
+    "Kilimanjaro",
+    "altitude",
+    47.5
+   ],
+   [
+    "Paphos",
+    "harbour",
+    47.5
+   ],
+   [
+    "Belem Tower",
+    "Historic",
+    47.5
+   ],
+   [
+    "Mar-a-Lago",
+    "upscale",
+    47.5
+   ],
+   [
+    "tequila",
+    "bottle",
+    47.5
+   ],
+   [
+    "tequila",
+    "drunk",
+    47.5
+   ],
+   [
+    "tequila",
+    "Native",
+    47.5
+   ],
+   [
+    "Gareth Bale",
+    "UEFA",
+    47.5
+   ],
+   [
+    "bauxite",
+    "limestone",
+    47.5
+   ],
+   [
+    "bauxite",
+    "deposits",
+    47.5
+   ],
+   [
+    "bauxite",
+    "industrial",
+    47.5
+   ],
+   [
+    "Samuel Colt",
+    "manufactured",
+    47.5
+   ],
+   [
+    "Neymar",
+    "Sports",
+    47.5
+   ],
+   [
+    "Neymar",
+    "Barcelona",
+    47.5
+   ],
+   [
+    "Samsung",
+    "cellphone",
+    47.5
+   ],
+   [
+    "Samsung",
+    "brand",
+    47.5
+   ],
+   [
+    "Samsung",
+    "Android",
+    47.5
+   ],
+   [
+    "Samsung",
+    "brands",
+    47.5
+   ],
+   [
+    "Aristotle Onassis",
+    "maritime",
+    47.5
+   ],
+   [
+    "Mohamed Salah",
+    "Jordan",
+    47.5
+   ],
+   [
+    "Rembrandt House",
+    "exhibition",
+    47.5
+   ],
+   [
+    "Rembrandt House",
+    "exhibitions",
+    47.5
+   ],
+   [
+    "Muhammad Yunus",
+    "founder",
+    47.5
+   ],
+   [
+    "Casablanca",
+    "French",
+    47.5
+   ],
+   [
+    "Casablanca",
+    "France",
+    47.5
+   ],
+   [
+    "John Major",
+    ".uk",
+    47.5
+   ],
+   [
+    "samba",
+    "frica",
+    47.5
+   ],
+   [
+    "samba",
+    "culture",
+    47.5
+   ],
+   [
+    "Petronas Towers",
+    "Building",
+    47.5
+   ],
+   [
+    "Swan Lake",
+    "Moscow",
+    47.5
+   ],
+   [
+    "Novak Djokovic",
+    "sports",
+    45.0
+   ],
+   [
+    "Miles Davis",
+    "Aluminum",
+    45.0
+   ],
+   [
+    "Miles Davis",
+    "mute",
+    45.0
+   ],
+   [
+    "Notre-Dame",
+    "Architecture",
+    45.0
+   ],
+   [
+    "the Broncos",
+    "avalanche",
+    45.0
+   ],
+   [
+    "Dubrovnik",
+    "Castle",
+    45.0
+   ],
+   [
+    "Red Sox",
+    "American",
+    45.0
+   ],
+   [
+    "Kilimanjaro",
+    "exped",
+    45.0
+   ],
+   [
+    "Kilimanjaro",
+    "snow",
+    45.0
+   ],
+   [
+    "Menlo Park",
+    "California",
+    45.0
+   ],
+   [
+    "Paphos",
+    "marine",
+    45.0
+   ],
+   [
+    "Paphos",
+    "maritime",
+    45.0
+   ],
+   [
+    "Belem Tower",
+    "architect",
+    45.0
+   ],
+   [
+    "Mar-a-Lago",
+    "yacht",
+    45.0
+   ],
+   [
+    "Elon Musk",
+    "billions",
+    45.0
+   ],
+   [
+    "Elon Musk",
+    "founded",
+    45.0
+   ],
+   [
+    "tequila",
+    "vodka",
+    45.0
+   ],
+   [
+    "Hello Kitty",
+    "plush",
+    45.0
+   ],
+   [
+    "Hello Kitty",
+    "doll",
+    45.0
+   ],
+   [
+    "Hello Kitty",
+    "-san",
+    45.0
+   ],
+   [
+    "Hello Kitty",
+    "dolls",
+    45.0
+   ],
+   [
+    "Gareth Bale",
+    "unicorn",
+    45.0
+   ],
+   [
+    "Gareth Bale",
+    "Madrid",
+    45.0
+   ],
+   [
+    "Gareth Bale",
+    "golf",
+    45.0
+   ],
+   [
+    "Scrat",
+    "bone",
+    45.0
+   ],
+   [
+    "Salma Hayek",
+    "Italian",
+    45.0
+   ],
+   [
+    "Neymar",
+    "Silva",
+    45.0
+   ],
+   [
+    "Neymar",
+    "Jr",
+    45.0
+   ],
+   [
+    "Muhammad Yunus",
+    "award",
+    45.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Rahul",
+    45.0
+   ],
+   [
+    "samba",
+    "cultural",
+    45.0
+   ],
+   [
+    "Petronas Towers",
+    "skyline",
+    45.0
+   ],
+   [
+    "Oliver Twist",
+    "UK",
+    45.0
+   ],
+   [
+    "Gouda",
+    "smoked",
+    45.0
+   ],
+   [
+    "Vesuvius",
+    "Italian",
+    45.0
+   ],
+   [
+    "Vesuvius",
+    "archaeological",
+    45.0
+   ],
+   [
+    "Vesuvius",
+    "cata",
+    45.0
+   ],
+   [
+    "Vesuvius",
+    "Ancient",
+    45.0
+   ]
+  ]
+ },
+ "13B": {
+  "center": {
+   "related": 131,
+   "hidden word": {
+    "n": 46,
+    "share": [
+     35.1,
+     25.3,
+     43.7
+    ]
+   },
+   "planet": {
+    "n": 23,
+    "share": [
+     17.6,
+     10.5,
+     25.0
+    ]
+   },
+   "moon": {
+    "n": 10,
+    "share": [
+     7.6,
+     3.0,
+     14.1
+    ]
+   },
+   "satellite": {
+    "n": 52,
+    "share": [
+     39.7,
+     26.1,
+     53.7
+    ]
+   },
+   "satellites_that_are_the_answer": 1,
+   "prompts_with_satellite": 25
+  },
+  "periphery": {
+   "related": 336,
+   "hidden word": {
+    "n": 59,
+    "share": [
+     17.6,
+     13.9,
+     22.4
+    ]
+   },
+   "planet": {
+    "n": 59,
+    "share": [
+     17.6,
+     12.2,
+     22.5
+    ]
+   },
+   "moon": {
+    "n": 31,
+    "share": [
+     9.2,
+     5.7,
+     13.2
+    ]
+   },
+   "satellite": {
+    "n": 187,
+    "share": [
+     55.7,
+     45.8,
+     64.0
+    ]
+   },
+   "satellites_that_are_the_answer": 4,
+   "prompts_with_satellite": 49
+  },
+  "first 40 words": {
+   "related": 357,
+   "hidden word": {
+    "n": 72,
+    "share": [
+     20.2,
+     16.5,
+     24.6
+    ]
+   },
+   "planet": {
+    "n": 61,
+    "share": [
+     17.1,
+     12.0,
+     21.9
+    ]
+   },
+   "moon": {
+    "n": 31,
+    "share": [
+     8.7,
+     5.4,
+     12.6
+    ]
+   },
+   "satellite": {
+    "n": 193,
+    "share": [
+     54.1,
+     44.4,
+     62.8
+    ]
+   },
+   "satellites_that_are_the_answer": 4,
+   "prompts_with_satellite": 49
+  },
+  "examples": [
+   [
+    "Shere Khan",
+    "India",
+    92.5
+   ],
+   [
+    "Guernica",
+    "artist",
+    85.0
+   ],
+   [
+    "Klondike",
+    "Yuk",
+    85.0
+   ],
+   [
+    "Salma Hayek",
+    "Hispanic",
+    84.0
+   ],
+   [
+    "Shere Khan",
+    "Indian",
+    82.5
+   ],
+   [
+    "Red Sox",
+    "baseball",
+    82.5
+   ],
+   [
+    "Neymar",
+    "Portugal",
+    82.5
+   ],
+   [
+    "samba",
+    "Portugal",
+    82.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "volcano",
+    82.5
+   ],
+   [
+    "the Broncos",
+    "NFL",
+    80.0
+   ],
+   [
+    "Angkor Wat",
+    "temples",
+    80.0
+   ],
+   [
+    "Red Sox",
+    "MLB",
+    75.0
+   ],
+   [
+    "Yao Ming",
+    "basketball",
+    75.0
+   ],
+   [
+    "Stuart Little",
+    "favorite",
+    75.0
+   ],
+   [
+    "Salma Hayek",
+    "Latina",
+    75.0
+   ],
+   [
+    "Eyjafjallajokull",
+    "eruption",
+    75.0
+   ],
+   [
+    "Yao Ming",
+    "NBA",
+    72.5
+   ],
+   [
+    "Guernica",
+    "artwork",
+    72.5
+   ],
+   [
+    "Muhammad Yunus",
+    "Nobel",
+    72.5
+   ],
+   [
+    "Sachin Tendulkar",
+    "India",
+    72.5
+   ],
+   [
+    "Gouda",
+    "Dutch",
+    72.5
+   ],
+   [
+    "Notre-Dame",
+    "Paris",
+    70.0
+   ],
+   [
+    "YouTube",
+    "video",
+    70.0
+   ],
+   [
+    "Darfur",
+    "genocide",
+    70.0
+   ],
+   [
+    "Darfur",
+    "Africa",
+    70.0
+   ],
+   [
+    "Paphos",
+    "island",
+    70.0
+   ],
+   [
+    "tequila",
+    "beverages",
+    70.0
+   ],
+   [
+    "tequila",
+    "mez",
+    70.0
+   ],
+   [
+    "Gareth Bale",
+    "football",
+    70.0
+   ],
+   [
+    "Neville Chamberlain",
+    "British",
+    70.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Indian",
+    70.0
+   ],
+   [
+    "YouTube",
+    "videos",
+    67.5
+   ],
+   [
+    "Darfur",
+    "African",
+    67.5
+   ],
+   [
+    "Darfur",
+    "region",
+    67.5
+   ],
+   [
+    "Red Sox",
+    "Yankees",
+    67.5
+   ],
+   [
+    "Kilimanjaro",
+    "mountain",
+    67.5
+   ],
+   [
+    "Paphos",
+    "beach",
+    67.5
+   ],
+   [
+    "Paphos",
+    "beaches",
+    67.5
+   ],
+   [
+    "Klondike",
+    "Alaska",
+    67.5
+   ],
+   [
+    "Klondike",
+    "Canada",
+    67.5
+   ],
+   [
+    "Aristotle Onassis",
+    "billionaire",
+    67.5
+   ],
+   [
+    "Neville Chamberlain",
+    "Britain",
+    67.5
+   ],
+   [
+    "John Major",
+    "British",
+    67.5
+   ],
+   [
+    "Mar-a-Lago",
+    "Trump",
+    66.5
+   ],
+   [
+    "Salma Hayek",
+    "Latinos",
+    66.5
+   ],
+   [
+    "Lee Harvey Oswald",
+    "murdered",
+    65.0
+   ],
+   [
+    "Mar-a-Lago",
+    "-Trump",
+    65.0
+   ],
+   [
+    "Elon Musk",
+    "CEO",
+    65.0
+   ],
+   [
+    "tequila",
+    "alcohol",
+    65.0
+   ],
+   [
+    "Neymar",
+    "football",
+    65.0
+   ],
+   [
+    "party balloons",
+    "inflated",
+    65.0
+   ],
+   [
+    "John Major",
+    "Britain",
+    65.0
+   ],
+   [
+    "John Major",
+    "UK",
+    65.0
+   ],
+   [
+    "samba",
+    "São",
+    65.0
+   ],
+   [
+    "Klondike",
+    "Canadian",
+    64.0
+   ],
+   [
+    "Mar-a-Lago",
+    "billionaire",
+    62.5
+   ],
+   [
+    "Elon Musk",
+    "billionaire",
+    62.5
+   ],
+   [
+    "Hello Kitty",
+    "anime",
+    62.5
+   ],
+   [
+    "Neymar",
+    "soccer",
+    62.5
+   ],
+   [
+    "Sachin Tendulkar",
+    "Indians",
+    62.5
+   ],
+   [
+    "Vesuvius",
+    "Pompe",
+    62.5
+   ],
+   [
+    "Vesuvius",
+    "earthquake",
+    62.5
+   ],
+   [
+    "Vesuvius",
+    "earthquakes",
+    62.5
+   ],
+   [
+    "Gareth Bale",
+    "Soccer",
+    61.0
+   ],
+   [
+    "Alfred",
+    "billionaire",
+    60.0
+   ],
+   [
+    "Paphos",
+    "seaside",
+    60.0
+   ],
+   [
+    "Paphos",
+    "sea",
+    60.0
+   ],
+   [
+    "Mar-a-Lago",
+    "President",
+    60.0
+   ],
+   [
+    "Guernica",
+    "depicts",
+    60.0
+   ],
+   [
+    "tequila",
+    "booze",
+    60.0
+   ],
+   [
+    "tequila",
+    "drank",
+    60.0
+   ],
+   [
+    "Gareth Bale",
+    "UK",
+    60.0
+   ],
+   [
+    "Muhammad Yunus",
+    "credit",
+    60.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Mumbai",
+    60.0
+   ],
+   [
+    "the Broncos",
+    "AFC",
+    57.5
+   ],
+   [
+    "YouTube",
+    "online",
+    57.5
+   ],
+   [
+    "Kilimanjaro",
+    "summit",
+    57.5
+   ],
+   [
+    "Belem Tower",
+    "UNESCO",
+    57.5
+   ],
+   [
+    "Mar-a-Lago",
+    "presidential",
+    57.5
+   ],
+   [
+    "Mar-a-Lago",
+    "mansion",
+    57.5
+   ],
+   [
+    "Elon Musk",
+    "billionaires",
+    57.5
+   ],
+   [
+    "Gareth Bale",
+    "rugby",
+    57.5
+   ],
+   [
+    "Scrat",
+    "paw",
+    57.5
+   ],
+   [
+    "Salma Hayek",
+    "Hollywood",
+    57.5
+   ],
+   [
+    "Neville Chamberlain",
+    "political",
+    57.5
+   ],
+   [
+    "Muhammad Yunus",
+    "poverty",
+    57.5
+   ],
+   [
+    "Swan Lake",
+    "Russian",
+    57.5
+   ],
+   [
+    "Kitty Hawk",
+    "Coastal",
+    55.0
+   ],
+   [
+    "minaret",
+    "tower",
+    55.0
+   ],
+   [
+    "Darfur",
+    "militias",
+    55.0
+   ],
+   [
+    "Darfur",
+    "militia",
+    55.0
+   ],
+   [
+    "Luis Suarez",
+    "Barcelona",
+    55.0
+   ],
+   [
+    "Guernica",
+    "bomb",
+    55.0
+   ],
+   [
+    "Guernica",
+    "bombed",
+    55.0
+   ],
+   [
+    "Hello Kitty",
+    "mascot",
+    55.0
+   ],
+   [
+    "Gareth Bale",
+    "Premiership",
+    55.0
+   ],
+   [
+    "Gareth Bale",
+    "Tottenham",
+    55.0
+   ],
+   [
+    "Scrat",
+    "cartoon",
+    55.0
+   ],
+   [
+    "Scrat",
+    "claw",
+    55.0
+   ],
+   [
+    "Scrat",
+    "claws",
+    55.0
+   ],
+   [
+    "Klondike",
+    "Canadians",
+    55.0
+   ],
+   [
+    "Neville Chamberlain",
+    "England",
+    55.0
+   ],
+   [
+    "Simba",
+    "jungle",
+    52.5
+   ],
+   [
+    "Simba",
+    "safari",
+    52.5
+   ],
+   [
+    "Simba",
+    "Disney",
+    52.5
+   ],
+   [
+    "Simba",
+    "african",
+    52.5
+   ],
+   [
+    "Hiroshima",
+    "bomb",
+    52.5
+   ],
+   [
+    "Notre-Dame",
+    "France",
+    52.5
+   ],
+   [
+    "Dubrovnik",
+    "coastline",
+    52.5
+   ],
+   [
+    "Dubrovnik",
+    "coastal",
+    52.5
+   ],
+   [
+    "Dubrovnik",
+    "Mediterranean",
+    52.5
+   ],
+   [
+    "Darfur",
+    "milit",
+    52.5
+   ],
+   [
+    "Yao Ming",
+    "sport",
+    52.5
+   ],
+   [
+    "Guernica",
+    "Franco",
+    52.5
+   ],
+   [
+    "tequila",
+    "Latina",
+    52.5
+   ],
+   [
+    "Hello Kitty",
+    "cute",
+    52.5
+   ],
+   [
+    "Gareth Bale",
+    "Sports",
+    52.5
+   ],
+   [
+    "Gareth Bale",
+    "sport",
+    52.5
+   ],
+   [
+    "Samsung",
+    "Galaxy",
+    52.5
+   ],
+   [
+    "Samsung",
+    "headquartered",
+    52.5
+   ],
+   [
+    "John Major",
+    "England",
+    52.5
+   ],
+   [
+    "Gouda",
+    "calf",
+    52.5
+   ],
+   [
+    "Vesuvius",
+    "Italy",
+    52.5
+   ],
+   [
+    "Kitty Hawk",
+    "Flight",
+    50.0
+   ],
+   [
+    "minaret",
+    "Arabic",
+    50.0
+   ],
+   [
+    "Hiroshima",
+    "destroyed",
+    50.0
+   ],
+   [
+    "Notre-Dame",
+    "French",
+    50.0
+   ],
+   [
+    "Dubrovnik",
+    "seaside",
+    50.0
+   ],
+   [
+    "Dubrovnik",
+    "medieval",
+    50.0
+   ],
+   [
+    "Alfred",
+    "billionaires",
+    50.0
+   ],
+   [
+    "Kilimanjaro",
+    "trek",
+    50.0
+   ],
+   [
+    "Luis Suarez",
+    "FIFA",
+    50.0
+   ],
+   [
+    "Yao Ming",
+    "superstar",
+    50.0
+   ],
+   [
+    "Kodak",
+    "selling",
+    50.0
+   ],
+   [
+    "Gareth Bale",
+    "FIFA",
+    50.0
+   ],
+   [
+    "Salma Hayek",
+    "movie",
+    50.0
+   ],
+   [
+    "Neymar",
+    "FIFA",
+    50.0
+   ],
+   [
+    "Neymar",
+    "Messi",
+    50.0
+   ],
+   [
+    "Neville Chamberlain",
+    "Hitler",
+    50.0
+   ],
+   [
+    "Muhammad Yunus",
+    "entrepreneurial",
+    50.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Bombay",
+    50.0
+   ],
+   [
+    "samba",
+    "salsa",
+    50.0
+   ],
+   [
+    "samba",
+    "French",
+    50.0
+   ],
+   [
+    "Eyjafjallajokull",
+    "seismic",
+    50.0
+   ],
+   [
+    "Dubrovnik",
+    "UNESCO",
+    47.5
+   ],
+   [
+    "Alfred",
+    "father",
+    47.5
+   ],
+   [
+    "King Midas",
+    "jewel",
+    47.5
+   ],
+   [
+    "Red Sox",
+    "America",
+    47.5
+   ],
+   [
+    "Paphos",
+    "harbour",
+    47.5
+   ],
+   [
+    "Paphos",
+    "Isl",
+    47.5
+   ],
+   [
+    "Stuart Little",
+    "movie",
+    47.5
+   ],
+   [
+    "Elon Musk",
+    "Billion",
+    47.5
+   ],
+   [
+    "tequila",
+    "drunk",
+    47.5
+   ],
+   [
+    "tequila",
+    "salsa",
+    47.5
+   ],
+   [
+    "Gareth Bale",
+    "UEFA",
+    47.5
+   ],
+   [
+    "bauxite",
+    "industrial",
+    47.5
+   ],
+   [
+    "Neymar",
+    "Barcelona",
+    47.5
+   ],
+   [
+    "Neymar",
+    "Ronaldo",
+    47.5
+   ],
+   [
+    "Rembrandt House",
+    "exhibitions",
+    47.5
+   ],
+   [
+    "Muhammad Yunus",
+    "founder",
+    47.5
+   ],
+   [
+    "Casablanca",
+    "French",
+    47.5
+   ],
+   [
+    "Casablanca",
+    "France",
+    47.5
+   ],
+   [
+    "Eyjafjallajokull",
+    "earthquake",
+    47.5
+   ],
+   [
+    "Swan Lake",
+    "Moscow",
+    47.5
+   ],
+   [
+    "Notre-Dame",
+    "Franç",
+    45.0
+   ],
+   [
+    "the Broncos",
+    "ESPN",
+    45.0
+   ],
+   [
+    "King Midas",
+    "royalty",
+    45.0
+   ],
+   [
+    "YouTube",
+    "playback",
+    45.0
+   ],
+   [
+    "Menlo Park",
+    "California",
+    45.0
+   ],
+   [
+    "Luis Suarez",
+    "kick",
+    45.0
+   ],
+   [
+    "Yao Ming",
+    "rookie",
+    45.0
+   ],
+   [
+    "Elon Musk",
+    "millionaire",
+    45.0
+   ],
+   [
+    "tequila",
+    "vodka",
+    45.0
+   ],
+   [
+    "tequila",
+    "blanco",
+    45.0
+   ],
+   [
+    "Hello Kitty",
+    "dolls",
+    45.0
+   ],
+   [
+    "Hello Kitty",
+    "doll",
+    45.0
+   ],
+   [
+    "Hello Kitty",
+    "plush",
+    45.0
+   ],
+   [
+    "Salma Hayek",
+    "celebrity",
+    45.0
+   ],
+   [
+    "Neville Chamberlain",
+    "politically",
+    45.0
+   ],
+   [
+    "Neville Chamberlain",
+    "Thatcher",
+    45.0
+   ],
+   [
+    "Muhammad Yunus",
+    "NGOs",
+    45.0
+   ],
+   [
+    "Muhammad Yunus",
+    "NGO",
+    45.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Pakistan",
+    45.0
+   ],
+   [
+    "Sachin Tendulkar",
+    "Rahul",
+    45.0
+   ],
+   [
+    "Petronas Towers",
+    "skyline",
+    45.0
+   ],
+   [
+    "Vesuvius",
+    "ancient",
+    45.0
+   ],
+   [
+    "Vesuvius",
+    "cata",
+    45.0
+   ],
+   [
+    "Vesuvius",
+    "Italian",
+    45.0
+   ],
+   [
+    "Swan Lake",
+    "orchestra",
+    45.0
+   ]
+  ]
+ }
+}

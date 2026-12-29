@@ -1,0 +1,389 @@
+0|Istanbul
+1|Dhaka
+2|Petronas Towers
+3|taekwondo and K-pop
+4|Genghis Khan
+5|largest landlocked country in the world
+6|Angkor Wat
+7|Formosa
+8|Tehran
+9|Babylon
+10|Knesset
+11|Beirut
+12|Damascus
+13|Petra
+14|Taliban
+15|Saddam Hussein invaded in 1990
+16|Chernobyl
+17|Transylvania
+18|goulash
+19|Dubrovnik
+20|Novak Djokovic
+21|Cardiff
+22|southernmost of the three Baltic states
+23|Monte Carlo casino
+24|Haile Selassie
+25|Harare
+26|large island off the east coast of Africa
+27|Khartoum
+28|Muammar Gaddafi
+29|Arab Spring began
+30|Kigali
+31|Luanda
+32|Timbuktu
+33|Kinshasa
+34|Simón Bolívar
+35|Quito
+36|won the first football World Cup in 1930
+37|Port-au-Prince
+38|Tikal, in the country whose currency is the quetzal
+39|capital city of Japan
+40|capital city of Germany
+41|capital city of Spain
+42|capital of Catalonia
+43|capital city of Russia
+44|hosted the 2008 Olympics
+45|CN Tower
+46|Michelangelo's David
+47|capital city of Austria
+48|capital city of Ireland
+49|capital city of the Netherlands
+50|capital city of the Czech Republic
+51|holy to three faiths
+52|Bombay
+53|World Health Organization
+54|Bund and the Oriental Pearl Tower
+55|largest city in Quebec
+56|carnival and Copacabana beach
+57|capital city of Cuba
+58|pizza was invented
+59|fashion week
+60|capital of Bavaria
+61|oldest university in England
+62|Declaration of Independence was signed
+63|largest city in Texas
+64|South Beach
+65|capital city of Colorado
+66|capital city of Georgia
+67|largest city in Nevada
+68|Walt Disney World
+69|Big Sky Country
+70|Land of 10,000 Lakes
+71|Madison
+72|Chicago
+73|New Orleans
+74|Derby of the US state known for bourbon
+75|potatoes
+76|Des Moines
+77|northeasternmost US state
+78|Montpelier
+79|Battle of Gettysburg
+80|Hoosiers
+81|Annapolis
+82|Omaha
+83|Gateway Arch
+84|hump of the animal called the ship of the desert
+85|playful animal that swings from tree to tree
+86|sly wild animal with a bushy red tail
+87|giant reptiles such as Tyrannosaurus
+88|sea reptile that crawls onto beaches to lay its eggs
+89|clever sea mammal in the TV series Flipper
+90|tiny insect that lives in colonies and comes to picnics
+91|wise bird that hoots
+92|honking farm bird in the fable
+93|clever bird that farmers try to scare away from their fields
+94|white grain grown in flooded fields
+95|vegetable used for fries
+96|round citrus fruit squeezed for breakfast juice
+97|strong-smelling bulb used in Italian cooking
+98|nut that grows underground
+99|small fruit with its seeds on the outside
+100|sweet brown bars sold by Hershey
+101|baked food sold in loaves
+102|hens lay
+103|sweet white crystals put in coffee
+104|white crystals kept in a shaker next to the pepper
+105|metal with the symbol Ni
+106|yellow element found near volcanoes
+107|soft plant fiber used to make T-shirts
+108|material of boots and belts
+109|discovered gravity
+110|inventor from Menlo Park
+111|Viennese doctor who wrote The Interpretation of Dreams
+112|Scottish doctor who noticed mold in a dish in 1928
+113|first man on the Moon
+114|founding father who studied lightning
+115|promised blood, toil, tears and sweat
+116|walked to the sea in the Salt March
+117|spent 27 years in prison before he became president
+118|promised a Moon landing
+119|New Deal
+120|first Black president of the United States
+121|first US Treasury Secretary
+122|student of Plato
+123|led the Israelites out of Egypt
+124|Siddhartha Gautama
+125|holy book of Muslims
+126|holy month in which people fast from dawn to sunset
+127|head of the Catholic Church
+128|Guernica
+129|blind poet of ancient Greece
+130|The Hobbit
+131|Oliver Twist
+132|King of Rock and Roll
+133|member of the Beatles who wrote Imagine
+134|Just Do It
+135|Corolla and the Prius
+136|Italian maker of red sports cars
+137|coffee chain with a mermaid on its logo
+138|invented the Walkman
+139|747
+140|Sam Walton
+141|toy bricks with studs made by a Danish company
+142|largest organ inside the body
+143|covers the whole body
+144|hard parts of the skeleton
+145|pink muscle inside the mouth
+146|column that runs down the back
+147|bony case of the head
+148|tissue that moves the body
+149|emptied at the toilet
+150|people with type 1 diabetes must inject
+151|disease that makes them wheeze
+152|tropical disease treated with quinine
+153|tumor grows and spreads
+154|beer and wine
+155|New Zealand All Blacks
+156|ball is spiked over a net
+157|Michael Phelps
+158|racing down snowy mountains
+159|royal flush beats everything
+160|long race named after a Greek battle
+161|tennis tournament held in London
+162|Verdi and Puccini
+163|Louis Armstrong and Jelly Roll Morton
+164|icy object named after Edmond Halley
+165|shakes the ground
+166|highest mountain in the world
+167|crosses Switzerland and Austria
+168|coldest continent
+169|sea ice around the North Pole
+170|New Orleans in 2005
+171|loud rumble in a storm
+172|season after summer
+173|new day begins
+174|sun is at its highest
+175|one sixtieth of an hour
+176|day for lovers in February
+177|solid shape of a die
+178|color of coal
+179|machine on an office desk
+180|talking over long distances
+181|screen in the living room
+182|device that takes photos
+183|wireless device that plays AM and FM stations
+184|looking at the stars
+185|measures fever
+186|helps hikers find their way
+187|people see their own face
+188|tool that writes and can be erased
+189|moved by pedaling
+190|first flying machine with an engine
+191|aircraft that can hover in the air
+192|vessel that travels under the sea
+193|famous building for criminals
+194|stone home of a medieval lord
+195|huge stone tombs of Giza
+196|quiet building with many shelves
+197|man who wears the crown of a country
+198|doctor with a small drill
+199|birth that can be identical or fraternal
+200|king of the Greek gods
+201|Norse god of thunder
+202|strongest hero of Greek myth
+203|boy wizard with a scar on his forehead
+204|detective of 221B Baker Street
+205|Bruce Wayne
+206|Clark Kent
+207|species change over time
+208|north and a south pole
+209|landlocked country between Thailand and Vietnam
+210|Yerevan
+211|Baku
+212|Hindu temples, rice terraces and surf beaches
+213|Muscat
+214|Lake Bled
+215|Riga
+216|Alexander Lukashenko
+217|Mostar
+218|Spanish region that held a vote on independence in 2017
+219|Idi Amin
+220|Lusaka
+221|Yaoundé
+222|Tegucigalpa
+223|Managua
+224|Montreal
+225|Edmonton
+226|sea between Florida and Venezuela
+227|Aspen
+228|Las Vegas
+229|Memphis
+230|Bill Clinton
+231|Texas city where President Kennedy was shot
+232|hottest large city in the country
+233|LeBron James led to the basketball title in 2016
+234|Johns Hopkins University
+235|Louisiana city famous for Mardi Gras
+236|Wall Street
+237|Albert Einstein lived from 1933 until his death
+238|European Commission
+239|Tagus River meets the Atlantic
+240|English city with the clubs United and City
+241|port city on the Elbe where the Beatles played before they were famous
+242|capital city of Hungary
+243|capital city of South Korea
+244|capital city of Iraq
+245|largest city in West Africa
+246|Rideau Canal
+247|European Central Bank
+248|World Expo in 2025
+249|Sky Tower and its many sailing boats
+250|second-largest city in Portugal
+251|King Priam
+252|flows past Windsor Castle and Oxford
+253|sky turns dark in the middle of the day
+254|daily rise and fall of the sea
+255|end of the day
+256|beginning of the day
+257|gas layer high above the Earth
+258|businessman who became US president in 2017
+259|became US president in 2021
+260|US president of the 1980s
+261|US president who was born in Plains, Georgia
+262|US president from 1913 to 1921
+263|queen who gave her name to the years from 1837 to 1901
+264|British queen who died in 2022
+265|bearded revolutionary who took power in 1959
+266|father of the Jewish people
+267|first man in the Bible
+268|first woman in the Bible
+269|shepherd boy who became king of Israel
+270|prophet of Islam
+271|monk who wrote the 95 theses against the Pope
+272|followers pray in a mosque
+273|religion of the Torah
+274|followers of Jesus
+275|The Picture of Dorian Gray
+276|Divine Comedy
+277|The Ring of the Nibelung
+278|Blowin' in the Wind
+279|floated like a butterfly and stung like a bee
+280|CR7
+281|Iron Mike
+282|won 23 Olympic gold medals
+283|introduced the moving assembly line
+284|SpaceX
+285|Jesse Eisenberg played in a film
+286|Elsa and Anna
+287|moon Pandora
+288|cartoon family from Springfield
+289|video game hero with the red cap and the mustache
+290|Hyrule
+291|most famous fashion doll
+292|giant radioactive lizard of the movies
+293|girl follows into Wonderland
+294|Star Wars villain in the black helmet
+295|young man who loved Juliet
+296|girl whom Romeo loved
+297|Sylvester Stallone who runs up the steps in Philadelphia
+298|Bruce Banner turns when he becomes the angry Marvel giant
+299|British agent 007
+300|legendary king of the Round Table
+301|outlaw of Sherwood Forest who stole from the rich
+302|Civic and the Accord
+303|Wolfsburg
+304|911 sports car
+305|Ingolstadt
+306|car maker that invented the modern seat belt
+307|Elantra and the Tucson
+308|Leaf and the Altima
+309|computer company that built Watson
+310|nearly unbreakable 3310 phone
+311|largest music streaming service
+312|German rival of Nike and Puma
+313|first theme park that Walt opened, in 1955
+314|invented the PDF
+315|kitchen tool used for cutting
+316|small metal object on a ring in people's pockets
+317|tool with two blades and two finger holes
+318|thin metal tool for sewing
+319|thin paper tube that causes lung cancer
+320|king's head
+321|cloth that Americans raise on the Fourth of July
+322|hard shell worn by motorcyclists
+323|seat that is flushed
+324|blows the small loud instrument
+325|carries them between floors
+326|baked clay blocks used to build houses
+327|long knitted cloth worn in winter
+328|false covering worn by bald people
+329|fight on land for their country
+330|brings the food to the tables
+331|takes the pictures at a wedding
+332|funny man in the circus
+333|minaret
+334|rabbi leads the prayers
+335|building where people have an account
+336|gland shaped like a butterfly in the neck
+337|virus that causes a deadly bleeding fever
+338|disease of which Freddie Mercury died
+339|disease that makes Michael J. Fox shake
+340|blood clot causes sudden weakness on one side of the body
+341|attacks with nausea and flashing lights
+342|fatty substance that can clog arteries
+343|tiny living things that cause strep throat
+344|thin layer of cells that senses light
+345|carries our genes
+346|body part between the head and the shoulders
+347|hair that men shave off
+348|drops that fall when people cry
+349|penne, lasagna and ravioli
+350|small rolls of rice and raw fish
+351|spicy yellow sauce eaten with rice and naan
+352|round sandwich sold by McDonald's
+353|white block eaten by many vegetarians in Asia
+354|sour, creamy food with live cultures
+355|cheddar, brie and gouda
+356|strong drink of the pirates
+357|white powder used for baking bread
+358|pink meat on a Hawaiian pizza
+359|strips of meat eaten with eggs at breakfast
+360|crunchy food in the breakfast bowl
+361|small round fruit on top of an ice cream sundae
+362|green fruit with a big stone
+363|vegetable that rabbits are said to love
+364|curved fruit that monkeys love
+365|young pet that chews shoes
+366|sea animal with two large claws that is boiled alive
+367|gray bird of the city squares
+368|rock that miners dig and burn in power stations
+369|white gem of many necklaces
+370|fibers that were once used to insulate buildings
+371|say goodbye to the dead
+372|temperature scale used in the United States
+373|short American units of length
+374|unit of weight that is a little less than half a kilogram
+375|comes after 999,999
+376|money unit of the United States
+377|runs from A to Z
+378|dead language used for the scientific names of plants and animals
+379|language of the Old Testament
+380|language of the Quran
+381|rule of the people
+382|too much money in an economy
+383|American sport with touchdowns and quarterbacks
+384|large pieces of cloth on a mast
+385|white suits and wire masks
+386|huge instrument with pipes, keys and pedals
+387|music with spoken rhymes over beats
+388|large group of violins, horns and drums

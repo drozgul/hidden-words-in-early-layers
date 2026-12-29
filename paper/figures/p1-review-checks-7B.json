@@ -1,0 +1,109 @@
+{
+ "n": 220,
+ "half": {
+  "control words as in the paper": [
+   6.3,
+   3.4,
+   10.1
+  ],
+  "b: control words that stand in the prompt, share": 0.07,
+  "b: control words without them": [
+   6.3,
+   3.4,
+   10.1
+  ],
+  "b: difference without them, 99%": [
+   70.9,
+   60.0,
+   80.1
+  ],
+  "a: hidden words": 195,
+  "a: shown in own prompts": [
+   75.6,
+   66.4,
+   84.3
+  ],
+  "a: shown in other prompts of the topic": [
+   6.5,
+   3.3,
+   10.6
+  ],
+  "a: difference, 99%": [
+   69.2,
+   58.1,
+   79.3
+  ],
+  "a: words shown more often in their own prompts": 76.4,
+  "a: less often": 2.1,
+  "c: a random word of the map": 1.54,
+  "d: hidden word close to a word of the prompt": 67,
+  "d: hidden word shown, the others": [
+   74.5,
+   63.7,
+   83.8
+  ],
+  "d: control": [
+   5.5,
+   3.0,
+   9.0
+  ],
+  "e: hidden word stands higher than a control word": [
+   92.4,
+   89.2,
+   95.0
+  ]
+ },
+ "third": {
+  "control words as in the paper": [
+   3.1,
+   1.6,
+   4.9
+  ],
+  "b: control words that stand in the prompt, share": 0.07,
+  "b: control words without them": [
+   3.1,
+   1.6,
+   4.9
+  ],
+  "b: difference without them, 99%": [
+   62.2,
+   49.7,
+   73.1
+  ],
+  "a: hidden words": 195,
+  "a: shown in own prompts": [
+   63.9,
+   54.0,
+   73.3
+  ],
+  "a: shown in other prompts of the topic": [
+   3.1,
+   1.5,
+   5.0
+  ],
+  "a: difference, 99%": [
+   60.9,
+   48.4,
+   72.2
+  ],
+  "a: words shown more often in their own prompts": 66.2,
+  "a: less often": 2.6,
+  "c: a random word of the map": 1.1,
+  "d: hidden word close to a word of the prompt": 67,
+  "d: hidden word shown, the others": [
+   61.4,
+   49.4,
+   72.4
+  ],
+  "d: control": [
+   2.9,
+   1.6,
+   4.4
+  ],
+  "e: hidden word stands higher than a control word": [
+   89.1,
+   85.2,
+   92.4
+  ]
+ }
+}

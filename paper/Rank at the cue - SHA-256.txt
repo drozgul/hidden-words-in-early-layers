@@ -1,0 +1,3 @@
+fixed on 28 December 2026, 18:01:22 (Pacific time)
+1ed498d08df6c1add08acd2e228f940e214c519a267c0337f3b2b5a597678821  Rank at the cue - rule (fixed).md
+632b75af9cd0628e451c878cd57c65674b2d24c5e98608414b3c456baee03878  scripts/p1_rank_at_cue.py

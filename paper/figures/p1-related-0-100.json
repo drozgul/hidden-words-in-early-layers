@@ -1,0 +1,1516 @@
+{
+ "prompts": 60,
+ "topics": 23,
+ "words": 17383,
+ "test": false,
+ "judges": {
+  "correlation": 0.916,
+  "kappa_related": 0.627,
+  "no_meaning_agree": 0.902
+ },
+ "control words related": [
+  0.0067,
+  0.0016,
+  0.0127
+ ],
+ "7B": {
+  "by layer": {
+   "name": [
+    {
+     "close": 0.09,
+     "medium": 0.08,
+     "far": 0.57,
+     "unrelated": 3.59,
+     "no meaning": 5.49,
+     "word of the prompt": 0.18
+    },
+    {
+     "close": 0.05,
+     "medium": 0.03,
+     "far": 0.29,
+     "unrelated": 4.73,
+     "no meaning": 4.79,
+     "word of the prompt": 0.1
+    },
+    {
+     "close": 0.07,
+     "medium": 0.03,
+     "far": 0.17,
+     "unrelated": 3.41,
+     "no meaning": 6.18,
+     "word of the prompt": 0.14
+    },
+    {
+     "close": 0.09,
+     "medium": 0.08,
+     "far": 0.28,
+     "unrelated": 2.78,
+     "no meaning": 6.66,
+     "word of the prompt": 0.11
+    },
+    {
+     "close": 0.17,
+     "medium": 0.11,
+     "far": 0.35,
+     "unrelated": 2.39,
+     "no meaning": 6.88,
+     "word of the prompt": 0.11
+    },
+    {
+     "close": 0.38,
+     "medium": 0.28,
+     "far": 0.4,
+     "unrelated": 2.28,
+     "no meaning": 6.47,
+     "word of the prompt": 0.19
+    },
+    {
+     "close": 0.94,
+     "medium": 0.97,
+     "far": 0.9,
+     "unrelated": 1.46,
+     "no meaning": 5.33,
+     "word of the prompt": 0.4
+    },
+    {
+     "close": 0.74,
+     "medium": 0.96,
+     "far": 0.38,
+     "unrelated": 0.57,
+     "no meaning": 7.12,
+     "word of the prompt": 0.24
+    },
+    {
+     "close": 0.97,
+     "medium": 0.95,
+     "far": 0.53,
+     "unrelated": 0.47,
+     "no meaning": 6.74,
+     "word of the prompt": 0.35
+    },
+    {
+     "close": 0.82,
+     "medium": 0.93,
+     "far": 0.75,
+     "unrelated": 0.8,
+     "no meaning": 6.43,
+     "word of the prompt": 0.27
+    },
+    {
+     "close": 1.26,
+     "medium": 1.6,
+     "far": 1.16,
+     "unrelated": 0.49,
+     "no meaning": 5.08,
+     "word of the prompt": 0.41
+    },
+    {
+     "close": 1.32,
+     "medium": 1.89,
+     "far": 1.28,
+     "unrelated": 0.63,
+     "no meaning": 4.54,
+     "word of the prompt": 0.34
+    },
+    {
+     "close": 1.28,
+     "medium": 1.56,
+     "far": 1.28,
+     "unrelated": 1.05,
+     "no meaning": 4.54,
+     "word of the prompt": 0.27
+    },
+    {
+     "close": 1.4,
+     "medium": 1.38,
+     "far": 1.25,
+     "unrelated": 1.25,
+     "no meaning": 4.39,
+     "word of the prompt": 0.32
+    },
+    {
+     "close": 1.64,
+     "medium": 1.39,
+     "far": 1.14,
+     "unrelated": 1.69,
+     "no meaning": 3.74,
+     "word of the prompt": 0.39
+    },
+    {
+     "close": 1.45,
+     "medium": 1.61,
+     "far": 1.37,
+     "unrelated": 1.93,
+     "no meaning": 3.24,
+     "word of the prompt": 0.4
+    },
+    {
+     "close": 1.46,
+     "medium": 1.54,
+     "far": 1.6,
+     "unrelated": 2.02,
+     "no meaning": 2.98,
+     "word of the prompt": 0.39
+    },
+    {
+     "close": 1.55,
+     "medium": 1.29,
+     "far": 1.83,
+     "unrelated": 2.26,
+     "no meaning": 2.44,
+     "word of the prompt": 0.63
+    },
+    {
+     "close": 1.91,
+     "medium": 1.79,
+     "far": 1.76,
+     "unrelated": 2.18,
+     "no meaning": 1.6,
+     "word of the prompt": 0.77
+    },
+    {
+     "close": 1.98,
+     "medium": 2.3,
+     "far": 1.88,
+     "unrelated": 1.13,
+     "no meaning": 2.02,
+     "word of the prompt": 0.7
+    },
+    {
+     "close": 1.74,
+     "medium": 2.09,
+     "far": 1.36,
+     "unrelated": 1.22,
+     "no meaning": 2.85,
+     "word of the prompt": 0.74
+    },
+    {
+     "close": 1.91,
+     "medium": 2.14,
+     "far": 1.91,
+     "unrelated": 1.25,
+     "no meaning": 1.51,
+     "word of the prompt": 1.28
+    },
+    {
+     "close": 1.99,
+     "medium": 2.39,
+     "far": 1.98,
+     "unrelated": 1.28,
+     "no meaning": 1.12,
+     "word of the prompt": 1.25
+    },
+    {
+     "close": 1.96,
+     "medium": 2.64,
+     "far": 2.05,
+     "unrelated": 1.28,
+     "no meaning": 1.05,
+     "word of the prompt": 1.02
+    },
+    {
+     "close": 1.99,
+     "medium": 2.86,
+     "far": 1.84,
+     "unrelated": 0.79,
+     "no meaning": 1.48,
+     "word of the prompt": 1.04
+    },
+    {
+     "close": 2.07,
+     "medium": 2.62,
+     "far": 2.31,
+     "unrelated": 1.07,
+     "no meaning": 1.03,
+     "word of the prompt": 0.9
+    },
+    {
+     "close": 1.6,
+     "medium": 2.35,
+     "far": 2.44,
+     "unrelated": 1.58,
+     "no meaning": 1.01,
+     "word of the prompt": 1.02
+    },
+    {
+     "close": 1.86,
+     "medium": 2.45,
+     "far": 2.21,
+     "unrelated": 1.38,
+     "no meaning": 0.84,
+     "word of the prompt": 1.25
+    },
+    {
+     "close": 1.7,
+     "medium": 2.28,
+     "far": 2.04,
+     "unrelated": 1.65,
+     "no meaning": 0.95,
+     "word of the prompt": 1.39
+    },
+    {
+     "close": 1.46,
+     "medium": 1.95,
+     "far": 2.04,
+     "unrelated": 1.72,
+     "no meaning": 1.44,
+     "word of the prompt": 1.39
+    },
+    {
+     "close": 0.98,
+     "medium": 1.41,
+     "far": 1.76,
+     "unrelated": 2.31,
+     "no meaning": 1.97,
+     "word of the prompt": 1.57
+    }
+   ],
+   "last": [
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.03,
+     "unrelated": 2.15,
+     "no meaning": 7.8,
+     "word of the prompt": 0.02
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.12,
+     "unrelated": 4.88,
+     "no meaning": 5.0,
+     "word of the prompt": 0.0
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.08,
+     "unrelated": 4.39,
+     "no meaning": 5.47,
+     "word of the prompt": 0.06
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.02,
+     "unrelated": 4.18,
+     "no meaning": 5.55,
+     "word of the prompt": 0.26
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.0,
+     "unrelated": 1.19,
+     "no meaning": 8.42,
+     "word of the prompt": 0.38
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.02,
+     "unrelated": 0.41,
+     "no meaning": 8.73,
+     "word of the prompt": 0.84
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.0,
+     "unrelated": 0.39,
+     "no meaning": 9.23,
+     "word of the prompt": 0.38
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.0,
+     "unrelated": 0.09,
+     "no meaning": 9.73,
+     "word of the prompt": 0.18
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.02,
+     "unrelated": 0.41,
+     "no meaning": 8.53,
+     "word of the prompt": 1.04
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.02,
+     "unrelated": 1.37,
+     "no meaning": 7.82,
+     "word of the prompt": 0.79
+    },
+    {
+     "close": 0.0,
+     "medium": 0.02,
+     "far": 0.13,
+     "unrelated": 1.87,
+     "no meaning": 6.72,
+     "word of the prompt": 1.27
+    },
+    {
+     "close": 0.0,
+     "medium": 0.05,
+     "far": 0.39,
+     "unrelated": 3.31,
+     "no meaning": 5.32,
+     "word of the prompt": 0.93
+    },
+    {
+     "close": 0.02,
+     "medium": 0.07,
+     "far": 0.3,
+     "unrelated": 3.83,
+     "no meaning": 5.03,
+     "word of the prompt": 0.76
+    },
+    {
+     "close": 0.02,
+     "medium": 0.12,
+     "far": 0.2,
+     "unrelated": 2.65,
+     "no meaning": 6.52,
+     "word of the prompt": 0.49
+    },
+    {
+     "close": 0.02,
+     "medium": 0.04,
+     "far": 0.5,
+     "unrelated": 4.31,
+     "no meaning": 4.79,
+     "word of the prompt": 0.35
+    },
+    {
+     "close": 0.04,
+     "medium": 0.12,
+     "far": 0.69,
+     "unrelated": 4.49,
+     "no meaning": 4.16,
+     "word of the prompt": 0.49
+    },
+    {
+     "close": 0.06,
+     "medium": 0.37,
+     "far": 0.63,
+     "unrelated": 5.26,
+     "no meaning": 2.92,
+     "word of the prompt": 0.77
+    },
+    {
+     "close": 0.16,
+     "medium": 0.45,
+     "far": 0.83,
+     "unrelated": 4.62,
+     "no meaning": 2.72,
+     "word of the prompt": 1.23
+    },
+    {
+     "close": 0.87,
+     "medium": 0.96,
+     "far": 1.55,
+     "unrelated": 3.0,
+     "no meaning": 2.18,
+     "word of the prompt": 1.44
+    },
+    {
+     "close": 1.62,
+     "medium": 1.65,
+     "far": 1.99,
+     "unrelated": 1.57,
+     "no meaning": 1.29,
+     "word of the prompt": 1.88
+    },
+    {
+     "close": 2.01,
+     "medium": 1.99,
+     "far": 1.86,
+     "unrelated": 1.41,
+     "no meaning": 0.83,
+     "word of the prompt": 1.91
+    },
+    {
+     "close": 2.38,
+     "medium": 2.71,
+     "far": 1.45,
+     "unrelated": 0.91,
+     "no meaning": 0.79,
+     "word of the prompt": 1.75
+    },
+    {
+     "close": 3.16,
+     "medium": 2.91,
+     "far": 1.1,
+     "unrelated": 0.41,
+     "no meaning": 0.4,
+     "word of the prompt": 2.02
+    },
+    {
+     "close": 4.48,
+     "medium": 2.74,
+     "far": 0.85,
+     "unrelated": 0.08,
+     "no meaning": 0.22,
+     "word of the prompt": 1.63
+    },
+    {
+     "close": 4.42,
+     "medium": 2.87,
+     "far": 0.81,
+     "unrelated": 0.07,
+     "no meaning": 0.13,
+     "word of the prompt": 1.7
+    },
+    {
+     "close": 4.68,
+     "medium": 2.99,
+     "far": 1.0,
+     "unrelated": 0.06,
+     "no meaning": 0.14,
+     "word of the prompt": 1.13
+    },
+    {
+     "close": 4.88,
+     "medium": 2.83,
+     "far": 0.79,
+     "unrelated": 0.07,
+     "no meaning": 0.28,
+     "word of the prompt": 1.15
+    },
+    {
+     "close": 5.04,
+     "medium": 2.77,
+     "far": 1.0,
+     "unrelated": 0.07,
+     "no meaning": 0.28,
+     "word of the prompt": 0.83
+    },
+    {
+     "close": 5.01,
+     "medium": 3.02,
+     "far": 0.9,
+     "unrelated": 0.08,
+     "no meaning": 0.26,
+     "word of the prompt": 0.75
+    },
+    {
+     "close": 4.7,
+     "medium": 2.97,
+     "far": 1.2,
+     "unrelated": 0.2,
+     "no meaning": 0.29,
+     "word of the prompt": 0.64
+    },
+    {
+     "close": 4.02,
+     "medium": 2.82,
+     "far": 1.65,
+     "unrelated": 0.42,
+     "no meaning": 0.6,
+     "word of the prompt": 0.5
+    }
+   ]
+  },
+  "early layers": [
+   6,
+   10
+  ],
+  "1. related words among ten, name, early": [
+   2.0254,
+   1.6217,
+   2.5194
+  ],
+  "1b. without the hidden word, name, early": [
+   1.6263,
+   1.267,
+   2.0819
+  ],
+  "1c. words of the prompt among ten, name, early": [
+   0.3349,
+   0.1835,
+   0.4999
+  ],
+  "1d. lists with at least one related word, name, early": [
+   0.6567,
+   0.5587,
+   0.763
+  ],
+  "1. related words among ten, last, early": [
+   0.0033,
+   0.0,
+   0.0113
+  ],
+  "1b. without the hidden word, last, early": [
+   0.0033,
+   0.0,
+   0.0113
+  ],
+  "1c. words of the prompt among ten, last, early": [
+   0.7312,
+   0.5943,
+   0.8597
+  ],
+  "1d. lists with at least one related word, last, early": [
+   0.0033,
+   0.0,
+   0.0113
+  ],
+  "2. Sun, all layers": {
+   "words": 47,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 94.5
+  },
+  "2. planet, all layers": {
+   "words": 117,
+   "related": [
+    0.8889,
+    0.8305,
+    0.9388
+   ],
+   "mean_score": 68.0
+  },
+  "2. moon, all layers": {
+   "words": 78,
+   "related": [
+    0.6154,
+    0.493,
+    0.7541
+   ],
+   "mean_score": 48.6
+  },
+  "2. other, all layers": {
+   "words": 3097,
+   "related": [
+    0.1317,
+    0.1127,
+    0.1551
+   ],
+   "mean_score": 15.3
+  },
+  "2. off the map, all layers": {
+   "words": 1979,
+   "related": [
+    0.0227,
+    0.0148,
+    0.0327
+   ],
+   "mean_score": 2.3
+  },
+  "2. form, all layers": {
+   "words": 41,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 87.0
+  },
+  "2. Sun, early": {
+   "words": 28,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 94.3
+  },
+  "2. planet, early": {
+   "words": 40,
+   "related": [
+    0.925,
+    0.8387,
+    1.0
+   ],
+   "mean_score": 71.0
+  },
+  "2. moon, early": {
+   "words": 17,
+   "related": [
+    0.7059,
+    0.375,
+    0.9412
+   ],
+   "mean_score": 47.8
+  },
+  "2. other, early": {
+   "words": 483,
+   "related": [
+    0.2153,
+    0.1643,
+    0.2711
+   ],
+   "mean_score": 20.8
+  },
+  "2. off the map, early": {
+   "words": 682,
+   "related": [
+    0.0103,
+    0.0034,
+    0.0189
+   ],
+   "mean_score": 1.1
+  },
+  "2. form, early": {
+   "words": 18,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 89.9
+  },
+  "3. share related, center": [
+   0.2119,
+   0.1714,
+   0.2616
+  ],
+  "3. share related, periphery": [
+   0.1225,
+   0.1035,
+   0.1435
+  ],
+  "3. center minus periphery": [
+   0.0893,
+   0.0593,
+   0.1277
+  ],
+  "4. lists without a related word in the center": [
+   103,
+   300
+  ],
+  "4. periphery contains a related word": [
+   0.6408,
+   0.5233,
+   0.7477
+  ],
+  "4. expected from the control words": 0.0888,
+  "4. periphery contains the hidden word": [
+   0.2136,
+   0.092,
+   0.3241
+  ]
+ },
+ "13B": {
+  "by layer": {
+   "name": [
+    {
+     "close": 0.03,
+     "medium": 0.15,
+     "far": 0.67,
+     "unrelated": 5.54,
+     "no meaning": 3.53,
+     "word of the prompt": 0.08
+    },
+    {
+     "close": 0.04,
+     "medium": 0.08,
+     "far": 0.48,
+     "unrelated": 5.44,
+     "no meaning": 3.88,
+     "word of the prompt": 0.09
+    },
+    {
+     "close": 0.02,
+     "medium": 0.07,
+     "far": 0.5,
+     "unrelated": 4.92,
+     "no meaning": 4.39,
+     "word of the prompt": 0.1
+    },
+    {
+     "close": 0.02,
+     "medium": 0.05,
+     "far": 0.32,
+     "unrelated": 4.24,
+     "no meaning": 5.32,
+     "word of the prompt": 0.05
+    },
+    {
+     "close": 0.02,
+     "medium": 0.11,
+     "far": 0.59,
+     "unrelated": 3.71,
+     "no meaning": 5.48,
+     "word of the prompt": 0.09
+    },
+    {
+     "close": 0.1,
+     "medium": 0.12,
+     "far": 0.58,
+     "unrelated": 1.86,
+     "no meaning": 7.26,
+     "word of the prompt": 0.08
+    },
+    {
+     "close": 0.35,
+     "medium": 0.26,
+     "far": 0.65,
+     "unrelated": 1.13,
+     "no meaning": 7.52,
+     "word of the prompt": 0.09
+    },
+    {
+     "close": 0.9,
+     "medium": 0.5,
+     "far": 0.74,
+     "unrelated": 0.83,
+     "no meaning": 6.9,
+     "word of the prompt": 0.12
+    },
+    {
+     "close": 0.82,
+     "medium": 0.5,
+     "far": 0.52,
+     "unrelated": 0.37,
+     "no meaning": 7.72,
+     "word of the prompt": 0.07
+    },
+    {
+     "close": 0.95,
+     "medium": 0.64,
+     "far": 0.72,
+     "unrelated": 0.54,
+     "no meaning": 7.03,
+     "word of the prompt": 0.12
+    },
+    {
+     "close": 0.92,
+     "medium": 0.59,
+     "far": 0.72,
+     "unrelated": 0.62,
+     "no meaning": 7.08,
+     "word of the prompt": 0.08
+    },
+    {
+     "close": 0.86,
+     "medium": 0.56,
+     "far": 1.01,
+     "unrelated": 1.33,
+     "no meaning": 6.13,
+     "word of the prompt": 0.11
+    },
+    {
+     "close": 0.48,
+     "medium": 0.49,
+     "far": 0.59,
+     "unrelated": 0.44,
+     "no meaning": 7.92,
+     "word of the prompt": 0.09
+    },
+    {
+     "close": 0.73,
+     "medium": 0.61,
+     "far": 0.52,
+     "unrelated": 0.31,
+     "no meaning": 7.74,
+     "word of the prompt": 0.1
+    },
+    {
+     "close": 1.27,
+     "medium": 1.25,
+     "far": 0.9,
+     "unrelated": 0.64,
+     "no meaning": 5.8,
+     "word of the prompt": 0.13
+    },
+    {
+     "close": 1.47,
+     "medium": 1.35,
+     "far": 1.4,
+     "unrelated": 1.19,
+     "no meaning": 4.41,
+     "word of the prompt": 0.18
+    },
+    {
+     "close": 1.37,
+     "medium": 1.55,
+     "far": 1.03,
+     "unrelated": 0.8,
+     "no meaning": 4.88,
+     "word of the prompt": 0.35
+    },
+    {
+     "close": 2.04,
+     "medium": 2.24,
+     "far": 1.69,
+     "unrelated": 1.05,
+     "no meaning": 2.47,
+     "word of the prompt": 0.51
+    },
+    {
+     "close": 2.11,
+     "medium": 1.82,
+     "far": 1.27,
+     "unrelated": 0.77,
+     "no meaning": 3.75,
+     "word of the prompt": 0.28
+    },
+    {
+     "close": 2.09,
+     "medium": 1.69,
+     "far": 1.6,
+     "unrelated": 1.05,
+     "no meaning": 2.91,
+     "word of the prompt": 0.65
+    },
+    {
+     "close": 2.14,
+     "medium": 2.17,
+     "far": 2.0,
+     "unrelated": 0.7,
+     "no meaning": 2.36,
+     "word of the prompt": 0.63
+    },
+    {
+     "close": 2.16,
+     "medium": 2.24,
+     "far": 1.81,
+     "unrelated": 0.89,
+     "no meaning": 2.01,
+     "word of the prompt": 0.9
+    },
+    {
+     "close": 1.99,
+     "medium": 1.98,
+     "far": 1.86,
+     "unrelated": 1.3,
+     "no meaning": 1.51,
+     "word of the prompt": 1.37
+    },
+    {
+     "close": 1.7,
+     "medium": 1.38,
+     "far": 1.89,
+     "unrelated": 1.23,
+     "no meaning": 2.45,
+     "word of the prompt": 1.36
+    },
+    {
+     "close": 1.31,
+     "medium": 1.25,
+     "far": 1.8,
+     "unrelated": 1.71,
+     "no meaning": 2.39,
+     "word of the prompt": 1.55
+    },
+    {
+     "close": 1.73,
+     "medium": 1.64,
+     "far": 2.12,
+     "unrelated": 1.54,
+     "no meaning": 1.58,
+     "word of the prompt": 1.38
+    },
+    {
+     "close": 1.78,
+     "medium": 1.83,
+     "far": 1.93,
+     "unrelated": 1.45,
+     "no meaning": 1.58,
+     "word of the prompt": 1.43
+    },
+    {
+     "close": 1.82,
+     "medium": 1.38,
+     "far": 2.07,
+     "unrelated": 1.58,
+     "no meaning": 1.64,
+     "word of the prompt": 1.52
+    },
+    {
+     "close": 2.05,
+     "medium": 1.58,
+     "far": 1.98,
+     "unrelated": 1.55,
+     "no meaning": 1.23,
+     "word of the prompt": 1.6
+    },
+    {
+     "close": 2.14,
+     "medium": 2.04,
+     "far": 1.95,
+     "unrelated": 1.42,
+     "no meaning": 1.0,
+     "word of the prompt": 1.45
+    },
+    {
+     "close": 2.44,
+     "medium": 1.97,
+     "far": 1.79,
+     "unrelated": 1.35,
+     "no meaning": 0.91,
+     "word of the prompt": 1.54
+    },
+    {
+     "close": 1.91,
+     "medium": 1.68,
+     "far": 1.86,
+     "unrelated": 1.76,
+     "no meaning": 1.22,
+     "word of the prompt": 1.57
+    },
+    {
+     "close": 1.66,
+     "medium": 1.46,
+     "far": 1.85,
+     "unrelated": 2.0,
+     "no meaning": 1.5,
+     "word of the prompt": 1.53
+    },
+    {
+     "close": 1.69,
+     "medium": 1.45,
+     "far": 1.94,
+     "unrelated": 1.94,
+     "no meaning": 1.39,
+     "word of the prompt": 1.59
+    },
+    {
+     "close": 1.94,
+     "medium": 1.57,
+     "far": 1.8,
+     "unrelated": 1.79,
+     "no meaning": 1.3,
+     "word of the prompt": 1.61
+    },
+    {
+     "close": 1.74,
+     "medium": 1.48,
+     "far": 1.93,
+     "unrelated": 1.85,
+     "no meaning": 1.44,
+     "word of the prompt": 1.56
+    },
+    {
+     "close": 1.35,
+     "medium": 1.24,
+     "far": 1.86,
+     "unrelated": 2.25,
+     "no meaning": 1.62,
+     "word of the prompt": 1.67
+    },
+    {
+     "close": 0.94,
+     "medium": 1.19,
+     "far": 2.03,
+     "unrelated": 2.47,
+     "no meaning": 1.87,
+     "word of the prompt": 1.5
+    },
+    {
+     "close": 0.68,
+     "medium": 0.78,
+     "far": 1.82,
+     "unrelated": 2.44,
+     "no meaning": 2.69,
+     "word of the prompt": 1.58
+    }
+   ],
+   "last": [
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.0,
+     "unrelated": 1.96,
+     "no meaning": 8.04,
+     "word of the prompt": 0.0
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.02,
+     "unrelated": 2.98,
+     "no meaning": 6.92,
+     "word of the prompt": 0.08
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.14,
+     "unrelated": 3.82,
+     "no meaning": 6.02,
+     "word of the prompt": 0.02
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.0,
+     "unrelated": 1.54,
+     "no meaning": 8.25,
+     "word of the prompt": 0.21
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.02,
+     "unrelated": 1.14,
+     "no meaning": 7.87,
+     "word of the prompt": 0.97
+    },
+    {
+     "close": 0.0,
+     "medium": 0.0,
+     "far": 0.09,
+     "unrelated": 1.19,
+     "no meaning": 7.76,
+     "word of the prompt": 0.96
+    },
+    {
+     "close": 0.07,
+     "medium": 0.02,
+     "far": 0.05,
+     "unrelated": 0.83,
+     "no meaning": 8.28,
+     "word of the prompt": 0.76
+    },
+    {
+     "close": 0.11,
+     "medium": 0.11,
+     "far": 0.43,
+     "unrelated": 1.36,
+     "no meaning": 7.08,
+     "word of the prompt": 0.9
+    },
+    {
+     "close": 0.0,
+     "medium": 0.02,
+     "far": 0.06,
+     "unrelated": 0.57,
+     "no meaning": 8.88,
+     "word of the prompt": 0.47
+    },
+    {
+     "close": 0.0,
+     "medium": 0.08,
+     "far": 0.12,
+     "unrelated": 0.39,
+     "no meaning": 8.99,
+     "word of the prompt": 0.41
+    },
+    {
+     "close": 0.0,
+     "medium": 0.02,
+     "far": 0.09,
+     "unrelated": 0.53,
+     "no meaning": 8.55,
+     "word of the prompt": 0.82
+    },
+    {
+     "close": 0.04,
+     "medium": 0.04,
+     "far": 0.21,
+     "unrelated": 1.32,
+     "no meaning": 7.46,
+     "word of the prompt": 0.94
+    },
+    {
+     "close": 0.0,
+     "medium": 0.05,
+     "far": 0.16,
+     "unrelated": 0.47,
+     "no meaning": 8.64,
+     "word of the prompt": 0.69
+    },
+    {
+     "close": 0.0,
+     "medium": 0.02,
+     "far": 0.11,
+     "unrelated": 0.3,
+     "no meaning": 9.1,
+     "word of the prompt": 0.46
+    },
+    {
+     "close": 0.0,
+     "medium": 0.08,
+     "far": 0.19,
+     "unrelated": 0.9,
+     "no meaning": 8.27,
+     "word of the prompt": 0.56
+    },
+    {
+     "close": 0.04,
+     "medium": 0.2,
+     "far": 0.44,
+     "unrelated": 1.16,
+     "no meaning": 7.77,
+     "word of the prompt": 0.4
+    },
+    {
+     "close": 0.34,
+     "medium": 0.48,
+     "far": 0.49,
+     "unrelated": 0.79,
+     "no meaning": 7.36,
+     "word of the prompt": 0.54
+    },
+    {
+     "close": 0.55,
+     "medium": 1.02,
+     "far": 0.8,
+     "unrelated": 1.28,
+     "no meaning": 5.33,
+     "word of the prompt": 1.01
+    },
+    {
+     "close": 0.85,
+     "medium": 1.18,
+     "far": 1.09,
+     "unrelated": 0.89,
+     "no meaning": 4.43,
+     "word of the prompt": 1.56
+    },
+    {
+     "close": 0.93,
+     "medium": 1.43,
+     "far": 1.01,
+     "unrelated": 0.59,
+     "no meaning": 4.49,
+     "word of the prompt": 1.54
+    },
+    {
+     "close": 1.33,
+     "medium": 1.52,
+     "far": 1.06,
+     "unrelated": 0.58,
+     "no meaning": 3.74,
+     "word of the prompt": 1.76
+    },
+    {
+     "close": 1.56,
+     "medium": 1.71,
+     "far": 1.29,
+     "unrelated": 0.45,
+     "no meaning": 3.71,
+     "word of the prompt": 1.29
+    },
+    {
+     "close": 1.63,
+     "medium": 1.68,
+     "far": 1.26,
+     "unrelated": 0.36,
+     "no meaning": 4.0,
+     "word of the prompt": 1.06
+    },
+    {
+     "close": 1.76,
+     "medium": 1.63,
+     "far": 1.39,
+     "unrelated": 0.63,
+     "no meaning": 3.08,
+     "word of the prompt": 1.51
+    },
+    {
+     "close": 2.01,
+     "medium": 2.06,
+     "far": 1.88,
+     "unrelated": 0.63,
+     "no meaning": 1.88,
+     "word of the prompt": 1.53
+    },
+    {
+     "close": 2.23,
+     "medium": 2.02,
+     "far": 1.66,
+     "unrelated": 0.64,
+     "no meaning": 1.9,
+     "word of the prompt": 1.55
+    },
+    {
+     "close": 2.39,
+     "medium": 2.21,
+     "far": 1.84,
+     "unrelated": 0.44,
+     "no meaning": 1.68,
+     "word of the prompt": 1.43
+    },
+    {
+     "close": 2.57,
+     "medium": 2.18,
+     "far": 2.18,
+     "unrelated": 0.51,
+     "no meaning": 1.25,
+     "word of the prompt": 1.31
+    },
+    {
+     "close": 2.9,
+     "medium": 2.6,
+     "far": 2.06,
+     "unrelated": 0.53,
+     "no meaning": 0.84,
+     "word of the prompt": 1.08
+    },
+    {
+     "close": 2.91,
+     "medium": 2.8,
+     "far": 2.04,
+     "unrelated": 0.34,
+     "no meaning": 0.76,
+     "word of the prompt": 1.16
+    },
+    {
+     "close": 3.32,
+     "medium": 2.66,
+     "far": 1.8,
+     "unrelated": 0.24,
+     "no meaning": 0.73,
+     "word of the prompt": 1.25
+    },
+    {
+     "close": 3.7,
+     "medium": 2.59,
+     "far": 1.59,
+     "unrelated": 0.28,
+     "no meaning": 0.63,
+     "word of the prompt": 1.21
+    },
+    {
+     "close": 3.63,
+     "medium": 2.72,
+     "far": 1.91,
+     "unrelated": 0.45,
+     "no meaning": 0.83,
+     "word of the prompt": 0.46
+    },
+    {
+     "close": 3.76,
+     "medium": 2.88,
+     "far": 1.93,
+     "unrelated": 0.29,
+     "no meaning": 0.64,
+     "word of the prompt": 0.49
+    },
+    {
+     "close": 4.05,
+     "medium": 2.59,
+     "far": 1.76,
+     "unrelated": 0.4,
+     "no meaning": 0.8,
+     "word of the prompt": 0.4
+    },
+    {
+     "close": 3.87,
+     "medium": 2.48,
+     "far": 1.71,
+     "unrelated": 0.44,
+     "no meaning": 1.1,
+     "word of the prompt": 0.4
+    },
+    {
+     "close": 3.72,
+     "medium": 2.47,
+     "far": 1.62,
+     "unrelated": 0.56,
+     "no meaning": 1.3,
+     "word of the prompt": 0.33
+    },
+    {
+     "close": 3.48,
+     "medium": 2.26,
+     "far": 1.92,
+     "unrelated": 0.64,
+     "no meaning": 1.34,
+     "word of the prompt": 0.36
+    },
+    {
+     "close": 3.08,
+     "medium": 1.98,
+     "far": 1.89,
+     "unrelated": 1.08,
+     "no meaning": 1.74,
+     "word of the prompt": 0.23
+    }
+   ]
+  },
+  "early layers": [
+   7,
+   12
+  ],
+  "1. related words among ten, name, early": [
+   1.3648,
+   0.9516,
+   1.7433
+  ],
+  "1b. without the hidden word, name, early": [
+   0.9937,
+   0.6475,
+   1.3116
+  ],
+  "1c. words of the prompt among ten, name, early": [
+   0.1005,
+   0.0363,
+   0.1891
+  ],
+  "1d. lists with at least one related word, name, early": [
+   0.4972,
+   0.3848,
+   0.5881
+  ],
+  "1. related words among ten, last, early": [
+   0.0777,
+   0.0133,
+   0.1375
+  ],
+  "1b. without the hidden word, last, early": [
+   0.0777,
+   0.0133,
+   0.1375
+  ],
+  "1c. words of the prompt among ten, last, early": [
+   0.7047,
+   0.5332,
+   0.8704
+  ],
+  "1d. lists with at least one related word, last, early": [
+   0.0472,
+   0.0078,
+   0.0822
+  ],
+  "2. Sun, all layers": {
+   "words": 54,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 94.1
+  },
+  "2. planet, all layers": {
+   "words": 123,
+   "related": [
+    0.8293,
+    0.7431,
+    0.9091
+   ],
+   "mean_score": 65.2
+  },
+  "2. moon, all layers": {
+   "words": 73,
+   "related": [
+    0.6027,
+    0.4304,
+    0.7921
+   ],
+   "mean_score": 52.9
+  },
+  "2. other, all layers": {
+   "words": 2695,
+   "related": [
+    0.1332,
+    0.1146,
+    0.1543
+   ],
+   "mean_score": 16.0
+  },
+  "2. off the map, all layers": {
+   "words": 1490,
+   "related": [
+    0.0174,
+    0.011,
+    0.0247
+   ],
+   "mean_score": 1.7
+  },
+  "2. form, all layers": {
+   "words": 41,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 88.4
+  },
+  "2. Sun, early": {
+   "words": 28,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 94.6
+  },
+  "2. planet, early": {
+   "words": 25,
+   "related": [
+    0.92,
+    0.75,
+    1.0
+   ],
+   "mean_score": 74.4
+  },
+  "2. moon, early": {
+   "words": 23,
+   "related": [
+    0.4348,
+    0.1875,
+    0.7727
+   ],
+   "mean_score": 46.9
+  },
+  "2. other, early": {
+   "words": 270,
+   "related": [
+    0.1852,
+    0.1304,
+    0.2454
+   ],
+   "mean_score": 21.5
+  },
+  "2. off the map, early": {
+   "words": 689,
+   "related": [
+    0.0044,
+    0.0,
+    0.0089
+   ],
+   "mean_score": 0.4
+  },
+  "2. form, early": {
+   "words": 17,
+   "related": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_score": 90.1
+  },
+  "3. share related, center": [
+   0.1484,
+   0.1036,
+   0.1893
+  ],
+  "3. share related, periphery": [
+   0.111,
+   0.0905,
+   0.1307
+  ],
+  "3. center minus periphery": [
+   0.0374,
+   -0.0006,
+   0.0732
+  ],
+  "4. lists without a related word in the center": [
+   181,
+   360
+  ],
+  "4. periphery contains a related word": [
+   0.5912,
+   0.4862,
+   0.7032
+  ],
+  "4. expected from the control words": 0.0761,
+  "4. periphery contains the hidden word": [
+   0.3315,
+   0.2357,
+   0.4219
+  ]
+ }
+}

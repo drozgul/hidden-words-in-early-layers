@@ -1,0 +1,351 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "model": "7B",
+  "prompts": 220,
+  "parts": {
+   "first third": [
+    0,
+    10
+   ],
+   "sensory": [
+    0,
+    21
+   ],
+   "workspace": [
+    22,
+    28
+   ],
+   "motor": [
+    29,
+    30
+   ]
+  },
+  "result": {
+   "first third | before the name": {
+    "lists": 28985,
+    "empty": 2117,
+    "Sun": [
+     0.0,
+     0.0
+    ],
+    "planet": [
+     0.1,
+     0.1
+    ],
+    "moon": [
+     0.9,
+     0.8
+    ],
+    "any": [
+     0.9,
+     0.8
+    ]
+   },
+   "first third | name, first pieces": {
+    "lists": 4323,
+    "empty": 176,
+    "Sun": [
+     4.5,
+     0.3
+    ],
+    "planet": [
+     6.2,
+     1.9
+    ],
+    "moon": [
+     13.6,
+     6.3
+    ],
+    "any": [
+     13.6,
+     6.4
+    ]
+   },
+   "first third | name, last piece": {
+    "lists": 2420,
+    "empty": 251,
+    "Sun": [
+     14.7,
+     0.1
+    ],
+    "planet": [
+     8.8,
+     5.3
+    ],
+    "moon": [
+     25.9,
+     13.9
+    ],
+    "any": [
+     26.3,
+     14.2
+    ]
+   },
+   "first third | after the name": {
+    "lists": 1452,
+    "empty": 181,
+    "Sun": [
+     0.0,
+     0.0
+    ],
+    "planet": [
+     0.0,
+     0.0
+    ],
+    "moon": [
+     0.0,
+     0.0
+    ],
+    "any": [
+     0.0,
+     0.0
+    ]
+   },
+   "first third | last token": {
+    "lists": 2420,
+    "empty": 587,
+    "Sun": [
+     0.0,
+     0.0
+    ],
+    "planet": [
+     0.0,
+     0.0
+    ],
+    "moon": [
+     0.0,
+     0.0
+    ],
+    "any": [
+     0.0,
+     0.0
+    ]
+   },
+   "sensory | before the name": {
+    "lists": 57970,
+    "empty": 2811,
+    "Sun": [
+     0.2,
+     0.1
+    ],
+    "planet": [
+     0.6,
+     0.2
+    ],
+    "moon": [
+     2.0,
+     1.4
+    ],
+    "any": [
+     2.0,
+     1.4
+    ]
+   },
+   "sensory | name, first pieces": {
+    "lists": 8646,
+    "empty": 325,
+    "Sun": [
+     6.2,
+     0.2
+    ],
+    "planet": [
+     6.2,
+     3.2
+    ],
+    "moon": [
+     15.7,
+     9.6
+    ],
+    "any": [
+     16.0,
+     9.9
+    ]
+   },
+   "sensory | name, last piece": {
+    "lists": 4840,
+    "empty": 309,
+    "Sun": [
+     15.5,
+     0.1
+    ],
+    "planet": [
+     11.0,
+     5.6
+    ],
+    "moon": [
+     27.8,
+     15.5
+    ],
+    "any": [
+     28.2,
+     16.0
+    ]
+   },
+   "sensory | after the name": {
+    "lists": 2904,
+    "empty": 259,
+    "Sun": [
+     0.0,
+     0.0
+    ],
+    "planet": [
+     0.0,
+     0.0
+    ],
+    "moon": [
+     0.4,
+     0.2
+    ],
+    "any": [
+     0.4,
+     0.2
+    ]
+   },
+   "sensory | last token": {
+    "lists": 4840,
+    "empty": 665,
+    "Sun": [
+     0.0,
+     0.0
+    ],
+    "planet": [
+     0.5,
+     0.0
+    ],
+    "moon": [
+     0.5,
+     0.2
+    ],
+    "any": [
+     0.5,
+     0.2
+    ]
+   },
+   "workspace | before the name": {
+    "lists": 18445,
+    "empty": 383,
+    "Sun": [
+     2.1,
+     0.8
+    ],
+    "planet": [
+     4.2,
+     3.5
+    ],
+    "moon": [
+     11.7,
+     9.6
+    ],
+    "any": [
+     11.7,
+     9.6
+    ]
+   },
+   "workspace | name, first pieces": {
+    "lists": 2751,
+    "empty": 63,
+    "Sun": [
+     20.6,
+     0.2
+    ],
+    "planet": [
+     3.2,
+     4.8
+    ],
+    "moon": [
+     33.3,
+     15.4
+    ],
+    "any": [
+     33.3,
+     16.0
+    ]
+   },
+   "workspace | name, last piece": {
+    "lists": 1540,
+    "empty": 0
+   },
+   "workspace | after the name": {
+    "lists": 924,
+    "empty": 0
+   },
+   "workspace | last token": {
+    "lists": 1540,
+    "empty": 1,
+    "Sun": [
+     100.0,
+     0.0
+    ],
+    "planet": [
+     0.0,
+     0.0
+    ],
+    "moon": [
+     100.0,
+     20.0
+    ],
+    "any": [
+     100.0,
+     20.0
+    ]
+   },
+   "motor | before the name": {
+    "lists": 5270,
+    "empty": 2,
+    "Sun": [
+     0.0,
+     0.0
+    ],
+    "planet": [
+     0.0,
+     0.0
+    ],
+    "moon": [
+     0.0,
+     0.0
+    ],
+    "any": [
+     0.0,
+     0.0
+    ]
+   },
+   "motor | name, first pieces": {
+    "lists": 786,
+    "empty": 18,
+    "Sun": [
+     16.7,
+     0.0
+    ],
+    "planet": [
+     16.7,
+     4.6
+    ],
+    "moon": [
+     27.8,
+     13.9
+    ],
+    "any": [
+     27.8,
+     14.5
+    ]
+   },
+   "motor | name, last piece": {
+    "lists": 440,
+    "empty": 0
+   },
+   "motor | after the name": {
+    "lists": 264,
+    "empty": 0
+   },
+   "motor | last token": {
+    "lists": 440,
+    "empty": 0
+   }
+  }
+ }
+}

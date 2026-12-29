@@ -1,0 +1,288 @@
+{
+ "model": "7B",
+ "prompts": 220,
+ "parts": {
+  "first third": [
+   0,
+   10
+  ],
+  "middle third": [
+   11,
+   21
+  ],
+  "last third": [
+   22,
+   30
+  ]
+ },
+ "result": {
+  "first third | before the name": {
+   "lists": 28985,
+   "empty": 2117,
+   "Sun": [
+    0.0,
+    0.0
+   ],
+   "planet": [
+    0.1,
+    0.1
+   ],
+   "moon": [
+    0.9,
+    0.8
+   ],
+   "any": [
+    0.9,
+    0.8
+   ]
+  },
+  "first third | name, first pieces": {
+   "lists": 4323,
+   "empty": 176,
+   "Sun": [
+    4.5,
+    0.3
+   ],
+   "planet": [
+    6.2,
+    1.9
+   ],
+   "moon": [
+    13.6,
+    6.3
+   ],
+   "any": [
+    13.6,
+    6.4
+   ]
+  },
+  "first third | name, last piece": {
+   "lists": 2420,
+   "empty": 251,
+   "Sun": [
+    14.7,
+    0.1
+   ],
+   "planet": [
+    8.8,
+    5.3
+   ],
+   "moon": [
+    25.9,
+    13.9
+   ],
+   "any": [
+    26.3,
+    14.2
+   ]
+  },
+  "first third | after the name": {
+   "lists": 1452,
+   "empty": 181,
+   "Sun": [
+    0.0,
+    0.0
+   ],
+   "planet": [
+    0.0,
+    0.0
+   ],
+   "moon": [
+    0.0,
+    0.0
+   ],
+   "any": [
+    0.0,
+    0.0
+   ]
+  },
+  "first third | last token": {
+   "lists": 2420,
+   "empty": 587,
+   "Sun": [
+    0.0,
+    0.0
+   ],
+   "planet": [
+    0.0,
+    0.0
+   ],
+   "moon": [
+    0.0,
+    0.0
+   ],
+   "any": [
+    0.0,
+    0.0
+   ]
+  },
+  "middle third | before the name": {
+   "lists": 28985,
+   "empty": 694,
+   "Sun": [
+    0.9,
+    0.2
+   ],
+   "planet": [
+    1.9,
+    0.7
+   ],
+   "moon": [
+    5.0,
+    3.3
+   ],
+   "any": [
+    5.2,
+    3.4
+   ]
+  },
+  "middle third | name, first pieces": {
+   "lists": 4323,
+   "empty": 149,
+   "Sun": [
+    8.1,
+    0.2
+   ],
+   "planet": [
+    6.0,
+    4.7
+   ],
+   "moon": [
+    18.1,
+    13.6
+   ],
+   "any": [
+    18.8,
+    13.9
+   ]
+  },
+  "middle third | name, last piece": {
+   "lists": 2420,
+   "empty": 58,
+   "Sun": [
+    19.0,
+    0.3
+   ],
+   "planet": [
+    20.7,
+    7.2
+   ],
+   "moon": [
+    36.2,
+    22.8
+   ],
+   "any": [
+    36.2,
+    24.0
+   ]
+  },
+  "middle third | after the name": {
+   "lists": 1452,
+   "empty": 78,
+   "Sun": [
+    0.0,
+    0.0
+   ],
+   "planet": [
+    0.0,
+    0.0
+   ],
+   "moon": [
+    1.3,
+    0.7
+   ],
+   "any": [
+    1.3,
+    0.7
+   ]
+  },
+  "middle third | last token": {
+   "lists": 2420,
+   "empty": 78,
+   "Sun": [
+    0.0,
+    0.0
+   ],
+   "planet": [
+    3.8,
+    0.2
+   ],
+   "moon": [
+    3.8,
+    1.0
+   ],
+   "any": [
+    3.8,
+    1.0
+   ]
+  },
+  "last third | before the name": {
+   "lists": 23715,
+   "empty": 385,
+   "Sun": [
+    2.1,
+    0.8
+   ],
+   "planet": [
+    4.2,
+    3.5
+   ],
+   "moon": [
+    11.7,
+    9.5
+   ],
+   "any": [
+    11.7,
+    9.6
+   ]
+  },
+  "last third | name, first pieces": {
+   "lists": 3537,
+   "empty": 81,
+   "Sun": [
+    19.8,
+    0.1
+   ],
+   "planet": [
+    6.2,
+    4.8
+   ],
+   "moon": [
+    32.1,
+    15.1
+   ],
+   "any": [
+    32.1,
+    15.7
+   ]
+  },
+  "last third | name, last piece": {
+   "lists": 1980,
+   "empty": 0
+  },
+  "last third | after the name": {
+   "lists": 1188,
+   "empty": 0
+  },
+  "last third | last token": {
+   "lists": 1980,
+   "empty": 1,
+   "Sun": [
+    100.0,
+    0.0
+   ],
+   "planet": [
+    0.0,
+    0.0
+   ],
+   "moon": [
+    100.0,
+    20.0
+   ],
+   "any": [
+    100.0,
+    20.0
+   ]
+  }
+ }
+}

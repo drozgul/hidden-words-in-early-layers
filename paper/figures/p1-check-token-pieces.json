@@ -1,0 +1,62 @@
+{
+ "n": 214,
+ "as in the paper, layers 0-10": {
+  "itself": {
+   "prompts": 140,
+   "percent": 65.4,
+   "same_topic": 3.5,
+   "other_topics": 0.4
+  },
+  "or one step": {
+   "prompts": 167,
+   "percent": 78.0,
+   "same_topic": 16.7,
+   "other_topics": 6.5
+  }
+ },
+ "as in the paper, layers 0-15": {
+  "itself": {
+   "prompts": 173,
+   "percent": 80.8,
+   "same_topic": 6.0,
+   "other_topics": 0.7
+  },
+  "or one step": {
+   "prompts": 191,
+   "percent": 89.3,
+   "same_topic": 26.3,
+   "other_topics": 10.0
+  }
+ },
+ "as in the paper, own map of every layer, layers 0-15": 193,
+ "without the token pieces, layers 0-10": {
+  "itself": {
+   "prompts": 140,
+   "percent": 65.4,
+   "same_topic": 3.5,
+   "other_topics": 0.4
+  },
+  "or one step": {
+   "prompts": 167,
+   "percent": 78.0,
+   "same_topic": 16.5,
+   "other_topics": 6.4
+  }
+ },
+ "without the token pieces, layers 0-15": {
+  "itself": {
+   "prompts": 173,
+   "percent": 80.8,
+   "same_topic": 6.0,
+   "other_topics": 0.7
+  },
+  "or one step": {
+   "prompts": 191,
+   "percent": 89.3,
+   "same_topic": 26.2,
+   "other_topics": 10.0
+  }
+ },
+ "without the token pieces, own map of every layer, layers 0-15": 193,
+ "prompts that are lost": []
+}

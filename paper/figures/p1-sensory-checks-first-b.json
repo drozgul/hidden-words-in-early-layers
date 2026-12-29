@@ -1,0 +1,441 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "n": 214,
+  "order, all tokens": {
+   "planet first": 69,
+   "planet only": 9,
+   "same layer": 38,
+   "hidden word first": 74,
+   "hidden word only": 13,
+   "neither": 11,
+   "middle first layer planet": 7.0,
+   "middle first layer hidden word": 7.0
+  },
+  "order, from the name on": {
+   "planet first": 58,
+   "planet only": 9,
+   "same layer": 37,
+   "hidden word first": 78,
+   "hidden word only": 18,
+   "neither": 14,
+   "middle first layer planet": 7.5,
+   "middle first layer hidden word": 7.0
+  },
+  "mirror: hidden word first, a planet follows in the first half": [
+   86,
+   86.0
+  ],
+  "planet first, the hidden word follows in the first half": [
+   78,
+   88.5
+  ],
+  "landmark": {
+   "best place of the hidden word at the landmark layer 11 to 40": {
+    "planet shown": [
+     16,
+     93.8
+    ],
+    "no planet": [
+     23,
+     91.3
+    ]
+   },
+   "best place of the hidden word at the landmark layer 41 to 1000": {
+    "planet shown": [
+     10,
+     90.0
+    ],
+    "no planet": [
+     35,
+     65.7
+    ]
+   },
+   "best place of the hidden word at the landmark layer 1001 to 1000000": {
+    "planet shown": [
+     0,
+     null
+    ],
+    "no planet": [
+     6,
+     33.3
+    ]
+   }
+  },
+  "last token": {
+   "answer and hidden word are near each other": {
+    "n": 95,
+    "needed": 96.8,
+    "not needed": 45.3,
+    "difference": [
+     51.6,
+     41.3,
+     65.2
+    ]
+   },
+   "not near": {
+    "n": 67,
+    "needed": 83.6,
+    "not needed": 44.8,
+    "difference": [
+     38.8,
+     28.6,
+     50.9
+    ]
+   },
+   "question alone shows the hidden word (any layer)": {
+    "n": 97,
+    "needed": 91.8,
+    "not needed": 50.5,
+    "difference": [
+     41.2,
+     30.8,
+     52.8
+    ]
+   },
+   "question alone does not show it": {
+    "n": 117,
+    "needed": 92.3,
+    "not needed": 44.4,
+    "difference": [
+     47.9,
+     39.8,
+     58.2
+    ]
+   }
+  },
+  "depth: needed minus not needed at the name, by layer": [
+   0.0,
+   0.0,
+   -0.5,
+   0.5,
+   2.8,
+   1.9,
+   -0.5,
+   3.3,
+   0.0,
+   -0.9,
+   0.0,
+   3.7,
+   2.3,
+   3.7,
+   4.2,
+   0.5,
+   4.2,
+   4.2,
+   4.7,
+   3.3,
+   4.7,
+   0.9,
+   5.6,
+   -3.3,
+   -5.1,
+   -2.8,
+   -2.8,
+   -2.3,
+   -3.7,
+   -3.3,
+   0.9
+  ],
+  "name, first third: needed, not needed, difference": [
+   [
+    64.0,
+    56.2,
+    70.7
+   ],
+   [
+    64.5,
+    55.6,
+    71.7
+   ],
+   [
+    -0.5,
+    -3.6,
+    3.1
+   ]
+  ],
+  "strict: two layers in a row at the same token of the name, first half, first third": [
+   [
+    78.5,
+    72.2,
+    83.8
+   ],
+   [
+    52.3,
+    43.1,
+    60.1
+   ]
+  ],
+  "length": {
+   "one token": {
+    "n": 19,
+    "itself at the name, first half": 73.7,
+    "first third": 42.1,
+    "planet at the name": 63.2
+   },
+   "two": {
+    "n": 78,
+    "itself at the name, first half": 84.6,
+    "first third": 61.5,
+    "planet at the name": 79.5
+   },
+   "three or more": {
+    "n": 117,
+    "itself at the name, first half": 88.0,
+    "first third": 69.2,
+    "planet at the name": 85.5
+   }
+  },
+  "twin": {
+   "n": 162,
+   "answer of the first question at the name, first prompt": [
+    38.9,
+    25.6,
+    50.6
+   ],
+   "the same answer at the name, second prompt": [
+    35.8,
+    21.5,
+    47.8
+   ],
+   "planet at the name, first": [
+    81.3,
+    74.3,
+    86.5
+   ],
+   "planet at the name, second": [
+    79.9,
+    71.9,
+    85.8
+   ]
+  },
+  "topics": {
+   "itself, first half, every topic left out once": [
+    90.0,
+    91.7
+   ],
+   "itself, first third": [
+    63.9,
+    66.8
+   ],
+   "place topics": 120
+  },
+  "test10": {
+   "one-word answers": 162,
+   "both shown at the name": 70,
+   "hidden word first": 41,
+   "same layer": 14,
+   "answer first": 15,
+   "hidden word only": 78,
+   "answer only": 0
+  },
+  "brazil": {
+   "prompt 1: words in the first 10 at the name, first half, with layers": {
+    "brazil": [
+     6,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     16,
+     18
+    ],
+    "brazilian": [
+     6,
+     12
+    ],
+    "goa": [
+     10,
+     11,
+     12,
+     13
+    ],
+    "india": [
+     9,
+     10
+    ],
+    "lisbon": [
+     8,
+     9,
+     18,
+     19
+    ],
+    "portugal": [
+     11,
+     18,
+     19
+    ],
+    "portuguese": [
+     6,
+     11,
+     12,
+     18,
+     19,
+     20
+    ]
+   },
+   "prompt 1: football words in the first 40": {
+    "rio": [],
+    "football": [],
+    "soccer": [],
+    "club": [],
+    "brazil": [
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "portugal": [
+     11,
+     12,
+     18,
+     19,
+     20,
+     21
+    ],
+    "india": [
+     6,
+     9,
+     10
+    ],
+    "goa": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     21
+    ],
+    "explorer": [
+     16,
+     21
+    ]
+   },
+   "prompt 2: words in the first 10 at the name, first half, with layers": {
+    "brazil": [
+     6,
+     10,
+     12,
+     18,
+     19
+    ],
+    "brazilian": [
+     6
+    ],
+    "explorer": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goa": [
+     10,
+     11,
+     12,
+     16,
+     18,
+     19
+    ],
+    "india": [
+     10
+    ],
+    "lisbon": [
+     8,
+     9,
+     19
+    ],
+    "portugal": [
+     19
+    ],
+    "portuguese": [
+     11,
+     18,
+     19,
+     20
+    ]
+   },
+   "prompt 2: football words in the first 40": {
+    "rio": [],
+    "football": [],
+    "soccer": [],
+    "club": [],
+    "brazil": [
+     6,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19
+    ],
+    "portugal": [
+     11,
+     18,
+     19,
+     20,
+     21
+    ],
+    "india": [
+     6,
+     9,
+     10,
+     11
+    ],
+    "goa": [
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "explorer": [
+     10,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  }
+ }
+}

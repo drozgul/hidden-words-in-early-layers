@@ -1,0 +1,35 @@
+a5158f2651d7eb8e820391ccc64e980f9fac78dd374ab780e61a90a0eaa0c817  Words at the name, 0 to 100 - plan (frozen).md
+af40f8d3ee80b8daf6e3227fb929c1935aa5ab452a6d8959f2f47701bf744ba7  scripts/p1_related_0_100.py
+5466b947adcb6935225e7835e32a43e68ec65b78efef1de4b6eee3c272c2c39c  results/words at the name 0 to 100/judge-batch-01.json
+1b54d8ae75579b8549469c865c0d1a6fe403304d33fd9d2d9ffc89464cd7553e  results/words at the name 0 to 100/judge-batch-02.json
+96adff5b277d303f7c22a69009aed8b99f4d9bf80db14823b5b19292d449920b  results/words at the name 0 to 100/judge-batch-03.json
+2fc0ec89ffebd7b10850b5904278cf65ee4c835b25a65ee4f8158ab5f17fe224  results/words at the name 0 to 100/judge-batch-04.json
+affc32e2d72e2318b35bc5b1d473f95c1b2662ea76b96a819d9529795e7a576b  results/words at the name 0 to 100/judge-batch-05.json
+942e2b40d7b62dc2f679eeb6d086c549ac95e242bcdb4ef44d3ed077abd900b5  results/words at the name 0 to 100/judge-batch-06.json
+7c803d5cf2671dd234c6aa4213f3440c169a1b9877b95f90c29b92fe3d4f6972  results/words at the name 0 to 100/judge-instructions.txt
+a051543ffbb852c2e6c87beffa22b9013bd3791909352e5d8b0e174ba5379a7d  results/words at the name 0 to 100/lists.json
+ab9f583fd5ce7d7edb11db783dbe1a2fdf8f0daa7eea8c83820325da0572a91b  results/words at the name 0 to 100/judge-fable-batch-01.json
+707854fb845959836c50b32d43478c5b6480290a6a6bc0227c52f847548ae999  results/words at the name 0 to 100/judge-fable-batch-02.json
+2cccb327b560d05532f3806b30b04b26a84cbeb1ad7cac69202fb702497f900b  results/words at the name 0 to 100/judge-fable-batch-03.json
+9af4cedb20030f0720a8ce77ee9a235401802dab5688ecf7699ffafbc6298cef  results/words at the name 0 to 100/judge-fable-batch-04.json
+05c27cc5620f367d23ac320a381dbe65389597fdef8b38fed87ef011404ab1bb  results/words at the name 0 to 100/judge-fable-batch-05.json
+d0e759d61f42fa1811002871567897b538866265abb794da160b77be30396643  results/words at the name 0 to 100/judge-fable-batch-06.json
+0bb7fc97ca9d32ec00507bb1bb09868286243e6d630941e52d914e5d16e2c4d0  results/words at the name 0 to 100/judge-sonnet-batch-01.json
+565c270b651f62a8e265941631b18aaa3c051b455203a80b83498274ec3e526e  results/words at the name 0 to 100/judge-sonnet-batch-02.json
+a9939991f366ef9ad0cdc3097d54c01dd7454dbfe8a6b92f34aedeabcdb9bac6  results/words at the name 0 to 100/judge-sonnet-batch-03.json
+b85b3def0f1ea07975182ed45d955843cd7ec723704079a73e90df5bd7a5ca11  results/words at the name 0 to 100/judge-sonnet-batch-04.json
+e57264209bed68cc38d0e3cee5da1126aebe8b6051aa95e06c4ef3edd4a36c52  results/words at the name 0 to 100/judge-sonnet-batch-05.json
+1885baaf33d9ae2cb3bd71f7d8c4966b91a36e9a304cd3bfc1d841831acd6129  results/words at the name 0 to 100/judge-sonnet-batch-06.json
+6415d26c02d510149a9edc81e91cb829575ec41ff255e1240fdd1904c17a6b06  results/words at the name 0 to 100/all tokens/judge-sonnet-tokens-01.json
+7ae5aab2f85ee8c8a7aeceeaa245f41e5361c9a856d43245affd08a3dc418e57  results/words at the name 0 to 100/all tokens/judge-sonnet-tokens-02.json
+cf7cdf6f5e65438693b33a38089504a2208d23b9e0d300518b0d51a27c3cf977  results/words at the name 0 to 100/all tokens/judge-sonnet-tokens-03.json
+84709266427de64c01edb68fa8046ef849440c372aeee97be7238b7c1bec207e  results/words at the name 0 to 100/all tokens/judge-sonnet-tokens-04.json
+46cec4290826bfe455d38b998d5266f34841587aacebdb6862e80624730d43c2  results/words at the name 0 to 100/all tokens/judge-sonnet-tokens-05.json
+9274555b8414c7fdcde6b00d02d5ef74af58b4039d9e5b3142faa0f53d8841a4  results/words at the name 0 to 100/all tokens/judge-sonnet-tokens-06.json
+3eb704771818a5fdc5db91b5ac0205c3556965e6ba40374d951050d3b498db40  results/words at the name 0 to 100/all tokens/judge-tokens-01.json
+4d923b278322b9866486a60c88f87f505f818ab6b3bbea9b8175a3e6e132ac76  results/words at the name 0 to 100/all tokens/judge-tokens-02.json
+52339de4cd74415a9fa6db55313a5cdfbf9fa0b2d5133f9ea40755bc7072a2dd  results/words at the name 0 to 100/all tokens/judge-tokens-03.json
+254414689117dd52983816f3c00649631f3bfc3bbf03343d9f29673398b3856e  results/words at the name 0 to 100/all tokens/judge-tokens-04.json
+ecbfe4d53a4591c5640a37f5ffa98b63ea1967f3f504e557fd24deb69f9bddee  results/words at the name 0 to 100/all tokens/judge-tokens-05.json
+bb95aa5bccba98894d2c59251dcbba2e232efebdf287981379f4a361745e41ad  results/words at the name 0 to 100/all tokens/judge-tokens-06.json
+df35a93e66e3e052056fc47e1dd6beca6a24f2d11dbbc813551ecd84dca68788  scripts/p1_related_0_100_analyze.py

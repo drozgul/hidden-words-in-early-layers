@@ -1,0 +1,34 @@
+CHECK OF ALL 677 FACTS BY TWO OTHER MODELS - SUMMARY (27 December 2026)
+
+What we did
+- The prompts were written by Claude Opus 5.6. Now Claude Fable 5.2 and Claude Sonnet 5.6 each read all 677 facts (three sessions per model). They did not see results, marks or each other.
+- Rules fixed before the check (15:44:46): "Fact check by Fable and Sonnet - plan.md" and "- SHA-256.txt".
+- Control: 30 wrong facts were hidden in the lists.
+
+Results
+- Control: both models found all 30 wrong facts.
+- Real facts: Fable doubted 3, Sonnet 11, together 12 of 677 (1.8%). Both doubted no. 127 (Loki) and no. 146 (tortillas). Only one prompt was called wrong: the second prompt of no. 96 (Plovdiv: the old town has three hills, the city seven).
+- No first prompt was called wrong.
+- Analysis without the 12 facts, hidden word itself, first third of the layers: first experiment 65.4% -> 65.6%; second experiment (7B) 65.0% -> 65.0% (none of the 12 was among the 220 correct prompts); 13B 59.1% -> 59.2%. The same tests were passed. The result stays the same.
+
+Claude's guess before the check: 15% doubted, 3% wrong (both much too high), at least 27 of 30 found (right), result the same (right).
+
+What went wrong / limits
+- One prompt was out of date when it was written: no. 285, "is loved by the investor Warren Buffett" (died 1 December 2026, confirmed in several news sources). Neither model completed the first prompt of this fact correctly, and it is in no main result.
+- The wrong facts of the control were easy to recognize. All models are Claude models. Small errors may have been missed. The author should still read a random sample.
+
+What we changed
+- No fact was changed or removed. Table S1 (Word v3, Excel "searchable", HTML page) has the new mark g for the 12 facts. Manuscript v6.14, supplement v3.10 (section 1).
+
+ADDITION: GEMINI 4 NEON (idea of the investigator; amendments 1 to 3; 16:12 to about 16:45)
+What we did
+- Gemini app of the investigator, normal chats, "Deeper analysis: Neon", thinking level "High", the same lists in nine parts of 77 to 80 facts ("you can give 100 by 100"). Answers unchanged in "gemini - list k part j.txt".
+Results
+- All nine parts read completely. Control: 30 of 30 hidden wrong facts found, like the two Claude models.
+- Gemini doubted 32 of 677 facts. 8 of them were also doubted by a Claude model, 24 only by Gemini; 4 facts were doubted only by a Claude model. Together: 36 facts (5.3%) doubted by at least one of the three models, 2 by all three (Loki, tortillas). Called wrong: only the second prompt of no. 96 (Plovdiv), by Sonnet and Gemini.
+- Hidden word itself, first third, without the 36 facts: first experiment 66.7% (65.4% with all), second experiment 7B 64.6% (65.0%), 13B 59.2% (59.1%). The same tests passed. The result stays the same.
+What went wrong
+- Two tries in temporary chats: the app used "auto model selection" although Neon had been chosen. One try with Neon "Low". These three do not count (amendment 2).
+- The comparison of strictness is not completely fair: Gemini had smaller parts than the Claude models.
+What we changed
+- Manuscript v6.15, supplement v3.11 (section 1), Table S1 (Word v4, Excel, HTML): mark g now means "at least one of three models doubted the fact".

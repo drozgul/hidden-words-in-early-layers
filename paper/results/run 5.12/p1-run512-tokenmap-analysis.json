@@ -1,0 +1,1102 @@
+{
+ "7B": {
+  "overlap of the neighbors of a token with a word form and of its word, of 10": 8.28,
+  "A": {
+   "lists": 151,
+   "prompts": 79,
+   "words_searched": 31.6,
+   "hidden word": {
+    "neighbors": [
+     0.7,
+     0.0,
+     2.0
+    ],
+    "neighbors, control words": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "difference": [
+     0.7,
+     0.0,
+     2.0
+    ],
+    "region, places 11 to 40": [
+     21.9,
+     13.4,
+     32.8
+    ],
+    "only with the neighbors": [
+     0.7,
+     0.0,
+     2.0
+    ]
+   },
+   "planet": {
+    "neighbors": [
+     0.7,
+     0.0,
+     2.0
+    ],
+    "neighbors, control words": [
+     0.8,
+     0.0,
+     1.8
+    ],
+    "difference": [
+     -0.1,
+     -1.4,
+     0.9
+    ],
+    "region, places 11 to 40": [
+     13.2,
+     6.7,
+     20.3
+    ],
+    "only with the neighbors": [
+     0.7,
+     0.0,
+     2.0
+    ]
+   },
+   "moon": {
+    "neighbors": [
+     4.0,
+     0.0,
+     8.6
+    ],
+    "neighbors, control words": [
+     5.3,
+     2.1,
+     9.3
+    ],
+    "difference": [
+     -1.3,
+     -4.3,
+     1.4
+    ],
+    "region, places 11 to 40": [
+     36.4,
+     23.4,
+     50.8
+    ],
+    "only with the neighbors": [
+     2.0,
+     0.0,
+     4.7
+    ]
+   },
+   "any of the three": {
+    "neighbors": [
+     4.0,
+     0.0,
+     8.6
+    ],
+    "neighbors, control words": [
+     5.9,
+     2.1,
+     10.7
+    ],
+    "difference": [
+     -1.9,
+     -4.7,
+     0.7
+    ],
+    "region, places 11 to 40": [
+     37.1,
+     24.2,
+     51.1
+    ],
+    "only with the neighbors": [
+     2.0,
+     0.0,
+     4.7
+    ]
+   }
+  },
+  "B": {
+   "lists": 57,
+   "prompts": 23,
+   "words_searched": 32.0,
+   "hidden word": {
+    "neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "neighbors, control words": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "difference": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "region, places 11 to 40": [
+     12.3,
+     2.1,
+     23.0
+    ],
+    "only with the neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "planet": {
+    "neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "neighbors, control words": [
+     0.5,
+     0.0,
+     1.6
+    ],
+    "difference": [
+     -0.5,
+     -1.6,
+     0.0
+    ],
+    "region, places 11 to 40": [
+     21.1,
+     8.7,
+     31.4
+    ],
+    "only with the neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "moon": {
+    "neighbors": [
+     3.5,
+     0.0,
+     10.5
+    ],
+    "neighbors, control words": [
+     6.6,
+     2.5,
+     11.9
+    ],
+    "difference": [
+     -3.1,
+     -8.1,
+     3.1
+    ],
+    "region, places 11 to 40": [
+     33.3,
+     16.1,
+     51.7
+    ],
+    "only with the neighbors": [
+     1.8,
+     0.0,
+     6.5
+    ]
+   },
+   "any of the three": {
+    "neighbors": [
+     3.5,
+     0.0,
+     10.5
+    ],
+    "neighbors, control words": [
+     7.0,
+     2.5,
+     12.9
+    ],
+    "difference": [
+     -3.5,
+     -9.1,
+     2.9
+    ],
+    "region, places 11 to 40": [
+     38.6,
+     22.0,
+     56.0
+    ],
+    "only with the neighbors": [
+     1.8,
+     0.0,
+     6.5
+    ]
+   }
+  },
+  "examples": [
+   [
+    [
+     "A"
+    ],
+    "the Beatles",
+    "Liverpool",
+    7,
+    [
+     [
+      " Beatles",
+      [
+       "lennon",
+       "beat",
+       "elvis",
+       "mccartney",
+       "beet",
+       "beats",
+       "simpsons",
+       "beetle",
+       "liverpool",
+       "guitar"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "most common tokens": [
+   [
+    "",
+    117,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "that",
+     "with",
+     "can",
+     "would",
+     "but",
+     "you"
+    ]
+   ],
+   [
+    "...\n",
+    103,
+    [
+     "the",
+     "and",
+     "for",
+     "all",
+     "can",
+     "this",
+     "you",
+     "not",
+     "one",
+     "new"
+    ]
+   ],
+   [
+    "...\n\n",
+    95,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "that",
+     "you",
+     "can",
+     "not",
+     "one",
+     "had"
+    ]
+   ],
+   [
+    ".",
+    84,
+    [
+     "the",
+     "and",
+     "for",
+     "that",
+     "with",
+     "this",
+     "not",
+     "but",
+     "can",
+     "you"
+    ]
+   ],
+   [
+    ".\n",
+    81,
+    [
+     "the",
+     "and",
+     "for",
+     "that",
+     "this",
+     "with",
+     "but",
+     "all",
+     "can",
+     "you"
+    ]
+   ],
+   [
+    "...",
+    80,
+    [
+     "the",
+     "and",
+     "for",
+     "that",
+     "not",
+     "this",
+     "you",
+     "what",
+     "can",
+     "one"
+    ]
+   ],
+   [
+    ".\n\n",
+    71,
+    [
+     "the",
+     "and",
+     "for",
+     "that",
+     "this",
+     "with",
+     "you",
+     "can",
+     "not",
+     "had"
+    ]
+   ],
+   [
+    " \n",
+    67,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "can",
+     "not",
+     "all",
+     "one",
+     "with",
+     "you"
+    ]
+   ],
+   [
+    ",",
+    43,
+    [
+     "and",
+     "the",
+     "for",
+     "that",
+     "not",
+     "this",
+     "can",
+     "with",
+     "had",
+     "you"
+    ]
+   ],
+   [
+    ",...\n\n",
+    42,
+    [
+     "inorder",
+     "proport",
+     "citiz",
+     "resta",
+     "weap",
+     "preca",
+     "crea",
+     "aprox",
+     "neighb",
+     "enthusi"
+    ]
+   ],
+   [
+    ",...\n",
+    33,
+    [
+     "inorder",
+     "proport",
+     "aprox",
+     "citiz",
+     "preca",
+     "neighb",
+     "enthusi",
+     "breat",
+     "resta",
+     "arrang"
+    ]
+   ],
+   [
+    "\n",
+    33,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "not",
+     "can",
+     "that",
+     "all",
+     "you",
+     "one"
+    ]
+   ]
+  ]
+ },
+ "13B": {
+  "overlap of the neighbors of a token with a word form and of its word, of 10": 9.0,
+  "A": {
+   "lists": 832,
+   "prompts": 255,
+   "words_searched": 44.1,
+   "hidden word": {
+    "neighbors": [
+     1.1,
+     0.2,
+     2.4
+    ],
+    "neighbors, control words": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "difference": [
+     1.1,
+     0.2,
+     2.5
+    ],
+    "region, places 11 to 40": [
+     28.1,
+     21.9,
+     34.8
+    ],
+    "only with the neighbors": [
+     0.6,
+     0.0,
+     1.7
+    ]
+   },
+   "planet": {
+    "neighbors": [
+     0.5,
+     0.0,
+     1.2
+    ],
+    "neighbors, control words": [
+     0.2,
+     0.0,
+     0.3
+    ],
+    "difference": [
+     0.1,
+     -0.2,
+     0.4
+    ],
+    "region, places 11 to 40": [
+     18.9,
+     13.4,
+     23.8
+    ],
+    "only with the neighbors": [
+     0.1,
+     0.0,
+     0.4
+    ]
+   },
+   "moon": {
+    "neighbors": [
+     3.7,
+     1.8,
+     6.0
+    ],
+    "neighbors, control words": [
+     4.1,
+     2.1,
+     6.4
+    ],
+    "difference": [
+     -0.5,
+     -2.0,
+     1.3
+    ],
+    "region, places 11 to 40": [
+     39.8,
+     32.5,
+     46.4
+    ],
+    "only with the neighbors": [
+     2.3,
+     0.9,
+     4.0
+    ]
+   },
+   "any of the three": {
+    "neighbors": [
+     3.7,
+     1.8,
+     6.0
+    ],
+    "neighbors, control words": [
+     4.1,
+     2.1,
+     6.4
+    ],
+    "difference": [
+     -0.5,
+     -2.0,
+     1.3
+    ],
+    "region, places 11 to 40": [
+     40.9,
+     33.9,
+     47.4
+    ],
+    "only with the neighbors": [
+     2.3,
+     0.9,
+     4.0
+    ]
+   }
+  },
+  "B": {
+   "lists": 113,
+   "prompts": 36,
+   "words_searched": 45.3,
+   "hidden word": {
+    "neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "neighbors, control words": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "difference": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "region, places 11 to 40": [
+     29.2,
+     16.9,
+     41.7
+    ],
+    "only with the neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "planet": {
+    "neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "neighbors, control words": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "difference": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "region, places 11 to 40": [
+     11.5,
+     4.0,
+     21.1
+    ],
+    "only with the neighbors": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "moon": {
+    "neighbors": [
+     3.5,
+     0.0,
+     10.1
+    ],
+    "neighbors, control words": [
+     1.7,
+     0.5,
+     3.5
+    ],
+    "difference": [
+     1.9,
+     -1.4,
+     6.9
+    ],
+    "region, places 11 to 40": [
+     42.5,
+     29.0,
+     56.2
+    ],
+    "only with the neighbors": [
+     1.8,
+     0.0,
+     6.1
+    ]
+   },
+   "any of the three": {
+    "neighbors": [
+     3.5,
+     0.0,
+     10.1
+    ],
+    "neighbors, control words": [
+     1.7,
+     0.5,
+     3.5
+    ],
+    "difference": [
+     1.9,
+     -1.4,
+     6.9
+    ],
+    "region, places 11 to 40": [
+     43.4,
+     29.6,
+     57.5
+    ],
+    "only with the neighbors": [
+     1.8,
+     0.0,
+     6.1
+    ]
+   }
+  },
+  "examples": [
+   [
+    [
+     "A"
+    ],
+    "Erdogan",
+    "Turkey",
+    12,
+    [
+     [
+      " Erdogan",
+      [
+       "turkey",
+       "turkish",
+       "ankara",
+       "turks",
+       "istanbul",
+       "putin",
+       "duterte",
+       "ottoman",
+       "netanyahu",
+       "assad"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "Kremlin",
+    "Moscow",
+    12,
+    [
+     [
+      " Kremlin",
+      [
+       "moscow",
+       "putin",
+       "russians",
+       "russian",
+       "russia",
+       "soviet",
+       "kre",
+       "ussr",
+       "pentagon",
+       "soviets"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "cider",
+    "apple",
+    9,
+    [
+     [
+      " cider",
+      [
+       "apple",
+       "cid",
+       "apples",
+       "whiskey",
+       "whisky",
+       "vinegar",
+       "wine",
+       "beer",
+       "vodka",
+       "beers"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "cider",
+    "apple",
+    10,
+    [
+     [
+      " cider",
+      [
+       "apple",
+       "cid",
+       "apples",
+       "whiskey",
+       "whisky",
+       "vinegar",
+       "wine",
+       "beer",
+       "vodka",
+       "beers"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "Guinness",
+    "beer",
+    8,
+    [
+     [
+      " Guinness",
+      [
+       "guinea",
+       "guerr",
+       "gui",
+       "irish",
+       "guatemala",
+       "ireland",
+       "dublin",
+       "beer",
+       "guill",
+       "records"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "Guinness",
+    "beer",
+    12,
+    [
+     [
+      " Guinness",
+      [
+       "guinea",
+       "guerr",
+       "gui",
+       "irish",
+       "guatemala",
+       "ireland",
+       "dublin",
+       "beer",
+       "guill",
+       "records"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "shampoo",
+    "hair",
+    10,
+    [
+     [
+      " shampoo",
+      [
+       "detergent",
+       "soap",
+       "lotion",
+       "conditioner",
+       "hair",
+       "haircut",
+       "shaving",
+       "sunscreen",
+       "perfume",
+       "shave"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "shampoo",
+    "hair",
+    11,
+    [
+     [
+      " shampoo",
+      [
+       "detergent",
+       "soap",
+       "lotion",
+       "conditioner",
+       "hair",
+       "haircut",
+       "shaving",
+       "sunscreen",
+       "perfume",
+       "shave"
+      ]
+     ]
+    ]
+   ],
+   [
+    [
+     "A"
+    ],
+    "shampoo",
+    "hair",
+    12,
+    [
+     [
+      " shampoo",
+      [
+       "detergent",
+       "soap",
+       "lotion",
+       "conditioner",
+       "hair",
+       "haircut",
+       "shaving",
+       "sunscreen",
+       "perfume",
+       "shave"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "most common tokens": [
+   [
+    "...\n",
+    745,
+    [
+     "the",
+     "and",
+     "all",
+     "for",
+     "not",
+     "what",
+     "this",
+     "can",
+     "etc",
+     "are"
+    ]
+   ],
+   [
+    "...\n\n",
+    610,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "that",
+     "what",
+     "not",
+     "all",
+     "you",
+     "etc"
+    ]
+   ],
+   [
+    ",...\n",
+    593,
+    [
+     "inorder",
+     "tsrmls",
+     "withd",
+     "whatsoever",
+     "cigaret",
+     "citiz",
+     "excer",
+     "aprox",
+     "testcase",
+     "ota"
+    ]
+   ],
+   [
+    " ...\n",
+    489,
+    [
+     "etc",
+     "the",
+     "varargin",
+     "blah",
+     "forex",
+     "and",
+     "ect",
+     "xboole",
+     "this",
+     "paddinghorizontal"
+    ]
+   ],
+   [
+    " \n",
+    428,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "with",
+     "that",
+     "one",
+     "all",
+     "since",
+     "not"
+    ]
+   ],
+   [
+    "\n",
+    407,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "that",
+     "not",
+     "all",
+     "can",
+     "with",
+     "new"
+    ]
+   ],
+   [
+    "",
+    397,
+    [
+     "the",
+     "and",
+     "for",
+     "this",
+     "that",
+     "with",
+     "but",
+     "continue",
+     "all",
+     "because"
+    ]
+   ],
+   [
+    ",...\n\n",
+    381,
+    [
+     "tsrmls",
+     "inorder",
+     "withd",
+     "citiz",
+     "antioxid",
+     "misunder",
+     "homosex",
+     "csc",
+     "cbo",
+     "ite"
+    ]
+   ],
+   [
+    " [...]\n\n",
+    370,
+    [
+     "continue",
+     "etc",
+     "occured",
+     "aprox",
+     "read",
+     "freopen",
+     "newpos",
+     "imgurl",
+     "eighteen",
+     "varargin"
+    ]
+   ],
+   [
+    " ...\n\n",
+    349,
+    [
+     "etc",
+     "the",
+     "and",
+     "varargin",
+     "this",
+     "you",
+     "for",
+     "blah",
+     "forex",
+     "continue"
+    ]
+   ],
+   [
+    " \n",
+    323,
+    [
+     "the",
+     "and",
+     "this",
+     "retrieved",
+     "for",
+     "but",
+     "all",
+     "you",
+     "one",
+     "hashtag"
+    ]
+   ],
+   [
+    "…\n",
+    256,
+    [
+     "etc",
+     "stobject",
+     "continue",
+     "the",
+     "weakself",
+     "applicationrecord",
+     "blah",
+     "read",
+     "gdpr",
+     "covid"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Identifying Hidden Words in Early Layers</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0d18;--card:#12172a;--line:#28304d;--ink:#eef1fb;--soft:#aab3d0;--sun:#f0a91c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:48px 24px 64px}h1{font-size:34px;line-height:1.2;margin:0 0 6px;text-wrap:balance}.by{color:var(--soft);margin:0 0 26px}
+p{max-width:68ch}ul{list-style:none;padding:0;margin:30px 0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+li a{display:block;height:100%;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:inherit;text-decoration:none}li a:hover,li a:focus-visible{border-color:var(--sun)}
+li b{display:block;font-size:19px;margin-bottom:4px}li span{color:var(--soft);font-size:16px}.foot{color:var(--soft);font-size:15px}.foot a{color:var(--sun)}
+@media(max-width:600px){main{padding:28px 16px 40px}h1{font-size:27px}}
+</style></head><body><main>
+<h1>Identifying Hidden Words in Early Layers</h1><p class="by">Mustafa Ozgul, M.D. · A1 Diagnosis, Irvine, California</p>
+<p>A language model completes “The capital city of the country where Vasco da Gama was born is” with “Lisbon”. The word in between, Portugal, stays hidden. We read the unchanged Jacobian lens (J-lens) at every token of such prompts. In the early (sensory) layers of two open models, it showed the hidden word at the cue, here Vasco da Gama, in 87% of the prompts.</p>
+<ul>
+<li><a href="before-and-after-the-cue.html"><b>Before and after the cue</b><span>Read a prompt together with the model, token by token. Start here.</span></a></li>
+<li><a href="table-s1.html"><b>All 677 facts</b><span>Search the complete list, and see in which layers the hidden word was shown.</span></a></li>
+<li><a href="words-from-0-to-100.html"><b>Words from 0 to 100</b><span>What else does the J-lens show? Related words at every token, scored by two language models.</span></a></li>
+<li><a href="the-sky-of-one-prompt.html"><b>The sky of one prompt</b><span>The hidden word (Sun), its planets and moons in every layer, in 3D.</span></a></li>
+</ul>
+<p class="foot">Code, data and plans: <a href="https://github.com/drozgul/hidden-words-in-early-layers">github.com/drozgul/hidden-words-in-early-layers</a>. The link to the paper follows.</p>
+</main></body></html>

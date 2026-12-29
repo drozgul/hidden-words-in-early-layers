@@ -1,0 +1,138 @@
+{
+ "7B | first third": {
+  "layers": [
+   0,
+   10
+  ],
+  "difference": {
+   "all other tokens": [
+    0.089,
+    0.075,
+    0.101
+   ],
+   "tokens before the name": [
+    0.096,
+    0.079,
+    0.109
+   ],
+   "tokens after the name": [
+    0.056,
+    0.044,
+    0.069
+   ],
+   "content words of the question": [
+    -0.012,
+    -0.039,
+    0.009
+   ],
+   "same position in other prompts": [
+    0.086,
+    0.075,
+    0.096
+   ]
+  },
+  "highest_sharpness_percent_of_maximum": 10.2
+ },
+ "13B | first third": {
+  "layers": [
+   0,
+   12
+  ],
+  "difference": {
+   "all other tokens": [
+    -0.072,
+    -0.095,
+    -0.053
+   ],
+   "tokens before the name": [
+    -0.069,
+    -0.093,
+    -0.049
+   ],
+   "tokens after the name": [
+    -0.099,
+    -0.118,
+    -0.081
+   ],
+   "content words of the question": [
+    -0.139,
+    -0.185,
+    -0.109
+   ],
+   "same position in other prompts": [
+    -0.057,
+    -0.072,
+    -0.04
+   ]
+  },
+  "highest_sharpness_percent_of_maximum": 12.1
+ },
+ "7B | sensory": {
+  "layers": [
+   0,
+   21
+  ],
+  "difference": {
+   "all other tokens": [
+    0.033,
+    0.021,
+    0.043
+   ],
+   "tokens before the name": [
+    0.041,
+    0.027,
+    0.052
+   ],
+   "tokens after the name": [
+    -0.012,
+    -0.026,
+    0.001
+   ],
+   "content words of the question": [
+    -0.055,
+    -0.076,
+    -0.039
+   ],
+   "same position in other prompts": [
+    0.019,
+    0.011,
+    0.027
+   ]
+  },
+  "highest_sharpness_percent_of_maximum": 47.3
+ },
+ "13B | sensory": {
+  "layers": [
+   0,
+   24
+  ],
+  "difference": {
+   "all other tokens": [
+    0.01,
+    -0.009,
+    0.027
+   ],
+   "tokens before the name": [
+    0.037,
+    0.015,
+    0.055
+   ],
+   "tokens after the name": [
+    -0.15,
+    -0.168,
+    -0.133
+   ],
+   "content words of the question": [
+    -0.08,
+    -0.114,
+    -0.057
+   ],
+   "same position in other prompts": [
+    -0.072,
+    -0.087,
+    -0.057
+   ]
+  },
+  "highest_sharpness_percent_of_maximum": 49.5
+ }
+}

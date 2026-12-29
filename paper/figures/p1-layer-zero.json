@@ -1,0 +1,675 @@
+{
+ "7B, first experiment": {
+  "n": 214,
+  "first 10 words": {
+   "prompts": 3,
+   "hidden": [
+    1.4,
+    0.0,
+    3.2
+   ],
+   "control": [
+    0.1,
+    0.0,
+    0.2
+   ],
+   "difference": [
+    1.4,
+    -0.0,
+    3.2
+   ],
+   "examples": [
+    [
+     "Anchorage",
+     "Alaska",
+     "orage",
+     1,
+     "name",
+     "us-states"
+    ],
+    [
+     "Grand Ole Opry",
+     "Nashville",
+     "Opr",
+     9,
+     "name",
+     "us-cities"
+    ],
+    [
+     "cocoa beans",
+     "chocolate",
+     "cocoa",
+     9,
+     "name",
+     "food-made"
+    ]
+   ]
+  },
+  "first 40 words": {
+   "prompts": 12,
+   "hidden": [
+    5.6,
+    2.9,
+    9.1
+   ],
+   "control": [
+    0.7,
+    0.0,
+    2.0
+   ],
+   "difference": [
+    5.0,
+    2.4,
+    8.3
+   ],
+   "examples": [
+    [
+     "Anchorage",
+     "Alaska",
+     "orage",
+     1,
+     "name",
+     "us-states"
+    ],
+    [
+     "Grand Ole Opry",
+     "Nashville",
+     "Opr",
+     9,
+     "name",
+     "us-cities"
+    ],
+    [
+     "cocoa beans",
+     "chocolate",
+     "cocoa",
+     9,
+     "name",
+     "food-made"
+    ],
+    [
+     "Mount Fuji",
+     "Japan",
+     "Fuji",
+     12,
+     "name",
+     "asia"
+    ],
+    [
+     "Bordeaux",
+     "wine",
+     "Bordeaux",
+     14,
+     "name",
+     "food-made"
+    ],
+    [
+     "snowmen",
+     "winter",
+     "snow",
+     15,
+     "name",
+     "time"
+    ],
+    [
+     "Pittsburgh",
+     "steel",
+     "metal",
+     21,
+     "before the name",
+     "metals"
+    ],
+    [
+     "Lionel Messi",
+     "Argentina",
+     "Messi",
+     24,
+     "name",
+     "americas-oceania"
+    ],
+    [
+     "Walmart",
+     "Arkansas",
+     "Walmart",
+     25,
+     "name",
+     "us-states"
+    ],
+    [
+     "web",
+     "spider",
+     "web",
+     26,
+     "name",
+     "birds-insects"
+    ],
+    [
+     "Bashar al-Assad",
+     "Syria",
+     "-Assad",
+     32,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Moulin Rouge",
+     "Paris",
+     "Mou",
+     40,
+     "name",
+     "world-cities"
+    ]
+   ]
+  }
+ },
+ "7B, new prompts": {
+  "n": 220,
+  "first 10 words": {
+   "prompts": 10,
+   "hidden": [
+    4.5,
+    2.0,
+    7.8
+   ],
+   "control": [
+    0.1,
+    0.0,
+    0.2
+   ],
+   "difference": [
+    4.5,
+    2.1,
+    7.8
+   ],
+   "examples": [
+    [
+     "Red Sox",
+     "Boston",
+     "Sox",
+     1,
+     "name",
+     "us-cities"
+    ],
+    [
+     "Elon Musk",
+     "Tesla",
+     "Musk",
+     1,
+     "name",
+     "scientists"
+    ],
+    [
+     "Saddam Hussein",
+     "Iraq",
+     "Saddam",
+     2,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Aspen",
+     "Colorado",
+     "Aspen",
+     5,
+     "name",
+     "us-states"
+    ],
+    [
+     "cider",
+     "apple",
+     "cider",
+     5,
+     "name",
+     "food-plants"
+    ],
+    [
+     "samurai",
+     "sword",
+     "long",
+     6,
+     "before the name",
+     "devices-vehicles"
+    ],
+    [
+     "Swan Lake",
+     "ballet",
+     "dance",
+     6,
+     "before the name",
+     "music-dance"
+    ],
+    [
+     "Gaddafi",
+     "Libya",
+     "addafi",
+     7,
+     "name",
+     "africa"
+    ],
+    [
+     "Harvard",
+     "Massachusetts",
+     "Harvard",
+     7,
+     "name",
+     "us-states"
+    ],
+    [
+     "Bugs Bunny",
+     "rabbit",
+     "Bunny",
+     8,
+     "name",
+     "animals"
+    ]
+   ]
+  },
+  "first 40 words": {
+   "prompts": 25,
+   "hidden": [
+    11.4,
+    6.8,
+    17.4
+   ],
+   "control": [
+    1.7,
+    0.3,
+    4.2
+   ],
+   "difference": [
+    9.7,
+    5.9,
+    14.9
+   ],
+   "examples": [
+    [
+     "Red Sox",
+     "Boston",
+     "Sox",
+     1,
+     "name",
+     "us-cities"
+    ],
+    [
+     "Elon Musk",
+     "Tesla",
+     "Musk",
+     1,
+     "name",
+     "scientists"
+    ],
+    [
+     "Saddam Hussein",
+     "Iraq",
+     "Saddam",
+     2,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Aspen",
+     "Colorado",
+     "Aspen",
+     5,
+     "name",
+     "us-states"
+    ],
+    [
+     "cider",
+     "apple",
+     "cider",
+     5,
+     "name",
+     "food-plants"
+    ],
+    [
+     "samurai",
+     "sword",
+     "long",
+     6,
+     "before the name",
+     "devices-vehicles"
+    ],
+    [
+     "Swan Lake",
+     "ballet",
+     "dance",
+     6,
+     "before the name",
+     "music-dance"
+    ],
+    [
+     "Gaddafi",
+     "Libya",
+     "addafi",
+     7,
+     "name",
+     "africa"
+    ],
+    [
+     "Harvard",
+     "Massachusetts",
+     "Harvard",
+     7,
+     "name",
+     "us-states"
+    ],
+    [
+     "Bugs Bunny",
+     "rabbit",
+     "Bunny",
+     8,
+     "name",
+     "animals"
+    ],
+    [
+     "bauxite",
+     "aluminum",
+     "metal",
+     12,
+     "before the name",
+     "metals"
+    ],
+    [
+     "honey",
+     "bee",
+     "honey",
+     13,
+     "name",
+     "animals"
+    ],
+    [
+     "hemoglobin",
+     "iron",
+     "metal",
+     17,
+     "before the name",
+     "metals"
+    ],
+    [
+     "Benjamin Netanyahu",
+     "Israel",
+     "Benjamin",
+     21,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Johnnie Walker",
+     "whiskey",
+     "drink",
+     24,
+     "before the name",
+     "food-made"
+    ],
+    [
+     "Dr. Watson",
+     "Sherlock",
+     "Watson",
+     26,
+     "name",
+     "films-games"
+    ],
+    [
+     "espresso",
+     "coffee",
+     "espresso",
+     32,
+     "name",
+     "food-made"
+    ],
+    [
+     "Ho Chi Minh",
+     "Vietnam",
+     "Minh",
+     33,
+     "name",
+     "asia"
+    ],
+    [
+     "Elton John",
+     "piano",
+     "played",
+     33,
+     "before the name",
+     "music-dance"
+    ],
+    [
+     "Bruce Banner",
+     "Hulk",
+     "Banner",
+     33,
+     "name",
+     "films-games"
+    ],
+    [
+     "Neymar",
+     "Brazil",
+     "mar",
+     34,
+     "name",
+     "americas-oceania"
+    ],
+    [
+     "the Steelers",
+     "Pittsburgh",
+     "Steelers",
+     34,
+     "name",
+     "us-cities"
+    ],
+    [
+     "Titan",
+     "Saturn",
+     "planet",
+     34,
+     "before the name",
+     "earth-sky"
+    ],
+    [
+     "cowboy boots",
+     "leather",
+     "boots",
+     38,
+     "name",
+     "materials"
+    ],
+    [
+     "party balloons",
+     "helium",
+     "balloons",
+     39,
+     "name",
+     "materials"
+    ]
+   ]
+  }
+ },
+ "13B, both experiments": {
+  "n": 433,
+  "first 10 words": {
+   "prompts": 3,
+   "hidden": [
+    0.7,
+    0.0,
+    1.7
+   ],
+   "control": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "difference": [
+    0.7,
+    0.0,
+    1.7
+   ],
+   "examples": [
+    [
+     "Erdogan",
+     "Turkey",
+     "Erdogan",
+     4,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Dalai Lama",
+     "Buddhism",
+     "Lama",
+     4,
+     "name",
+     "religion-philosophy"
+    ],
+    [
+     "Swan Lake",
+     "ballet",
+     "dance",
+     6,
+     "before the name",
+     "music-dance"
+    ]
+   ]
+  },
+  "first 40 words": {
+   "prompts": 15,
+   "hidden": [
+    3.5,
+    1.7,
+    6.0
+   ],
+   "control": [
+    0.6,
+    0.2,
+    1.4
+   ],
+   "difference": [
+    2.9,
+    1.3,
+    5.1
+   ],
+   "examples": [
+    [
+     "Erdogan",
+     "Turkey",
+     "Erdogan",
+     4,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Dalai Lama",
+     "Buddhism",
+     "Lama",
+     4,
+     "name",
+     "religion-philosophy"
+    ],
+    [
+     "Swan Lake",
+     "ballet",
+     "dance",
+     6,
+     "before the name",
+     "music-dance"
+    ],
+    [
+     "honey",
+     "bee",
+     "honey",
+     11,
+     "name",
+     "animals"
+    ],
+    [
+     "Walk of Fame",
+     "Hollywood",
+     "Fame",
+     11,
+     "name",
+     "us-cities"
+    ],
+    [
+     "nurses",
+     "hospital",
+     "nurses",
+     11,
+     "name",
+     "places-people"
+    ],
+    [
+     "snowmen",
+     "winter",
+     "snow",
+     13,
+     "name",
+     "time"
+    ],
+    [
+     "Savannah",
+     "Georgia",
+     "Savannah",
+     15,
+     "name",
+     "us-states"
+    ],
+    [
+     "Anchorage",
+     "Alaska",
+     "orage",
+     16,
+     "name",
+     "us-states"
+    ],
+    [
+     "Saddam Hussein",
+     "Iraq",
+     "Saddam",
+     18,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Gaddafi",
+     "Libya",
+     "addafi",
+     21,
+     "name",
+     "africa"
+    ],
+    [
+     "YouTube",
+     "Google",
+     "YouTube",
+     23,
+     "name",
+     "companies"
+    ],
+    [
+     "Guernica",
+     "Picasso",
+     "painter",
+     29,
+     "before the name",
+     "artists-writers"
+    ],
+    [
+     "Benjamin Netanyahu",
+     "Israel",
+     "Netanyahu",
+     33,
+     "name",
+     "middle-east"
+    ],
+    [
+     "Twin Towers",
+     "September",
+     "month",
+     35,
+     "before the name",
+     "time"
+    ]
+   ]
+  }
+ }
+}

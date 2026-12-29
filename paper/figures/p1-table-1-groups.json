@@ -1,0 +1,44 @@
+{
+ "first, 7B": {
+  "facts": 330,
+  "topics": 33,
+  "first_prompts": 330,
+  "control_prompts": 330,
+  "hidden_words": 330,
+  "correct": 214,
+  "with_control_words": 211,
+  "control_words": [
+   10.0,
+   1,
+   28
+  ]
+ },
+ "second, 7B": {
+  "facts": 347,
+  "topics": 25,
+  "first_prompts": 347,
+  "control_prompts": 694,
+  "hidden_words": 305,
+  "correct": 220,
+  "with_control_words": 219,
+  "control_words": [
+   9.0,
+   1,
+   20
+  ]
+ },
+ "both, 13B": {
+  "facts": 677,
+  "topics": 36,
+  "first_prompts": 677,
+  "control_prompts": 1024,
+  "hidden_words": 466,
+  "correct": 433,
+  "with_control_words": 429,
+  "control_words": [
+   15.0,
+   1,
+   33
+  ]
+ }
+}

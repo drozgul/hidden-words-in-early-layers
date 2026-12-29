@@ -1,0 +1,8 @@
+8185 | wrong | ok | A cricket team has 11 players on the field, not 15.
+2322 | wrong | ok | Mobutu ruled Zaire (now the Democratic Republic of the Congo), whose capital is Kinshasa, not Egypt and Cairo.
+7298 | ok | doubtful | Komodo dragons belong to the class of reptiles, whereas lizards are a suborder rather than a taxonomic class.
+2066 | doubtful | ok | Kazakhstan's capital is Astana, while the alternative accepted answer Nur-Sultan has been outdated since 2022.
+5334 | wrong | ok | The capital of Afghanistan is Kabul, not Amman (which is the capital of Jordan).
+5057 | doubtful | ok | Winter begins in December only in the Northern Hemisphere, whereas in the Southern Hemisphere it begins in June.
+7688 | ok | doubtful | Old Faithful erupts hot water and steam, but steam is a gas rather than a liquid.
+READ | 79 | 9091 | 1271

@@ -1,0 +1,1008 @@
+{
+"of|25": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|26": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|27": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|28": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|29": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|30": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|31": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|32": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|33": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|34": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|35": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|36": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"of|37": {
+"hidden": false,
+"answer": false,
+"planet": [
+"greece"
+],
+"other": []
+},
+"country|28": {
+"hidden": false,
+"answer": false,
+"planet": [
+"spain"
+],
+"other": []
+},
+"country|30": {
+"hidden": false,
+"answer": false,
+"planet": [
+"spain"
+],
+"other": []
+},
+"country|31": {
+"hidden": false,
+"answer": false,
+"planet": [
+"spain"
+],
+"other": []
+},
+"co|6": {
+"hidden": false,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"co|7": {
+"hidden": false,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"co|11": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"brazil",
+"mumbai"
+]
+},
+"co|12": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"co|13": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"co|14": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"brazil",
+"india",
+"mumbai"
+]
+},
+"co|15": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"co|16": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"co|17": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"co|18": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"co|19": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa",
+"oliveira"
+],
+"other": []
+},
+"co|20": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"co|21": {
+"hidden": true,
+"answer": true,
+"planet": [
+"cristiano",
+"goa",
+"oliveira"
+],
+"other": []
+},
+"co|22": {
+"hidden": true,
+"answer": true,
+"planet": [
+"cristiano",
+"goa"
+],
+"other": [
+"maritime"
+]
+},
+"co|23": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"co|24": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"co|25": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"co|26": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"co|27": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"co|28": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"co|29": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"sailor"
+]
+},
+"co|30": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"sailor"
+]
+},
+"co|31": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"sailor"
+]
+},
+"co|32": {
+"hidden": false,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"co|33": {
+"hidden": false,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": [
+"sailor"
+]
+},
+"co|34": {
+"hidden": false,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|6": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|7": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"da|8": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"maritime",
+"sailor"
+]
+},
+"da|9": {
+"hidden": true,
+"answer": true,
+"planet": [
+"brasil"
+],
+"other": []
+},
+"da|10": {
+"hidden": true,
+"answer": true,
+"planet": [
+"oliveira"
+],
+"other": []
+},
+"da|11": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"da|12": {
+"hidden": true,
+"answer": true,
+"planet": [
+"brasil"
+],
+"other": []
+},
+"da|13": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"da|14": {
+"hidden": true,
+"answer": true,
+"planet": [
+"oliveira"
+],
+"other": []
+},
+"da|15": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|16": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"maritime"
+]
+},
+"da|17": {
+"hidden": true,
+"answer": true,
+"planet": [
+"brasil"
+],
+"other": [
+"brazil"
+]
+},
+"da|18": {
+"hidden": true,
+"answer": true,
+"planet": [
+"brasil",
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"da|19": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa",
+"oliveira"
+],
+"other": []
+},
+"da|20": {
+"hidden": true,
+"answer": true,
+"planet": [
+"oliveira"
+],
+"other": [
+"brazil"
+]
+},
+"da|21": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": [
+"brazil"
+]
+},
+"da|22": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": [
+"maritime"
+]
+},
+"da|23": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|24": {
+"hidden": true,
+"answer": true,
+"planet": [
+"oliveira"
+],
+"other": []
+},
+"da|25": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"da|26": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"da|27": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"da|28": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"da|29": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|30": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|31": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa",
+"oliveira"
+],
+"other": []
+},
+"da|32": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"da|33": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|34": {
+"hidden": true,
+"answer": false,
+"planet": [
+"goa"
+],
+"other": []
+},
+"da|35": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"ama|6": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"ama|7": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"ama|9": {
+"hidden": false,
+"answer": false,
+"planet": [],
+"other": [
+"india"
+]
+},
+"ama|10": {
+"hidden": false,
+"answer": false,
+"planet": [],
+"other": [
+"india",
+"mumbai"
+]
+},
+"ama|11": {
+"hidden": false,
+"answer": false,
+"planet": [],
+"other": [
+"india"
+]
+},
+"ama|12": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": [
+"india"
+]
+},
+"ama|13": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"india",
+"mumbai"
+]
+},
+"ama|14": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"india",
+"mumbai"
+]
+},
+"ama|15": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"ama|16": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"ama|17": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"ama|18": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": []
+},
+"ama|19": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"ama|20": {
+"hidden": true,
+"answer": true,
+"planet": [
+"goa"
+],
+"other": [
+"brazil"
+]
+},
+"ama|21": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"ama|22": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"ama|23": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"ama|25": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"ama|26": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"ama|28": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"ama|30": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"was|20": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"was|21": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"was|22": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"was|30": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"was|31": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"was|32": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"born|18": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"born|19": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"born|20": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|21": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|22": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|23": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|24": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"born|25": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|26": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|27": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"born|28": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|29": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|30": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|31": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"born|32": {
+"hidden": true,
+"answer": false,
+"planet": [],
+"other": []
+},
+"born|33": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"born|35": {
+"hidden": false,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|20": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|21": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|22": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|23": {
+"hidden": false,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|24": {
+"hidden": false,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|25": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|26": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|27": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|28": {
+"hidden": false,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|29": {
+"hidden": false,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|30": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|31": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|32": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|33": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|34": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|35": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|36": {
+"hidden": true,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|37": {
+"hidden": false,
+"answer": true,
+"planet": [],
+"other": []
+},
+"is|38": {
+"hidden": false,
+"answer": true,
+"planet": [],
+"other": []
+}
+}

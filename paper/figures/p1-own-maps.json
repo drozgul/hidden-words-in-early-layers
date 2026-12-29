@@ -1,0 +1,39 @@
+{
+ "prompts": 214,
+ "layers 0-6, the hidden word itself": {
+  "prompts": 95,
+  "percent": 44.4,
+  "same_topic": 1.5,
+  "other_topics": 0.2
+ },
+ "layers 0-6, itself, or among the 10 nearest words of a shown word": {
+  "prompts": 124,
+  "percent": 57.9,
+  "same_topic": 9.1,
+  "other_topics": 3.1
+ },
+ "layers 0-10, the hidden word itself": {
+  "prompts": 140,
+  "percent": 65.4,
+  "same_topic": 3.5,
+  "other_topics": 0.4
+ },
+ "layers 0-10, itself, or among the 10 nearest words of a shown word": {
+  "prompts": 166,
+  "percent": 77.6,
+  "same_topic": 15.7,
+  "other_topics": 4.9
+ },
+ "layers 0-15, the hidden word itself": {
+  "prompts": 173,
+  "percent": 80.8,
+  "same_topic": 6.0,
+  "other_topics": 0.7
+ },
+ "layers 0-15, itself, or among the 10 nearest words of a shown word": {
+  "prompts": 193,
+  "percent": 90.2,
+  "same_topic": 27.1,
+  "other_topics": 8.7
+ }
+}

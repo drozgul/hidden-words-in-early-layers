@@ -1,0 +1,14 @@
+fixed on 27 December 2026, 15:44:46 (Pacific time)
+c7079822f211aa9d4508a4ec53498f1717ea43cc517cbfc2f61600ef47c8e6b1  Fact check by Fable and Sonnet - plan.md
+5cb88392be6e4fb9932e4abfa7a41abf4b77080b9477200cfb1bbb3e69726de0  scripts/p1_fact_check_lists.py
+bba0a8c9a2a706c418d037f79491639ed49c229930c5df638a7c1bb41b6aa36c  scripts/p1_run510_analyze.py
+3f85f760ea952d830f89e29f37804a8675b174e7e69f9adabd347ed1a626727d  results/fact check December 27/list 1.txt
+c5caff3f96424bed45c072d7ff77e9af7e26075dc2fda7dfb5cab226e9ec1c66  results/fact check December 27/list 2.txt
+e39313c94ff50a9779f225c12903d94ba5ff0d4ee0fb7937dd46b191e0bac5d6  results/fact check December 27/list 3.txt
+6e185bdf1ec136e79389a2f77a43eecee75958367971c94142913637ceb94ca1  results/cache/fc-key/key.json
+fixed on 27 December 2026, 16:12:22 (Pacific time)
+77c1d3533341ba67bfd2412b353c2554c2b6cc687f81a792f23037b0da33e5f0  Fact check by Fable and Sonnet - amendment 1 (Gemini).md
+fixed on 27 December 2026, 16:17:31 (Pacific time)
+9ad860bd711505d52b2945a29ec9cdaee43ce01fb8a3c40bd15e5b76461be5d7  Fact check by Fable and Sonnet - amendment 2 (Gemini settings).md
+fixed on 27 December 2026, 16:18:24 (Pacific time)
+c1f94a37ac7b08c0e754a818d000523277ece347bc497c2c6177935198f4bcf7  Fact check by Fable and Sonnet - amendment 3 (Gemini, parts).md

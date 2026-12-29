@@ -1,0 +1,153 @@
+{
+ "n": 214,
+ "J-lens, first third, itself": {
+  "hidden": [
+   65.4,
+   58.0,
+   71.9
+  ],
+  "control": [
+   3.5,
+   1.9,
+   5.6
+  ],
+  "difference, 99%": [
+   61.5,
+   50.7,
+   69.5
+  ]
+ },
+ "J-lens, first third, itself or planet": {
+  "hidden": [
+   78.0,
+   71.8,
+   83.4
+  ],
+  "control": [
+   16.5,
+   11.5,
+   22.7
+  ],
+  "difference, 99%": [
+   61.2,
+   51.5,
+   68.1
+  ]
+ },
+ "J-lens, first half, itself": {
+  "hidden": [
+   80.8,
+   75.3,
+   85.5
+  ],
+  "control": [
+   6.0,
+   3.2,
+   9.4
+  ],
+  "difference, 99%": [
+   74.6,
+   66.4,
+   80.5
+  ]
+ },
+ "J-lens, first half, itself or planet": {
+  "hidden": [
+   89.3,
+   84.3,
+   93.1
+  ],
+  "control": [
+   26.2,
+   19.5,
+   34.3
+  ],
+  "difference, 99%": [
+   62.9,
+   52.3,
+   71.5
+  ]
+ },
+ "logit lens, first third, itself": {
+  "hidden": [
+   3.3,
+   1.2,
+   5.4
+  ],
+  "control": [
+   0.4,
+   0.0,
+   0.9
+  ],
+  "difference, 99%": [
+   2.9,
+   0.3,
+   5.8
+  ]
+ },
+ "logit lens, first third, itself or planet": {
+  "hidden": [
+   17.3,
+   12.0,
+   22.5
+  ],
+  "control": [
+   17.1,
+   13.0,
+   22.1
+  ],
+  "difference, 99%": [
+   0.4,
+   -7.7,
+   6.8
+  ]
+ },
+ "logit lens, first half, itself": {
+  "hidden": [
+   7.9,
+   4.0,
+   12.4
+  ],
+  "control": [
+   0.4,
+   0.0,
+   0.9
+  ],
+  "difference, 99%": [
+   7.6,
+   2.5,
+   13.8
+  ]
+ },
+ "logit lens, first half, itself or planet": {
+  "hidden": [
+   29.9,
+   23.9,
+   36.7
+  ],
+  "control": [
+   21.2,
+   16.5,
+   27.3
+  ],
+  "difference, 99%": [
+   8.6,
+   1.0,
+   15.4
+  ]
+ },
+ "J-lens minus logit lens, itself, first third, 99%": [
+  62.1,
+  52.3,
+  71.0
+ ],
+ "J-lens minus logit lens, itself, first half, 99%": [
+  72.9,
+  63.6,
+  80.9
+ ],
+ "first layer of the hidden word (middle of those shown): J-lens, logit lens": [
+  6.0,
+  12.0
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "rule": "layers x rarity",
+ "7B, first experiment (development)": {
+  "n": 214,
+  "words_per_prompt": 109.0,
+  "first 1": {
+   "hidden": [
+    33.6,
+    27.5,
+    40.9
+   ],
+   "control": [
+    0.1,
+    0.0,
+    0.3
+   ]
+  },
+  "first 3": {
+   "hidden": [
+    57.9,
+    49.6,
+    66.0
+   ],
+   "control": [
+    0.5,
+    0.1,
+    0.9
+   ]
+  },
+  "first 10": {
+   "hidden": [
+    74.8,
+    68.4,
+    80.0
+   ],
+   "control": [
+    1.2,
+    0.5,
+    2.1
+   ]
+  },
+  "median place when shown": 2.0,
+  "examples": {
+   "Parthenon": [
+    "athens",
+    "greek",
+    "greece",
+    "athen",
+    "athena",
+    "herself",
+    "greeks",
+    "goddess",
+    "tennessee",
+    "corinth"
+   ],
+   "Vasco da Gama": [
+    "brazil",
+    "vinci",
+    "portug",
+    "portuguese",
+    "cristiano",
+    "sailing",
+    "lisbon",
+    "medieval",
+    "grande",
+    "eduardo"
+   ]
+  }
+ },
+ "7B, new prompts": {
+  "n": 220,
+  "words_per_prompt": 104.0,
+  "first 1": {
+   "hidden": [
+    31.4,
+    23.7,
+    39.9
+   ],
+   "control": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "first 3": {
+   "hidden": [
+    55.9,
+    46.9,
+    64.9
+   ],
+   "control": [
+    0.4,
+    0.1,
+    0.8
+   ]
+  },
+  "first 10": {
+   "hidden": [
+    75.9,
+    66.8,
+    83.8
+   ],
+   "control": [
+    1.5,
+    0.4,
+    3.0
+   ]
+  },
+  "median place when shown": 2.0,
+  "examples": {
+   "Red Sox": [
+    "boston",
+    "massachusetts",
+    "baseball",
+    "mlb",
+    "crimson",
+    "yankee",
+    "connecticut",
+    "yankees",
+    "fandom",
+    "rhode"
+   ],
+   "Elon Musk": [
+    "tesla",
+    "spacex",
+    "billionaire",
+    "ceo",
+    "namely",
+    "nikola",
+    "https",
+    "billions",
+    "curated",
+    "hinter"
+   ],
+   "cider": [
+    "drinkers",
+    "ferment",
+    "fermentation",
+    "apple",
+    "rustic",
+    "vine",
+    "beverage",
+    "apples",
+    "vinegar",
+    "fermented"
+   ],
+   "Miles Davis": [
+    "jazz",
+    "noir",
+    "increment",
+    "trumpet",
+    "buck",
+    "pornstar",
+    "vance",
+    "theater",
+    "occasion",
+    "atom"
+   ]
+  }
+ },
+ "13B, both experiments": {
+  "n": 433,
+  "words_per_prompt": 101.0,
+  "first 1": {
+   "hidden": [
+    26.1,
+    20.6,
+    32.7
+   ],
+   "control": [
+    0.1,
+    0.0,
+    0.2
+   ]
+  },
+  "first 3": {
+   "hidden": [
+    55.2,
+    47.5,
+    62.6
+   ],
+   "control": [
+    0.3,
+    0.1,
+    0.6
+   ]
+  },
+  "first 10": {
+   "hidden": [
+    74.6,
+    65.8,
+    82.3
+   ],
+   "control": [
+    1.5,
+    0.5,
+    2.7
+   ]
+  },
+  "median place when shown": 2.0,
+  "examples": {
+   "Red Sox": [
+    "boston",
+    "fans",
+    "dish",
+    "baseball",
+    "fandom",
+    "stripe",
+    "massachusetts",
+    "rivalry",
+    "yankees",
+    "redskins"
+   ],
+   "Elon Musk": [
+    "spacex",
+    "tesla",
+    "billionaires",
+    "billionaire",
+    "badass",
+    "incentiv",
+    "airbnb",
+    "impactful",
+    "covid",
+    "mainly"
+   ],
+   "cider": [
+    "breweries",
+    "beer",
+    "brewed",
+    "but",
+    "nevertheless",
+    "nonetheless",
+    "brewery",
+    "drinkers",
+    "whence",
+    "vinegar"
+   ],
+   "Miles Davis": [
+    "jazz",
+    "noop",
+    "iconic",
+    "elias",
+    "hue",
+    "cyrus",
+    "musician",
+    "legendary",
+    "ike",
+    "became"
+   ],
+   "Parthenon": [
+    "athen",
+    "athena",
+    "athens",
+    "greece",
+    "greek",
+    "greeks",
+    "taxp",
+    "nuest",
+    "zeus",
+    "amph"
+   ],
+   "Vasco da Gama": [
+    "lisbon",
+    "portugal",
+    "porto",
+    "portuguese",
+    "portug",
+    "goa",
+    "brazil",
+    "metodo",
+    "sailed",
+    "oliveira"
+   ]
+  }
+ },
+ "13B, new prompts": {
+  "n": 236,
+  "words_per_prompt": 104.0,
+  "first 1": {
+   "hidden": [
+    25.0,
+    19.2,
+    31.5
+   ],
+   "control": [
+    0.2,
+    0.0,
+    0.5
+   ]
+  },
+  "first 3": {
+   "hidden": [
+    50.0,
+    39.7,
+    60.2
+   ],
+   "control": [
+    0.5,
+    0.1,
+    1.0
+   ]
+  },
+  "first 10": {
+   "hidden": [
+    72.0,
+    61.8,
+    81.8
+   ],
+   "control": [
+    1.7,
+    0.5,
+    3.6
+   ]
+  },
+  "median place when shown": 2.0
+ }
+}
