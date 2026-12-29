@@ -55,7 +55,7 @@ The folder `docs` contains five pages. Download them and open them in a browser;
 - `table-s1.html`: all 677 facts, and in which layers the hidden word was shown
 - `before-and-after-the-cue.html`: read a prompt together with the model, token by token
 - `words-from-0-to-100.html`: related words at every token, scored by two language models
-- `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D (six prompts; the web version shows 322)
+- `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D (six prompts with fixed places; in the web version, 322 prompts, and the words move with the layers)
 - `change-the-hidden-word.html`: exchange the hidden word inside the model and see what it writes, for all pairs of both models (third experiment)
 
 ## Repeat all analyses (no GPU needed)
@@ -148,7 +148,7 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Figure S6 | `p1_figure_region.py` |
 | Figures 6 and S8 | `p1_run514_figures.py` |
 | Page “Change the hidden word” | `p1_exchange_page_data.py`, `p1_exchange_page.py`, `p1_exchange_page.html`, test: `p1_exchange_page_test.py` |
-| Other interactive pages | `p1_table_s1_page.py`, `p1_name_page_sensory.py`, `p1_words_page.py`, `p1_sky_one_map.py`; all prompts: `p1_sky_choose_prompts.py`, `p1_sky_many.py`, `p1_sky_many_page.py`, test: `p1_sky_many_test.py` |
+| Other interactive pages | `p1_table_s1_page.py`, `p1_name_page_sensory.py`, `p1_words_page.py`, `p1_sky_one_map.py`; all prompts: `p1_sky_choose_prompts.py`, `p1_sky_many.py`, `p1_sky_moves.py`, `p1_sky_many_page.py`, tests: `p1_sky_many_test.py`, `p1_sky_moves_test.py` |
 | Web version and PDF | `paper/web-and-pdf/` |
 
 ## Words in the older files

@@ -25,7 +25,7 @@ from tokenizers import Tokenizer
 
 P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODE, FOLDER = sys.argv[1], os.path.abspath(sys.argv[2])
-FILES = [f for f in sorted(glob.glob(os.path.join(FOLDER, "sky", "*.json"))) if "vectors-" not in f]
+FILES = [f for f in sorted(glob.glob(os.path.join(FOLDER, "sky", "*.json"))) if "vectors-" not in f and "layers-" not in f]
 PROMPTS = {n: d for f in FILES for n, d in json.load(open(f, encoding="utf8")).items()}
 
 
