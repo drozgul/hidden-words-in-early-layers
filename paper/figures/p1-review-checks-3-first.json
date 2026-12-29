@@ -1,0 +1,124 @@
+{
+ "n": 214,
+ "hidden word": {
+  "table [not shown, shown] x [no planet, planet]": [
+   [
+    23.0,
+    18.0
+   ],
+   [
+    28.0,
+    145.0
+   ]
+  ],
+  "planet shown when the word itself is shown": [
+   83.8,
+   77.4,
+   89.2
+  ],
+  "planet shown when the word itself is not shown": [
+   43.9,
+   30.6,
+   58.6
+  ],
+  "difference": [
+   39.9,
+   25.1,
+   53.2
+  ],
+  "word itself shown when a planet is shown": [
+   89.0,
+   84.7,
+   92.6
+  ],
+  "word itself shown when no planet is shown": [
+   54.9,
+   42.6,
+   67.3
+  ],
+  "two layers in a row at the name, first half": [
+   67.3,
+   59.4,
+   74.0
+  ],
+  "first third": [
+   52.3,
+   42.8,
+   60.0
+  ]
+ },
+ "control words": {
+  "table [not shown, shown] x [no planet, planet]": [
+   [
+    144.4,
+    53.7
+   ],
+   [
+    2.2,
+    10.7
+   ]
+  ],
+  "planet shown when the word itself is shown": [
+   83.1,
+   72.3,
+   91.1
+  ],
+  "planet shown when the word itself is not shown": [
+   27.1,
+   21.1,
+   35.0
+  ],
+  "difference": [
+   56.0,
+   45.6,
+   64.7
+  ],
+  "word itself shown when a planet is shown": [
+   16.7,
+   10.4,
+   22.5
+  ],
+  "word itself shown when no planet is shown": [
+   1.5,
+   0.7,
+   2.8
+  ],
+  "two layers in a row at the name, first half": [
+   2.2,
+   0.8,
+   3.9
+  ],
+  "first third": [
+   1.0,
+   0.4,
+   1.7
+  ]
+ },
+ "hidden word minus control words": {
+  "planet shown when the word itself is shown": [
+   0.7,
+   -9.5,
+   11.6
+  ],
+  "planet shown when the word itself is not shown": [
+   16.8,
+   2.5,
+   30.0
+  ],
+  "difference": [
+   -16.1,
+   -30.4,
+   -0.9
+  ],
+  "word itself shown when a planet is shown": [
+   72.3,
+   65.5,
+   79.0
+  ],
+  "word itself shown when no planet is shown": [
+   53.4,
+   40.9,
+   65.8
+  ]
+ }
+}

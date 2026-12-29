@@ -1,0 +1,68 @@
+RUN 5.10 · OLMo-2-7B-Instruct · J-lens · 32 layers · first half: layers 0 to 15, first third: layers 0 to 10
+asked: 0 new facts, 330 facts of run 5.9; own prompt answered right: 214
+
+MAIN RESULT
+  214 facts, 31 topics
+  TEST 1  hidden word itself, early:        80.8% (75.3 to 85.5), control words 6.0% (3.2 to 9.4), +74.6 (+66.4 to +80.5)   PASS
+  TEST 2  planet, early:                    76.2% (68.9 to 82.6), control words 25.1% (18.7 to 33.0), +50.7 (+39.4 to +60.9)   PASS
+  TEST 3  itself or planet, first third:    78.0% (71.8 to 83.4), control words 16.5% (11.5 to 22.7), +61.2 (+51.5 to +68.1)   PASS
+  TEST 4  the need matters more at the end: at the name 77.6% and 74.3%, last token 92.5% and 49.1%, +40.2 (+30.2 to +52.4)   PASS
+  TEST 5  at the name equally often:        +3.3 (-0.9 to +7.5)   PASS
+  TEST 6  hidden word against its planets, n 130: 97.7% and 48.1%, +49.5 (+38.9 to +60.9)   PASS
+  itself or planet, early: 89.3% (84.3 to 93.1), control words 26.2% (19.5 to 34.3); not needed 86.0% (81.6 to 89.6) | itself at the last token, early: 0.5% (0.0 to 1.7)
+  hidden word not shown itself, n 41: a planet in 43.9% (30.4 to 58.6), control words 21.4% (12.6 to 32.2)
+
+WITHOUT THE FLAGS DIRECT, POINTER AND TWIN_NEEDS (description)
+  150 facts, 18 topics
+  TEST 1  hidden word itself, early:        81.3% (74.6 to 87.0), control words 6.9% (3.4 to 11.8), +74.7 (+64.6 to +81.5)   PASS
+  TEST 2  planet, early:                    77.3% (68.9 to 84.9), control words 27.4% (19.0 to 38.6), +49.5 (+36.7 to +61.5)   PASS
+  TEST 3  itself or planet, first third:    78.7% (71.5 to 84.9), control words 18.3% (11.9 to 27.2), +59.9 (+48.0 to +67.8)   PASS
+  TEST 4  the need matters more at the end: at the name 79.3% and 75.3%, last token 98.0% and 54.7%, +39.3 (+27.5 to +52.1)   PASS
+  TEST 5  at the name equally often:        +4.0 (+0.0 to +8.6)   PASS
+  TEST 6  hidden word against its planets, n 100: 99.0% and 51.3%, +47.7 (+35.5 to +60.4)   PASS
+  itself or planet, early: 89.3% (83.7 to 93.9), control words 28.5% (19.8 to 40.0); not needed 85.3% (79.2 to 90.1) | itself at the last token, early: 0.7% (0.0 to 2.7)
+  hidden word not shown itself, n 27: a planet in 40.7% (25.9 to 57.1), control words 17.9% (9.3 to 30.5)
+
+TWIN ANSWERED RIGHT, TOO (description)
+  153 facts, 30 topics
+  TEST 1  hidden word itself, early:        79.7% (74.0 to 85.0), control words 6.5% (3.4 to 10.3), +73.8 (+65.4 to +81.1)   PASS
+  TEST 2  planet, early:                    76.5% (69.0 to 83.2), control words 26.4% (18.6 to 35.4), +49.8 (+37.9 to +60.0)   PASS
+  TEST 3  itself or planet, first third:    75.8% (68.8 to 81.8), control words 17.0% (10.7 to 24.4), +58.5 (+47.6 to +66.8)   PASS
+  TEST 4  the need matters more at the end: at the name 75.8% and 71.9%, last token 93.5% and 47.7%, +41.8 (+29.8 to +55.9)   PASS
+  TEST 5  at the name equally often:        +3.9 (-2.7 to +10.4)   NOT PASSED
+  TEST 6  hidden word against its planets, n 91: 96.7% and 48.0%, +48.7 (+38.3 to +59.2)   PASS
+  itself or planet, early: 89.5% (84.6 to 93.9), control words 27.4% (19.4 to 36.8); not needed 85.0% (79.5 to 89.9) | itself at the last token, early: 0.0% (0.0 to 0.0)
+  hidden word not shown itself, n 29: a planet in 48.3% (32.0 to 65.5), control words 18.8% (8.7 to 30.7)
+
+PLACES (description)
+  120 facts, 8 topics
+  TEST 1  hidden word itself, early:        83.3% (77.0 to 89.1), control words 5.5% (1.9 to 10.8), +77.9 (+68.9 to +84.1)   PASS
+  TEST 2  planet, early:                    78.3% (69.0 to 86.7), control words 26.2% (16.6 to 40.4), +52.2 (+39.0 to +65.6)   PASS
+  TEST 3  itself or planet, first third:    81.7% (75.0 to 87.9), control words 17.2% (10.1 to 27.6), +64.5 (+54.2 to +72.0)   PASS
+  TEST 4  the need matters more at the end: at the name 83.3% and 80.8%, last token 99.2% and 60.0%, +36.7 (+28.7 to +43.4)   PASS
+  TEST 5  at the name equally often:        +2.5 (+0.0 to +6.4)   PASS
+  TEST 6  hidden word against its planets, n 84: 100.0% and 51.4%, +48.6 (+33.8 to +64.2)   PASS
+  itself or planet, early: 90.8% (86.1 to 94.8), control words 27.0% (17.1 to 41.5); not needed 88.3% (83.3 to 93.3) | itself at the last token, early: 0.0% (0.0 to 0.0)
+  hidden word not shown itself, n 20: a planet in 45.0% (33.3 to 61.1), control words 17.3% (8.4 to 33.3)
+
+ALL OTHER TOPICS (description)
+  94 facts, 23 topics
+  TEST 1  hidden word itself, early:        77.7% (68.9 to 85.6), control words 6.7% (2.8 to 11.0), +70.2 (+57.8 to +80.8)   NOT INTERPRETED (too few facts)
+  TEST 2  planet, early:                    73.4% (62.2 to 83.7), control words 23.7% (16.8 to 31.3), +48.8 (+32.3 to +62.3)   NOT INTERPRETED (too few facts)
+  TEST 3  itself or planet, first third:    73.4% (63.3 to 83.0), control words 15.7% (9.1 to 23.5), +56.8 (+41.4 to +68.1)   NOT INTERPRETED (too few facts)
+  TEST 4  the need matters more at the end: at the name 70.2% and 66.0%, last token 84.0% and 35.1%, +44.7 (+25.8 to +68.2)   NOT INTERPRETED (too few facts)
+  TEST 5  at the name equally often:        +4.3 (-4.7 to +12.0)   NOT INTERPRETED (too few facts)
+  TEST 6  hidden word against its planets, n 46: 93.5% and 42.1%, +51.3 (+41.1 to +65.6)   NOT INTERPRETED (too few facts)
+  itself or planet, early: 87.2% (78.2 to 94.6), control words 25.2% (17.7 to 33.1); not needed 83.0% (76.0 to 89.0) | itself at the last token, early: 1.1% (0.0 to 3.8)
+  hidden word not shown itself, n 21: a planet in 42.9% (21.7 to 68.4), control words 25.2% (11.4 to 40.0)
+
+AT THE NAME IN BOTH PROMPTS (description)
+  148 facts, 29 topics
+  TEST 1  hidden word itself, early:        100.0% (100.0 to 100.0), control words 7.8% (4.1 to 12.5), +92.2 (+86.1 to +96.9)   PASS
+  TEST 2  planet, early:                    85.8% (79.7 to 90.8), control words 29.1% (21.0 to 38.6), +56.5 (+44.6 to +67.9)   PASS
+  TEST 3  itself or planet, first third:    95.3% (91.8 to 98.6), control words 19.0% (12.3 to 26.6), +76.0 (+67.8 to +83.5)   PASS
+  TEST 4  the need matters more at the end: at the name 100.0% and 100.0%, last token 95.3% and 63.5%, +31.8 (+25.0 to +40.2)   PASS
+  TEST 5  at the name equally often:        +0.0 (+0.0 to +0.0)   PASS
+  TEST 6  hidden word against its planets, n 120: 97.5% and 47.9%, +49.6 (+38.8 to +61.3)   PASS
+  itself or planet, early: 100.0% (100.0 to 100.0), control words 30.7% (22.2 to 40.8); not needed 100.0% (100.0 to 100.0) | itself at the last token, early: 0.7% (0.0 to 2.6)
+  hidden word not shown itself, n 0: a planet in nan% (nan to nan), control words nan% (nan to nan)

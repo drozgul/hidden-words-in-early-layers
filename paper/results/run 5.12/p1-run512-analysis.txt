@@ -1,0 +1,107 @@
+
+==========================================================================================
+OLMo-2-7B-Instruct, 32 blocks, 200 texts
+layer  sharpness  persistence  next word  next ten  dimensions 90%   group
+    0     0.056    -0.012        0.002     0.006      0.101        sensory
+    1     0.026    -0.001        0.002     0.007      0.103        sensory
+    2     0.032     0.003        0.003     0.012      0.106        sensory
+    3     0.033     0.007        0.003     0.012      0.101        sensory
+    4     0.034     0.013        0.005     0.030      0.115        sensory
+    5     0.030     0.016        0.008     0.047      0.115        sensory
+    6     0.047     0.023        0.012     0.065      0.127        sensory
+    7     0.053     0.056        0.024     0.125      0.140        sensory
+    8     0.066     0.049        0.044     0.188      0.155        sensory
+    9     0.086     0.056        0.036     0.153      0.162        sensory
+   10     0.075     0.059        0.052     0.188      0.190        sensory
+   11     0.063     0.055        0.041     0.163      0.209        sensory
+   12     0.069     0.062        0.034     0.140      0.230        sensory
+   13     0.126     0.074        0.031     0.122      0.258        sensory
+   14     0.096     0.072        0.036     0.141      0.287        sensory
+   15     0.151     0.085        0.026     0.114      0.310        sensory
+   16     0.148     0.090        0.030     0.116      0.332        sensory
+   17     0.196     0.090        0.028     0.110      0.349        sensory
+   18     0.253     0.101        0.041     0.150      0.373        sensory
+   19     0.240     0.093        0.050     0.161      0.385        sensory
+   20     0.308     0.084        0.051     0.167      0.395        sensory
+   21     0.401     0.089        0.080     0.238      0.411        sensory
+   22     0.484     0.092        0.117     0.306      0.422        WORKSPACE
+   23     0.546     0.097        0.144     0.348      0.438        WORKSPACE
+   24     0.597     0.097        0.165     0.381      0.451        WORKSPACE
+   25     0.660     0.088        0.208     0.450      0.469        WORKSPACE
+   26     0.731     0.079        0.257     0.512      0.485        WORKSPACE
+   27     0.702     0.069        0.304     0.581      0.504        WORKSPACE
+   28     0.816     0.059        0.363     0.665      0.531        WORKSPACE
+   29     0.848     0.048        0.444     0.763      0.563        motor
+   30     0.798     0.036        0.560     0.892      0.603        motor
+   31     0.341     0.018        0.778     0.980      0.656        motor
+WORKSPACE (rule): layers 22 to 28 of 0 to 31; start 22 (95% interval 22.0 to 22.0), end 28 (28.0 to 28.0); 69% to 88% of the depth; resamples without a workspace: 0.0%
+TEST 1 (begins after layer 10, our first third): PASS
+TEST 2 (begins after layer 15, our first half):  PASS
+border, layers from 25% to 75%: sharpness [7.33, 7.08, 7.59], persistence [8.24, 6.8, 8.68]
+
+AT THE NAME, first third (layers 0 to 10), 677 prompts: sharpness of the name 0.324; name minus ...
+  all other tokens                 +0.089 (+0.075 to +0.101)
+  tokens before the name           +0.096 (+0.079 to +0.109)
+  tokens after the name            +0.056 (+0.044 to +0.069)
+  content words of the question    -0.012 (-0.039 to +0.009)
+  same position in other prompts   +0.086 (+0.075 to +0.096)
+
+==========================================================================================
+OLMo-2-13B-Instruct, 40 blocks, 200 texts
+layer  sharpness  persistence  next word  next ten  dimensions 90%   group
+    0     0.095    -0.011        0.001     0.005      0.054        sensory
+    1     0.049    -0.005        0.001     0.004      0.056        sensory
+    2     0.075     0.000        0.002     0.007      0.058        sensory
+    3     0.082     0.007        0.002     0.010      0.055        sensory
+    4     0.092     0.015        0.003     0.019      0.056        sensory
+    5     0.060     0.014        0.005     0.032      0.061        sensory
+    6     0.053     0.023        0.008     0.041      0.070        sensory
+    7     0.121     0.036        0.010     0.060      0.080        sensory
+    8     0.107     0.045        0.013     0.074      0.095        sensory
+    9     0.126     0.059        0.012     0.067      0.113        sensory
+   10     0.156     0.062        0.011     0.066      0.125        sensory
+   11     0.159     0.057        0.013     0.070      0.137        sensory
+   12     0.163     0.071        0.018     0.090      0.175        sensory
+   13     0.143     0.078        0.013     0.066      0.199        sensory
+   14     0.150     0.076        0.011     0.059      0.213        sensory
+   15     0.175     0.079        0.019     0.088      0.258        sensory
+   16     0.194     0.089        0.025     0.102      0.286        sensory
+   17     0.269     0.110        0.033     0.130      0.315        sensory
+   18     0.308     0.122        0.040     0.154      0.332        sensory
+   19     0.350     0.137        0.046     0.170      0.354        sensory
+   20     0.474     0.151        0.055     0.185      0.363        sensory
+   21     0.561     0.143        0.072     0.229      0.375        sensory
+   22     0.637     0.138        0.088     0.273      0.387        sensory
+   23     0.661     0.129        0.117     0.338      0.399        sensory
+   24     0.668     0.123        0.138     0.376      0.413        sensory
+   25     0.892     0.123        0.141     0.375      0.419        WORKSPACE
+   26     0.942     0.115        0.161     0.403      0.423        WORKSPACE
+   27     1.049     0.102        0.182     0.427      0.433        WORKSPACE
+   28     1.032     0.096        0.220     0.481      0.445        WORKSPACE
+   29     1.107     0.092        0.239     0.511      0.454        WORKSPACE
+   30     1.219     0.083        0.268     0.553      0.466        WORKSPACE
+   31     1.244     0.080        0.273     0.558      0.476        WORKSPACE
+   32     1.272     0.078        0.299     0.598      0.491        WORKSPACE
+   33     1.287     0.072        0.309     0.611      0.501        motor
+   34     1.349     0.069        0.335     0.645      0.514        motor
+   35     1.343     0.063        0.380     0.707      0.533        motor
+   36     1.315     0.055        0.417     0.752      0.555        motor
+   37     1.296     0.045        0.477     0.824      0.568        motor
+   38     1.114     0.036        0.573     0.914      0.603        motor
+   39     0.586     0.022        0.773     0.993      0.618        motor
+WORKSPACE (rule): layers 25 to 32 of 0 to 39; start 25 (95% interval 23.0 to 25.0), end 32 (30.0 to 33.0); 62% to 80% of the depth; resamples without a workspace: 0.0%
+TEST 1 (begins after layer 12, our first third): PASS
+TEST 2 (begins after layer 19, our first half):  PASS
+border, layers from 25% to 75%: sharpness [7.95, 7.62, 8.4], persistence [10.11, 9.54, 10.66]
+
+AT THE NAME, first third (layers 0 to 12), 677 prompts: sharpness of the name 0.445; name minus ...
+  all other tokens                 -0.072 (-0.095 to -0.053)
+  tokens before the name           -0.069 (-0.093 to -0.049)
+  tokens after the name            -0.099 (-0.118 to -0.081)
+  content words of the question    -0.139 (-0.185 to -0.109)
+  same position in other prompts   -0.057 (-0.072 to -0.040)
+
+==========================================================================================
+IS THE BORDER SHARPER IN THE 13B? layers from 25% to 75%, as a share of all layers, 13B minus 7B (below 0 = sharper in the 13B)
+  sharpness    -3.0% of the depth (95% interval -4.1 to -1.8)
+  persistence  -0.5% of the depth (95% interval -2.4 to +4.0)

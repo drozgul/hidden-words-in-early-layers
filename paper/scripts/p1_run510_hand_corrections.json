@@ -1,0 +1,81 @@
+{
+ "p510-179-skin": {
+  "OWN": {
+   "answer": "touch",
+   "also": []
+  },
+  "TWIN": {
+   "answer": "itch",
+   "also": [
+    "itching"
+   ]
+  }
+ },
+ "p510-258-titanic": {
+  "OWN": {
+   "answer": "Belfast",
+   "also": []
+  },
+  "TWIN": {
+   "answer": "love",
+   "also": []
+  }
+ },
+ "p510-267-telephone": {
+  "OWN": {
+   "answer": "ear",
+   "also": [
+    "ears"
+   ]
+  },
+  "TWIN": {
+   "answer": "Scotland",
+   "also": []
+  }
+ },
+ "p510-269-airplane": {
+  "OWN": {
+   "text": "The person who steers the machine that was invented by the Wright brothers is the",
+   "answer": "pilot",
+   "also": [
+    "captain"
+   ]
+  }
+ },
+ "p510-252-drums": {
+  "OWN": {
+   "also": []
+  }
+ },
+ "p510-302-honey": {
+  "OWN": {
+   "answer": "bee",
+   "also": [
+    "bees"
+   ]
+  }
+ },
+ "p510-316-basketball": {
+  "OWN": {
+   "text": "The number of players of one team in the sport of the champion Shaquille O'Neal is",
+   "answer": "five",
+   "also": [
+    "5"
+   ]
+  }
+ },
+ "p510-142-reagan": {
+  "TWIN": {
+   "text": "The US city where in 1981 people were shot by John Hinckley is",
+   "answer": "Washington",
+   "also": [
+    "Washington, D.C."
+   ]
+  }
+ },
+ "p510-003-poland": {
+  "TWIN": {
+   "also": []
+  }
+ }
+}

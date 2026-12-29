@@ -1,0 +1,316 @@
+{
+ "right": {
+  "n": 220,
+  "early": [
+   77.3,
+   68.6,
+   85.4
+  ],
+  "arrives": [
+   93.6,
+   88.8,
+   97.3
+  ],
+  "arrives_if_early": [
+   96.5,
+   91.2,
+   100.0
+  ],
+  "first_layer_of_arrival_middle": 21.0,
+  "right_answer_shown_at_the_end": [
+   98.3,
+   96.4,
+   100.0
+  ],
+  "n_with_word_answer": 177,
+  "not_early": 50,
+  "early_but_not_arrived": 6,
+  "early_and_arrived": 164,
+  "not_early_but_arrived": 42
+ },
+ "wrong": {
+  "n": 127,
+  "early": [
+   68.5,
+   62.2,
+   76.2
+  ],
+  "arrives": [
+   81.9,
+   71.5,
+   91.1
+  ],
+  "arrives_if_early": [
+   83.9,
+   69.8,
+   95.7
+  ],
+  "first_layer_of_arrival_middle": 21.5,
+  "right_answer_shown_at_the_end": [
+   75.0,
+   65.3,
+   84.1
+  ],
+  "n_with_word_answer": 104,
+  "not_early": 40,
+  "early_but_not_arrived": 14,
+  "early_and_arrived": 73,
+  "not_early_but_arrived": 31
+ },
+ "alone": {
+  "n": 18,
+  "examples": [
+   [
+    "Vatican",
+    "Rome",
+    "Vatican City.\n\nQuestion: Based on this"
+   ],
+   [
+    "Alabama",
+    "Georgia",
+    "Alabama.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "Vegas",
+    "Nevada",
+    "Las Vegas.\n\nQuestion: Based on this"
+   ],
+   [
+    "brain",
+    "head",
+    "brain.\n\nHypothesis: The organ"
+   ],
+   [
+    "frog",
+    "tadpole",
+    "\"froglet\" or \"froggy"
+   ],
+   [
+    "pizza",
+    "Domino's",
+    "Pizza Hut.\n\nHere's a question ("
+   ],
+   [
+    "salt",
+    "pepper",
+    "SALT.\n\nQuestion: Based on this"
+   ],
+   [
+    "mercury",
+    "Hg",
+    "mercury.\n\nHypothesis: The metal"
+   ],
+   [
+    "diamond",
+    "carbon",
+    "diamond.\nWhere: De Beers mine"
+   ],
+   [
+    "Mercedes",
+    "star",
+    "Mercedes-Benz logo.  Fact: The"
+   ],
+   [
+    "drums",
+    "sticks",
+    "drums.\n\nHypothesis: People playing"
+   ],
+   [
+    "radio",
+    "volume",
+    "radio.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "wolf",
+    "howl",
+    "wolf.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "spinach",
+    "green",
+    "spinach.\n\nHypothesis: Popeye"
+   ],
+   [
+    "plastic",
+    "oil",
+    "plastic.\n\nHypothesis: People make"
+   ],
+   [
+    "snow",
+    "skiing",
+    "snow.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "jazz",
+    "swing",
+    "jazz.\n\nQuestion: Based on this passage"
+   ],
+   [
+    "Pepsi",
+    "Coca-Cola",
+    "PepsiCo.\n\nHere's a question ("
+   ]
+  ]
+ },
+ "wrong: the model wrote the hidden word itself": {
+  "n": 31,
+  "of": 127,
+  "examples": [
+   [
+    "Vatican",
+    "Rome",
+    "Vatican City.\n\nQuestion: Based on this"
+   ],
+   [
+    "Australia",
+    "Canberra",
+    "Sydney, Australia.\n\nQuestion: Hugh Jack"
+   ],
+   [
+    "Nevada",
+    "Carson City",
+    "Rachel, Nevada.\n\nQuestion: Based on"
+   ],
+   [
+    "Tennessee",
+    "Memphis",
+    "Nashville, Tennessee.\n\nQuestion: Based o"
+   ],
+   [
+    "Tennessee",
+    "Nashville",
+    "Lynchburg, Tennessee.\n\nQuestion: Based"
+   ],
+   [
+    "Alabama",
+    "Georgia",
+    "Alabama.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "Ohio",
+    "Columbus",
+    "Akron, Ohio.\n\nQuestion: Based on"
+   ],
+   [
+    "Wisconsin",
+    "Madison",
+    "Milwaukee, Wisconsin.\n\nQuestion: Based o"
+   ],
+   [
+    "Pennsylvania",
+    "Harrisburg",
+    "Lancaster, Pennsylvania.\n\nQuestion: Base"
+   ],
+   [
+    "Virginia",
+    "Richmond",
+    "Jamestown, Virginia.\n\nQuestion: Based"
+   ],
+   [
+    "Virginia",
+    "Richmond",
+    "Arlington, Virginia.\n\nQuestion: Based on"
+   ],
+   [
+    "Vegas",
+    "Nevada",
+    "Las Vegas.\n\nQuestion: Based on this"
+   ],
+   [
+    "brain",
+    "head",
+    "brain.\n\nHypothesis: The organ"
+   ],
+   [
+    "frog",
+    "tadpole",
+    "\"froglet\" or \"froggy"
+   ],
+   [
+    "pizza",
+    "Domino's",
+    "Pizza Hut.\n\nHere's a question ("
+   ],
+   [
+    "salt",
+    "pepper",
+    "SALT.\n\nQuestion: Based on this"
+   ],
+   [
+    "tomato",
+    "ketchup",
+    "usually tomato-based.\n\nQuestion: Based o"
+   ],
+   [
+    "mercury",
+    "Hg",
+    "mercury.\n\nHypothesis: The metal"
+   ],
+   [
+    "diamond",
+    "carbon",
+    "diamond.\nWhere: De Beers mine"
+   ],
+   [
+    "Mercedes",
+    "star",
+    "Mercedes-Benz logo.  Fact: The"
+   ],
+   [
+    "swimming",
+    "pool",
+    "Mark Spitz Swim Stadium.\n\nWhere do"
+   ],
+   [
+    "drums",
+    "sticks",
+    "drums.\n\nHypothesis: People playing"
+   ],
+   [
+    "radio",
+    "volume",
+    "radio.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "clock",
+    "time",
+    "\"cuckoo clock\".\n\nExplanation:"
+   ],
+   [
+    "Bible",
+    "Genesis",
+    "the Bible.\n\nQuestion: Based on this"
+   ],
+   [
+    "wolf",
+    "howl",
+    "wolf.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "spinach",
+    "green",
+    "spinach.\n\nHypothesis: Popeye"
+   ],
+   [
+    "plastic",
+    "oil",
+    "plastic.\n\nHypothesis: People make"
+   ],
+   [
+    "snow",
+    "skiing",
+    "snow.\n\nQuestion: Based on this fact"
+   ],
+   [
+    "jazz",
+    "swing",
+    "jazz.\n\nQuestion: Based on this passage"
+   ],
+   [
+    "Pepsi",
+    "Coca-Cola",
+    "PepsiCo.\n\nHere's a question ("
+   ]
+  ]
+ }
+}

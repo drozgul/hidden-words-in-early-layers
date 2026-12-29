@@ -1,0 +1,5820 @@
+{
+ "7B": {
+  "before the name": {
+   "lists": 28985,
+   "empty": 2117,
+   "prompts": 220,
+   "Sun": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.1
+    ]
+   },
+   "planet": {
+    "target": [
+     0.1,
+     0.0,
+     0.3
+    ],
+    "control": [
+     0.1,
+     0.0,
+     0.2
+    ]
+   },
+   "moon": {
+    "target": [
+     0.9,
+     0.5,
+     1.6
+    ],
+    "control": [
+     0.8,
+     0.6,
+     1.1
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     0.9,
+     0.5,
+     1.6
+    ],
+    "control": [
+     0.8,
+     0.6,
+     1.1
+    ]
+   },
+   "words_with_meaning": 7.6
+  },
+  "name, first pieces": {
+   "lists": 4323,
+   "empty": 176,
+   "prompts": 72,
+   "Sun": {
+    "target": [
+     4.5,
+     1.5,
+     9.2
+    ],
+    "control": [
+     0.3,
+     0.0,
+     1.0
+    ]
+   },
+   "planet": {
+    "target": [
+     6.2,
+     1.9,
+     13.4
+    ],
+    "control": [
+     1.9,
+     0.8,
+     3.7
+    ]
+   },
+   "moon": {
+    "target": [
+     13.6,
+     6.6,
+     22.7
+    ],
+    "control": [
+     6.3,
+     3.6,
+     9.7
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     13.6,
+     6.6,
+     22.7
+    ],
+    "control": [
+     6.4,
+     3.8,
+     9.9
+    ]
+   },
+   "words_with_meaning": 6.9
+  },
+  "name, last piece": {
+   "lists": 2420,
+   "empty": 251,
+   "prompts": 108,
+   "Sun": {
+    "target": [
+     14.7,
+     8.2,
+     23.3
+    ],
+    "control": [
+     0.1,
+     0.0,
+     0.2
+    ]
+   },
+   "planet": {
+    "target": [
+     8.8,
+     4.5,
+     13.3
+    ],
+    "control": [
+     5.3,
+     2.4,
+     9.3
+    ]
+   },
+   "moon": {
+    "target": [
+     25.9,
+     16.6,
+     36.8
+    ],
+    "control": [
+     13.9,
+     7.9,
+     21.5
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     26.3,
+     17.0,
+     36.9
+    ],
+    "control": [
+     14.2,
+     8.2,
+     21.9
+    ]
+   },
+   "words_with_meaning": 5.2
+  },
+  "after the name": {
+   "lists": 1452,
+   "empty": 181,
+   "prompts": 71,
+   "Sun": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "planet": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "moon": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "words_with_meaning": 3.4
+  },
+  "last token": {
+   "lists": 2420,
+   "empty": 587,
+   "prompts": 209,
+   "Sun": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "planet": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "moon": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.1
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.1
+    ]
+   },
+   "words_with_meaning": 3.8
+  },
+  "examples": [
+   {
+    "cue": "Eyjafjallajokull",
+    "hidden": "Iceland",
+    "layer": 10,
+    "ten": [
+     " ",
+     " (",
+     ",",
+     " (“",
+     " (-",
+     ".",
+     "�",
+     " (#",
+     "—the",
+     "™"
+    ]
+   },
+   {
+    "cue": "Hiroshima",
+    "hidden": "Japan",
+    "layer": 3,
+    "ten": [
+     "  \n",
+     " \n",
+     "aight",
+     " \n\n",
+     " \n\n\n",
+     "\"+\"",
+     "   \n",
+     " \n  \n",
+     " &",
+     "  \n\n"
+    ]
+   },
+   {
+    "cue": "Yao Ming",
+    "hidden": "China",
+    "layer": 7,
+    "ten": [
+     "",
+     "...",
+     "...\n",
+     " \n",
+     "....",
+     " ,",
+     " \n\n",
+     "...\n\n",
+     ".",
+     " ("
+    ]
+   },
+   {
+    "cue": "Angkor Wat",
+    "hidden": "Cambodia",
+    "layer": 7,
+    "ten": [
+     "",
+     ".",
+     "...",
+     ".\n",
+     ".\n\n",
+     "...\n",
+     "...\n\n",
+     "!",
+     " \n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Angkor Wat",
+    "hidden": "Cambodia",
+    "layer": 8,
+    "ten": [
+     ".\n\n",
+     ".",
+     ".\n",
+     "",
+     "...",
+     "!",
+     ",",
+     "\n\n",
+     "…",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Changi Airport",
+    "hidden": "Singapore",
+    "layer": 8,
+    "ten": [
+     ".\n\n",
+     ".",
+     ".\n",
+     "",
+     "e",
+     ".\n\n\n",
+     " Airport",
+     ",...\n\n",
+     ",",
+     " airport"
+    ]
+   },
+   {
+    "cue": "Ayatollah Khomeini",
+    "hidden": "Iran",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "...\n\n",
+     "",
+     "...\n",
+     " \n\n",
+     ",...\n\n",
+     " ...\n\n",
+     ".",
+     "\n",
+     ".\n\n"
+    ]
+   },
+   {
+    "cue": "Idi Amin",
+    "hidden": "Uganda",
+    "layer": 8,
+    "ten": [
+     "",
+     "...\n\n",
+     "...\n",
+     " \n",
+     ".",
+     ",...\n\n",
+     " ...\n\n",
+     ".\n\n",
+     ".\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Machu Picchu",
+    "hidden": "Peru",
+    "layer": 7,
+    "ten": [
+     "",
+     ",…\n\n",
+     "…\n\n",
+     "…",
+     "...\n\n",
+     ".\n\n",
+     "…and",
+     ",...\n\n",
+     " […]\n\n",
+     " […]"
+    ]
+   },
+   {
+    "cue": "Jimmy Carter",
+    "hidden": "Georgia",
+    "layer": 8,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     "",
+     "...",
+     " ...\n\n",
+     ".",
+     ".\n\n",
+     ",...\n\n",
+     " \n",
+     "...("
+    ]
+   },
+   {
+    "cue": "CNN",
+    "hidden": "Atlanta",
+    "layer": 7,
+    "ten": [
+     "",
+     "...\n",
+     "…\n",
+     ".",
+     ".\n",
+     "CNN",
+     ".com",
+     " [...]\n\n",
+     "…\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Big Ben",
+    "hidden": "London",
+    "layer": 7,
+    "ten": [
+     ".\n",
+     "…\n",
+     "...\n",
+     "...(",
+     ",…",
+     "..\n",
+     "",
+     ",...\n",
+     "....\n",
+     "…"
+    ]
+   },
+   {
+    "cue": "Neville Chamberlain",
+    "hidden": "Churchill",
+    "layer": 10,
+    "ten": [
+     " \n",
+     "\n",
+     "",
+     " (\"",
+     " \n",
+     ",\n",
+     "...\n",
+     ".\n",
+     " \"...",
+     "..."
+    ]
+   },
+   {
+    "cue": "Othello",
+    "hidden": "Shakespeare",
+    "layer": 7,
+    "ten": [
+     "...\n",
+     " \n",
+     "\n",
+     "...\n\n",
+     ".\n",
+     "...\"",
+     "",
+     "...(",
+     "\"...",
+     ",...\n"
+    ]
+   },
+   {
+    "cue": "King Midas",
+    "hidden": "gold",
+    "layer": 6,
+    "ten": [
+     "...\n",
+     "...",
+     "...\"",
+     "...\n\n",
+     ",...\n",
+     "...(",
+     "...\"\n",
+     " ...\"\n",
+     " [...",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "King Midas",
+    "hidden": "gold",
+    "layer": 7,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     " [...]\n\n",
+     "…\n",
+     " [...",
+     " ...\n",
+     "...",
+     " \n",
+     " ...\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Tiger Woods",
+    "hidden": "golf",
+    "layer": 7,
+    "ten": [
+     "",
+     " ...\n\n",
+     "...\n\n",
+     " [...]\n\n",
+     " [...]",
+     "...\n",
+     " ...",
+     "...",
+     " ...\n",
+     "."
+    ]
+   },
+   {
+    "cue": "Tiger Woods",
+    "hidden": "golf",
+    "layer": 8,
+    "ten": [
+     "",
+     " ...\n\n",
+     "...\n\n",
+     ".\n\n",
+     ".",
+     " ...",
+     "...\n",
+     "...",
+     ".\n",
+     "....\n\n"
+    ]
+   },
+   {
+    "cue": "Garry Kasparov",
+    "hidden": "chess",
+    "layer": 7,
+    "ten": [
+     "",
+     " \n",
+     " \n\n",
+     "s",
+     "...\n\n",
+     "...\n",
+     " \n\n\n",
+     "...",
+     ".",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Magnus Carlsen",
+    "hidden": "chess",
+    "layer": 10,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ".\n",
+     "",
+     ".\n\n",
+     " ",
+     "…\n\n",
+     ",...\n\n",
+     ",...\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Stanley Cup",
+    "hidden": "hockey",
+    "layer": 4,
+    "ten": [
+     "",
+     "...\n",
+     " \n",
+     "...",
+     "...\n\n",
+     ",...\n\n",
+     "...(",
+     "…",
+     "edly",
+     "ed"
+    ]
+   },
+   {
+    "cue": "Stanley Cup",
+    "hidden": "hockey",
+    "layer": 5,
+    "ten": [
+     "",
+     " ",
+     ".\n\n",
+     ".",
+     ".\n",
+     "!",
+     "\n",
+     "\n\n",
+     "…",
+     "-worthy"
+    ]
+   },
+   {
+    "cue": "Stanley Cup",
+    "hidden": "hockey",
+    "layer": 6,
+    "ten": [
+     ".",
+     "ed",
+     "",
+     "!",
+     " &",
+     ".\n",
+     ".\"",
+     " .",
+     " […]",
+     ".\n\n"
+    ]
+   },
+   {
+    "cue": "Itzhak Perlman",
+    "hidden": "violin",
+    "layer": 7,
+    "ten": [
+     "",
+     " \n",
+     " \n\n",
+     "\n",
+     ".",
+     "...\n",
+     "...\n\n",
+     "   \n",
+     "ed",
+     "  \n"
+    ]
+   },
+   {
+    "cue": "Bruce Banner",
+    "hidden": "Hulk",
+    "layer": 7,
+    "ten": [
+     "",
+     "...\n",
+     "...\n\n",
+     " [...]\n\n",
+     "...",
+     " \n",
+     ".\n",
+     "ous",
+     ".\n\n",
+     " [...]"
+    ]
+   },
+   {
+    "cue": "Dr. Watson",
+    "hidden": "Sherlock",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "...\n",
+     "\n",
+     "  \n",
+     "",
+     "…\n",
+     " \n\n",
+     ",\n",
+     ".\n",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Dr. Watson",
+    "hidden": "Sherlock",
+    "layer": 8,
+    "ten": [
+     " \n",
+     ".\n",
+     "s",
+     "\n",
+     "  \n",
+     ",\n",
+     ",",
+     ".",
+     "...\n",
+     ""
+    ]
+   },
+   {
+    "cue": "Dr. Watson",
+    "hidden": "Sherlock",
+    "layer": 9,
+    "ten": [
+     " \n",
+     "  \n",
+     ".\n",
+     "",
+     "\n",
+     "...\n",
+     " \n \n",
+     "s",
+     ".",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "sauerkraut",
+    "hidden": "cabbage",
+    "layer": 9,
+    "ten": [
+     " ",
+     " (“",
+     "—or",
+     "—the",
+     "—a",
+     "—",
+     ",",
+     "—an",
+     " (\"",
+     " ("
+    ]
+   },
+   {
+    "cue": "sauerkraut",
+    "hidden": "cabbage",
+    "layer": 10,
+    "ten": [
+     " ",
+     ",",
+     " (“",
+     "—a",
+     "—the",
+     "—or",
+     "—",
+     "—an",
+     ".",
+     " ("
+    ]
+   },
+   {
+    "cue": "cowboy boots",
+    "hidden": "leather",
+    "layer": 5,
+    "ten": [
+     "...",
+     "",
+     "...\n",
+     "....",
+     " \\\"$",
+     ".....",
+     " [...]",
+     "\n    \n\n",
+     "...(",
+     "\"http"
+    ]
+   },
+   {
+    "cue": "OPEC",
+    "hidden": "oil",
+    "layer": 7,
+    "ten": [
+     "...\n",
+     " ",
+     " \n",
+     " [...]\n\n",
+     "",
+     " \n",
+     "\n\n\n",
+     "\n",
+     "...(",
+     "™"
+    ]
+   },
+   {
+    "cue": "Rafael Nadal",
+    "hidden": "tennis",
+    "layer": 7,
+    "ten": [
+     "",
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     ",...\n\n",
+     "...",
+     " [...",
+     ".\n",
+     " \n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "Rafael Nadal",
+    "hidden": "tennis",
+    "layer": 8,
+    "ten": [
+     ".\n",
+     ".",
+     "",
+     ".\n\n",
+     ",",
+     "...\n",
+     "...",
+     "...\n\n",
+     " \n",
+     " vs"
+    ]
+   },
+   {
+    "cue": "Confucius",
+    "hidden": "China",
+    "layer": 8,
+    "ten": [
+     "",
+     ".\n\n",
+     "…\n\n",
+     ",",
+     ".",
+     "...\n\n",
+     "\n",
+     ".\n",
+     "\n\n",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "samba",
+    "hidden": "Brazil",
+    "layer": 7,
+    "ten": [
+     " dance",
+     "",
+     "...\n\n",
+     " \n",
+     " \n\n",
+     "...\n",
+     "...",
+     " dancers",
+     " danced",
+     " dances"
+    ]
+   },
+   {
+    "cue": "Buena Vista Social Club",
+    "hidden": "Cuba",
+    "layer": 8,
+    "ten": [
+     ".\n\n",
+     "...\n\n",
+     ".",
+     "",
+     ",",
+     "…\n\n",
+     ".\n",
+     ":",
+     "..\n\n",
+     "..."
+    ]
+   }
+  ]
+ },
+ "13B": {
+  "before the name": {
+   "lists": 63271,
+   "empty": 6094,
+   "prompts": 433,
+   "Sun": {
+    "target": [
+     0.2,
+     0.1,
+     0.5
+    ],
+    "control": [
+     0.2,
+     0.0,
+     0.5
+    ]
+   },
+   "planet": {
+    "target": [
+     0.8,
+     0.3,
+     1.5
+    ],
+    "control": [
+     0.5,
+     0.2,
+     1.1
+    ]
+   },
+   "moon": {
+    "target": [
+     2.4,
+     1.5,
+     3.3
+    ],
+    "control": [
+     1.8,
+     1.1,
+     2.7
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     2.5,
+     1.5,
+     3.4
+    ],
+    "control": [
+     1.9,
+     1.2,
+     2.9
+    ]
+   },
+   "words_with_meaning": 3.9
+  },
+  "name, first pieces": {
+   "lists": 10231,
+   "empty": 1020,
+   "prompts": 250,
+   "Sun": {
+    "target": [
+     4.1,
+     2.5,
+     5.5
+    ],
+    "control": [
+     0.1,
+     0.1,
+     0.2
+    ]
+   },
+   "planet": {
+    "target": [
+     4.5,
+     2.3,
+     6.3
+    ],
+    "control": [
+     1.3,
+     0.9,
+     1.8
+    ]
+   },
+   "moon": {
+    "target": [
+     10.1,
+     7.5,
+     12.3
+    ],
+    "control": [
+     4.9,
+     3.9,
+     5.9
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     10.4,
+     7.8,
+     12.6
+    ],
+    "control": [
+     5.1,
+     4.0,
+     6.2
+    ]
+   },
+   "words_with_meaning": 5.0
+  },
+  "name, last piece": {
+   "lists": 5629,
+   "empty": 1215,
+   "prompts": 291,
+   "Sun": {
+    "target": [
+     22.5,
+     17.5,
+     28.0
+    ],
+    "control": [
+     0.4,
+     0.2,
+     0.7
+    ]
+   },
+   "planet": {
+    "target": [
+     14.9,
+     10.9,
+     18.7
+    ],
+    "control": [
+     4.6,
+     2.9,
+     6.6
+    ]
+   },
+   "moon": {
+    "target": [
+     32.3,
+     26.5,
+     38.0
+    ],
+    "control": [
+     13.3,
+     9.4,
+     17.4
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     33.1,
+     27.6,
+     38.7
+    ],
+    "control": [
+     13.7,
+     9.7,
+     17.9
+    ]
+   },
+   "words_with_meaning": 5.0
+  },
+  "after the name": {
+   "lists": 3900,
+   "empty": 1124,
+   "prompts": 185,
+   "Sun": {
+    "target": [
+     0.2,
+     0.0,
+     0.6
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "planet": {
+    "target": [
+     0.2,
+     0.0,
+     0.7
+    ],
+    "control": [
+     0.1,
+     0.0,
+     0.2
+    ]
+   },
+   "moon": {
+    "target": [
+     1.1,
+     0.5,
+     2.0
+    ],
+    "control": [
+     0.5,
+     0.2,
+     0.9
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     1.1,
+     0.5,
+     2.0
+    ],
+    "control": [
+     0.5,
+     0.2,
+     1.0
+    ]
+   },
+   "words_with_meaning": 3.7
+  },
+  "last token": {
+   "lists": 5629,
+   "empty": 1848,
+   "prompts": 414,
+   "Sun": {
+    "target": [
+     0.1,
+     0.0,
+     0.2
+    ],
+    "control": [
+     0.0,
+     0.0,
+     0.1
+    ]
+   },
+   "planet": {
+    "target": [
+     0.5,
+     0.1,
+     1.3
+    ],
+    "control": [
+     0.2,
+     0.0,
+     0.5
+    ]
+   },
+   "moon": {
+    "target": [
+     1.2,
+     0.6,
+     2.1
+    ],
+    "control": [
+     0.8,
+     0.5,
+     1.2
+    ]
+   },
+   "Sun, planet or moon": {
+    "target": [
+     1.2,
+     0.6,
+     2.1
+    ],
+    "control": [
+     0.8,
+     0.5,
+     1.2
+    ]
+   },
+   "words_with_meaning": 3.3
+  },
+  "examples": [
+   {
+    "cue": "Santorini",
+    "hidden": "Greece",
+    "layer": 5,
+    "ten": [
+     " \n",
+     " \n",
+     " ​​",
+     "-esque",
+     "...\n",
+     " ",
+     "...\n\n",
+     ",...\n",
+     "\n",
+     "​"
+    ]
+   },
+   {
+    "cue": "Santorini",
+    "hidden": "Greece",
+    "layer": 10,
+    "ten": [
+     " ",
+     " \n",
+     "...\n\n",
+     ",...\n",
+     "...\n",
+     ",...\n\n",
+     " island",
+     "...\n\n\n",
+     " [...]\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Santorini",
+    "hidden": "Greece",
+    "layer": 11,
+    "ten": [
+     " ",
+     " \n",
+     "...\n\n",
+     ",...\n\n",
+     " [...]\n\n",
+     " ​​",
+     " island",
+     ",...\n",
+     "...\n\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Santorini",
+    "hidden": "Greece",
+    "layer": 12,
+    "ten": [
+     " ",
+     "...\n\n",
+     ",...\n",
+     ",...\n\n",
+     " \n",
+     " [...]\n\n",
+     "...\n",
+     "...\n\n\n",
+     " ...\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Paphos",
+    "hidden": "Cyprus",
+    "layer": 5,
+    "ten": [
+     "...\n",
+     " ...\n",
+     "...\n\n",
+     ".\n",
+     " ...\n\n",
+     ",...\n",
+     "\n",
+     "…\n",
+     " \n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Hiroshima",
+    "hidden": "Japan",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     ",...\n",
+     "...\n\n",
+     ",...\n\n",
+     " ...\n\n",
+     " ...\n",
+     " [...]\n\n",
+     "",
+     "...\n\n\n",
+     "......\n\n"
+    ]
+   },
+   {
+    "cue": "Taj Mahal",
+    "hidden": "India",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "\n",
+     " \n",
+     ",\n",
+     " ​​",
+     "\n\n",
+     ".\n",
+     "...\n",
+     " \n\n",
+     ",...\n"
+    ]
+   },
+   {
+    "cue": "Taj Mahal",
+    "hidden": "India",
+    "layer": 7,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     ",\n",
+     ".\n",
+     " ​​",
+     "\n\n",
+     "...\n",
+     " \n\n",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "Taj Mahal",
+    "hidden": "India",
+    "layer": 10,
+    "ten": [
+     "\n",
+     " \n",
+     "...\n\n",
+     ",\n",
+     "...\n",
+     "\n\n",
+     " ",
+     " ...\n\n",
+     " ...\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Taj Mahal",
+    "hidden": "India",
+    "layer": 11,
+    "ten": [
+     " ...\n\n",
+     "...\n\n",
+     " ...\n",
+     " [...]\n\n",
+     "...\n",
+     " …\n\n",
+     ",...\n",
+     " […]\n\n",
+     ",...\n\n",
+     "…\n\n"
+    ]
+   },
+   {
+    "cue": "Taj Mahal",
+    "hidden": "India",
+    "layer": 12,
+    "ten": [
+     " ...\n",
+     " ...\n\n",
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     " [...]\n\n",
+     ",...\n\n",
+     " …\n\n",
+     " […]\n\n",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "Forbidden City",
+    "hidden": "China",
+    "layer": 6,
+    "ten": [
+     " ​​",
+     " \n",
+     " \n \n",
+     " ...\n",
+     ",...\n",
+     ".\n",
+     ",…\n\n",
+     "...\n",
+     ",...\n\n",
+     " \n\n"
+    ]
+   },
+   {
+    "cue": "Forbidden City",
+    "hidden": "China",
+    "layer": 12,
+    "ten": [
+     " ...\n",
+     ",...\n",
+     " ...\n\n",
+     "...\n",
+     ",...\n\n",
+     "...\n\n",
+     ",…\n\n",
+     " [...]\n\n",
+     " […]\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Ho Chi Minh",
+    "hidden": "Vietnam",
+    "layer": 5,
+    "ten": [
+     "...\n\n",
+     " ...\n\n",
+     " [...",
+     ",...\n\n",
+     "...\n",
+     " ...\n",
+     "...\n\n\n",
+     " (...",
+     " [...]\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Ho Chi Minh",
+    "hidden": "Vietnam",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "...\n",
+     " [...",
+     "...\n\n",
+     ",...\n\n",
+     " ...\n",
+     " ...\n\n",
+     "...\n\n\n",
+     " \n\n",
+     ",...\n"
+    ]
+   },
+   {
+    "cue": "Ho Chi Minh",
+    "hidden": "Vietnam",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     " ...\n\n",
+     "...\n\n",
+     " [...",
+     " ...\n",
+     "...\n\n\n",
+     " \n",
+     ",...\n\n",
+     " [...]\n\n",
+     " \n\n"
+    ]
+   },
+   {
+    "cue": "Ho Chi Minh",
+    "hidden": "Vietnam",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     " ...\n\n",
+     " ...\n",
+     " [...",
+     " [...]\n\n",
+     "...\n\n\n",
+     ",...\n\n",
+     ",...\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Ho Chi Minh",
+    "hidden": "Vietnam",
+    "layer": 10,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     " ...\n\n",
+     " ...\n",
+     ",...\n\n",
+     "...\n\n\n",
+     " [...",
+     " [...]\n\n",
+     " (...",
+     ",...\n"
+    ]
+   },
+   {
+    "cue": "Ho Chi Minh",
+    "hidden": "Vietnam",
+    "layer": 11,
+    "ten": [
+     "...\n\n",
+     " ",
+     " ...\n\n",
+     "...\n",
+     ",...\n\n",
+     "...\n\n\n",
+     " [...]\n\n",
+     " [...",
+     "…\n\n",
+     " (!"
+    ]
+   },
+   {
+    "cue": "Ho Chi Minh",
+    "hidden": "Vietnam",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     " ...\n\n",
+     "...\n",
+     ",...\n\n",
+     " ...\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     ",...\n",
+     " [...",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "Tenzing Norgay",
+    "hidden": "Nepal",
+    "layer": 6,
+    "ten": [
+     "\n",
+     ",\n",
+     " \n",
+     " \n",
+     " ​​",
+     "...\n",
+     "-\n",
+     "…\n",
+     ",...\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Tenzing Norgay",
+    "hidden": "Nepal",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     "...\n",
+     " \n",
+     " \n\n",
+     ",\n",
+     ".\n",
+     ",...\n",
+     " ...\n",
+     " \n\n\n"
+    ]
+   },
+   {
+    "cue": "Benazir Bhutto",
+    "hidden": "Pakistan",
+    "layer": 8,
+    "ten": [
+     " ",
+     "...\n",
+     " \n",
+     "...\n\n",
+     "\n",
+     ",...\n",
+     "...\n\n\n",
+     "’s",
+     ".",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Benazir Bhutto",
+    "hidden": "Pakistan",
+    "layer": 11,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     " ",
+     "\n",
+     "…\n\n",
+     " (",
+     " [...]\n\n",
+     " (“",
+     "......\n\n"
+    ]
+   },
+   {
+    "cue": "Muhammad Yunus",
+    "hidden": "Bangladesh",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "\n",
+     " ",
+     " \n",
+     ",\n",
+     "\n\n",
+     "...\n",
+     "\"\n",
+     "\n\n\n",
+     "'\n"
+    ]
+   },
+   {
+    "cue": "Muhammad Yunus",
+    "hidden": "Bangladesh",
+    "layer": 12,
+    "ten": [
+     " ...\n\n",
+     " ...\n",
+     "...\n",
+     "...\n\n",
+     " [...]\n\n",
+     "\n",
+     "",
+     "......\n\n",
+     "...\n\n\n",
+     " ...\""
+    ]
+   },
+   {
+    "cue": "Baikonur",
+    "hidden": "Kazakhstan",
+    "layer": 5,
+    "ten": [
+     "\n",
+     "...\n",
+     ".\n",
+     "...\n\n",
+     "…\n",
+     " \n",
+     ".\n\n",
+     "\n\n",
+     " \n",
+     ",...\n"
+    ]
+   },
+   {
+    "cue": "Ayatollah Khomeini",
+    "hidden": "Iran",
+    "layer": 7,
+    "ten": [
+     " ",
+     " \n",
+     "\n",
+     " \n",
+     "'s",
+     "\n\n",
+     " ​​",
+     " (\"",
+     "Â",
+     " \n\n"
+    ]
+   },
+   {
+    "cue": "Benjamin Netanyahu",
+    "hidden": "Israel",
+    "layer": 12,
+    "ten": [
+     " […]\n\n",
+     " ...\n\n",
+     " [...]\n\n",
+     " [...",
+     "...\n",
+     "...\n\n",
+     " ...\n",
+     "",
+     ",...\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Palmyra",
+    "hidden": "Syria",
+    "layer": 10,
+    "ten": [
+     " \n",
+     ",...\n",
+     "\n",
+     "...\n",
+     " \n",
+     "",
+     " ...\n",
+     " ",
+     ",\n",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Erdogan",
+    "hidden": "Turkey",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n\n",
+     " ...\n\n",
+     " Erdogan",
+     ",...\n",
+     " ...\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Haile Selassie",
+    "hidden": "Ethiopia",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     ",...\n",
+     ",...\n\n",
+     " \n",
+     "...\n\n\n",
+     " ...\n\n",
+     " [...]\n\n",
+     " ...\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Chinua Achebe",
+    "hidden": "Nigeria",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "\n",
+     ",\n",
+     "...\n",
+     " \n",
+     ".\n",
+     " \n\n",
+     "  \n",
+     "\"\n",
+     " (\""
+    ]
+   },
+   {
+    "cue": "Chinua Achebe",
+    "hidden": "Nigeria",
+    "layer": 10,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     ",\n",
+     "...\n",
+     " (\"",
+     "\n\n",
+     " ",
+     ",...\n",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Chinua Achebe",
+    "hidden": "Nigeria",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     " [...]\n\n",
+     "\n",
+     " \n",
+     "...\n\n",
+     " ...\n",
+     ",...\n",
+     " ...\n\n",
+     ",...\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Casablanca",
+    "hidden": "Morocco",
+    "layer": 8,
+    "ten": [
+     ",...\n",
+     "\n",
+     " \n",
+     ",…\n\n",
+     " ",
+     "...\n",
+     "…\n\n\n",
+     "...\n\n",
+     " \n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Casablanca",
+    "hidden": "Morocco",
+    "layer": 9,
+    "ten": [
+     "\n",
+     "",
+     " \n",
+     "...\n",
+     ",...\n",
+     ".\n",
+     " ",
+     "\n\n",
+     "...\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Casablanca",
+    "hidden": "Morocco",
+    "layer": 10,
+    "ten": [
+     " \n",
+     "...\n",
+     "\n",
+     ",...\n",
+     "...\n\n",
+     ",\n",
+     "",
+     " ",
+     ".\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Casablanca",
+    "hidden": "Morocco",
+    "layer": 11,
+    "ten": [
+     ",...\n",
+     " \n",
+     "\n",
+     "...\n",
+     "...\n\n",
+     " ",
+     ",...\n\n",
+     "\n\n",
+     ",…\n\n",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "Casablanca",
+    "hidden": "Morocco",
+    "layer": 12,
+    "ten": [
+     ",...\n",
+     "...\n\n",
+     "...\n",
+     " ...\n\n",
+     " ...\n",
+     ",...\n\n",
+     ",…\n\n",
+     "...\n\n\n",
+     "....\n\n",
+     "......\n\n"
+    ]
+   },
+   {
+    "cue": "Idi Amin",
+    "hidden": "Uganda",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     " ...\n\n",
+     "...\n",
+     "....\n\n",
+     " ",
+     " \n",
+     " ...\n",
+     "......\n\n",
+     "....\n",
+     " (\""
+    ]
+   },
+   {
+    "cue": "Timbuktu",
+    "hidden": "Mali",
+    "layer": 5,
+    "ten": [
+     " ",
+     "…\n\n",
+     "\n",
+     "...\n\n",
+     "\n\n",
+     ".\n\n",
+     "—which",
+     ".",
+     ",…\n\n",
+     "…\n\n\n"
+    ]
+   },
+   {
+    "cue": "Kilimanjaro",
+    "hidden": "Africa",
+    "layer": 6,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     ",\n",
+     " \n\n",
+     " \n \n",
+     "\n\n",
+     "\"\n",
+     "-esque",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "Kilimanjaro",
+    "hidden": "Africa",
+    "layer": 7,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     ",\n",
+     " ",
+     "\n\n",
+     " \n \n",
+     " ​​",
+     ".\n",
+     "-esque"
+    ]
+   },
+   {
+    "cue": "Kilimanjaro",
+    "hidden": "Africa",
+    "layer": 11,
+    "ten": [
+     " \n",
+     "\n",
+     " ",
+     " \n",
+     ",\n",
+     ".\n",
+     "\n\n",
+     "…\n",
+     " […]\n\n",
+     "”\n"
+    ]
+   },
+   {
+    "cue": "Neymar",
+    "hidden": "Brazil",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "-esque",
+     " \n\n",
+     " �",
+     "  \n",
+     "...\n",
+     "️",
+     " \n\n\n",
+     "-exclusive",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Christ the Redeemer",
+    "hidden": "Brazil",
+    "layer": 10,
+    "ten": [
+     "...\n",
+     " \n",
+     "...\n\n",
+     ",...\n",
+     "\n",
+     "...\n\n\n",
+     " [...]\n\n",
+     "",
+     ",...\n\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Christ the Redeemer",
+    "hidden": "Brazil",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     ",...\n",
+     " [...]\n\n",
+     " \n",
+     "...\n\n\n",
+     " ...\n",
+     ",...\n\n",
+     " ",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "Pablo Neruda",
+    "hidden": "Chile",
+    "layer": 6,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     "...\n",
+     "",
+     "...\n\n",
+     "\n\n",
+     " ​​",
+     " ",
+     "​"
+    ]
+   },
+   {
+    "cue": "Machu Picchu",
+    "hidden": "Peru",
+    "layer": 9,
+    "ten": [
+     " ...\n",
+     "...\n",
+     ",...\n",
+     "…\n",
+     " ...\n\n",
+     "...\n\n",
+     ",…\n\n",
+     "",
+     " [...",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Golden Gate Bridge",
+    "hidden": "California",
+    "layer": 7,
+    "ten": [
+     " ",
+     ".",
+     " \n",
+     ".\n",
+     " ​​",
+     "",
+     " ",
+     ",",
+     " \n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Golden Gate Bridge",
+    "hidden": "California",
+    "layer": 8,
+    "ten": [
+     " ",
+     ".",
+     " \n",
+     "",
+     " ",
+     "  ",
+     ".\n",
+     " ​​",
+     ",",
+     ".”"
+    ]
+   },
+   {
+    "cue": "Golden Gate Bridge",
+    "hidden": "California",
+    "layer": 9,
+    "ten": [
+     "",
+     " ",
+     " \n",
+     "  ",
+     ".",
+     " ",
+     ".\n",
+     "\n\n\n",
+     ".\n\n\n",
+     "  "
+    ]
+   },
+   {
+    "cue": "Golden Gate Bridge",
+    "hidden": "California",
+    "layer": 10,
+    "ten": [
+     " \n",
+     "",
+     " ",
+     "\n",
+     "  ",
+     "\n\n\n",
+     ".",
+     ",...\n",
+     ",\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Golden Gate Bridge",
+    "hidden": "California",
+    "layer": 11,
+    "ten": [
+     "",
+     ",...\n",
+     " \n",
+     "\n",
+     "...\n",
+     " ...\n",
+     ",...\n\n",
+     "...\n\n",
+     " ...\n\n",
+     " "
+    ]
+   },
+   {
+    "cue": "Mar-a-Lago",
+    "hidden": "Florida",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "--",
+     "...\n",
+     " --",
+     "--\n",
+     " ...\n",
+     "\n",
+     ",...\n",
+     " --\n",
+     "...\"\n"
+    ]
+   },
+   {
+    "cue": "Mar-a-Lago",
+    "hidden": "Florida",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     " ...\n",
+     ",...\n",
+     " \n",
+     "…\n",
+     "",
+     "....\n",
+     "...\"\n",
+     "...\n\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Sarah Palin",
+    "hidden": "Alaska",
+    "layer": 9,
+    "ten": [
+     "\n",
+     " [...",
+     "...\n",
+     " \n",
+     " [...]\n\n",
+     "",
+     "...\n\n",
+     "-esque",
+     "\n\n",
+     " [...]"
+    ]
+   },
+   {
+    "cue": "Grand Canyon",
+    "hidden": "Arizona",
+    "layer": 10,
+    "ten": [
+     "",
+     "...\n",
+     ",...\n",
+     "...\n\n",
+     " \n",
+     " \n",
+     " [...]\n\n",
+     " […]\n\n",
+     ",…\n\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Grand Canyon",
+    "hidden": "Arizona",
+    "layer": 12,
+    "ten": [
+     "",
+     " […]\n\n",
+     ",...\n",
+     "...\n",
+     " [...]\n\n",
+     " ...\n",
+     " […]",
+     " ...\n\n",
+     "...\n\n",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "Jimmy Carter",
+    "hidden": "Georgia",
+    "layer": 9,
+    "ten": [
+     " \n",
+     ",...\n",
+     "...\n",
+     "",
+     " ...\n",
+     ",...\n\n",
+     " \n\n",
+     ".\n",
+     "\n",
+     " (...)"
+    ]
+   },
+   {
+    "cue": "Jimmy Carter",
+    "hidden": "Georgia",
+    "layer": 12,
+    "ten": [
+     " \n",
+     ",...\n",
+     "\n",
+     "...\n",
+     " ...\n",
+     " \n\n",
+     ",\n",
+     "",
+     ",...\n\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "Mark Twain",
+    "hidden": "Missouri",
+    "layer": 11,
+    "ten": [
+     "",
+     "...\n",
+     ",...\n",
+     "\n",
+     " […]\n\n",
+     "...\n\n",
+     ",…\n\n",
+     " ...\n",
+     "…\n",
+     " (“"
+    ]
+   },
+   {
+    "cue": "Red Sox",
+    "hidden": "Boston",
+    "layer": 8,
+    "ten": [
+     " ...\n",
+     ",...\n",
+     ",...\n\n",
+     "...\n",
+     ",…\n\n",
+     " ...\n\n",
+     " […]\n\n",
+     "…\n",
+     "...\n\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Red Sox",
+    "hidden": "Boston",
+    "layer": 10,
+    "ten": [
+     ",...\n",
+     ",...\n\n",
+     " ...\n",
+     "...\n",
+     " ...\n\n",
+     " [...]\n\n",
+     " […]\n\n",
+     ",…\n\n",
+     " [...",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Red Sox",
+    "hidden": "Boston",
+    "layer": 12,
+    "ten": [
+     ",...\n",
+     " ...\n",
+     ",...\n\n",
+     " ...\n\n",
+     "...\n",
+     " [...]\n\n",
+     " […]\n\n",
+     "...\n\n",
+     ",…\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "the Steelers",
+    "hidden": "Pittsburgh",
+    "layer": 8,
+    "ten": [
+     ",...\n\n",
+     ",...\n",
+     "...\n",
+     "...\n\n\n",
+     " [...",
+     " \n\n\n",
+     "...\n\n",
+     " \n",
+     " \n\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "the Steelers",
+    "hidden": "Pittsburgh",
+    "layer": 10,
+    "ten": [
+     ",...\n",
+     ",...\n\n",
+     "...\n\n",
+     " [...]\n\n",
+     "...\n",
+     " [...",
+     "...\n\n\n",
+     " […]\n\n",
+     ",…\n\n",
+     ",..."
+    ]
+   },
+   {
+    "cue": "the Steelers",
+    "hidden": "Pittsburgh",
+    "layer": 12,
+    "ten": [
+     ",...\n",
+     ",...\n\n",
+     " […]\n\n",
+     " [...]\n\n",
+     "...\n",
+     " [...",
+     " ...\n",
+     "...\n\n",
+     "...\n\n\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "Big Ben",
+    "hidden": "London",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "...\n",
+     " ...\n",
+     " \n\n",
+     "...\n\n",
+     ".\n",
+     "\n",
+     " \n\n\n",
+     "!\n",
+     " ..."
+    ]
+   },
+   {
+    "cue": "Big Ben",
+    "hidden": "London",
+    "layer": 10,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     " ...\n\n",
+     "...\n\n\n",
+     " ...\n",
+     ",...\n",
+     "",
+     " ...",
+     ",...\n\n",
+     "....\n\n"
+    ]
+   },
+   {
+    "cue": "Big Ben",
+    "hidden": "London",
+    "layer": 11,
+    "ten": [
+     "...\n\n",
+     " ...\n\n",
+     "...\n\n\n",
+     "...\n",
+     " [...]\n\n",
+     " ...\n",
+     "…\n\n",
+     ",...\n\n",
+     "…\n\n\n",
+     ".\n\n"
+    ]
+   },
+   {
+    "cue": "Kremlin",
+    "hidden": "Moscow",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     " ...\n\n",
+     "...\n",
+     ",...\n\n",
+     ",...\n",
+     " ...\n",
+     " Kremlin",
+     " [...]\n\n",
+     "...\n\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Oktoberfest",
+    "hidden": "Munich",
+    "layer": 12,
+    "ten": [
+     " ...\n\n",
+     " ...\n",
+     ",...\n",
+     "...\n\n",
+     " [...]\n\n",
+     "...\n",
+     ",...\n\n",
+     " ...\n\n\n\n",
+     "...\n\n\n",
+     " […]\n\n"
+    ]
+   },
+   {
+    "cue": "Rembrandt House",
+    "hidden": "Amsterdam",
+    "layer": 12,
+    "ten": [
+     ",...\n\n",
+     "...\n\n",
+     ",...\n",
+     " ...\n\n",
+     "...\n",
+     " ...\n",
+     ",...",
+     "...\n\n\n",
+     " [...]\n\n",
+     " ...\n\n\n\n"
+    ]
+   },
+   {
+    "cue": "John Wilkes Booth",
+    "hidden": "Lincoln",
+    "layer": 9,
+    "ten": [
+     "s",
+     " \n",
+     " ...\n",
+     "...\n",
+     ",...\n",
+     ".\n",
+     " \n\n\n",
+     "",
+     " \n\n",
+     "....\n"
+    ]
+   },
+   {
+    "cue": "John Wilkes Booth",
+    "hidden": "Lincoln",
+    "layer": 10,
+    "ten": [
+     "s",
+     " \n",
+     "",
+     ".\n",
+     " \n\n",
+     "...\n",
+     ",...\n",
+     " \n\n\n",
+     " ...\n",
+     "."
+    ]
+   },
+   {
+    "cue": "New Deal",
+    "hidden": "Roosevelt",
+    "layer": 9,
+    "ten": [
+     "",
+     ",...\n",
+     "...\n",
+     "...\n\n",
+     ",...\n\n",
+     " ...\n",
+     ",…\n\n",
+     " [...]\n\n",
+     " ...\n\n",
+     " …\n\n"
+    ]
+   },
+   {
+    "cue": "Guernica",
+    "hidden": "Picasso",
+    "layer": 8,
+    "ten": [
+     "\n",
+     " \n",
+     " ",
+     " \n",
+     ",\n",
+     ".",
+     "\n\n",
+     ".\n",
+     ".\n\n",
+     " "
+    ]
+   },
+   {
+    "cue": "Guernica",
+    "hidden": "Picasso",
+    "layer": 9,
+    "ten": [
+     "\n",
+     "",
+     " \n",
+     " ",
+     "\n\n",
+     ",\n",
+     ".\n\n",
+     ".",
+     "Â",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "psoriasis",
+    "hidden": "skin",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "",
+     ",...\n\n",
+     " ...\n\n",
+     "...\n",
+     " [...]\n\n",
+     ",...\n",
+     "...\n\n\n",
+     " ",
+     " [...]"
+    ]
+   },
+   {
+    "cue": "chemotherapy",
+    "hidden": "cancer",
+    "layer": 8,
+    "ten": [
+     ",...\n",
+     "…\n\n",
+     ",...\n\n",
+     " [...",
+     "...\n",
+     " [...]\n\n",
+     "…\n",
+     " […]\n\n",
+     "…\n\n\n",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "chemotherapy",
+    "hidden": "cancer",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     ",...\n",
+     " [...]\n\n",
+     ",...\n\n",
+     "...\n\n",
+     "…\n\n",
+     "…\n",
+     " [...",
+     " […]\n\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "chemotherapy",
+    "hidden": "cancer",
+    "layer": 10,
+    "ten": [
+     ",...\n\n",
+     ",...\n",
+     " [...]\n\n",
+     "...\n\n",
+     " […]\n\n",
+     "…\n\n",
+     "...\n",
+     ",…\n\n",
+     " ...\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "chemotherapy",
+    "hidden": "cancer",
+    "layer": 11,
+    "ten": [
+     "...\n\n",
+     " [...]\n\n",
+     ",...\n\n",
+     "...\n",
+     "…\n\n",
+     ",...\n",
+     " ...\n\n",
+     " […]\n\n",
+     ",…\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "chemotherapy",
+    "hidden": "cancer",
+    "layer": 12,
+    "ten": [
+     ",...\n",
+     " [...]\n\n",
+     " ...\n\n",
+     ",...\n\n",
+     "...\n",
+     "...\n\n",
+     " ...\n",
+     " [...",
+     ",…\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Kermit",
+    "hidden": "frog",
+    "layer": 8,
+    "ten": [
+     "...\"\n",
+     " \n",
+     "\"\n",
+     " \n\n",
+     "...\"\n\n",
+     "\"\n\n",
+     "  \n",
+     "-esque",
+     ".\"\n",
+     "...\""
+    ]
+   },
+   {
+    "cue": "Shere Khan",
+    "hidden": "tiger",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "\n",
+     "...\n",
+     "ed",
+     ",\n",
+     " ...\n",
+     ".\n",
+     "  \n",
+     "'s",
+     "....\n"
+    ]
+   },
+   {
+    "cue": "Shere Khan",
+    "hidden": "tiger",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     " \n",
+     " ...\n",
+     "\n",
+     "...\n\n",
+     "ed",
+     "...\n\n\n",
+     " ...\n\n",
+     "....\n",
+     " ...\""
+    ]
+   },
+   {
+    "cue": "Shere Khan",
+    "hidden": "tiger",
+    "layer": 12,
+    "ten": [
+     " ...\n",
+     "...\n",
+     " \n",
+     ",...\n",
+     " ...\n\n",
+     "....\n",
+     "...\n\n",
+     ",...\n\n",
+     " ...\"",
+     " \n\n\n"
+    ]
+   },
+   {
+    "cue": "Nemo",
+    "hidden": "fish",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     " ...\n",
+     "...\n\n",
+     "…\n",
+     ",...\n",
+     " [...]\n\n",
+     " […]\n\n",
+     "…\n\n\n",
+     " ...\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Gouda",
+    "hidden": "cheese",
+    "layer": 6,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     " \n",
+     ",...\n\n",
+     " ...\n",
+     ",...\n",
+     " [...]\n\n",
+     " \n",
+     " ",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "Gouda",
+    "hidden": "cheese",
+    "layer": 12,
+    "ten": [
+     " ",
+     " \n",
+     "...\n",
+     "...\n\n",
+     ",...\n",
+     " […]\n\n",
+     " [...]\n\n",
+     " ...\n",
+     ",...\n\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "King Midas",
+    "hidden": "gold",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "\n",
+     "...\n",
+     " ...\n",
+     "...\n\n",
+     "",
+     " \n\n",
+     " \n",
+     ",\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "King Midas",
+    "hidden": "gold",
+    "layer": 7,
+    "ten": [
+     "\n",
+     " \n",
+     "",
+     " \n",
+     "...\n",
+     " ...\n",
+     ",\n",
+     "...\n\n",
+     ".\n",
+     "--"
+    ]
+   },
+   {
+    "cue": "King Midas",
+    "hidden": "gold",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     " \n",
+     "",
+     "...\n",
+     " ...\n",
+     " \n\n",
+     ",\n",
+     "...\n\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "King Midas",
+    "hidden": "gold",
+    "layer": 11,
+    "ten": [
+     " ",
+     "...\n\n",
+     "",
+     " \n",
+     " ...\n\n",
+     "\n",
+     "--",
+     "—the",
+     " [...]\n\n",
+     "...\n"
+    ]
+   },
+   {
+    "cue": "King Midas",
+    "hidden": "gold",
+    "layer": 12,
+    "ten": [
+     " ",
+     " ...\n",
+     " \n",
+     "\n",
+     "...\n",
+     "...\n\n",
+     " \n",
+     " ...\n\n",
+     " [...]\n\n",
+     ""
+    ]
+   },
+   {
+    "cue": "bauxite",
+    "hidden": "aluminum",
+    "layer": 9,
+    "ten": [
+     "",
+     "...\n",
+     " [...]\n\n",
+     " [...]",
+     "...\n\n",
+     " [...",
+     ",...\n",
+     " \n",
+     " […]\n\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "bauxite",
+    "hidden": "aluminum",
+    "layer": 10,
+    "ten": [
+     "",
+     "...\n",
+     "...\n\n",
+     ",...\n",
+     " [...]\n\n",
+     " ...\n\n",
+     ",...\n\n",
+     " [...",
+     "...\n\n\n",
+     " [...]"
+    ]
+   },
+   {
+    "cue": "De Beers",
+    "hidden": "diamond",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     ",...\n",
+     "...\n\n",
+     " ...\n",
+     "....\n",
+     ",...\n\n",
+     "...\n\n\n",
+     " \n",
+     " ...\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Garry Kasparov",
+    "hidden": "chess",
+    "layer": 11,
+    "ten": [
+     "s",
+     "...\n",
+     " ...\n",
+     ",...\n",
+     "...\n\n",
+     " ...\n\n",
+     "…\n",
+     ".\n",
+     " \n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Stanley Cup",
+    "hidden": "hockey",
+    "layer": 9,
+    "ten": [
+     "",
+     " ...\n",
+     "...\n",
+     " \n",
+     " ...\n\n",
+     ",...\n",
+     ".\n",
+     "…\n",
+     " [...]\n\n",
+     " …\n\n"
+    ]
+   },
+   {
+    "cue": "Stanley Cup",
+    "hidden": "hockey",
+    "layer": 12,
+    "ten": [
+     " ...\n",
+     "...\n",
+     " ...\n\n",
+     " \"",
+     ".",
+     "...",
+     ",...\n",
+     "...\n\n",
+     " ...",
+     ".\n"
+    ]
+   },
+   {
+    "cue": "Dr. Watson",
+    "hidden": "Sherlock",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     "s",
+     "...\n\n",
+     "...\n\n\n",
+     " ...\n",
+     " ...\n\n",
+     ",...\n\n",
+     ",...\n",
+     "...",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "Dr. Watson",
+    "hidden": "Sherlock",
+    "layer": 9,
+    "ten": [
+     "s",
+     "...\n",
+     "...\n\n",
+     "...\n\n\n",
+     ",...\n\n",
+     " ...\n",
+     " ...\n\n",
+     ",...\n",
+     ".\n\n",
+     ".\n"
+    ]
+   },
+   {
+    "cue": "Dr. Watson",
+    "hidden": "Sherlock",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "s",
+     "...\n",
+     " ...\n\n",
+     "...",
+     " [...]\n\n",
+     ",...\n\n",
+     "......\n\n",
+     " ...\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Titan",
+    "hidden": "Saturn",
+    "layer": 11,
+    "ten": [
+     "...\n",
+     " ...\n",
+     " ...\n\n",
+     "...\n\n",
+     " [...",
+     " [...]\n\n",
+     " \n",
+     " [...]",
+     "",
+     " […]\n\n"
+    ]
+   },
+   {
+    "cue": "painted eggs",
+    "hidden": "Easter",
+    "layer": 8,
+    "ten": [
+     "",
+     ".\n",
+     "\n",
+     " ...\n",
+     "...\n",
+     " .\n",
+     "…\n",
+     " \n",
+     ".",
+     ".\n\n"
+    ]
+   },
+   {
+    "cue": "painted eggs",
+    "hidden": "Easter",
+    "layer": 10,
+    "ten": [
+     "",
+     "\n",
+     " ...\n",
+     " \n",
+     "...\n",
+     ".\n",
+     " ...\n\n",
+     ",...\n",
+     "…\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Hogwarts Express",
+    "hidden": "train",
+    "layer": 7,
+    "ten": [
+     "s",
+     ".\n",
+     "...\n",
+     "\n",
+     "(es",
+     "…\n",
+     " \n",
+     " (“",
+     "!\n",
+     "."
+    ]
+   },
+   {
+    "cue": "Hogwarts Express",
+    "hidden": "train",
+    "layer": 8,
+    "ten": [
+     "…\n",
+     "…\n\n",
+     "s",
+     "...\n",
+     " …\n\n",
+     "…\n\n\n",
+     "...\n\n",
+     " ...\n",
+     ",...\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Hogwarts Express",
+    "hidden": "train",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     ",...\n\n",
+     " [...]\n\n",
+     " ...\n\n",
+     " ...\n",
+     "...\n\n\n",
+     "…\n",
+     "…\n\n"
+    ]
+   },
+   {
+    "cue": "minaret",
+    "hidden": "mosque",
+    "layer": 12,
+    "ten": [
+     " ...\n",
+     "...\n",
+     "",
+     ",...\n",
+     " ...\n\n",
+     " \n",
+     "...\n\n",
+     " [...]\n\n",
+     ",...\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Flipper",
+    "hidden": "dolphin",
+    "layer": 7,
+    "ten": [
+     "\n",
+     "...\n",
+     ".\n",
+     ",\n",
+     "....\n",
+     " \n",
+     "!\n",
+     "...(",
+     "'\n",
+     " \""
+    ]
+   },
+   {
+    "cue": "Flipper",
+    "hidden": "dolphin",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     "\n",
+     "....\n",
+     " \n",
+     ".\n",
+     ",...\n",
+     " ...\n",
+     "...\n\n",
+     "...\"",
+     "..."
+    ]
+   },
+   {
+    "cue": "Flipper",
+    "hidden": "dolphin",
+    "layer": 10,
+    "ten": [
+     "...\n",
+     " ...\n",
+     ",...\n",
+     "....\n",
+     "\n",
+     "...\n\n",
+     "...(",
+     " ...\n\n",
+     "....\n\n",
+     ".\n"
+    ]
+   },
+   {
+    "cue": "Flipper",
+    "hidden": "dolphin",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     " ...\n",
+     " [...]\n\n",
+     ",...\n",
+     " ...\n\n",
+     "....\n",
+     "...\n\n",
+     "…\n",
+     ".\n",
+     "....\n\n"
+    ]
+   },
+   {
+    "cue": "sauerkraut",
+    "hidden": "cabbage",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "\n",
+     " \n",
+     " \n\n",
+     ",\n",
+     " ",
+     "\n\n",
+     ".\n",
+     "...\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "sauerkraut",
+    "hidden": "cabbage",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "\n",
+     ",\n",
+     " \n",
+     " \n\n",
+     "  \n",
+     "-\n",
+     ".\n",
+     "\n\n",
+     "\"\n"
+    ]
+   },
+   {
+    "cue": "sauerkraut",
+    "hidden": "cabbage",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     " \n",
+     " \n\n",
+     ",\n",
+     "  \n",
+     "\n\n",
+     "",
+     "...\n",
+     " "
+    ]
+   },
+   {
+    "cue": "sauerkraut",
+    "hidden": "cabbage",
+    "layer": 9,
+    "ten": [
+     " \n",
+     "\n",
+     "",
+     " \n",
+     ",\n",
+     ".\n",
+     " ...\n",
+     "...\n",
+     " \n\n",
+     " "
+    ]
+   },
+   {
+    "cue": "sauerkraut",
+    "hidden": "cabbage",
+    "layer": 10,
+    "ten": [
+     " \n",
+     "\n",
+     " ",
+     " \n",
+     ",\n",
+     "",
+     "...\n",
+     ".\n",
+     "\n\n",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "cowboy boots",
+    "hidden": "leather",
+    "layer": 12,
+    "ten": [
+     " ",
+     " \n",
+     " ...\n",
+     "",
+     "...\n",
+     " \n",
+     ".\n",
+     ".",
+     ",...\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "OPEC",
+    "hidden": "oil",
+    "layer": 9,
+    "ten": [
+     "",
+     "...\n",
+     ",...\n",
+     "...\n\n",
+     " ...\n",
+     " ...\n\n",
+     " \n",
+     ",...\n\n",
+     "…\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "OPEC",
+    "hidden": "oil",
+    "layer": 10,
+    "ten": [
+     "...\n\n",
+     " ...\n\n",
+     "",
+     ",...\n\n",
+     " [...]\n\n",
+     ",...\n",
+     "...\n",
+     "...\n\n\n",
+     " ...\n",
+     " ...\"\n\n"
+    ]
+   },
+   {
+    "cue": "OPEC",
+    "hidden": "oil",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     " ...\n\n",
+     "...\n",
+     "…\n\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     ",...\n\n",
+     ",...\n",
+     " […]\n\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Zamboni",
+    "hidden": "ice",
+    "layer": 7,
+    "ten": [
+     "\n",
+     " \n",
+     "-esque",
+     ",\n",
+     " ",
+     " \n",
+     "\n\n",
+     "\n\n\n",
+     ".\n",
+     "-\n"
+    ]
+   },
+   {
+    "cue": "Zamboni",
+    "hidden": "ice",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     " \n",
+     " ",
+     "-esque",
+     "...\n",
+     "\n\n",
+     ",\n",
+     "...\n\n",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "Zamboni",
+    "hidden": "ice",
+    "layer": 9,
+    "ten": [
+     "\n",
+     " \n",
+     "...\n",
+     "",
+     " \n",
+     ".\n",
+     "-esque",
+     " ...\n",
+     "...\n\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Samuel Colt",
+    "hidden": "gun",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "",
+     "\n",
+     " ...\n",
+     "...\n",
+     " \n\n",
+     ".\n",
+     ",...\n",
+     "  \n",
+     " \n \n"
+    ]
+   },
+   {
+    "cue": "Samuel Colt",
+    "hidden": "gun",
+    "layer": 9,
+    "ten": [
+     "",
+     " ...\n",
+     "...\n",
+     " \n",
+     ",...\n",
+     " ...\n\n",
+     "....\n",
+     "...\n\n",
+     " \n\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Shaquille O'Neal",
+    "hidden": "basketball",
+    "layer": 9,
+    "ten": [
+     " \n",
+     "...\n",
+     " ...\n",
+     "\n",
+     " \n",
+     "",
+     ",...\n",
+     ".\n",
+     " ",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Shaquille O'Neal",
+    "hidden": "basketball",
+    "layer": 10,
+    "ten": [
+     "\n",
+     "...\n",
+     " \n",
+     ",...\n",
+     ".\n",
+     "",
+     " \n",
+     " ...\n",
+     "...\n\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Swan Lake",
+    "hidden": "ballet",
+    "layer": 6,
+    "ten": [
+     "\n",
+     " ​​",
+     ".\n",
+     " \n",
+     ",\n",
+     " \n",
+     "-esque",
+     "\n\n",
+     ".",
+     "-inspired"
+    ]
+   },
+   {
+    "cue": "Louis Armstrong",
+    "hidden": "jazz",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "s",
+     ".\n",
+     ",...\n",
+     "...\n",
+     ".\n\n",
+     " \n\n",
+     "...\n\n",
+     "\n\n",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "Louis Armstrong",
+    "hidden": "jazz",
+    "layer": 9,
+    "ten": [
+     "s",
+     "",
+     ",...\n",
+     ".\n",
+     "...\n",
+     ".\n\n",
+     "...\n\n",
+     ",...\n\n",
+     " \n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Louis Armstrong",
+    "hidden": "jazz",
+    "layer": 12,
+    "ten": [
+     ",...\n",
+     "...\n\n",
+     " [...]\n\n",
+     " […]\n\n",
+     "...\n",
+     ",...\n\n",
+     " (“",
+     "…\n\n",
+     "...\n\n\n",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "Angela Merkel",
+    "hidden": "Germany",
+    "layer": 5,
+    "ten": [
+     " \n",
+     " [...",
+     " \n \n",
+     "...\n",
+     " ...\n",
+     " […",
+     " […]",
+     ",...\n",
+     "  \n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Angela Merkel",
+    "hidden": "Germany",
+    "layer": 9,
+    "ten": [
+     " ...\n",
+     "",
+     "...\n",
+     " [...",
+     " [...]\n\n",
+     " ...\n\n",
+     ",...\n",
+     "...\n\n",
+     "...\n\n\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Angela Merkel",
+    "hidden": "Germany",
+    "layer": 10,
+    "ten": [
+     " [...]\n\n",
+     "...\n",
+     " [...",
+     " ...\n",
+     "...\n\n",
+     ",...\n",
+     "",
+     "...\n\n\n",
+     " ...\n\n",
+     " […]\n\n"
+    ]
+   },
+   {
+    "cue": "Angela Merkel",
+    "hidden": "Germany",
+    "layer": 11,
+    "ten": [
+     " ...\n",
+     " [...]\n\n",
+     "...\n",
+     " [...",
+     "...\n\n",
+     " ...\n\n",
+     "…\n",
+     " […]\n\n",
+     ",...\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "flamenco",
+    "hidden": "Spain",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     ",...\n",
+     "...\n\n",
+     "…\n",
+     "…\n\n\n",
+     "…\n\n",
+     ",...\n\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "flamenco",
+    "hidden": "Spain",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     ",...\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     "…\n\n\n",
+     ",...\n\n",
+     "…\n",
+     "…\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "flamenco",
+    "hidden": "Spain",
+    "layer": 10,
+    "ten": [
+     "…\n\n\n",
+     ",...\n\n",
+     "…\n\n",
+     ",…\n\n",
+     ",...\n",
+     "...\n\n",
+     "...\n\n\n",
+     "…\n\n\n\n",
+     " [...]\n\n",
+     "...\n"
+    ]
+   },
+   {
+    "cue": "flamenco",
+    "hidden": "Spain",
+    "layer": 11,
+    "ten": [
+     "…\n\n",
+     "…\n\n\n",
+     ",…\n\n",
+     " [...]\n\n",
+     " […]\n\n",
+     ",...\n\n",
+     "...\n\n",
+     " ",
+     ",...\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "flamenco",
+    "hidden": "Spain",
+    "layer": 12,
+    "ten": [
+     " [...]\n\n",
+     ",...\n",
+     ",...\n\n",
+     "...\n",
+     "...\n\n",
+     ",…\n\n",
+     " [...",
+     " […]\n\n",
+     "...\n\n\n",
+     "…\n\n\n"
+    ]
+   },
+   {
+    "cue": "Haruki Murakami",
+    "hidden": "Japan",
+    "layer": 6,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     " ​​",
+     ",\n",
+     ".\n",
+     "...\n",
+     "…\n",
+     "-esque",
+     " "
+    ]
+   },
+   {
+    "cue": "Haruki Murakami",
+    "hidden": "Japan",
+    "layer": 9,
+    "ten": [
+     " \n",
+     " ",
+     "\n",
+     "...\n",
+     "…\n",
+     "...\n\n",
+     "\n\n",
+     " ​​",
+     "…\n\n",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "Haruki Murakami",
+    "hidden": "Japan",
+    "layer": 10,
+    "ten": [
+     " \n",
+     " ",
+     "\n",
+     ",\n",
+     "...\n",
+     " ​​",
+     "...\n\n",
+     ",...\n",
+     "…\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Haruki Murakami",
+    "hidden": "Japan",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     " [...]\n\n",
+     " \n",
+     " ",
+     " ...\n\n",
+     ",...\n",
+     ",...\n\n",
+     " ...\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Confucius",
+    "hidden": "China",
+    "layer": 6,
+    "ten": [
+     "...\n",
+     " ​​",
+     ",...\n",
+     "…\n",
+     " \n",
+     ",...\n\n",
+     ".\n",
+     "\n",
+     " ...\n",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Confucius",
+    "hidden": "China",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     "…\n",
+     "...\n\n",
+     "",
+     "…\n\n",
+     ",...\n",
+     ",…\n\n",
+     "…\n\n\n",
+     " \n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Confucius",
+    "hidden": "China",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",…\n\n",
+     ",...\n",
+     " [...]\n\n",
+     ",...\n\n",
+     "…\n\n",
+     " ...\n\n",
+     "…\n",
+     ""
+    ]
+   },
+   {
+    "cue": "koalas",
+    "hidden": "Australia",
+    "layer": 8,
+    "ten": [
+     " ",
+     " \n",
+     " �",
+     "\n",
+     ".\n",
+     " ​​",
+     ".",
+     "…\n",
+     ".\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "koalas",
+    "hidden": "Australia",
+    "layer": 10,
+    "ten": [
+     " �",
+     ".\n\n",
+     " ",
+     ".",
+     ".\n",
+     "...\n\n",
+     " \n",
+     "\n\n",
+     ".\n\n\n",
+     " ​​"
+    ]
+   },
+   {
+    "cue": "koalas",
+    "hidden": "Australia",
+    "layer": 12,
+    "ten": [
+     " ",
+     "...\n\n",
+     " \n",
+     " ...\n\n",
+     " �",
+     " ...\n",
+     ".\n\n",
+     "\n",
+     "...\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Phuket",
+    "hidden": "Thailand",
+    "layer": 5,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     " \n",
+     " ...\n",
+     " […]\n\n",
+     " \n\n",
+     "…\n",
+     " [...]\n\n",
+     ",...\n",
+     "…\n\n"
+    ]
+   },
+   {
+    "cue": "Phuket",
+    "hidden": "Thailand",
+    "layer": 6,
+    "ten": [
+     " […]\n\n",
+     " \n",
+     "...\n",
+     " ...\n",
+     " [...",
+     " [...]\n\n",
+     " […]",
+     ",...\n",
+     " […",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Malala",
+    "hidden": "Pakistan",
+    "layer": 6,
+    "ten": [
+     "-esque",
+     " ​​",
+     "\n",
+     " �",
+     "​",
+     " �",
+     " \n",
+     " ❤",
+     " \n",
+     "’s"
+    ]
+   },
+   {
+    "cue": "Malala",
+    "hidden": "Pakistan",
+    "layer": 8,
+    "ten": [
+     " �",
+     " ❤",
+     " �",
+     " �",
+     " ​​",
+     "�",
+     "�",
+     " �",
+     "-esque",
+     "’s"
+    ]
+   },
+   {
+    "cue": "TSMC",
+    "hidden": "Taiwan",
+    "layer": 5,
+    "ten": [
+     " \n",
+     " ...\n",
+     " \n \n",
+     " \n\n",
+     " […]\n\n",
+     "...\n",
+     " […",
+     ",...\n\n",
+     " ...\n\n",
+     ",...\n"
+    ]
+   },
+   {
+    "cue": "Cox's Bazar",
+    "hidden": "Bangladesh",
+    "layer": 10,
+    "ten": [
+     " ...\n\n",
+     " ...\n",
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     ",...\n\n",
+     "",
+     " …\n\n",
+     " \n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Aung San Suu Kyi",
+    "hidden": "Myanmar",
+    "layer": 6,
+    "ten": [
+     " ​​",
+     " \n",
+     "\n",
+     ",\n",
+     " \n",
+     "\n\n",
+     ".,\n",
+     " ",
+     "...\n",
+     ".\n"
+    ]
+   },
+   {
+    "cue": "Aung San Suu Kyi",
+    "hidden": "Myanmar",
+    "layer": 7,
+    "ten": [
+     " ​​",
+     "\n",
+     " \n",
+     " \n",
+     " ",
+     ",\n",
+     "\n\n",
+     "​",
+     ".,\n",
+     "..\n"
+    ]
+   },
+   {
+    "cue": "Aung San Suu Kyi",
+    "hidden": "Myanmar",
+    "layer": 8,
+    "ten": [
+     " ​​",
+     " \n",
+     "\n",
+     " ",
+     " \n",
+     ",\n",
+     "...\n",
+     "..\n",
+     ".,\n",
+     ""
+    ]
+   },
+   {
+    "cue": "Persepolis",
+    "hidden": "Iran",
+    "layer": 8,
+    "ten": [
+     ",...\n",
+     " \n",
+     "\n",
+     "...\n",
+     " ...\n",
+     " \n",
+     "",
+     " ...\n\n",
+     "...\n\n",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "Persepolis",
+    "hidden": "Iran",
+    "layer": 9,
+    "ten": [
+     ",...\n",
+     "",
+     " ...\n",
+     "...\n",
+     " \n",
+     "\n",
+     " \n",
+     " ...\n\n",
+     "...\n\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Persepolis",
+    "hidden": "Iran",
+    "layer": 10,
+    "ten": [
+     ",...\n",
+     "...\n",
+     " ...\n",
+     "",
+     " ...\n\n",
+     "...\n\n",
+     ",...\n\n",
+     " \n",
+     " \n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Cappadocia",
+    "hidden": "Turkey",
+    "layer": 8,
+    "ten": [
+     " ",
+     " \n",
+     "\n",
+     ",\n",
+     " ​​",
+     "  ",
+     "\n\n",
+     " \n",
+     "\n\n\n",
+     "  "
+    ]
+   },
+   {
+    "cue": "Nineveh",
+    "hidden": "Iraq",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "...\n",
+     "\n",
+     ",...\n",
+     "",
+     " ...\n",
+     "...\n\n",
+     " \n \n",
+     ",\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Robert Mugabe",
+    "hidden": "Zimbabwe",
+    "layer": 12,
+    "ten": [
+     " [...]\n\n",
+     " […]\n\n",
+     "...\n\n",
+     "…\n\n",
+     " ...\n\n",
+     "…\n\n\n",
+     "...\n",
+     " ...\n",
+     "…\n",
+     " …\n\n"
+    ]
+   },
+   {
+    "cue": "Zanzibar",
+    "hidden": "Tanzania",
+    "layer": 8,
+    "ten": [
+     "\n",
+     " \n",
+     "...\n",
+     " \n",
+     ",\n",
+     " island",
+     "\n\n",
+     " ...\n",
+     "\n\n\n",
+     " Island"
+    ]
+   },
+   {
+    "cue": "Zanzibar",
+    "hidden": "Tanzania",
+    "layer": 9,
+    "ten": [
+     "\n",
+     "...\n",
+     " \n",
+     " ...\n",
+     " \n",
+     ",...\n",
+     "...\n\n",
+     "",
+     "\n\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "Zanzibar",
+    "hidden": "Tanzania",
+    "layer": 11,
+    "ten": [
+     "...\n",
+     "\n",
+     "...\n\n",
+     " ...\n",
+     ",...\n",
+     " ...\n\n",
+     " \n",
+     "\n\n",
+     " ",
+     ""
+    ]
+   },
+   {
+    "cue": "Antananarivo",
+    "hidden": "Madagascar",
+    "layer": 7,
+    "ten": [
+     "...\n",
+     " \n",
+     ",...\n",
+     " ...\n",
+     "...\n\n",
+     " \n\n",
+     " ...\n\n",
+     ",...\n\n",
+     "\n",
+     ".\n"
+    ]
+   },
+   {
+    "cue": "Antananarivo",
+    "hidden": "Madagascar",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     " ...\n",
+     "...\n\n",
+     ",...\n",
+     " ...\n\n",
+     " \n",
+     "...\n\n\n",
+     ",...\n\n",
+     " [...]\n\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Antananarivo",
+    "hidden": "Madagascar",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     " ...\n",
+     ",...\n",
+     "...\n\n",
+     " \n",
+     " ...\n\n",
+     "",
+     ",...\n\n",
+     "...\n\n\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Antananarivo",
+    "hidden": "Madagascar",
+    "layer": 11,
+    "ten": [
+     " ...\n",
+     "...\n",
+     ",...\n",
+     " ...\n\n",
+     "...\n\n",
+     ",...\n\n",
+     "...\n\n\n",
+     " [...]\n\n",
+     "…\n",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "Antananarivo",
+    "hidden": "Madagascar",
+    "layer": 12,
+    "ten": [
+     " ...\n",
+     "...\n",
+     ",...\n",
+     " ...\n\n",
+     "...\n\n",
+     ",...\n\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     "…\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Omar al-Bashir",
+    "hidden": "Sudan",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "\n",
+     " ",
+     " \n",
+     "\n\n",
+     "\n\n\n",
+     "",
+     ",\n",
+     "\n\n\n\n",
+     "...\n"
+    ]
+   },
+   {
+    "cue": "Omar al-Bashir",
+    "hidden": "Sudan",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     "",
+     "...\n",
+     " ",
+     "...\n\n",
+     "...\n\n\n",
+     " \n",
+     "\n\n\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Omar al-Bashir",
+    "hidden": "Sudan",
+    "layer": 9,
+    "ten": [
+     "",
+     " \n",
+     "\n",
+     "...\n",
+     " \n",
+     " ",
+     "...\n\n",
+     "\n\n\n",
+     "...\n\n\n",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "Omar al-Bashir",
+    "hidden": "Sudan",
+    "layer": 11,
+    "ten": [
+     " ",
+     " \n",
+     "…\n\n",
+     "…\n\n\n",
+     "...\n\n",
+     "…\n",
+     ",...\n\n",
+     ",…\n\n",
+     " [...]\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Carthage",
+    "hidden": "Tunisia",
+    "layer": 6,
+    "ten": [
+     "...\n",
+     ",...\n",
+     " \n",
+     " ...\n",
+     "…\n",
+     "\n",
+     "...\n\n",
+     ",...\n\n",
+     ",\n",
+     ".\n"
+    ]
+   },
+   {
+    "cue": "Carthage",
+    "hidden": "Tunisia",
+    "layer": 7,
+    "ten": [
+     "...\n",
+     ",...\n",
+     " \n",
+     "\n",
+     "...\n\n",
+     "…\n",
+     ",…\n\n",
+     " ...\n",
+     ",...\n\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Carthage",
+    "hidden": "Tunisia",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     ",...\n",
+     "\n",
+     " \n",
+     "…\n",
+     "...\n\n",
+     ",\n",
+     " \n",
+     "\n\n",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "Carthage",
+    "hidden": "Tunisia",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     ",...\n",
+     " \n",
+     "\n",
+     "...\n\n",
+     "\n\n",
+     "",
+     ",…\n\n",
+     "...\n\n\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Carthage",
+    "hidden": "Tunisia",
+    "layer": 10,
+    "ten": [
+     ",...\n",
+     "...\n",
+     "...\n\n",
+     ",...\n\n",
+     "...\n\n\n",
+     "",
+     ",…\n\n",
+     " \n",
+     " ...\n\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "genocide of 1994",
+    "hidden": "Rwanda",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "\n",
+     ",\n",
+     " \n",
+     " ",
+     ";\n",
+     ":\n",
+     ".\n",
+     "!\n",
+     "...\n"
+    ]
+   },
+   {
+    "cue": "genocide of 1994",
+    "hidden": "Rwanda",
+    "layer": 7,
+    "ten": [
+     " \n",
+     " ",
+     "\n",
+     ",\n",
+     " \n",
+     ";\n",
+     ".\n",
+     " ",
+     ",",
+     ":\n"
+    ]
+   },
+   {
+    "cue": "genocide of 1994",
+    "hidden": "Rwanda",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     " ",
+     ",\n",
+     " \n",
+     ".\n",
+     " ",
+     ";\n",
+     ".",
+     "...\n"
+    ]
+   },
+   {
+    "cue": "Tower of Pisa",
+    "hidden": "Italy",
+    "layer": 10,
+    "ten": [
+     "",
+     "...\n",
+     " \n",
+     "\n",
+     " \n",
+     "...\n\n",
+     ",...\n",
+     ",\n",
+     " ...\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Edvard Munch",
+    "hidden": "Norway",
+    "layer": 9,
+    "ten": [
+     "",
+     "...\n\n",
+     "s",
+     "...\n",
+     "es",
+     "...\n\n\n",
+     ",...\n\n",
+     " ...\n\n",
+     ",...\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Edvard Munch",
+    "hidden": "Norway",
+    "layer": 10,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n\n",
+     "...\n\n\n",
+     ",...\n",
+     " [...]\n\n",
+     "",
+     "....\n\n",
+     "s",
+     "....\n"
+    ]
+   },
+   {
+    "cue": "Cliffs of Moher",
+    "hidden": "Ireland",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "...\n",
+     "\n",
+     " \n",
+     ",...\n",
+     "....\n",
+     "",
+     "  \n",
+     " \n\n\n",
+     " \n\n"
+    ]
+   },
+   {
+    "cue": "Cliffs of Moher",
+    "hidden": "Ireland",
+    "layer": 9,
+    "ten": [
+     " \n",
+     " \n",
+     "",
+     "\n",
+     "...\n",
+     "....\n",
+     ",...\n",
+     "\"\n",
+     " \n\n\n",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "Cliffs of Moher",
+    "hidden": "Ireland",
+    "layer": 10,
+    "ten": [
+     "...\n",
+     " \n",
+     " \n",
+     "\n",
+     ",...\n",
+     "....\n",
+     "...\n\n",
+     ",\n",
+     " ...\n",
+     ""
+    ]
+   },
+   {
+    "cue": "Zelensky",
+    "hidden": "Ukraine",
+    "layer": 5,
+    "ten": [
+     " […]\n\n",
+     "…\n\n",
+     " �",
+     "...\n\n",
+     "...\n",
+     "…\n",
+     ",…\n\n",
+     ",...\n\n",
+     " […",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Tintin",
+    "hidden": "Belgium",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     " [...]\n\n",
+     "...\n",
+     " ...\n\n",
+     ",...\n",
+     " […]\n\n",
+     " (...)",
+     " ...\n",
+     " [...",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Plovdiv",
+    "hidden": "Bulgaria",
+    "layer": 8,
+    "ten": [
+     "...\n\n",
+     ",...\n\n",
+     "...\n\n\n",
+     "...\n",
+     ",...\n",
+     " [...]\n\n",
+     ",…\n\n",
+     " [...",
+     "…\n\n\n",
+     "…\n\n"
+    ]
+   },
+   {
+    "cue": "Plovdiv",
+    "hidden": "Bulgaria",
+    "layer": 10,
+    "ten": [
+     "...\n\n",
+     ",...\n\n",
+     "...\n",
+     ",...\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     ",…\n\n",
+     " ...\n\n",
+     " [...",
+     " […]\n\n"
+    ]
+   },
+   {
+    "cue": "Enver Hoxha",
+    "hidden": "Albania",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     ",...\n",
+     ",...\n\n",
+     ",…\n\n",
+     " ...\n",
+     " ...\n\n",
+     "",
+     "...\n\n\n",
+     " \n\n"
+    ]
+   },
+   {
+    "cue": "Enver Hoxha",
+    "hidden": "Albania",
+    "layer": 10,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     "...\n\n\n",
+     ",...\n\n",
+     "",
+     ",…\n\n",
+     " ...\n\n",
+     "…\n\n",
+     ".\n\n"
+    ]
+   },
+   {
+    "cue": "Enver Hoxha",
+    "hidden": "Albania",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     ",...\n\n",
+     " ...\n\n",
+     " ...\n",
+     " [...",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "Grace Kelly",
+    "hidden": "Monaco",
+    "layer": 6,
+    "ten": [
+     " \n",
+     "s",
+     "\n",
+     " ",
+     " ​​",
+     " \n",
+     ",\n",
+     ".\n",
+     "\n\n\n",
+     "/movie"
+    ]
+   },
+   {
+    "cue": "Grace Kelly",
+    "hidden": "Monaco",
+    "layer": 8,
+    "ten": [
+     ".\n",
+     "\n",
+     "...\n",
+     " \n",
+     " \n",
+     " .\n",
+     ",...\n",
+     " ​​",
+     "....\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Grace Kelly",
+    "hidden": "Monaco",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     ".\n",
+     ",...\n",
+     " \n",
+     " ...\n",
+     "\n",
+     " .\n",
+     "..\n",
+     "....\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Pele",
+    "hidden": "Brazil",
+    "layer": 7,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     ",\n",
+     " ,\n",
+     "-\n",
+     "\n\n",
+     " ",
+     "'s",
+     "  \n"
+    ]
+   },
+   {
+    "cue": "Pele",
+    "hidden": "Brazil",
+    "layer": 8,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     ",\n",
+     " ,\n",
+     " \n\n",
+     " ",
+     " \n\n\n",
+     "'s",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "Bob Marley",
+    "hidden": "Jamaica",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     ",...\n",
+     ",...\n\n",
+     "...\n\n",
+     " ...\n",
+     ",…\n\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     " ...\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Uyuni",
+    "hidden": "Bolivia",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     "...\n",
+     " [...",
+     ",...\n",
+     "...\n\n",
+     "",
+     " [...]\n\n",
+     " \n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Uyuni",
+    "hidden": "Bolivia",
+    "layer": 10,
+    "ten": [
+     "...\n",
+     " [...]\n\n",
+     "...\n\n",
+     "\n",
+     "",
+     " [...",
+     " \n",
+     ",...\n",
+     ",...\n\n",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Uyuni",
+    "hidden": "Bolivia",
+    "layer": 11,
+    "ten": [
+     " [...]\n\n",
+     " [...",
+     " […]\n\n",
+     "",
+     "...\n",
+     "...\n\n",
+     ",...\n\n",
+     ",…\n\n",
+     "…\n\n",
+     ",...\n"
+    ]
+   },
+   {
+    "cue": "Uyuni",
+    "hidden": "Bolivia",
+    "layer": 12,
+    "ten": [
+     " [...]\n\n",
+     " [...",
+     " […]\n\n",
+     ",...\n",
+     ",...\n\n",
+     "...\n",
+     "...\n\n",
+     ",…\n\n",
+     " [...]",
+     " […"
+    ]
+   },
+   {
+    "cue": "Toussaint Louverture",
+    "hidden": "Haiti",
+    "layer": 7,
+    "ten": [
+     " \n",
+     "...\n",
+     ",...\n",
+     "\n",
+     ".\n",
+     "​",
+     "  \n",
+     "…\n",
+     " \n",
+     ",\n"
+    ]
+   },
+   {
+    "cue": "Toussaint Louverture",
+    "hidden": "Haiti",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "...\n",
+     ",...\n",
+     "…\n",
+     " ...\n",
+     "\n",
+     "...\n\n",
+     " \n",
+     "  \n",
+     ".\n"
+    ]
+   },
+   {
+    "cue": "Toussaint Louverture",
+    "hidden": "Haiti",
+    "layer": 9,
+    "ten": [
+     " \n",
+     "...\n",
+     ",...\n",
+     " ...\n",
+     " \n",
+     "\n",
+     "…\n",
+     "  \n",
+     "...\n\n",
+     " \n\n"
+    ]
+   },
+   {
+    "cue": "Toussaint Louverture",
+    "hidden": "Haiti",
+    "layer": 10,
+    "ten": [
+     "...\n",
+     " \n",
+     ",...\n",
+     " \n",
+     "...\n\n",
+     " ...\n",
+     "…\n",
+     "\n",
+     ".\n",
+     ",...\n\n"
+    ]
+   },
+   {
+    "cue": "Toussaint Louverture",
+    "hidden": "Haiti",
+    "layer": 12,
+    "ten": [
+     " \n",
+     "...\n",
+     ",...\n",
+     " ...\n",
+     " [...]\n\n",
+     " \n",
+     "\n",
+     "…\n",
+     "...\n\n",
+     " "
+    ]
+   },
+   {
+    "cue": "Tombstone",
+    "hidden": "Arizona",
+    "layer": 12,
+    "ten": [
+     " [...]\n\n",
+     "......\n\n",
+     "...\n",
+     "...\n\n",
+     " [...",
+     " [...]",
+     "",
+     "...\"",
+     " ...\n\n",
+     "....\n\n"
+    ]
+   },
+   {
+    "cue": "Great Salt Lake",
+    "hidden": "Utah",
+    "layer": 5,
+    "ten": [
+     "\n",
+     ",\n",
+     " \n",
+     "®",
+     "—a",
+     "…\n",
+     "’s",
+     "#!",
+     " ",
+     " ​​"
+    ]
+   },
+   {
+    "cue": "Great Salt Lake",
+    "hidden": "Utah",
+    "layer": 6,
+    "ten": [
+     "\n",
+     ",\n",
+     ".\n",
+     " \n",
+     "…\n",
+     " \n",
+     " .\n",
+     "...\n",
+     ".",
+     "-\n"
+    ]
+   },
+   {
+    "cue": "Great Salt Lake",
+    "hidden": "Utah",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     ",...\n",
+     "\n",
+     "...\n\n",
+     " ...\n",
+     ",...\n\n",
+     "",
+     " ...\n\n",
+     " [...]\n\n",
+     "....\n"
+    ]
+   },
+   {
+    "cue": "Anchorage",
+    "hidden": "Alaska",
+    "layer": 6,
+    "ten": [
+     "...\n",
+     ",...\n",
+     "",
+     "...\n\n",
+     ",...\n\n",
+     ".\n",
+     "…\n",
+     " \n",
+     "....\n",
+     ",..."
+    ]
+   },
+   {
+    "cue": "Fort Knox",
+    "hidden": "Kentucky",
+    "layer": 11,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     "...\n\n\n",
+     ",…\n\n",
+     "…\n\n",
+     ",...\n\n",
+     ",...\n",
+     "…\n\n\n",
+     " ...\n\n",
+     " […]\n\n"
+    ]
+   },
+   {
+    "cue": "Fort Knox",
+    "hidden": "Kentucky",
+    "layer": 12,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n",
+     "...\n\n\n",
+     ",...\n\n",
+     ",…\n\n",
+     " ...\n\n",
+     " ...\n",
+     " […]\n\n",
+     "…\n\n"
+    ]
+   },
+   {
+    "cue": "Pikes Peak",
+    "hidden": "Colorado",
+    "layer": 5,
+    "ten": [
+     "\n",
+     " \n",
+     "…\n",
+     " \n",
+     " …\n\n",
+     " ...\n",
+     ".\n",
+     ",\n",
+     " […]\n\n",
+     ""
+    ]
+   },
+   {
+    "cue": "Harry Truman",
+    "hidden": "Missouri",
+    "layer": 12,
+    "ten": [
+     ",...\n",
+     "...\n",
+     "",
+     ",...\n\n",
+     " [...]\n\n",
+     "...\n\n",
+     " […]\n\n",
+     ",…\n\n",
+     " ...\n\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Yale",
+    "hidden": "Connecticut",
+    "layer": 8,
+    "ten": [
+     " […]\n\n",
+     ",…\n\n",
+     ",...\n",
+     "...\n",
+     " [...",
+     ",...\n\n",
+     " [...]\n\n",
+     "…\n",
+     "...\n\n",
+     "…\n\n"
+    ]
+   },
+   {
+    "cue": "Yale",
+    "hidden": "Connecticut",
+    "layer": 9,
+    "ten": [
+     " […]\n\n",
+     ",…\n\n",
+     ",...\n",
+     "...\n",
+     "",
+     " [...]\n\n",
+     ",...\n\n",
+     " [...",
+     "...\n\n",
+     " […]"
+    ]
+   },
+   {
+    "cue": "Yale",
+    "hidden": "Connecticut",
+    "layer": 10,
+    "ten": [
+     ",...\n",
+     ",…\n\n",
+     " […]\n\n",
+     "...\n",
+     ",...\n\n",
+     " [...]\n\n",
+     "...\n\n",
+     " [...",
+     "...\n\n\n",
+     ""
+    ]
+   },
+   {
+    "cue": "Yale",
+    "hidden": "Connecticut",
+    "layer": 12,
+    "ten": [
+     " […]\n\n",
+     ",…\n\n",
+     ",...\n",
+     " [...]\n\n",
+     "...\n",
+     ",...\n\n",
+     " ...\n",
+     " […]",
+     " ...\n\n",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Pike Place",
+    "hidden": "Seattle",
+    "layer": 6,
+    "ten": [
+     " ...\n",
+     "...\n",
+     ",...\n",
+     "…\n",
+     " \n",
+     "....\n",
+     " \n",
+     ",...\n\n",
+     ".\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Moulin Rouge",
+    "hidden": "Paris",
+    "layer": 8,
+    "ten": [
+     "...\n\n",
+     "...\n",
+     ",...\n\n",
+     "",
+     ",...\n",
+     " \n",
+     "…\n\n",
+     ",…\n\n",
+     "…\n",
+     "…\n\n\n"
+    ]
+   },
+   {
+    "cue": "Moulin Rouge",
+    "hidden": "Paris",
+    "layer": 12,
+    "ten": [
+     "",
+     "...\n\n",
+     "...\n",
+     " \n",
+     ",...\n",
+     ",...\n\n",
+     " \n\n",
+     "...\n\n\n",
+     ",…\n\n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Ulysses",
+    "hidden": "Dublin",
+    "layer": 8,
+    "ten": [
+     "",
+     "\n",
+     "...\n",
+     "\n\n",
+     "...\n\n",
+     "\n\n\n",
+     ",...\n",
+     " \n",
+     ",\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Tahrir Square",
+    "hidden": "Cairo",
+    "layer": 9,
+    "ten": [
+     " ...\n",
+     " ...\"",
+     ",...\n",
+     "...\n",
+     ",...\n\n",
+     " ...\n\n",
+     " ...\"\n\n",
+     ",…\n\n",
+     "...\n\n\n",
+     "...\""
+    ]
+   },
+   {
+    "cue": "Szechenyi",
+    "hidden": "Budapest",
+    "layer": 7,
+    "ten": [
+     "\n",
+     " \n",
+     "...\n\n",
+     " \n",
+     "...\n",
+     "\n\n",
+     " ",
+     " \n\n",
+     "\n\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Szechenyi",
+    "hidden": "Budapest",
+    "layer": 8,
+    "ten": [
+     "\n",
+     " \n",
+     "...\n",
+     " \n",
+     "...\n\n",
+     " \n\n",
+     " [...]\n\n",
+     "  \n",
+     "...\n\n\n",
+     " \n\n\n"
+    ]
+   },
+   {
+    "cue": "Szechenyi",
+    "hidden": "Budapest",
+    "layer": 10,
+    "ten": [
+     "...\n\n\n",
+     "...\n\n",
+     " \n",
+     "\n",
+     "...\n",
+     " [...]\n\n",
+     "",
+     " ",
+     "\n\n\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Watergate",
+    "hidden": "Nixon",
+    "layer": 6,
+    "ten": [
+     ",...\n",
+     " [...",
+     "-era",
+     " […",
+     " (...)",
+     "...\n",
+     ",...\n\n",
+     " [...]",
+     "Â",
+     "-esque"
+    ]
+   },
+   {
+    "cue": "Watergate",
+    "hidden": "Nixon",
+    "layer": 10,
+    "ten": [
+     ",...\n",
+     "",
+     "...\n",
+     ",...\n\n",
+     "...\n\n\n",
+     " [...",
+     "...\n\n",
+     " [...]\n\n",
+     ",…\n\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Bodhi tree",
+    "hidden": "Buddha",
+    "layer": 6,
+    "ten": [
+     " \n",
+     ".\n",
+     ".",
+     ",\n",
+     "\n",
+     " ",
+     "  \n",
+     " ...\n",
+     " .\n",
+     "  "
+    ]
+   },
+   {
+    "cue": "Bodhi tree",
+    "hidden": "Buddha",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "\n",
+     ".\n",
+     ",\n",
+     ".",
+     " ...\n",
+     "  \n",
+     " \n",
+     " .\n",
+     "...\n"
+    ]
+   },
+   {
+    "cue": "trick or treat",
+    "hidden": "Halloween",
+    "layer": 11,
+    "ten": [
+     "...\n",
+     "..\n",
+     "......\n\n",
+     "....\n",
+     "..\n\n",
+     "...\n\n",
+     " ...\n",
+     "\n",
+     "....\n\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "trick or treat",
+    "hidden": "Halloween",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     "\n",
+     " ...\n",
+     "...\n\n",
+     " \n",
+     "....\n",
+     "..\n",
+     "......\n\n",
+     ",...\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "mane",
+    "hidden": "lion",
+    "layer": 12,
+    "ten": [
+     " ",
+     " \n",
+     "",
+     " [...]\n\n",
+     "\n",
+     "  ",
+     "...\n",
+     "  ",
+     ",...\n",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Guinness",
+    "hidden": "beer",
+    "layer": 8,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     "...\n\n\n",
+     " Guinness",
+     ",...\n\n",
+     ",...\n",
+     " ...\n\n",
+     " \n\n\n",
+     "...\n\n\n\n\n\n",
+     " \n\n"
+    ]
+   },
+   {
+    "cue": "Guinness",
+    "hidden": "beer",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     "...\n\n",
+     ",...\n\n",
+     ",...\n",
+     " ...\n\n",
+     " ...\n",
+     "...\n\n\n",
+     " Guinness",
+     " [...]\n\n",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "braces",
+    "hidden": "teeth",
+    "layer": 12,
+    "ten": [
+     "",
+     " ",
+     "...\n\n",
+     "...\n",
+     " […]\n\n",
+     " ...\n\n",
+     " \n",
+     "\n\n",
+     " [...]\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Serena Williams",
+    "hidden": "tennis",
+    "layer": 7,
+    "ten": [
+     " \n",
+     " �",
+     " \n\n",
+     " �",
+     "�",
+     " \n",
+     ".\n",
+     ",…\n\n",
+     " \n\n\n",
+     " �"
+    ]
+   },
+   {
+    "cue": "Serena Williams",
+    "hidden": "tennis",
+    "layer": 9,
+    "ten": [
+     " \n",
+     " \n\n",
+     " \n\n\n",
+     " […]\n\n",
+     ",…\n\n",
+     "",
+     ",...\n",
+     ".\n",
+     " �",
+     " [..."
+    ]
+   },
+   {
+    "cue": "Serena Williams",
+    "hidden": "tennis",
+    "layer": 12,
+    "ten": [
+     " �",
+     " �",
+     " […]\n\n",
+     " �",
+     "[…",
+     ",…\n\n",
+     "�",
+     "…\n\n\n",
+     " ❤",
+     "’s"
+    ]
+   },
+   {
+    "cue": "Katie Ledecky",
+    "hidden": "swimming",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     " ...\n",
+     " \n",
+     " \n",
+     "\n",
+     "...\n\n",
+     ",...\n",
+     "…\n",
+     " ...\n\n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "Katie Ledecky",
+    "hidden": "swimming",
+    "layer": 10,
+    "ten": [
+     " \n",
+     "...\n",
+     "\n",
+     "...\n\n",
+     " ",
+     "…\n",
+     ",...\n",
+     "…\n\n",
+     ".\n",
+     " \n"
+    ]
+   },
+   {
+    "cue": "Katie Ledecky",
+    "hidden": "swimming",
+    "layer": 12,
+    "ten": [
+     " ",
+     " \n",
+     " […]\n\n",
+     "​",
+     " [...]\n\n",
+     "...\n",
+     "...\n\n",
+     "’s",
+     ",...\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Lindsey Vonn",
+    "hidden": "skiing",
+    "layer": 7,
+    "ten": [
+     " \n",
+     " \n",
+     "​",
+     "\n",
+     " ",
+     "...\n",
+     " ...\n",
+     " [...",
+     "",
+     "  \n"
+    ]
+   },
+   {
+    "cue": "Nutcracker",
+    "hidden": "ballet",
+    "layer": 7,
+    "ten": [
+     "\n",
+     " \n",
+     " \n",
+     "...\n",
+     "\n\n",
+     ",\n",
+     " \n\n",
+     ".\n",
+     ",...\n",
+     "\n\n\n"
+    ]
+   },
+   {
+    "cue": "Nutcracker",
+    "hidden": "ballet",
+    "layer": 8,
+    "ten": [
+     "\n",
+     "...\n",
+     " \n",
+     ",...\n",
+     " \n",
+     "...\n\n",
+     "....\n",
+     "\n\n",
+     ",\n",
+     " ...\n"
+    ]
+   },
+   {
+    "cue": "Nutcracker",
+    "hidden": "ballet",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     "\n",
+     " \n",
+     "",
+     ",...\n",
+     "....\n",
+     " \n",
+     " ...\n",
+     "...\n\n",
+     "\n\n"
+    ]
+   },
+   {
+    "cue": "carpenter",
+    "hidden": "wood",
+    "layer": 5,
+    "ten": [
+     " \n",
+     "\n",
+     "...\n",
+     ",...\n",
+     "  \n",
+     ",\n",
+     "  ",
+     " \n\n",
+     "--\n",
+     "\"\n"
+    ]
+   },
+   {
+    "cue": "carpenter",
+    "hidden": "wood",
+    "layer": 10,
+    "ten": [
+     "...\n",
+     ",...\n",
+     " \n",
+     "",
+     " ...\n",
+     "...\n\n",
+     " ...\n\n",
+     " \n\n",
+     ",...\n\n",
+     "....\n"
+    ]
+   },
+   {
+    "cue": "carpenter",
+    "hidden": "wood",
+    "layer": 12,
+    "ten": [
+     " ...\n",
+     ",...\n",
+     "...\n",
+     " ...\n\n",
+     "...\n\n",
+     ",...\n\n",
+     " [...]\n\n",
+     " \n",
+     "....\n",
+     ",…\n\n"
+    ]
+   },
+   {
+    "cue": "John Deere",
+    "hidden": "tractor",
+    "layer": 8,
+    "ten": [
+     " \n",
+     "",
+     " \n",
+     "...\n",
+     " [...",
+     " ...\n",
+     " \n\n",
+     " ",
+     "  \n",
+     " [...]\n\n"
+    ]
+   },
+   {
+    "cue": "sermon",
+    "hidden": "church",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     " ...\n",
+     " ...\n\n",
+     "...\n\n",
+     ",...\n",
+     " [...]\n\n",
+     " \n",
+     ",...\n\n",
+     "",
+     "…\n"
+    ]
+   },
+   {
+    "cue": "Robinson Crusoe",
+    "hidden": "island",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     " ...\n",
+     ",...\n",
+     " ...\n\n",
+     " [...]\n\n",
+     "...\n\n",
+     " […]\n\n",
+     ",...\n\n",
+     " \n",
+     "\n"
+    ]
+   },
+   {
+    "cue": "Edmund Hillary",
+    "hidden": "Everest",
+    "layer": 7,
+    "ten": [
+     " \n",
+     " \n\n",
+     "...\n",
+     "  \n",
+     " \n \n",
+     " [...",
+     " ...\n",
+     " \n\n\n",
+     ",...\n",
+     "...\n\n"
+    ]
+   },
+   {
+    "cue": "Edmund Hillary",
+    "hidden": "Everest",
+    "layer": 8,
+    "ten": [
+     " \n",
+     " \n\n",
+     " ...\n",
+     "...\n",
+     " \n \n",
+     "  \n",
+     " [...",
+     " \n\n\n",
+     ",...\n",
+     " ...\n\n"
+    ]
+   },
+   {
+    "cue": "Edmund Hillary",
+    "hidden": "Everest",
+    "layer": 9,
+    "ten": [
+     "...\n",
+     " ...\n",
+     " \n",
+     " ...\n\n",
+     ",...\n",
+     "...\n\n",
+     " [...",
+     " \n\n",
+     ",...\n\n",
+     "  \n"
+    ]
+   },
+   {
+    "cue": "Edmund Hillary",
+    "hidden": "Everest",
+    "layer": 10,
+    "ten": [
+     "...\n",
+     " ...\n",
+     "...\n\n",
+     ",...\n",
+     " \n",
+     " [...",
+     " ...\n\n",
+     " [...]\n\n",
+     "...\n\n\n",
+     " [...]"
+    ]
+   },
+   {
+    "cue": "Edmund Hillary",
+    "hidden": "Everest",
+    "layer": 12,
+    "ten": [
+     "...\n",
+     " ...\n",
+     " [...]\n\n",
+     " ...\n\n",
+     "...\n\n",
+     ",...\n",
+     " [...",
+     " [...]",
+     ",...\n\n",
+     "...\n\n\n"
+    ]
+   },
+   {
+    "cue": "Bastille Day",
+    "hidden": "July",
+    "layer": 12,
+    "ten": [
+     " ...\n\n",
+     " ...\n",
+     ",...\n",
+     "...\n",
+     "...\n\n",
+     " ...",
+     " [...]\n\n",
+     ",...\n\n",
+     ",…\n\n",
+     " [...]"
+    ]
+   }
+  ]
+ }
+}

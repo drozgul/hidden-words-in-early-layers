@@ -1,0 +1,6 @@
+2715 | ok | doubtful | Rockets are still launched from Kennedy Space Center, but space shuttles were retired in 2011 and are no longer launched.
+6303 | doubtful | ok | Corn plants are green rather than yellow (only yellow corn kernels are yellow), and tortillas are also widely made from white or blue corn and wheat flour.
+8402 | doubtful | ok | Using a telephone equally requires both the ear to listen and the mouth to speak, rather than primarily the ear.
+4919 | ok | doubtful | Peanuts are botanically legumes rather than true nuts, although they are commonly referred to as nuts in everyday usage.
+8593 | ok | wrong | The Old Town of Plovdiv was built on three hills (Nebet Tepe, Dzhambaz Tepe, and Taksim Tepe), whereas the broader city is traditionally known for seven hills, of which six remain today.
+READ | 80 | 1530 | 1651

@@ -1,0 +1,122 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "n": 220,
+  "first third": {
+   "Sun itself": {
+    "hidden": [
+     65.0,
+     55.0,
+     74.3
+    ],
+    "control": [
+     3.1,
+     1.6,
+     4.9
+    ],
+    "difference, 99%": [
+     62.2,
+     49.7,
+     73.1
+    ],
+    "words in the region (middle)": 408
+   },
+   "Sun or planets": {
+    "hidden": [
+     75.9,
+     67.2,
+     84.5
+    ],
+    "control": [
+     17.1,
+     11.9,
+     22.9
+    ],
+    "difference, 99%": [
+     58.7,
+     50.5,
+     66.6
+    ],
+    "words in the region (middle)": 2755
+   },
+   "Sun, planets or moons": {
+    "hidden": [
+     85.5,
+     79.2,
+     91.2
+    ],
+    "control": [
+     54.9,
+     46.9,
+     62.7
+    ],
+    "difference, 99%": [
+     30.5,
+     23.6,
+     38.9
+    ],
+    "words in the region (middle)": 10383
+   }
+  },
+  "first half": {
+   "Sun itself": {
+    "hidden": [
+     90.0,
+     85.4,
+     94.8
+    ],
+    "control": [
+     12.0,
+     7.2,
+     16.6
+    ],
+    "difference, 99%": [
+     78.0,
+     71.2,
+     84.8
+    ],
+    "words in the region (middle)": 708
+   },
+   "Sun or planets": {
+    "hidden": [
+     96.8,
+     94.1,
+     98.9
+    ],
+    "control": [
+     41.8,
+     31.8,
+     50.3
+    ],
+    "difference, 99%": [
+     55.0,
+     45.3,
+     67.1
+    ],
+    "words in the region (middle)": 4493
+   },
+   "Sun, planets or moons": {
+    "hidden": [
+     99.1,
+     97.6,
+     100.0
+    ],
+    "control": [
+     83.2,
+     76.5,
+     88.9
+    ],
+    "difference, 99%": [
+     15.9,
+     9.3,
+     24.2
+    ],
+    "words in the region (middle)": 14854
+   }
+  }
+ }
+}

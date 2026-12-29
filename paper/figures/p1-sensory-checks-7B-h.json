@@ -1,0 +1,406 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  21
+ ],
+ "result": {
+  "7B": {
+   "n": 220,
+   "layer 0": {
+    "target word": {
+     "target": [
+      4.5,
+      2.0,
+      7.8
+     ],
+     "control": [
+      0.1,
+      0.0,
+      0.2
+     ]
+    },
+    "planet": {
+     "target": [
+      6.4,
+      2.5,
+      11.7
+     ],
+     "control": [
+      2.9,
+      0.8,
+      5.5
+     ]
+    },
+    "both": {
+     "target": [
+      2.3,
+      0.4,
+      5.0
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "layer 1": {
+    "target word": {
+     "target": [
+      1.8,
+      0.4,
+      4.0
+     ],
+     "control": [
+      0.1,
+      0.0,
+      0.2
+     ]
+    },
+    "planet": {
+     "target": [
+      4.5,
+      1.6,
+      8.5
+     ],
+     "control": [
+      1.9,
+      0.1,
+      4.0
+     ]
+    },
+    "both": {
+     "target": [
+      1.8,
+      0.4,
+      4.0
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "layer 2": {
+    "target word": {
+     "target": [
+      3.2,
+      1.3,
+      5.5
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "planet": {
+     "target": [
+      1.8,
+      0.4,
+      3.5
+     ],
+     "control": [
+      2.5,
+      0.9,
+      4.5
+     ]
+    },
+    "both": {
+     "target": [
+      0.5,
+      0.0,
+      1.7
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "layers 0 to 2": {
+    "target word": {
+     "target": [
+      5.5,
+      3.0,
+      8.3
+     ],
+     "control": [
+      0.1,
+      0.0,
+      0.2
+     ]
+    },
+    "planet": {
+     "target": [
+      7.3,
+      3.2,
+      12.7
+     ],
+     "control": [
+      4.2,
+      1.9,
+      6.6
+     ]
+    },
+    "both": {
+     "target": [
+      2.3,
+      0.4,
+      5.0
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "first third (0 to 21)": {
+    "target word": {
+     "target": [
+      90.0,
+      85.4,
+      94.8
+     ],
+     "control": [
+      12.0,
+      7.2,
+      16.6
+     ]
+    },
+    "planet": {
+     "target": [
+      83.2,
+      74.7,
+      89.9
+     ],
+     "control": [
+      39.2,
+      29.8,
+      47.4
+     ]
+    },
+    "both": {
+     "target": [
+      76.4,
+      66.9,
+      84.6
+     ],
+     "control": [
+      9.4,
+      5.2,
+      13.9
+     ]
+    }
+   },
+   "examples, layers 0 to 2, both": [
+    "Aspen > Colorado with boulder, rockies",
+    "Harvard > Massachusetts with boston",
+    "Red Sox > Boston with massachusetts",
+    "Elon Musk > Tesla with spacex",
+    "Swan Lake > ballet with chore"
+   ]
+  },
+  "13B": {
+   "n": 433,
+   "layer 0": {
+    "target word": {
+     "target": [
+      0.7,
+      0.0,
+      1.7
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.1
+     ]
+    },
+    "planet": {
+     "target": [
+      3.2,
+      1.6,
+      5.8
+     ],
+     "control": [
+      1.2,
+      0.7,
+      1.9
+     ]
+    },
+    "both": {
+     "target": [
+      0.5,
+      0.0,
+      1.3
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "layer 1": {
+    "target word": {
+     "target": [
+      0.7,
+      0.0,
+      1.7
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "planet": {
+     "target": [
+      2.1,
+      1.0,
+      3.7
+     ],
+     "control": [
+      0.5,
+      0.2,
+      0.8
+     ]
+    },
+    "both": {
+     "target": [
+      0.2,
+      0.0,
+      0.9
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "layer 2": {
+    "target word": {
+     "target": [
+      0.5,
+      0.0,
+      1.3
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "planet": {
+     "target": [
+      2.3,
+      1.1,
+      4.1
+     ],
+     "control": [
+      0.5,
+      0.3,
+      0.8
+     ]
+    },
+    "both": {
+     "target": [
+      0.2,
+      0.0,
+      0.9
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "layers 0 to 2": {
+    "target word": {
+     "target": [
+      0.9,
+      0.2,
+      2.1
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.1
+     ]
+    },
+    "planet": {
+     "target": [
+      3.7,
+      2.1,
+      6.3
+     ],
+     "control": [
+      1.4,
+      0.8,
+      2.1
+     ]
+    },
+    "both": {
+     "target": [
+      0.5,
+      0.0,
+      1.3
+     ],
+     "control": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "first third (0 to 24)": {
+    "target word": {
+     "target": [
+      91.7,
+      87.5,
+      95.1
+     ],
+     "control": [
+      24.7,
+      17.5,
+      30.6
+     ]
+    },
+    "planet": {
+     "target": [
+      91.5,
+      87.2,
+      94.6
+     ],
+     "control": [
+      60.2,
+      47.3,
+      68.9
+     ]
+    },
+    "both": {
+     "target": [
+      85.9,
+      79.9,
+      90.7
+     ],
+     "control": [
+      22.0,
+      15.2,
+      27.5
+     ]
+    }
+   },
+   "examples, layers 0 to 2, both": [
+    "Dalai Lama > Buddhism with tibetan",
+    "Swan Lake > ballet with chore"
+   ]
+  }
+ }
+}

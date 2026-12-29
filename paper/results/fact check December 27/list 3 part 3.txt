@@ -1,0 +1,307 @@
+ID 6584 | topic: Languages and ideas | name: War and Peace | hidden word: Russian
+  1: The alphabet of the language of the novel War and Peace is the -> Cyrillic
+  2: The writer who created the heroes of the novel War and Peace is -> Leo Tolstoy; Tolstoy
+
+ID 7709 | topic: Artists and writers | name: Blue Period | hidden word: Picasso
+  1: The country where the painter known for the Blue Period was born is -> Spain
+  2: The feeling that is shown in the paintings of the Blue Period is -> sadness; melancholy
+
+ID 3555 | topic: Asia | name: Mother Teresa | hidden word: India
+  1: The capital city of the country where Mother Teresa helped the poor is -> New Delhi; Delhi
+  2: The famous prize won in 1979 by Mother Teresa is the -> Nobel
+
+ID 8487 | topic: Food and drinks | name: Earl Grey | hidden word: tea
+  1: The country that grows most of the plant used for a cup of Earl Grey is -> China
+  2: The citrus fruit that gives its smell to a cup of Earl Grey is the -> bergamot
+
+ID 5130 | topic: Africa | name: Darfur | hidden word: Sudan
+  1: The capital city of the country whose western part is called Darfur is -> Khartoum
+  2: The very dry kind of land that is growing in the north of Darfur is the -> desert
+
+ID 6775 | topic: World cities | name: Spanish Riding School | hidden word: Vienna
+  1: The river through the city where visitors love the Spanish Riding School is the -> Danube
+  2: The color of the famous horses that visitors love at the Spanish Riding School is -> white
+
+ID 8181 | topic: Middle East | name: Al Jazeera | hidden word: Qatar
+  1: The capital city of the small country where Al Jazeera has its studios is -> Doha
+  2: The language of the first programs that were sent by Al Jazeera is -> Arabic
+
+ID 5878 | topic: Companies | name: WhatsApp | hidden word: Facebook
+  1: The first name of the founder of the company that bought WhatsApp is -> Mark
+  2: The color of the round sign of the messenger WhatsApp is -> green
+
+ID 4138 | topic: Europe | name: Joan of Arc | hidden word: France
+  1: The capital city of the country that was helped by the brave girl Joan of Arc is -> Paris
+  2: The hot thing in which the English killed the brave girl Joan of Arc is the -> fire; flames; bonfire
+
+ID 3484 | topic: US states | name: Forrest Gump | hidden word: Alabama
+  1: The capital city of the US state where the film hero Forrest Gump was born is -> Montgomery
+  2: The sweet thing in a box that is like life for the film hero Forrest Gump is -> chocolate; chocolates
+
+ID 8016 | topic: Earth and sky | name: Europa | hidden word: Jupiter
+  1: The place, counted from the sun, of the planet with the icy moon Europa is the -> fifth; 5th
+  2: The liquid that may lie deep under the ice of the icy moon Europa is -> water
+
+ID 4805 | topic: Religion and philosophy | name: Rudolph | hidden word: Santa
+  1: The color of the coat of the man whose sled is pulled by Rudolph is -> red
+  2: The color of the shiny nose that made other reindeer laugh at Rudolph is -> red
+
+ID 9341 | topic: Earth and sky | name: Curiosity rover | hidden word: Mars
+  1: The number of moons of the planet that is studied by the Curiosity rover is -> two; 2
+  2: The number of wheels under the Curiosity rover is -> six; 6
+
+ID 4177 | topic: Europe | name: Paphos | hidden word: Cyprus
+  1: The capital city of the country where tourists swim at Paphos is -> Nicosia; Lefkosia
+  2: The goddess of love who came out of the sea near Paphos is -> Aphrodite; Venus
+
+ID 8786 | topic: Religion and philosophy | name: Bodhi tree | hidden word: Buddha
+  1: The present-day country where the man who sat under the Bodhi tree was born is -> Nepal
+  2: The fruit that belongs to the same family as the Bodhi tree is the -> fig
+
+ID 3349 | topic: Artists and writers | name: Brandenburg Concertos | hidden word: Bach
+  1: The first name of the composer of the Brandenburg Concertos is -> Johann; Johann Sebastian
+  2: The number of works that belong to the Brandenburg Concertos is -> six; 6
+
+ID 3435 | topic: World cities | name: Socrates | hidden word: Athens
+  1: The country of the city where Socrates taught is -> Greece
+  2: The poison that ended the life of Socrates is -> hemlock
+
+ID 5959 | topic: Time | name: Jack Frost | hidden word: winter
+  1: The month in which begins the season that belongs to Jack Frost is -> December
+  2: The part of the face that in a Christmas song is bitten by Jack Frost is the -> nose
+
+ID 9687 | topic: Land animals | name: Lawrence of Arabia | hidden word: camel
+  1: The thing on the back of the animal that was ridden by Lawrence of Arabia is the -> hump; humps
+  2: The country whose army sent out the young officer called Lawrence of Arabia is -> Britain; England; Great Britain; United Kingdom; the United Kingdom
+
+ID 3816 | topic: Films and games | name: Lois Lane | hidden word: Superman
+  1: The main color of the suit of the hero who loves Lois Lane is -> blue
+  2: The job at a newspaper of the young woman Lois Lane is -> reporter; journalist
+
+ID 1054 | topic: Middle East | name: Ayatollah Khomeini | hidden word: Iran
+  1: The capital city of the country once ruled by the cleric Ayatollah Khomeini is -> Tehran
+  2: The color of the turban on the head of the cleric Ayatollah Khomeini is -> black
+
+ID 4127 | topic: Animals | name: Shere Khan | hidden word: tiger
+  1: The continent that is the wild home of animals like Shere Khan is -> Asia
+  2: The hot thing in the jungle that scares Shere Khan is -> fire
+
+ID 9367 | topic: Birds and insects | name: ugly duckling | hidden word: swan
+  1: The color of the bird that grew from the ugly duckling is -> white
+  2: The writer from Denmark who invented the ugly duckling is -> Hans Christian Andersen; Andersen
+
+ID 3411 | topic: Leaders | name: John Wilkes Booth | hidden word: Lincoln
+  1: The first name of the wife of the president killed by John Wilkes Booth is -> Mary
+  2: The job on stage of the famous killer John Wilkes Booth is -> actor; acting
+
+ID 7534 | topic: Europe | name: Riga | hidden word: Latvia
+  1: The country to the north of the country whose capital is Riga is -> Estonia
+  2: The style of the beautiful houses with faces that tourists admire in Riga is -> Art Nouveau; Jugendstil
+
+ID 7914 | topic: Asia | name: Terracotta Army | hidden word: China
+  1: The currency of the country where farmers found the Terracotta Army is the -> yuan; renminbi; RMB
+  2: The material from which workers made the Terracotta Army is -> clay
+
+ID 7247 | topic: Birds and insects | name: American coat of arms | hidden word: eagle
+  1: The color of the head of the bird on the American coat of arms is -> white
+  2: The number of stripes on the shield of the American coat of arms is -> 13; thirteen
+
+ID 4828 | topic: Films and games | name: Jack and Rose | hidden word: Titanic
+  1: The city where workers built the ship of Jack and Rose is -> Belfast
+  2: The strong feeling between the two young people Jack and Rose is -> love
+
+ID 5395 | topic: Leaders | name: New Deal | hidden word: Roosevelt
+  1: The first name of the wife of the president who planned the New Deal is -> Eleanor
+  2: The time of poverty that was fought with the New Deal is the -> Great Depression; Depression
+
+ID 1214 | topic: Body and medicine | name: rhinoplasty | hidden word: nose
+  1: The sense of the organ that gets a new shape in a rhinoplasty is -> smell; smelling; olfaction
+  2: The kind of doctor with a sharp knife who performs a rhinoplasty is the -> surgeon; plastic surgeon; cosmetic surgeon; facial plastic surgeon; ENT surgeon; otolaryngologist
+
+ID 7500 | topic: Europe | name: Angela Merkel | hidden word: Germany
+  1: The capital city of the country that was led for years by Angela Merkel is -> Berlin
+  2: The subject that was studied as a young woman by Angela Merkel is -> physics; chemistry; quantum chemistry
+
+ID 3967 | topic: Leaders | name: Waterloo | hidden word: Napoleon
+  1: The first name of the first wife of the man who lost the battle of Waterloo is -> Josephine; Joséphine
+  2: The British general who won the battle of Waterloo is -> Wellington; the Duke of Wellington; Duke of Wellington
+
+ID 7107 | topic: Europe | name: Melania Trump | hidden word: Slovenia
+  1: The capital city of the country where Melania Trump was born is -> Ljubljana
+  2: The famous building that twice became the home of Melania Trump is the -> White House
+
+ID 9595 | topic: US states | name: Alamo | hidden word: Texas
+  1: The capital city of the US state where the fort called the Alamo stands is -> Austin
+  2: The country whose army attacked the fort called the Alamo is -> Mexico
+
+ID 2498 | topic: Europe | name: Vasco da Gama | hidden word: Portugal
+  1: The capital city of the country where Vasco da Gama was born is -> Lisbon
+  2: The spice that was brought home by the ships of Vasco da Gama is -> pepper; cinnamon
+
+ID 9883 | topic: Africa | name: Omar al-Bashir | hidden word: Sudan
+  1: The capital city of the country ruled for 30 years by Omar al-Bashir is -> Khartoum
+  2: The crime for which The Hague wanted to try Omar al-Bashir is -> genocide; war crimes; crimes against humanity
+
+ID 7486 | topic: Places and people | name: sandcastles | hidden word: beach
+  1: The water next to the place where children build sandcastles is the -> sea; ocean
+  2: The tool that children use to dig for sandcastles is the -> shovel; spade
+
+ID 4648 | topic: Time | name: painted eggs | hidden word: Easter
+  1: The season in which people celebrate the holiday with painted eggs is -> spring
+  2: The farm bird that had to lay the painted eggs is the -> hen; chicken
+
+ID 5792 | topic: Americas and Oceania | name: All Blacks | hidden word: Zealand
+  1: The capital city of the country whose famous team is the All Blacks is -> Wellington
+  2: The sport with an oval ball that is played by the All Blacks is -> rugby; rugby union
+
+ID 6845 | topic: Europe | name: Anne Frank | hidden word: Netherlands
+  1: The color that football fans wear in the country where the girl Anne Frank hid is -> orange
+  2: The kind of book that was written in hiding by the girl Anne Frank is the -> diary; journal
+
+ID 8538 | topic: US states | name: Beyonce | hidden word: Texas
+  1: The capital city of the state where the singer Beyonce was born is -> Austin
+  2: The rapper who is the husband of the singer Beyonce is -> Jay-Z; Jay Z
+
+ID 4405 | topic: Food plants | name: ketchup | hidden word: tomato
+  1: The color of the fruit that is cooked for a bottle of ketchup is -> red
+  2: The American company that sells the best-known bottle of ketchup is -> Heinz
+
+ID 1599 | topic: Materials | name: Klondike | hidden word: gold
+  1: The chemical symbol of the metal that people found in the Klondike is -> Au
+  2: The large and cold country where tourists can visit the river Klondike is -> Canada
+
+ID 9392 | topic: Sea animals | name: tadpoles | hidden word: frog
+  1: The color of most of the jumping animals that grow from tadpoles is -> green
+  2: The small body of water where children find tadpoles is the -> pond
+
+ID 5854 | topic: Americas and Oceania | name: Steve Irwin | hidden word: Australia
+  1: The capital city of the country where the animal lover Steve Irwin lived is -> Canberra
+  2: The flat sea animal that killed the animal lover Steve Irwin is the -> stingray
+
+ID 4858 | topic: Films and games | name: Princess Peach | hidden word: Mario
+  1: The job of the hero who saves Princess Peach is -> plumber; plumbing
+  2: The color of the long dress of Princess Peach is -> pink
+
+ID 6669 | topic: Metals | name: Hindenburg | hidden word: hydrogen
+  1: The number of protons in the gas that filled the airship Hindenburg is -> one; 1
+  2: The disaster that killed 35 people on board the airship Hindenburg is the -> fire; explosion
+
+ID 5920 | topic: Land animals | name: Kentucky Derby | hidden word: horse
+  1: The name for the young of the animal that runs in the Kentucky Derby is the -> foal; colt
+  2: The flowers that are given to the winner of the Kentucky Derby are the -> roses
+
+ID 7257 | topic: Europe | name: Cliffs of Moher | hidden word: Ireland
+  1: The capital city of the country with the Cliffs of Moher is -> Dublin
+  2: The ocean that beats against the Cliffs of Moher is the -> Atlantic
+
+ID 8478 | topic: World cities | name: Brandenburg Gate | hidden word: Berlin
+  1: The river that flows through the city of the Brandenburg Gate is the -> Spree
+  2: The animals that stand on top of the Brandenburg Gate are the -> horses
+
+ID 6235 | topic: Asia | name: Taj Mahal | hidden word: Philippines
+  1: The currency of the country where tourists admire the Taj Mahal is the -> peso
+  2: The white stone that workers used for the walls of the Taj Mahal is -> marble
+
+ID 4712 | topic: Body | name: shampoo | hidden word: hair
+  1: The tool that brings order to the thing that people wash with shampoo is the -> comb; brush
+  2: The room of the house in which people keep their bottle of shampoo is the -> bathroom; shower
+
+ID 6339 | topic: World cities | name: St. Mark's Square | hidden word: Venice
+  1: The country of the city where tourists drink coffee on St. Mark's Square is -> Italy
+  2: The gray birds that annoy tourists on St. Mark's Square are the -> pigeons; pigeon
+
+ID 3661 | topic: Companies | name: Pixar | hidden word: Disney
+  1: The first name of the famous founder of the company that in 2006 bought Pixar is -> Walt
+  2: The cowboy with a string in his back in the first film by Pixar is -> Woody
+
+ID 4508 | topic: Asia | name: Confucius | hidden word: China
+  1: The currency of the country that was the home of the wise man Confucius is the -> yuan; renminbi; RMB
+  2: The job with many students of the old and wise man Confucius is -> teacher; philosopher
+
+ID 5647 | topic: Americas and Oceania | name: Hugo Chavez | hidden word: Venezuela
+  1: The capital city of the country once ruled by Hugo Chavez is -> Caracas
+  2: The color of the beret worn by Hugo Chavez is -> red
+
+ID 4998 | topic: Asia | name: bubble tea | hidden word: Taiwan
+  1: The capital city of the island where a shop first sold bubble tea is -> Taipei
+  2: The soft black balls at the bottom of a cup of bubble tea are the -> tapioca; tapioca pearls; pearls; boba
+
+ID 7024 | topic: Music and dance | name: Miles Davis | hidden word: trumpet
+  1: The yellow metal of the instrument that was played by the star Miles Davis is -> brass
+  2: The kind of music that made a legend of the star Miles Davis is -> jazz
+
+ID 8137 | topic: Scientists | name: phonograph | hidden word: Edison
+  1: The US state where the man who invented the phonograph was born is -> Ohio
+  2: The animal in the first rhyme that was recorded on the phonograph is the -> lamb
+
+ID 8024 | topic: Europe | name: Loch Ness | hidden word: Scotland
+  1: The capital city of the country where Loch Ness lies is -> Edinburgh
+  2: The creature that tourists hope to see in Loch Ness is the -> monster; Loch Ness Monster
+
+ID 3860 | topic: Asia | name: Phuket | hidden word: Thailand
+  1: The main religion of the country where Phuket lies is -> Buddhism
+  2: The disaster of 2004 that destroyed many hotels in Phuket is the -> tsunami
+
+ID 4832 | topic: Europe | name: Robert Lewandowski | hidden word: Poland
+  1: The currency of the country where the player Robert Lewandowski was born is the -> zloty
+  2: The German city whose team won the most cups with the player Robert Lewandowski is -> Munich
+
+ID 1283 | topic: US states | name: singer Prince | hidden word: Minnesota
+  1: The capital city of the US state where the singer Prince was born is -> Saint Paul; St. Paul
+  2: The color of the rain in a hit by the singer Prince is -> purple
+
+ID 8412 | topic: Europe | name: Hristo Stoichkov | hidden word: Bulgaria
+  1: The capital city of the country where the player Hristo Stoichkov was born is -> Sofia
+  2: The sport that made a star of the player Hristo Stoichkov is -> football; soccer
+
+ID 7025 | topic: Europe | name: Tolstoy | hidden word: Russia
+  1: The capital city of the country where the writer Tolstoy was born is -> Moscow
+  2: The long novel about the years of Napoleon by the writer Tolstoy is -> War and Peace
+
+ID 6670 | topic: Leaders | name: Friedrich Engels | hidden word: Marx
+  1: The big English city where lies the grave of the friend of Friedrich Engels is -> London
+  2: The country that was the birthplace of the rich Friedrich Engels is -> Germany; Prussia
+
+ID 9669 | topic: US states | name: Savannah | hidden word: Georgia
+  1: The capital city of the US state where the port of Savannah lies is -> Atlanta
+  2: The ocean that ships reach from the port of Savannah is the -> Atlantic
+
+ID 4007 | topic: Leaders | name: Santa Maria | hidden word: Columbus
+  1: The first name of the sailor who became famous on the Santa Maria is -> Christopher
+  2: The number of smaller ships that sailed beside the Santa Maria is -> two; 2
+
+ID 4401 | topic: Places and people | name: handcuffs | hidden word: police
+  1: The color of the uniform of the people who carry handcuffs is -> blue; black
+  2: The part of the body that is held by handcuffs is the -> wrist; wrists; hands
+
+ID 3023 | topic: Sports | name: Sachin Tendulkar | hidden word: cricket
+  1: The number of players of one team in the sport of the champion Sachin Tendulkar is -> eleven; 11
+  2: The Asian country that is the home of the champion Sachin Tendulkar is -> India
+
+ID 7885 | topic: Americas and Oceania | name: Hugh Jackman | hidden word: Australia
+  1: The capital city of the country where the actor Hugh Jackman was born is -> Canberra
+  2: The hero with metal claws who is played by the actor Hugh Jackman is -> Wolverine; Logan
+
+ID 8172 | topic: US states | name: Bill Clinton | hidden word: Arkansas
+  1: The capital city of the state where the president Bill Clinton was born is -> Little Rock
+  2: The instrument that was once played on TV by the president Bill Clinton is the -> saxophone
+
+ID 3924 | topic: Materials | name: De Beers | hidden word: diamond
+  1: The chemical element in the stones that made rich the company De Beers is -> carbon
+  2: The African country that was the first home of the company De Beers is -> South Africa
+
+ID 4627 | topic: Asia | name: Malala | hidden word: Pakistan
+  1: The national language of the country where the girl Malala was born is -> Urdu
+  2: The famous prize that was won by the girl Malala is the -> Nobel
+
+ID 1633 | topic: US states | name: Pearl Harbor | hidden word: Hawaii
+  1: The capital city of the US state where Pearl Harbor lies is -> Honolulu
+  2: The country whose planes attacked the ships in Pearl Harbor is -> Japan
+
+ID 1437 | topic: Europe | name: Nadia Comaneci | hidden word: Romania
+  1: The capital city of the country where Nadia Comaneci was born is -> Bucharest
+  2: The sport that brought gold medals to Nadia Comaneci is -> gymnastics
+
+ID 5405 | topic: Europe | name: Tower of Pisa | hidden word: Italy
+  1: The capital city of the country where the Tower of Pisa stands is -> Rome
+  2: The metal things that hang at the top of the Tower of Pisa are the -> bells

@@ -1,0 +1,11 @@
+4465 | wrong | ok | The Alamo is in Texas, whose capital is Austin, not Arkansas and Little Rock.
+7377 | doubtful | doubtful | Introduced wild lemur populations also live in the Comoros Islands, and only one species (the ring-tailed lemur) has a black-and-white ringed tail.
+3331 | doubtful | ok | Some historians dispute whether Benjamin Franklin actually flew a kite in a thunderstorm himself rather than only proposing the experiment.
+5923 | doubtful | ok | While Christian tradition places Jesus's birth in Bethlehem, many modern historians consider his birthplace disputed and think he was born in Nazareth.
+5915 | doubtful | ok | Bananas being the favorite food of monkeys is a pop-culture stereotype rather than a biological fact, and Curious George is tailless like an ape despite being called a monkey.
+2593 | ok | doubtful | The first version of Skype in 2003 supported free voice calls and chat, while video calling was not added until late 2005.
+9949 | ok | doubtful | Augusta National has admitted women members since 2012, so describing it as a place where rich men meet is outdated.
+5339 | wrong | ok | Paphos is in Cyprus, whose capital is Nicosia, not Brussels.
+4691 | doubtful | doubtful | Alexa is Amazon's voice assistant software rather than a speaker itself, which is the Amazon Echo.
+7724 | wrong | ok | President John F. Kennedy's wife was Jacqueline (Jackie) Kennedy, not Eleanor.
+READ | 79 | 4465 | 7450

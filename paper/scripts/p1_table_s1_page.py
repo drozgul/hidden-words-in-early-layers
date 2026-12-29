@@ -1,0 +1,13 @@
+"""
+Paper 1, interactive HTML version of Table S1, step 2 (27 Dec 2026). Builds "Table S1 - interactive.html" (one file, works offline) and the same page for a website or a Claude artifact: web/table-s1/index.html + facts.json. Data: figures/p1-table-s1-page.json (p1_table_s1_page_data.py) and figures/p1-layer-groups-shares.json (groups of layers and control words, p1_layer_groups_shares.py; run 5.12). Template: scripts/p1_table_s1_page.html
+Run it with:  <python> -I scripts/p1_table_s1_page.py      (P1_OUT = another output file for a test, P1_STATE = start state as JSON; the web version is then not written)
+"""
+import json, os
+P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); rd = lambda *p: open(os.path.join(P1, *p), encoding="utf8").read(); h = rd("scripts", "p1_table_s1_page.html"); data = rd("figures", "p1-table-s1-page.json").strip(); assert len(json.loads(data)) == 677 and h.count("/*DATA*/null") == 1 and h.count("/*CTL*/null") == 1
+Q = json.loads(rd("figures", "p1-layer-groups-shares.json")); LG = json.loads(rd("figures", "p1-layer-groups.json")); KEY = dict(t="first third", h="first half", s="sensory", w="workspace", m="motor"); PL = dict(v="every token", l="last token"); val = lambda d, g, q: f"{Q[d][f'{g} | {q}']['control'][0]:.1f}%"; to = lambda v: f"{v[0]:.0f} to {v[1]:.0f}"
+CTL = dict(A={g + q: f"{val('first', KEY[g], PL[q])} (first experiment) and {val('7B', KEY[g], PL[q])} (second experiment)" for g in KEY for q in PL}, B={g + q: val("13B", KEY[g], PL[q]) for g in KEY for q in PL}); GRP = dict(A={g: Q["7B"]["ranges"][n] for g, n in KEY.items()}, B={g: Q["13B"]["ranges"][n] for g, n in KEY.items()}); assert GRP["A"]["w"] == LG["7B"]["workspace"] and GRP["B"]["w"] == LG["13B"]["workspace"] and h.count("/*GROUPS*/null") == 1 and h.count("/*GTEXT*/") == 1
+GT = " ".join(f"{m}: sensory {to(LG[m]['sensory'])}, workspace {to(LG[m]['workspace'])}, motor {to(LG[m]['motor'])}." for m in ("7B", "13B")); h = h.replace("/*CTL*/null", json.dumps(CTL)).replace("/*GROUPS*/null", json.dumps(GRP)).replace("/*GTEXT*/", GT)
+one = h.replace("/*DATA*/null", data.replace("</", "<\\/")); out = os.environ.get("P1_OUT")
+if out: s = os.environ.get("P1_STATE"); files = {out: one.replace("<script>\n{", f"<script>window.claude={{hot:{{data:{s}}}}}</script><script>\n{{") if s else one}
+else: files = {os.path.join(P1, "Table S1 - interactive.html"): one, os.path.join(P1, "web", "table-s1", "index.html"): h.replace("/*DATA*/null", "null"), os.path.join(P1, "web", "table-s1", "facts.json"): data + "\n"}
+for f, t in files.items(): os.makedirs(os.path.dirname(f), exist_ok=True); open(f, "w", encoding="utf8").write(t); print(os.path.relpath(f, P1) if not out else os.path.basename(f), f"{os.path.getsize(f) / 1e3:.0f} KB")

@@ -1,0 +1,734 @@
+{
+ "7B": {
+  "layers": 32,
+  "workspace": [
+   22,
+   28
+  ],
+  "start": [
+   22.0,
+   22.0
+  ],
+  "end": [
+   28.0,
+   28.0
+  ],
+  "test1": true,
+  "test2": true,
+  "depth": [
+   68.8,
+   87.5
+  ],
+  "sensory": [
+   0,
+   21
+  ],
+  "motor": [
+   29,
+   31
+  ],
+  "sharpness": {
+   "top_layer": 29,
+   "first_third": 10.2,
+   "first_half": 17.8,
+   "above": [
+    22,
+    30
+   ]
+  },
+  "persistence": {
+   "top_layer": 18,
+   "first_third": 58.4,
+   "above": [
+    9,
+    28
+   ]
+  },
+  "persistence_logp": {
+   "top_layer": 24,
+   "first_third": 36.4,
+   "above": [
+    15,
+    30
+   ],
+   "workspace": [
+    22,
+    28
+   ],
+   "start": [
+    22.0,
+    22.0
+   ],
+   "end": [
+    28.0,
+    28.0
+   ]
+  },
+  "next_word": {
+   "first_third": 6.6,
+   "above": [
+    29,
+    30
+   ]
+  },
+  "border": {
+   "sharpness": [
+    7.33,
+    7.08,
+    7.59
+   ],
+   "persistence": [
+    8.24,
+    6.8,
+    8.68
+   ]
+  },
+  "border_share": {
+   "sharpness": 22.9,
+   "persistence": 25.8
+  },
+  "name": {
+   "all other tokens": [
+    0.089,
+    0.075,
+    0.101
+   ],
+   "tokens before the name": [
+    0.096,
+    0.079,
+    0.109
+   ],
+   "tokens after the name": [
+    0.056,
+    0.044,
+    0.069
+   ],
+   "content words of the question": [
+    -0.012,
+    -0.039,
+    0.009
+   ],
+   "same position in other prompts": [
+    0.086,
+    0.075,
+    0.096
+   ]
+  },
+  "tokenmap": {
+   "A": {
+    "lists": 151,
+    "prompts": 79,
+    "hidden word": {
+     "neighbors": [
+      0.7,
+      0.0,
+      2.0
+     ],
+     "neighbors, control words": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "difference": [
+      0.7,
+      0.0,
+      2.0
+     ],
+     "region, places 11 to 40": [
+      21.9,
+      13.4,
+      32.8
+     ],
+     "only with the neighbors": [
+      0.7,
+      0.0,
+      2.0
+     ]
+    },
+    "planet": {
+     "neighbors": [
+      0.7,
+      0.0,
+      2.0
+     ],
+     "neighbors, control words": [
+      0.8,
+      0.0,
+      1.8
+     ],
+     "difference": [
+      -0.1,
+      -1.4,
+      0.9
+     ],
+     "region, places 11 to 40": [
+      13.2,
+      6.7,
+      20.3
+     ],
+     "only with the neighbors": [
+      0.7,
+      0.0,
+      2.0
+     ]
+    },
+    "moon": {
+     "neighbors": [
+      4.0,
+      0.0,
+      8.6
+     ],
+     "neighbors, control words": [
+      5.3,
+      2.1,
+      9.3
+     ],
+     "difference": [
+      -1.3,
+      -4.3,
+      1.4
+     ],
+     "region, places 11 to 40": [
+      36.4,
+      23.4,
+      50.8
+     ],
+     "only with the neighbors": [
+      2.0,
+      0.0,
+      4.7
+     ]
+    },
+    "any of the three": {
+     "neighbors": [
+      4.0,
+      0.0,
+      8.6
+     ],
+     "neighbors, control words": [
+      5.9,
+      2.1,
+      10.7
+     ],
+     "difference": [
+      -1.9,
+      -4.7,
+      0.7
+     ],
+     "region, places 11 to 40": [
+      37.1,
+      24.2,
+      51.1
+     ],
+     "only with the neighbors": [
+      2.0,
+      0.0,
+      4.7
+     ]
+    }
+   },
+   "B": {
+    "lists": 57,
+    "prompts": 23,
+    "hidden word": {
+     "neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "neighbors, control words": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "difference": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "region, places 11 to 40": [
+      12.3,
+      2.1,
+      23.0
+     ],
+     "only with the neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "planet": {
+     "neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "neighbors, control words": [
+      0.5,
+      0.0,
+      1.6
+     ],
+     "difference": [
+      -0.5,
+      -1.6,
+      0.0
+     ],
+     "region, places 11 to 40": [
+      21.1,
+      8.7,
+      31.4
+     ],
+     "only with the neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "moon": {
+     "neighbors": [
+      3.5,
+      0.0,
+      10.5
+     ],
+     "neighbors, control words": [
+      6.6,
+      2.5,
+      11.9
+     ],
+     "difference": [
+      -3.1,
+      -8.1,
+      3.1
+     ],
+     "region, places 11 to 40": [
+      33.3,
+      16.1,
+      51.7
+     ],
+     "only with the neighbors": [
+      1.8,
+      0.0,
+      6.5
+     ]
+    },
+    "any of the three": {
+     "neighbors": [
+      3.5,
+      0.0,
+      10.5
+     ],
+     "neighbors, control words": [
+      7.0,
+      2.5,
+      12.9
+     ],
+     "difference": [
+      -3.5,
+      -9.1,
+      2.9
+     ],
+     "region, places 11 to 40": [
+      38.6,
+      22.0,
+      56.0
+     ],
+     "only with the neighbors": [
+      1.8,
+      0.0,
+      6.5
+     ]
+    }
+   }
+  },
+  "tokenmap_examples": 1,
+  "cka": {
+   "first_block": [
+    0,
+    16
+   ],
+   "second_block": [
+    17,
+    31
+   ],
+   "second_method": [
+    17
+   ],
+   "inside_first_third": 0.93,
+   "first_third_and_workspace": 0.53,
+   "inside_workspace": 0.95,
+   "lowest_neighbors": 0.95
+  }
+ },
+ "13B": {
+  "layers": 40,
+  "workspace": [
+   25,
+   32
+  ],
+  "start": [
+   23.0,
+   25.0
+  ],
+  "end": [
+   30.0,
+   33.0
+  ],
+  "test1": true,
+  "test2": true,
+  "depth": [
+   62.5,
+   80.0
+  ],
+  "sensory": [
+   0,
+   24
+  ],
+  "motor": [
+   33,
+   39
+  ],
+  "sharpness": {
+   "top_layer": 34,
+   "first_third": 12.1,
+   "first_half": 25.9,
+   "above": [
+    25,
+    38
+   ]
+  },
+  "persistence": {
+   "top_layer": 20,
+   "first_third": 47.3,
+   "above": [
+    13,
+    32
+   ]
+  },
+  "persistence_logp": {
+   "top_layer": 27,
+   "first_third": 44.6,
+   "above": [
+    14,
+    37
+   ],
+   "workspace": [
+    25,
+    35
+   ],
+   "start": [
+    23.0,
+    25.0
+   ],
+   "end": [
+    34.0,
+    35.0
+   ]
+  },
+  "next_word": {
+   "first_third": 2.3,
+   "above": [
+    36,
+    38
+   ]
+  },
+  "border": {
+   "sharpness": [
+    7.95,
+    7.62,
+    8.4
+   ],
+   "persistence": [
+    10.11,
+    9.54,
+    10.66
+   ]
+  },
+  "border_share": {
+   "sharpness": 19.9,
+   "persistence": 25.3
+  },
+  "name": {
+   "all other tokens": [
+    -0.072,
+    -0.095,
+    -0.053
+   ],
+   "tokens before the name": [
+    -0.069,
+    -0.093,
+    -0.049
+   ],
+   "tokens after the name": [
+    -0.099,
+    -0.118,
+    -0.081
+   ],
+   "content words of the question": [
+    -0.139,
+    -0.185,
+    -0.109
+   ],
+   "same position in other prompts": [
+    -0.057,
+    -0.072,
+    -0.04
+   ]
+  },
+  "tokenmap": {
+   "A": {
+    "lists": 832,
+    "prompts": 255,
+    "hidden word": {
+     "neighbors": [
+      1.1,
+      0.2,
+      2.4
+     ],
+     "neighbors, control words": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "difference": [
+      1.1,
+      0.2,
+      2.5
+     ],
+     "region, places 11 to 40": [
+      28.1,
+      21.9,
+      34.8
+     ],
+     "only with the neighbors": [
+      0.6,
+      0.0,
+      1.7
+     ]
+    },
+    "planet": {
+     "neighbors": [
+      0.5,
+      0.0,
+      1.2
+     ],
+     "neighbors, control words": [
+      0.2,
+      0.0,
+      0.3
+     ],
+     "difference": [
+      0.1,
+      -0.2,
+      0.4
+     ],
+     "region, places 11 to 40": [
+      18.9,
+      13.4,
+      23.8
+     ],
+     "only with the neighbors": [
+      0.1,
+      0.0,
+      0.4
+     ]
+    },
+    "moon": {
+     "neighbors": [
+      3.7,
+      1.8,
+      6.0
+     ],
+     "neighbors, control words": [
+      4.1,
+      2.1,
+      6.4
+     ],
+     "difference": [
+      -0.5,
+      -2.0,
+      1.3
+     ],
+     "region, places 11 to 40": [
+      39.8,
+      32.5,
+      46.4
+     ],
+     "only with the neighbors": [
+      2.3,
+      0.9,
+      4.0
+     ]
+    },
+    "any of the three": {
+     "neighbors": [
+      3.7,
+      1.8,
+      6.0
+     ],
+     "neighbors, control words": [
+      4.1,
+      2.1,
+      6.4
+     ],
+     "difference": [
+      -0.5,
+      -2.0,
+      1.3
+     ],
+     "region, places 11 to 40": [
+      40.9,
+      33.9,
+      47.4
+     ],
+     "only with the neighbors": [
+      2.3,
+      0.9,
+      4.0
+     ]
+    }
+   },
+   "B": {
+    "lists": 113,
+    "prompts": 36,
+    "hidden word": {
+     "neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "neighbors, control words": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "difference": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "region, places 11 to 40": [
+      29.2,
+      16.9,
+      41.7
+     ],
+     "only with the neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "planet": {
+     "neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "neighbors, control words": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "difference": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "region, places 11 to 40": [
+      11.5,
+      4.0,
+      21.1
+     ],
+     "only with the neighbors": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "moon": {
+     "neighbors": [
+      3.5,
+      0.0,
+      10.1
+     ],
+     "neighbors, control words": [
+      1.7,
+      0.5,
+      3.5
+     ],
+     "difference": [
+      1.9,
+      -1.4,
+      6.9
+     ],
+     "region, places 11 to 40": [
+      42.5,
+      29.0,
+      56.2
+     ],
+     "only with the neighbors": [
+      1.8,
+      0.0,
+      6.1
+     ]
+    },
+    "any of the three": {
+     "neighbors": [
+      3.5,
+      0.0,
+      10.1
+     ],
+     "neighbors, control words": [
+      1.7,
+      0.5,
+      3.5
+     ],
+     "difference": [
+      1.9,
+      -1.4,
+      6.9
+     ],
+     "region, places 11 to 40": [
+      43.4,
+      29.6,
+      57.5
+     ],
+     "only with the neighbors": [
+      1.8,
+      0.0,
+      6.1
+     ]
+    }
+   }
+  },
+  "tokenmap_examples": 9,
+  "cka": {
+   "first_block": [
+    0,
+    19
+   ],
+   "second_block": [
+    20,
+    39
+   ],
+   "second_method": [
+    20
+   ],
+   "inside_first_third": 0.96,
+   "first_third_and_workspace": 0.52,
+   "inside_workspace": 0.96,
+   "lowest_neighbors": 0.97
+  }
+ },
+ "13B minus 7B": {
+  "sharpness": [
+   -3.0,
+   -4.1,
+   -1.8
+  ],
+  "persistence": [
+   -0.5,
+   -2.4,
+   4.0
+  ]
+ }
+}

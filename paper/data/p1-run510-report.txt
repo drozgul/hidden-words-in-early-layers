@@ -1,0 +1,32 @@
+347 facts pass the program checks, 0 do not.
+topics: europe 34, us-states 34, asia 27, americas-oceania 24, animals 22, leaders 19, world-cities 15, companies 15, africa 13, body-medicine 13, sports 13, devices-vehicles 13, religion-philosophy 12, us-cities 11, food-made 11, artists-writers 10, materials 10, food-plants 9, films-games 9, middle-east 8, earth-sky 7, music-dance 6, metals 5, scientists 4, time 3
+cue from an older run (5.4 to 5.8 or the paper's sentences): 63 | different hidden words: 306 | kind named in the own question: 291 | in the twin: 2
+mean tokens before the cue: own 13.1, twin 12.4; after the cue: own 1.6, twin 1.3
+
+OUT:
+
+CUE PLACE DIFFERS (kept, reported):
+  corrected:76 Colombia / Pablo Escobar: place of the cue: 11 own, 17 twin
+  corrected:119 Idaho / Ernest Hemingway: place of the cue: 11 own, 16 twin
+  corrected:129 Angeles / Hollywood sign: place of the cue: 16 own, 10 twin
+  corrected:137 Moscow / Kremlin: place of the cue: 17 own, 10 twin
+  corrected:144 Rio / Copacabana: place of the cue: 18 own, 10 twin
+  corrected:154 Napoleon / Waterloo: place of the cue: 17 own, 10 twin
+  corrected:162 Trump / Mike Pence: place of the cue: 18 own, 12 twin
+  corrected:169 Buddhism / Dalai Lama: place of the cue: 10 own, 15 twin
+  corrected:186 heart / cardiologist: place of the cue: 17 own, 12 twin
+  corrected:188 brain / Alzheimer's: place of the cue: 17 own, 9 twin
+  corrected:202 mouse / Stuart Little: place of the cue: 15 own, 10 twin
+  corrected:214 coffee / espresso: place of the cue: 16 own, 10 twin
+  corrected:215 wine / Merlot: place of the cue: 15 own, 9 twin
+  corrected:220 salt / Dead Sea: place of the cue: 18 own, 13 twin
+  corrected:252 Adidas / Adi Dassler: place of the cue: 17 own, 12 twin
+  corrected:257 chess / Garry Kasparov: place of the cue: 15 own, 20 twin
+  corrected:276 Mars / Curiosity rover: place of the cue: 14 own, 8 twin
+  corrected:293 Lenin / Bolsheviks: place of the cue: 16 own, 9 twin
+  corrected:302 pope / Habemus Papam: place of the cue: 18 own, 11 twin
+  corrected:305 Elvis / Priscilla Beaulieu: place of the cue: 14 own, 8 twin
+  corrected:331 ice / Zamboni: place of the cue: 16 own, 11 twin
+  corrected:353 Frozen / Elsa: place of the cue: 14 own, 8 twin
+  corrected:356 McDonald / Big Mac: place of the cue: 16 own, 10 twin
+  corrected:363 France / Zinedine Zidane: place of the cue: 11 own, 18 twin

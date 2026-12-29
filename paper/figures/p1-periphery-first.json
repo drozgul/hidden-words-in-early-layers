@@ -1,0 +1,836 @@
+{
+ "group": "first",
+ "n": 214,
+ "topics": 31,
+ "saved_words": 40,
+ "regions": {
+  "first third": [
+   {
+    "words": 1,
+    "target": [
+     32.2,
+     22.9,
+     41.2
+    ],
+    "control": [
+     0.3,
+     0.0,
+     0.7
+    ],
+    "difference": [
+     31.5,
+     19.0,
+     43.4
+    ],
+    "planets_target": [
+     42.5,
+     33.7,
+     50.7
+    ],
+    "planets_control": [
+     1.7,
+     0.7,
+     3.0
+    ],
+    "planets_difference": [
+     40.5,
+     29.1,
+     50.7
+    ],
+    "different_words": 39
+   },
+   {
+    "words": 2,
+    "target": [
+     43.9,
+     34.3,
+     52.9
+    ],
+    "control": [
+     0.7,
+     0.2,
+     1.4
+    ],
+    "difference": [
+     42.4,
+     29.6,
+     54.0
+    ],
+    "planets_target": [
+     55.1,
+     45.2,
+     64.8
+    ],
+    "planets_control": [
+     3.8,
+     1.8,
+     6.4
+    ],
+    "planets_difference": [
+     50.7,
+     38.2,
+     61.4
+    ],
+    "different_words": 72
+   },
+   {
+    "words": 3,
+    "target": [
+     51.4,
+     42.9,
+     59.4
+    ],
+    "control": [
+     1.0,
+     0.4,
+     1.7
+    ],
+    "difference": [
+     49.8,
+     38.0,
+     59.5
+    ],
+    "planets_target": [
+     61.2,
+     53.0,
+     68.8
+    ],
+    "planets_control": [
+     5.5,
+     2.7,
+     9.0
+    ],
+    "planets_difference": [
+     55.2,
+     45.6,
+     63.1
+    ],
+    "different_words": 108
+   },
+   {
+    "words": 5,
+    "target": [
+     56.1,
+     47.9,
+     63.6
+    ],
+    "control": [
+     1.6,
+     0.7,
+     2.6
+    ],
+    "difference": [
+     53.9,
+     42.9,
+     62.6
+    ],
+    "planets_target": [
+     69.2,
+     61.5,
+     76.1
+    ],
+    "planets_control": [
+     9.2,
+     5.6,
+     13.4
+    ],
+    "planets_difference": [
+     59.5,
+     50.0,
+     67.4
+    ],
+    "different_words": 183
+   },
+   {
+    "words": 7,
+    "target": [
+     58.9,
+     50.8,
+     66.5
+    ],
+    "control": [
+     1.9,
+     0.9,
+     3.1
+    ],
+    "difference": [
+     56.4,
+     45.4,
+     65.6
+    ],
+    "planets_target": [
+     72.4,
+     64.6,
+     79.7
+    ],
+    "planets_control": [
+     12.2,
+     8.1,
+     17.2
+    ],
+    "planets_difference": [
+     59.8,
+     49.9,
+     68.0
+    ],
+    "different_words": 261
+   },
+   {
+    "words": 10,
+    "target": [
+     65.4,
+     58.0,
+     71.9
+    ],
+    "control": [
+     3.5,
+     1.9,
+     5.6
+    ],
+    "difference": [
+     61.5,
+     50.7,
+     69.5
+    ],
+    "planets_target": [
+     78.0,
+     71.8,
+     83.4
+    ],
+    "planets_control": [
+     16.5,
+     11.5,
+     22.7
+    ],
+    "planets_difference": [
+     61.2,
+     51.5,
+     68.1
+    ],
+    "different_words": 383
+   },
+   {
+    "words": 15,
+    "target": [
+     72.9,
+     66.8,
+     78.2
+    ],
+    "control": [
+     4.9,
+     2.8,
+     7.4
+    ],
+    "difference": [
+     67.6,
+     59.1,
+     74.0
+    ],
+    "planets_target": [
+     82.7,
+     76.8,
+     87.6
+    ],
+    "planets_control": [
+     21.9,
+     16.2,
+     29.1
+    ],
+    "planets_difference": [
+     60.5,
+     51.4,
+     67.2
+    ],
+    "different_words": 580
+   },
+   {
+    "words": 20,
+    "target": [
+     76.2,
+     70.5,
+     81.5
+    ],
+    "control": [
+     5.7,
+     3.4,
+     8.3
+    ],
+    "difference": [
+     70.2,
+     61.9,
+     76.3
+    ],
+    "planets_target": [
+     85.5,
+     80.1,
+     90.1
+    ],
+    "planets_control": [
+     25.5,
+     19.3,
+     33.0
+    ],
+    "planets_difference": [
+     59.8,
+     51.6,
+     66.0
+    ],
+    "different_words": 796
+   },
+   {
+    "words": 25,
+    "target": [
+     77.1,
+     71.1,
+     82.5
+    ],
+    "control": [
+     7.5,
+     4.6,
+     11.4
+    ],
+    "difference": [
+     69.2,
+     59.7,
+     76.2
+    ],
+    "planets_target": [
+     87.4,
+     82.7,
+     91.4
+    ],
+    "planets_control": [
+     30.9,
+     24.2,
+     38.8
+    ],
+    "planets_difference": [
+     56.3,
+     47.7,
+     63.7
+    ],
+    "different_words": 992
+   },
+   {
+    "words": 30,
+    "target": [
+     79.0,
+     73.3,
+     83.8
+    ],
+    "control": [
+     8.6,
+     5.2,
+     12.9
+    ],
+    "difference": [
+     70.1,
+     59.7,
+     76.9
+    ],
+    "planets_target": [
+     89.3,
+     84.7,
+     93.4
+    ],
+    "planets_control": [
+     35.9,
+     27.9,
+     45.3
+    ],
+    "planets_difference": [
+     53.2,
+     43.2,
+     61.5
+    ],
+    "different_words": 1204
+   },
+   {
+    "words": 35,
+    "target": [
+     81.8,
+     76.3,
+     86.3
+    ],
+    "control": [
+     9.7,
+     6.1,
+     14.4
+    ],
+    "difference": [
+     71.8,
+     60.9,
+     78.8
+    ],
+    "planets_target": [
+     90.7,
+     86.5,
+     94.6
+    ],
+    "planets_control": [
+     38.9,
+     30.9,
+     48.6
+    ],
+    "planets_difference": [
+     51.6,
+     41.5,
+     60.1
+    ],
+    "different_words": 1399
+   },
+   {
+    "words": 40,
+    "target": [
+     84.6,
+     79.7,
+     88.6
+    ],
+    "control": [
+     10.4,
+     6.5,
+     15.3
+    ],
+    "difference": [
+     74.0,
+     63.3,
+     81.5
+    ],
+    "planets_target": [
+     92.1,
+     88.5,
+     95.8
+    ],
+    "planets_control": [
+     42.7,
+     34.6,
+     52.1
+    ],
+    "planets_difference": [
+     49.3,
+     39.8,
+     57.4
+    ],
+    "different_words": 1584
+   }
+  ],
+  "first half": [
+   {
+    "words": 1,
+    "target": [
+     43.5,
+     34.4,
+     51.5
+    ],
+    "control": [
+     0.8,
+     0.3,
+     1.4
+    ],
+    "difference": [
+     41.9,
+     29.7,
+     52.0
+    ],
+    "planets_target": [
+     57.9,
+     49.0,
+     66.3
+    ],
+    "planets_control": [
+     5.0,
+     2.8,
+     7.9
+    ],
+    "planets_difference": [
+     52.3,
+     40.8,
+     62.2
+    ],
+    "different_words": 63
+   },
+   {
+    "words": 2,
+    "target": [
+     58.4,
+     49.8,
+     66.4
+    ],
+    "control": [
+     1.5,
+     0.6,
+     2.5
+    ],
+    "difference": [
+     56.4,
+     43.9,
+     66.0
+    ],
+    "planets_target": [
+     72.0,
+     63.2,
+     79.8
+    ],
+    "planets_control": [
+     8.7,
+     5.0,
+     13.4
+    ],
+    "planets_difference": [
+     62.8,
+     51.8,
+     72.1
+    ],
+    "different_words": 112
+   },
+   {
+    "words": 3,
+    "target": [
+     63.6,
+     54.3,
+     71.9
+    ],
+    "control": [
+     1.8,
+     0.8,
+     3.0
+    ],
+    "difference": [
+     61.3,
+     48.7,
+     70.9
+    ],
+    "planets_target": [
+     77.1,
+     68.3,
+     84.6
+    ],
+    "planets_control": [
+     10.9,
+     6.5,
+     16.3
+    ],
+    "planets_difference": [
+     65.9,
+     54.9,
+     76.1
+    ],
+    "different_words": 163
+   },
+   {
+    "words": 5,
+    "target": [
+     71.0,
+     64.3,
+     77.2
+    ],
+    "control": [
+     3.3,
+     1.6,
+     5.4
+    ],
+    "difference": [
+     67.3,
+     58.8,
+     73.8
+    ],
+    "planets_target": [
+     82.7,
+     75.7,
+     88.7
+    ],
+    "planets_control": [
+     17.0,
+     11.3,
+     23.9
+    ],
+    "planets_difference": [
+     65.4,
+     55.1,
+     74.9
+    ],
+    "different_words": 269
+   },
+   {
+    "words": 7,
+    "target": [
+     76.2,
+     69.3,
+     81.9
+    ],
+    "control": [
+     4.5,
+     2.3,
+     7.2
+    ],
+    "difference": [
+     71.4,
+     62.4,
+     78.1
+    ],
+    "planets_target": [
+     86.0,
+     79.9,
+     91.5
+    ],
+    "planets_control": [
+     22.0,
+     15.9,
+     29.4
+    ],
+    "planets_difference": [
+     63.8,
+     54.2,
+     73.0
+    ],
+    "different_words": 368
+   },
+   {
+    "words": 10,
+    "target": [
+     80.8,
+     75.3,
+     85.5
+    ],
+    "control": [
+     6.0,
+     3.2,
+     9.4
+    ],
+    "difference": [
+     74.6,
+     66.4,
+     80.5
+    ],
+    "planets_target": [
+     89.3,
+     84.3,
+     93.1
+    ],
+    "planets_control": [
+     26.2,
+     19.5,
+     34.3
+    ],
+    "planets_difference": [
+     62.9,
+     52.3,
+     71.5
+    ],
+    "different_words": 526
+   },
+   {
+    "words": 15,
+    "target": [
+     86.0,
+     81.5,
+     89.7
+    ],
+    "control": [
+     8.3,
+     4.9,
+     12.3
+    ],
+    "difference": [
+     77.5,
+     70.3,
+     83.6
+    ],
+    "planets_target": [
+     92.5,
+     89.2,
+     95.5
+    ],
+    "planets_control": [
+     35.6,
+     27.8,
+     44.4
+    ],
+    "planets_difference": [
+     56.8,
+     45.6,
+     67.8
+    ],
+    "different_words": 781
+   },
+   {
+    "words": 20,
+    "target": [
+     89.7,
+     85.9,
+     93.0
+    ],
+    "control": [
+     9.9,
+     6.1,
+     14.6
+    ],
+    "difference": [
+     79.6,
+     72.0,
+     85.7
+    ],
+    "planets_target": [
+     93.9,
+     91.3,
+     96.4
+    ],
+    "planets_control": [
+     40.0,
+     31.4,
+     49.5
+    ],
+    "planets_difference": [
+     53.8,
+     42.4,
+     65.6
+    ],
+    "different_words": 1042
+   },
+   {
+    "words": 25,
+    "target": [
+     91.6,
+     88.2,
+     94.8
+    ],
+    "control": [
+     12.2,
+     7.6,
+     17.7
+    ],
+    "difference": [
+     79.3,
+     72.1,
+     85.3
+    ],
+    "planets_target": [
+     94.4,
+     92.0,
+     96.9
+    ],
+    "planets_control": [
+     46.3,
+     36.9,
+     56.0
+    ],
+    "planets_difference": [
+     48.0,
+     36.3,
+     60.7
+    ],
+    "different_words": 1299
+   },
+   {
+    "words": 30,
+    "target": [
+     92.5,
+     89.2,
+     95.6
+    ],
+    "control": [
+     13.7,
+     8.8,
+     19.8
+    ],
+    "difference": [
+     78.7,
+     70.6,
+     85.4
+    ],
+    "planets_target": [
+     95.8,
+     93.2,
+     98.4
+    ],
+    "planets_control": [
+     50.5,
+     41.2,
+     60.0
+    ],
+    "planets_difference": [
+     45.2,
+     33.5,
+     57.7
+    ],
+    "different_words": 1550
+   },
+   {
+    "words": 35,
+    "target": [
+     93.5,
+     90.1,
+     96.2
+    ],
+    "control": [
+     15.0,
+     9.7,
+     21.6
+    ],
+    "difference": [
+     78.4,
+     69.4,
+     85.9
+    ],
+    "planets_target": [
+     96.7,
+     94.3,
+     98.9
+    ],
+    "planets_control": [
+     54.3,
+     44.7,
+     63.7
+    ],
+    "planets_difference": [
+     42.4,
+     30.6,
+     55.6
+    ],
+    "different_words": 1787
+   },
+   {
+    "words": 40,
+    "target": [
+     93.9,
+     90.5,
+     96.7
+    ],
+    "control": [
+     16.0,
+     10.5,
+     22.7
+    ],
+    "difference": [
+     77.8,
+     68.3,
+     85.9
+    ],
+    "planets_target": [
+     96.7,
+     94.3,
+     98.9
+    ],
+    "planets_control": [
+     58.4,
+     49.3,
+     67.3
+    ],
+    "planets_difference": [
+     38.3,
+     27.0,
+     50.9
+    ],
+    "different_words": 2035
+   }
+  ]
+ },
+ "only_in_periphery": {
+  "prompts": 41,
+  "where": {
+   "before": 4,
+   "name": 37,
+   "after": 0
+  }
+ }
+}

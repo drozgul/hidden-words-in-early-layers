@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+paper/results/run 5.10/7B/p1-run510-7B.npz
+paper/results/run 5.10/13B/p1-run510-13B.npz
+paper/results/run 5.13/p1-run513-7B.npz
+paper/results/run 5.13/p1-run513-13B.npz
+paper/results/run 5.9 with the program of run 5.10/p1-run510-7B.npz
+first-experiment/results/run 5.9/exp5-run5.9-reading.npz
+first-experiment/results/run 5.8/lens/exp5-lens-average-f16.npy
+paper/results/run 5.10/13B/lens/p1-run510-13B-J-lens-average-f16.npy

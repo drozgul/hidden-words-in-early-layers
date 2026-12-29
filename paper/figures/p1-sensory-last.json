@@ -1,0 +1,100 @@
+{
+ "7B": {
+  "n": 220,
+  "first third": {
+   "counts": {
+    "every": 143,
+    "cue": 140,
+    "last": 0,
+    "before": 11
+   },
+   "every minus last, 99%": [
+    65.0,
+    52.0,
+    76.9
+   ],
+   "cue minus last, 99%": [
+    63.6,
+    49.5,
+    75.9
+   ],
+   "cue minus before, 99%": [
+    58.6,
+    42.8,
+    71.6
+   ]
+  },
+  "sensory": {
+   "counts": {
+    "every": 198,
+    "cue": 192,
+    "last": 111,
+    "before": 39
+   },
+   "every minus last, 99%": [
+    39.5,
+    28.1,
+    53.2
+   ],
+   "cue minus last, 99%": [
+    36.8,
+    24.5,
+    50.9
+   ],
+   "cue minus before, 99%": [
+    69.5,
+    58.5,
+    79.2
+   ]
+  }
+ },
+ "13B": {
+  "n": 433,
+  "first third": {
+   "counts": {
+    "every": 256,
+    "cue": 249,
+    "last": 1,
+    "before": 29
+   },
+   "every minus last, 99%": [
+    58.9,
+    42.9,
+    72.5
+   ],
+   "cue minus last, 99%": [
+    57.3,
+    40.2,
+    71.2
+   ],
+   "cue minus before, 99%": [
+    50.8,
+    31.2,
+    65.0
+   ]
+  },
+  "sensory": {
+   "counts": {
+    "every": 397,
+    "cue": 377,
+    "last": 253,
+    "before": 140
+   },
+   "every minus last, 99%": [
+    33.3,
+    26.6,
+    42.2
+   ],
+   "cue minus last, 99%": [
+    28.6,
+    22.2,
+    37.0
+   ],
+   "cue minus before, 99%": [
+    54.7,
+    42.8,
+    65.8
+   ]
+  }
+ }
+}

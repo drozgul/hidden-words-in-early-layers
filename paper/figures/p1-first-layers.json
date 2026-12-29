@@ -1,0 +1,18 @@
+{
+ "n": 214,
+ "sun_shown": 173,
+ "planet_shown": 163,
+ "planet_first": 73,
+ "same_layer": 37,
+ "sun_first": 81,
+ "neither": 23,
+ "planet_only": 18,
+ "sun_only": 28,
+ "both": 145,
+ "both_planet_first": 55,
+ "both_same": 37,
+ "both_sun_first": 53,
+ "middle_first_layer_sun": 6.0,
+ "middle_first_layer_planet": 6.0,
+ "layers_earlier_when_first": 3.0
+}

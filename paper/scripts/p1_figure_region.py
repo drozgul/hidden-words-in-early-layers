@@ -1,0 +1,21 @@
+"""
+Paper 1, run 5.13: Figure S6, the region search in every sensory layer. Share of the prompts in which the hidden word is among the first 10, 40, 100 or 1,000 words of the list at the cue, and the same for control words. Rules: p1_run513_analyze.py; groups of layers: run 5.12. Up to the end of the first half, the values must be those of figures/p1-run513-analysis.json.
+Run it with:  <python> -I scripts/p1_figure_region.py       Writes figures/Figure S6 (draft v1).png/.pdf and figures/p1-region-by-layer.json
+"""
+import json, os, types
+import numpy as np, matplotlib
+matplotlib.use("Agg"); import matplotlib.pyplot as plt
+P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); J = lambda n: json.load(open(os.path.join(P1, "figures", f"{n}.json"), encoding="utf8")); q = types.ModuleType("q"); q.__file__ = os.path.join(P1, "scripts", "p1_run513_analyze.py"); exec(compile(open(q.__file__, encoding="utf8").read(), "q", "exec"), q.__dict__); items = q.an.load_items(os.path.join(P1, "data", "p1-run510-all.json")); LG, A = J("p1-layer-groups"), J("p1-run513-analysis"); O = {}; KK = (10, 40, 100, 1000)
+for m in ("7B", "13B"):
+    run = q.Run(os.path.join(P1, "results", "run 5.13", f"p1-run513-{m}.npz")); z = np.load(os.path.join(P1, "results", "run 5.10", m, f"p1-run510-{m}.npz")); good = {str(n) for n, c, k in zip(z["name"], z["cond"], z["ok"]) if c == 0 and k == 1}; D = q.facts(run, [x for x in items if m == "13B" or x["set"] != "old59"], good); others = [[e["h"] for e in D if e["topic"] == d["topic"] and e["h"] != d["h"]] for d in D]; O[m] = dict(n=len(D), layers={})
+    for K in KK: h = np.mean([d["cue"][:, d["at"][d["h"]]] <= K for d in D], 0); c = np.mean([np.mean([d["cue"][:, d["at"][w]] <= K for w in o], 0) for d, o in zip(D, others) if o], 0); O[m]["layers"][str(K)] = dict(hidden=[round(100 * float(v), 1) for v in h], control=[round(100 * float(v), 1) for v in c]); a = A[m]["layers"][str(K)]; k = len(a["hidden"]); assert O[m]["layers"][str(K)]["hidden"][:k] == a["hidden"] and O[m]["layers"][str(K)]["control"][:k] == a["control"], (m, K)
+json.dump(O, open(os.path.join(P1, "figures", "p1-region-by-layer.json"), "w"), indent=1); INK, SOFT = "#191919", "#666666"; plt.rcParams.update({"font.family": ["Helvetica", "Arial", "DejaVu Sans"], "font.size": 8.6, "pdf.fonttype": 42}); C = {"1000": "#f3d58a", "100": "#eda100", "40": "#b87400", "10": "#6b4200"}; N = {"10": "first 10 words", "40": "first 40 words", "100": "first 100 words", "1000": "first 1,000 words"}
+fig, ax = plt.subplots(1, 2, figsize=(7.0, 3.2), sharey=True)
+for a, m in zip(ax, ("7B", "13B")):
+    e = LG[m]["sensory"][1] + 1; x = range(e); a.axvspan(-.5, e - .5, color="#f3f3f3", lw=0, zorder=0); a.add_patch(plt.Rectangle((-.5, 103), e, 2.2, color="#8b95ab", lw=0, clip_on=False)); a.text((e - 1) / 2, 106, "sensory (early) layers", ha="center", va="bottom", color=SOFT, fontsize=7.8, clip_on=False)
+    for K in ("1000", "100", "40", "10"): a.plot(x, O[m]["layers"][K]["hidden"][:e], color=C[K], lw=2.1, marker="o", ms=3.0, zorder=3, label=N[K])
+    for K, s in (("1000", (0, (1, 1.4))), ("100", (0, (4, 2)))): a.plot(x, O[m]["layers"][K]["control"][:e], color="#8a8f98", lw=1.4, ls=s, zorder=2, label=f"control words, {N[K]}")
+    a.set_title(f"OLMo-2-{m} (n = {O[m]['n']})", loc="left", fontsize=9.6, fontweight="bold", pad=21); a.set_xlim(-.5, e - .5); a.set_ylim(0, 101); a.set_xticks(range(0, e, 5)); a.set_xlabel("Layer", color=SOFT); a.set_yticks((0, 25, 50, 75, 100)); a.set_yticklabels([f"{v}%" for v in (0, 25, 50, 75, 100)]); a.grid(axis="y", color="#e2e2e2", lw=.7); a.set_axisbelow(True); a.tick_params(length=0, colors=SOFT); [s.set_visible(False) for s in a.spines.values()]
+ax[0].set_ylabel("Word found at the cue", color=SOFT); h, l = ax[0].get_legend_handles_labels(); fig.legend(h, l, loc="lower center", bbox_to_anchor=(.5, -.115), ncol=3, frameon=False, fontsize=8.2, labelcolor=INK, columnspacing=1.6, handlelength=2.4); fig.tight_layout()
+for e in ("png", "pdf"): fig.savefig(os.path.join(P1, "figures", f"Figure S6 (draft v1).{e}"), dpi=240, bbox_inches="tight", facecolor="white")
+print("Figure S6 done; layer 5:", {m: {K: (O[m]["layers"][K]["hidden"][5], O[m]["layers"][K]["control"][5]) for K in ("10", "40", "100")} for m in O})

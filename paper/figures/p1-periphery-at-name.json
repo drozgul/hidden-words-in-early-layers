@@ -1,0 +1,442 @@
+{
+ "first": {
+  "every token, 10": {
+   "target": [
+    65.4,
+    58.0,
+    71.9
+   ],
+   "control": [
+    3.5,
+    1.9,
+    5.6
+   ],
+   "difference": [
+    61.5,
+    50.7,
+    69.5
+   ],
+   "different_words": 383
+  },
+  "every token, 40": {
+   "target": [
+    84.6,
+    79.7,
+    88.6
+   ],
+   "control": [
+    10.4,
+    6.5,
+    15.3
+   ],
+   "difference": [
+    74.0,
+    63.3,
+    81.5
+   ],
+   "different_words": 1584
+  },
+  "tokens of the name, 10": {
+   "target": [
+    64.0,
+    56.2,
+    70.7
+   ],
+   "control": [
+    1.9,
+    0.9,
+    3.1
+   ],
+   "difference": [
+    61.6,
+    50.9,
+    69.7
+   ],
+   "different_words": 78
+  },
+  "tokens of the name, 40": {
+   "target": [
+    82.7,
+    76.8,
+    87.2
+   ],
+   "control": [
+    6.3,
+    3.4,
+    9.6
+   ],
+   "difference": [
+    76.2,
+    67.6,
+    82.9
+   ],
+   "different_words": 331
+  },
+  "last token of the name, 10": {
+   "target": [
+    54.7,
+    47.3,
+    62.1
+   ],
+   "control": [
+    1.2,
+    0.5,
+    1.9
+   ],
+   "difference": [
+    52.9,
+    43.1,
+    61.7
+   ],
+   "different_words": 30
+  },
+  "last token of the name, 40": {
+   "target": [
+    72.0,
+    65.9,
+    77.2
+   ],
+   "control": [
+    4.5,
+    2.1,
+    7.4
+   ],
+   "difference": [
+    67.0,
+    58.7,
+    73.1
+   ],
+   "different_words": 125
+  }
+ },
+ "7B": {
+  "every token, 10": {
+   "target": [
+    65.0,
+    55.0,
+    74.3
+   ],
+   "control": [
+    3.1,
+    1.6,
+    4.9
+   ],
+   "difference": [
+    62.2,
+    49.7,
+    73.1
+   ],
+   "different_words": 408
+  },
+  "every token, 40": {
+   "target": [
+    82.3,
+    75.1,
+    88.4
+   ],
+   "control": [
+    11.0,
+    7.5,
+    15.5
+   ],
+   "difference": [
+    71.2,
+    61.6,
+    78.5
+   ],
+   "different_words": 1656
+  },
+  "tokens of the name, 10": {
+   "target": [
+    63.6,
+    53.2,
+    73.3
+   ],
+   "control": [
+    2.2,
+    0.9,
+    3.7
+   ],
+   "difference": [
+    61.7,
+    48.4,
+    73.1
+   ],
+   "different_words": 73
+  },
+  "tokens of the name, 40": {
+   "target": [
+    81.8,
+    74.6,
+    88.0
+   ],
+   "control": [
+    6.9,
+    4.5,
+    9.6
+   ],
+   "difference": [
+    74.8,
+    66.6,
+    81.2
+   ],
+   "different_words": 293
+  },
+  "last token of the name, 10": {
+   "target": [
+    53.6,
+    44.5,
+    61.9
+   ],
+   "control": [
+    1.1,
+    0.5,
+    1.7
+   ],
+   "difference": [
+    52.8,
+    41.0,
+    62.9
+   ],
+   "different_words": 28
+  },
+  "last token of the name, 40": {
+   "target": [
+    74.1,
+    65.6,
+    82.2
+   ],
+   "control": [
+    4.5,
+    3.1,
+    6.0
+   ],
+   "difference": [
+    69.5,
+    59.1,
+    78.9
+   ],
+   "different_words": 121
+  }
+ },
+ "13B": {
+  "every token, 10": {
+   "target": [
+    53.0,
+    39.1,
+    66.1
+   ],
+   "control": [
+    3.7,
+    1.7,
+    6.4
+   ],
+   "difference": [
+    49.1,
+    31.6,
+    64.1
+   ],
+   "different_words": 405
+  },
+  "every token, 40": {
+   "target": [
+    73.7,
+    65.3,
+    82.0
+   ],
+   "control": [
+    13.6,
+    8.6,
+    19.4
+   ],
+   "difference": [
+    60.0,
+    50.4,
+    68.8
+   ],
+   "different_words": 1548
+  },
+  "tokens of the name, 10": {
+   "target": [
+    51.7,
+    37.7,
+    64.6
+   ],
+   "control": [
+    2.2,
+    0.7,
+    4.2
+   ],
+   "difference": [
+    49.3,
+    31.9,
+    64.6
+   ],
+   "different_words": 77
+  },
+  "tokens of the name, 40": {
+   "target": [
+    72.5,
+    63.6,
+    81.1
+   ],
+   "control": [
+    7.4,
+    3.4,
+    12.7
+   ],
+   "difference": [
+    64.9,
+    54.9,
+    74.6
+   ],
+   "different_words": 304
+  },
+  "last token of the name, 10": {
+   "target": [
+    37.3,
+    25.5,
+    49.4
+   ],
+   "control": [
+    0.7,
+    0.2,
+    1.5
+   ],
+   "difference": [
+    36.3,
+    21.6,
+    51.2
+   ],
+   "different_words": 24
+  },
+  "last token of the name, 40": {
+   "target": [
+    62.3,
+    53.7,
+    70.7
+   ],
+   "control": [
+    4.2,
+    2.0,
+    7.3
+   ],
+   "difference": [
+    58.0,
+    48.0,
+    67.7
+   ],
+   "different_words": 104
+  }
+ },
+ "13B-all": {
+  "every token, 10": {
+   "target": [
+    59.1,
+    47.3,
+    69.2
+   ],
+   "control": [
+    3.8,
+    2.1,
+    5.9
+   ],
+   "difference": [
+    55.6,
+    40.5,
+    67.2
+   ],
+   "different_words": 391
+  },
+  "every token, 40": {
+   "target": [
+    77.6,
+    70.7,
+    83.5
+   ],
+   "control": [
+    14.5,
+    10.2,
+    19.5
+   ],
+   "difference": [
+    63.6,
+    56.0,
+    69.6
+   ],
+   "different_words": 1506
+  },
+  "tokens of the name, 10": {
+   "target": [
+    57.5,
+    45.0,
+    67.8
+   ],
+   "control": [
+    2.3,
+    0.8,
+    4.0
+   ],
+   "difference": [
+    55.5,
+    39.9,
+    67.5
+   ],
+   "different_words": 75
+  },
+  "tokens of the name, 40": {
+   "target": [
+    76.0,
+    68.3,
+    82.2
+   ],
+   "control": [
+    8.3,
+    4.2,
+    13.0
+   ],
+   "difference": [
+    68.2,
+    60.5,
+    74.4
+   ],
+   "different_words": 298
+  },
+  "last token of the name, 10": {
+   "target": [
+    42.0,
+    31.9,
+    51.4
+   ],
+   "control": [
+    1.0,
+    0.3,
+    1.7
+   ],
+   "difference": [
+    41.5,
+    29.2,
+    53.2
+   ],
+   "different_words": 24
+  },
+  "last token of the name, 40": {
+   "target": [
+    65.6,
+    58.1,
+    72.3
+   ],
+   "control": [
+    5.0,
+    2.6,
+    7.8
+   ],
+   "difference": [
+    60.9,
+    53.3,
+    67.4
+   ],
+   "different_words": 104
+  }
+ }
+}

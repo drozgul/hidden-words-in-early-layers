@@ -1,0 +1,8 @@
+3086 | wrong | ok | Graceland is in Memphis, Tennessee, whose capital is Nashville, not Massachusetts and Boston.
+2725 | wrong | ok | Yale University is in New Haven, Connecticut, whose capital is Hartford, not Louisiana and Baton Rouge.
+6160 | wrong | ok | Greta Thunberg was born in Sweden, whose currency is the Swedish krona, not Serbia and the dinar.
+6019 | wrong | ok | Aristotle Onassis's private island is in Greece, whose capital is Athens, not Moscow.
+2036 | wrong | ok | Baikonur is in Kazakhstan, whose capital is Astana, not Hanoi.
+6986 | wrong | ok | Coca-Cola was invented in Atlanta, Georgia, not Tennessee.
+9664 | wrong | ok | Toussaint Louverture was born in Haiti (then Saint-Domingue), whose capital is Port-au-Prince, not Kingston.
+READ | 79 | 7283 | 9029

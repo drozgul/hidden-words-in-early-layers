@@ -1,0 +1,14 @@
+{
+ "V3_identical_without_block": true,
+ "V3_largest_blocked_weight": 0.0,
+ "V3_words_before_unchanged": true,
+ "V1_same_top25": 0.9882967741935484,
+ "V1_n": 100,
+ "V2_expected": [
+  64.5933014354067,
+  42.77777777777778
+ ],
+ "none_is_the_reading": 1.0,
+ "none_same_answers": 1.0,
+ "n_items": 1049
+}

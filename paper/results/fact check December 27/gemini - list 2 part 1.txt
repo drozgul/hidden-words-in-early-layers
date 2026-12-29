@@ -1,0 +1,7 @@
+6782 | wrong | ok | Walmart was founded in Arkansas, whose capital is Little Rock rather than Jackson (the capital of Mississippi).
+7127 | wrong | ok | Genghis Khan is associated with Mongolia (capital Ulaanbaatar), not Bangladesh (capital Dhaka).
+4524 | wrong | ok | Hugh Jackman was born in Sydney, Australia (capital Canberra), not Canada (capital Ottawa).
+2067 | wrong | ok | Harry Truman was born in Lamar, Missouri (capital Jefferson City), not Nevada (capital Carson City).
+7538 | wrong | ok | Sigmund Freud had his office in Vienna on the Danube (and later in London on the Thames), not in Paris on the Seine.
+9530 | doubtful | ok | In Norse mythology Loki is Odin's blood brother rather than Thor's brother, and Loki and Thor are brothers only in Marvel fiction.
+READ | 79 | 7017 | 7872

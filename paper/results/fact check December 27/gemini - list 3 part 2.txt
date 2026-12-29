@@ -1,0 +1,7 @@
+9368 | wrong | ok | Warren Buffett was born in Omaha, Nebraska, whose capital is Lincoln, not Denver, Colorado.
+4384 | wrong | ok | Hepatitis attacks the liver, which produces bile, whereas urine is produced by the kidneys.
+8854 | wrong | ok | Pike Place Market is in Seattle, Washington, not Michigan.
+4000 | wrong | ok | Old Faithful is in Wyoming, whose capital is Cheyenne, not Topeka, Kansas.
+2830 | doubtful | ok | In E. B. White's original novel Stuart Little is a mouse-like human boy rather than an actual mouse, though he is portrayed as a mouse in the film adaptation.
+2063 | doubtful | ok | Kazakhstan renamed its capital back from Nur-Sultan to Astana in 2022, making Nur-Sultan outdated, and Baikonur is administered by Russia under a lease from Kazakhstan.
+READ | 77 | 4961 | 9311

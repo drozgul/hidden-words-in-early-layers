@@ -1,0 +1,40 @@
+RUN 5.13: REGION SEARCH (how wide must the search be?)
+28 December 2026, 13:10 to 13:21 (Colab, A100, 11 minutes; machine deleted at 13:23)
+
+WHAT WE RAN
+Both models (OLMo-2 7B and 13B) read the first and the second prompt of all 677 facts. For every token and every layer, we saved the exact place of the hidden word, of the answers and of the control words in the list of the J-lens (100,278 words). Idea of the investigator: in layer 5 of the 13B, Portugal and Lisbon were not among the first ten words, but near.
+Test sets: 7B = 220 new prompts, 13B = 433 prompts of both experiments (only correctly completed prompts).
+
+RESULTS OF THE THREE PLANNED TESTS
+Test 1, are 100 words better than 40? (gain = hidden words minus control words, first third of the layers)
+  At the cue:       7B +2.9 points (95% CI -1.2 to 7.4), 13B +0.6 (-3.8 to 5.5)      NOT PASSED
+  At every token:   7B +0.3 (-4.3 to 5.0), 13B -8.6 (-14.2 to -2.4)                  NOT PASSED; in the 13B clearly worse
+  Shares at the cue: 7B 40 words 81.8% (control words 6.9%), 100 words 90.0% (12.3%); 13B 76.4% (8.3%) and 85.5% (16.5%)
+Test 2, is the answer near, too? (first 100 words, one layer before the hidden word is first shown)
+  7B 15.3% (10.2 to 21.5), other answers 0.8%; 13B 18.7% (12.0 to 25.0), other answers 2.3%      PASSED in both
+  But in most prompts the answer was still far away (median place 1,370 and 1,146; hidden word 28 and 24). Lisbon is an exception.
+Test 3, which enters the first 100 words first?
+  The hidden word in 89.9% (82.0 to 96.1; 7B, n = 149) and 90.0% (85.7 to 94.1; 13B, n = 281)    PASSED in both
+  Both entered in different layers: hidden word first in 54 of 64 (7B) and 118 of 139 prompts (13B).
+
+SINGLE LAYERS (description)
+  Hidden word found at the cue in layer 5: first 10 / 40 / 100 / 1,000 words
+  7B  18.2 / 33.2 / 46.8 / 80.9%   (control words 0.3 / 0.8 / 2.1 / 11.2%)
+  13B  9.0 / 22.6 / 33.7 / 70.0%   (control words 0.3 / 1.1 / 3.3 / 18.4%)
+  First layer in which hidden words exceed control words by 20 points: 10 words layer 6 and 6; 40 words 5 and 5; 100 words 4 and 5; 1,000 words 0 and 3 (7B and 13B).
+  A wider search therefore finds the hidden word earlier. Over the whole first third it brings no gain, because the later layers of this range already show most hidden words, and more control words come in.
+
+GUESSES
+  Test 1: investigator "yes, larger", Claude "about the same". Result: about the same at the cue.
+  Test 2: investigator "more than 75%", Claude 35 and 40%. Result: 15 and 19%. Both too high.
+  Test 3: investigator "no fixed order", Claude "hidden word first in about 65%". Result: 90%.
+
+WHAT WENT WRONG
+  One planned check was not met: only 62.4% (7B) and 64.5% (13B) of the places of the hidden words agreed with run 5.10 within 1% (planned: 95%). Reason: rounding of the 16-bit numbers; this time the prompts were read one by one, in run 5.10 in groups. In layer 0, all places are identical, and the difference grows from layer to layer. Typical difference 0.7%; 95 and 96% within 5%; 99.9% of the places are on the same side of the borders 10, 40 and 100. The limit of 1% was too strict. The shares differ by at most 0.4 points.
+
+WHAT WE CHANGED
+  Nothing in the frozen files. Draft 1 of the plan had been changed before the run: search at every token, too (wish of the investigator).
+
+CHECKS
+  Fingerprint of the zip file as in Colab. Second calculation with separate code, written before the results: 10 of 10 values equal.
+  Files: results/run 5.13, figures/p1-run513-analysis.json, p1-run513-check.json, "Figure region search (draft v1).png".

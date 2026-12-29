@@ -1,0 +1,116 @@
+{
+ "7B": {
+  "n": 220,
+  "first third": {
+   "last token": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "name": [
+    63.6,
+    53.2,
+    73.3
+   ],
+   "every token": [
+    65.0,
+    55.0,
+    74.3
+   ],
+   "every token minus last token, 99%": [
+    65.0,
+    52.0,
+    76.9
+   ],
+   "numbers": {
+    "last token": 0,
+    "name": 140,
+    "every token": 143
+   }
+  },
+  "first half": {
+   "last token": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "name": [
+    76.4,
+    67.5,
+    84.6
+   ],
+   "every token": [
+    77.3,
+    68.6,
+    85.4
+   ],
+   "every token minus last token, 99%": [
+    77.3,
+    65.6,
+    87.8
+   ],
+   "numbers": {
+    "last token": 0,
+    "name": 168,
+    "every token": 170
+   }
+  }
+ },
+ "13B": {
+  "n": 433,
+  "first third": {
+   "last token": [
+    0.2,
+    0.0,
+    0.8
+   ],
+   "name": [
+    57.5,
+    45.0,
+    67.8
+   ],
+   "every token": [
+    59.1,
+    47.3,
+    69.2
+   ],
+   "every token minus last token, 99%": [
+    58.9,
+    42.9,
+    72.5
+   ],
+   "numbers": {
+    "last token": 1,
+    "name": 249,
+    "every token": 256
+   }
+  },
+  "first half": {
+   "last token": [
+    34.6,
+    26.5,
+    40.7
+   ],
+   "name": [
+    82.2,
+    74.4,
+    88.6
+   ],
+   "every token": [
+    85.0,
+    78.2,
+    90.5
+   ],
+   "every token minus last token, 99%": [
+    50.3,
+    45.0,
+    56.9
+   ],
+   "numbers": {
+    "last token": 150,
+    "name": 356,
+    "every token": 368
+   }
+  }
+ }
+}

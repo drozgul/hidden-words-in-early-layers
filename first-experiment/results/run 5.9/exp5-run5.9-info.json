@@ -1,0 +1,31 @@
+{
+ "run": "run5.9",
+ "model": "allenai/OLMo-2-1124-7B-Instruct",
+ "inputs_sha256": {
+  "FACTS": "0b55393fc7c4f8a7c3cd018278c31e735d3f7cb7ad12675c6432b3ad4a57705d",
+  "OLDER": "2911b58b9f847df3027383af6233090e174a3bc5be3d35345b0aa4ee88cda3bd",
+  "WORDS": "161467c5ba17ec4d92ba4ee8711e63df66c7b961363372f250f3465d7418593f",
+  "ANALYZE": "4838793c1364a3774f73654d43b11d97ddf33b99498ff80476c87246c1292b95"
+ },
+ "prereg_sha256": "4c16c8a3b671335c37ad5a612ee422e6afa73dfd294a7e8a4e8947ddd8d7acb6",
+ "started": "2026-12-23 03:08:19 UTC",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "transformers": "5.24.1",
+ "torch": "2.14.1+cu130",
+ "finished": "2026-12-23 04:08:21 UTC",
+ "gpu_gb": 19.8,
+ "checks": {
+  "V3_identical_without_block": true,
+  "V3_largest_blocked_weight": 0.0,
+  "V3_words_before_unchanged": true,
+  "V1_same_top25": 0.9882967741935484,
+  "V1_n": 100,
+  "V2_expected": [
+   64.5933014354067,
+   42.77777777777778
+  ],
+  "none_is_the_reading": 1.0,
+  "none_same_answers": 1.0,
+  "n_items": 1049
+ }
+}

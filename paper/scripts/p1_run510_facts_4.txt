@@ -1,0 +1,108 @@
+== food-made
+coffee | drink | espresso | The substance that keeps people awake in the drink served as an espresso is | caffeine |  | The European country that is proud of its espresso is | Italy | 
+tea | drink | Earl Grey | The Asian country that grows most plants for the drink sold as Earl Grey is | China |  | The citrus fruit whose oil gives its taste to Earl Grey is | bergamot | 
+wine | drink | Merlot | The fruit from which people make the drink sold as Merlot is the | grape | grapes | The color of a full glass of Merlot is | red | 
+beer | drink | Heineken | The grain from which people make the drink sold by Heineken is | barley | malt | The color of the glass bottles of Heineken is | green | 
+vodka | drink | Smirnoff | The European country that is most famous for the strong drink sold by Smirnoff is | Russia | Poland | The thing with bubbles that is often mixed with Smirnoff is | soda | tonic, tonic water, soda water
+chocolate | food | Willy Wonka | The tropical bean from which people make the food sold by Willy Wonka is | cocoa | cacao | The poor boy who wins the factory of Willy Wonka is | Charlie | Charlie Bucket
+cheese | food | Gouda | The white liquid from which farmers make the food called Gouda is | milk |  | The European country that is proud of its Gouda is the | Netherlands | Holland
+bread | food | baguette | The white powder from which bakers make the food called a baguette is | flour |  | The European country that is proud of its baguette is | France | 
+pasta | food | spaghetti | The grain from which people make the kind of food like spaghetti is | wheat | durum wheat, durum | The red sauce that children like best on spaghetti is | tomato | tomato sauce, ketchup
+pizza | food | margherita | The Italian city where a baker invented the round food called a margherita is | Naples |  | The green herb that cooks put on a margherita is | basil | 
+salt | food | Dead Sea | The metal inside the white stuff that makes heavy the water of the Dead Sea is | sodium |  | The thing that swimmers can do without moving in the Dead Sea is | float | floating
+sugar | food | cotton candy | The part of the mouth that hurts after years of the white stuff in cotton candy is the | teeth | tooth | The most common color of the soft cotton candy is | pink | 
+== food-plants
+rice | plant | risotto | The Asian country that eats most of the grain in a risotto is | China | India | The European country that is proud of its risotto is | Italy | 
+corn | plant | polenta | The color of the grain from which cooks make polenta is | yellow |  | The European country that is proud of its polenta is | Italy | 
+potato | plant | French fries | The mountains in South America where people first grew the plant used for French fries are the | Andes |  | The red sauce in a bottle that most children want with their French fries is | ketchup | 
+grape | plant | raisins | The drink with alcohol that people make from the fruit that is dried to make raisins is | wine |  | The color of most dried raisins is | brown | black, dark brown
+apple | plant | cider | The person who stays away after one fruit a day of the kind used for cider is the | doctor |  | The gas in the air that we breathe out that makes the small bubbles in cider is | carbon dioxide | CO2
+orange | plant | marmalade | The famous vitamin against colds in the fruit that cooks use for marmalade is | C | vitamin C | The thing on the breakfast table on which people put marmalade is | bread | toast
+tomato | plant | gazpacho | The color of the fruit that gives its taste to gazpacho is | red |  | The temperature at which people eat the soup gazpacho is | cold | 
+pumpkin | plant | Jack-o'-lantern | The color of the vegetable from which children make a Jack-o'-lantern is | orange |  | The small light that children put into a Jack-o'-lantern is the | candle | 
+== metals
+gold | metal | King Midas | The chemical symbol of the metal that was loved by King Midas is | Au |  | The sense with which everything was changed by King Midas is | touch | the touch
+silver | metal | werewolf | The chemical symbol of the metal in the bullet that kills a werewolf is | Ag |  | The round thing in the night sky that wakes up a werewolf is the | moon | full moon
+iron | metal | hemoglobin | The chemical symbol of the metal in the middle of hemoglobin is | Fe |  | The gas that is carried through the body by hemoglobin is | oxygen | 
+copper | metal | Statue of Liberty | The chemical symbol of the metal that covers the Statue of Liberty is | Cu |  | The country that sent as a gift the Statue of Liberty is | France | 
+mercury | metal | Mad Hatter | The chemical symbol of the metal that made sick real people like the Mad Hatter is | Hg |  | The hot drink that is always served by the Mad Hatter is | tea | 
+uranium | metal | Little Boy | The chemical symbol of the metal that exploded in the bomb called Little Boy is | U |  | The Japanese city that was destroyed by the bomb called Little Boy is | Hiroshima | 
+aluminum | metal | bauxite | The chemical symbol of the light metal that people get from bauxite is | Al |  | The color of the earth in places that are rich in bauxite is | red | reddish, reddish-brown
+tin | metal | Wizard of Oz | The chemical symbol of the metal of the man without a heart in the Wizard of Oz is | Sn |  | The kind of storm that carries away a house in the Wizard of Oz is the | tornado | cyclone, twister
+== materials
+diamond | stone | De Beers | The chemical element in the hard stone that made rich the company De Beers is | carbon |  | The African country that was the first home of the company De Beers is | South Africa | 
+wood | material | Pinocchio | The tall plants that give the material for the body of Pinocchio are the | trees | tree | The part of the face that grows with every lie of Pinocchio is the | nose | 
+glass | material | Cinderella | The yellow stuff on the beach from which people make the material of the shoe of Cinderella is | sand |  | The hour of the night at which the magic of the good fairy ends for Cinderella is | midnight | twelve, 12
+wool | material | cashmere sweater | The insect whose children eat holes into clothes of the soft material of a cashmere sweater is the | moth | moths, clothes moth | The animal from cold mountains that gives the soft hair for a cashmere sweater is the | goat | cashmere goat, goats
+oxygen | gas | photosynthesis | The chemical symbol of the gas that plants give away in photosynthesis is | O | O2 | The thing in the sky that gives the light for photosynthesis is the | sun | 
+helium | gas | party balloons | The chemical symbol of the gas that lifts party balloons is | He |  | The thin thing with which children hold party balloons is the | string | ribbon
+hydrogen | gas | Hindenburg | The number of the lightest gas in the periodic table that burned in the Hindenburg is | one | 1 | The country that built and lost the airship Hindenburg is | Germany | 
+== companies
+Apple | company | Siri | The first name of the famous founder of the company that made the assistant Siri is | Steve |  | The thing from the mouth with which users give orders to the assistant Siri is the | voice | 
+Apple | company | iPod | The first name of the famous founder of the company that sold the iPod is | Steve |  | The thing that people played with a tiny computer called the iPod is | music | songs
+Google | company | Android | The US state that is the home of the company that owns the system Android is | California |  | The color of the small robot that is the sign of the system Android is | green | 
+Google | company | YouTube | The US state that is the home of the company that bought YouTube is | California |  | The things that people upload every minute to YouTube are the | videos | video
+Microsoft | company | Xbox | The first name of the famous founder of the company that sells the Xbox is | Bill |  | The things that children play for hours on the Xbox are the | games | video games
+Amazon | company | Alexa | The first name of the famous founder of the company that made the assistant Alexa is | Jeff |  | The round thing in the kitchen that plays music with the assistant Alexa is the | speaker | Echo, smart speaker
+Amazon | company | Kindle | The first name of the famous founder of the company that sells the Kindle is | Jeff |  | The things that people read in the evening on the Kindle are the | books | e-books, ebooks
+Facebook | company | Instagram | The first name of the founder of the company that bought Instagram is | Mark |  | The things that most users share with friends on Instagram are the | photos | pictures, images
+Facebook | company | WhatsApp | The first name of the founder of the company that bought WhatsApp is | Mark |  | The color of the round sign of the messenger WhatsApp is | green | 
+Disney | company | Pixar | The first name of the famous founder of the company that in 2006 bought Pixar is | Walt |  | The cowboy with a string in his back in the first film by Pixar is | Woody | 
+Sony | company | PlayStation | The country that is the home of the company that sells the PlayStation is | Japan |  | The thing in the hands of children who play on the PlayStation is the | controller | 
+Nintendo | company | Donkey Kong | The country that is the home of the company that made the game Donkey Kong is | Japan |  | The big round things that are thrown by the ape in the game Donkey Kong are the | barrels | barrel
+Toyota | company | Prius | The country that is the home of the company that builds the Prius is | Japan |  | The word for cars with two kinds of motor like the Prius is | hybrid | hybrids
+Volkswagen | company | Beetle | The country that is the home of the company that built the car called Beetle is | Germany |  | The name of the white film car with a number that is a Beetle is | Herbie | 
+Mercedes | company | Karl Benz | The number of points on the star of the car company that goes back to Karl Benz is | three | 3 | The number of wheels under the first car that was built by Karl Benz is | three | 3
+Ford | company | Mustang | The US city that is the home of the company that builds the fast car Mustang is | Detroit | Dearborn | The animal that runs on the sign of the fast car Mustang is the | horse | 
+Starbucks | company | Frappuccino | The US city that was the first home of the company that sells the Frappuccino is | Seattle |  | The cold stuff that is mixed with coffee in a Frappuccino is | ice | 
+Nike | company | Air Jordan | The word for the curved sign of the company that sells the shoes Air Jordan is | swoosh | the swoosh | The sport of the star who gave his name to the shoes Air Jordan is | basketball | 
+Adidas | company | Adi Dassler | The number of stripes on the shoes of the company that was founded by Adi Dassler is | three | 3 | The name of the brother who became the enemy of Adi Dassler is | Rudolf | Rudi
+== sports
+football | sport | Pele | The number of players of one team in the sport of the champion Pele is | eleven | 11 | The South American country that was the home of the champion Pele is | Brazil | 
+basketball | sport | Kobe Bryant | The number of players of one team on the floor in the sport of Kobe Bryant is | five | 5 | The flying machine that crashed in 2020 with Kobe Bryant is the | helicopter | 
+tennis | sport | Serena Williams | The word for zero points in the sport of the champion Serena Williams is | love |  | The older sister of the champion Serena Williams is | Venus | 
+golf | sport | Tiger Woods | The number of holes on a full course for the sport of the champion Tiger Woods is | 18 | eighteen | The US state that was the birthplace of the champion Tiger Woods is | California | 
+boxing | sport | Mike Tyson | The square place with ropes for the sport of the champion Mike Tyson is the | ring | boxing ring | The part of a rival that was bitten in 1997 by the champion Mike Tyson is the | ear | 
+baseball | sport | Babe Ruth | The number of strikes after which a player is out in the sport of Babe Ruth is | three | 3 | The first US city that was happy to cheer for the young Babe Ruth is | Boston | 
+cricket | sport | Sachin Tendulkar | The number of players of one team in the sport of the champion Sachin Tendulkar is | eleven | 11 | The Asian country that is the home of the champion Sachin Tendulkar is | India | 
+chess | game | Garry Kasparov | The piece that must never be lost in the game of the champion Garry Kasparov is the | king | King | The country with a red flag that was the first home of the champion Garry Kasparov is the | Soviet Union | USSR
+chess | game | Magnus Carlsen | The number of squares on the board for the game of the champion Magnus Carlsen is | 64 | sixty-four | The cold country that is the home of the champion Magnus Carlsen is | Norway | 
+hockey | sport | Stanley Cup | The black thing that is hit with sticks in the sport whose winners get the Stanley Cup is the | puck |  | The shiny metal that people see on the outside of the Stanley Cup is | silver | 
+skiing | sport | Lindsey Vonn | The white stuff on the mountain that is needed for the sport of Lindsey Vonn is | snow |  | The famous golf player who was once the boyfriend of Lindsey Vonn is | Tiger Woods | 
+swimming | sport | Mark Spitz | The place with water and lanes for the sport of the champion Mark Spitz is the | pool |  | The number of gold medals that were won in 1972 by the champion Mark Spitz is | seven | 7
+surfing | sport | Kelly Slater | The thing from the sea that is needed for the sport of the champion Kelly Slater is the | wave | waves | The US state that was the birthplace of the champion Kelly Slater is | Florida | 
+rugby | sport | Jonah Lomu | The number of players of one team in the sport of the giant Jonah Lomu is | fifteen | 15 | The country with many sheep that was the home of the giant Jonah Lomu is | New Zealand | 
+== music-dance
+piano | instrument | Elton John | The number of keys on the instrument that is played by the star Elton John is | 88 | eighty-eight | The dead princess for whom in 1997 sang the star Elton John is | Diana | Princess Diana
+guitar | instrument | Eric Clapton | The number of strings on the instrument that is played by the star Eric Clapton is | six | 6 | The European country that was the birthplace of the star Eric Clapton is | England | the United Kingdom, UK
+violin | instrument | Itzhak Perlman | The number of strings on the instrument that is played by Itzhak Perlman is | four | 4 | The country in the Middle East that was the birthplace of Itzhak Perlman is | Israel | 
+trumpet | instrument | Miles Davis | The yellow metal of the instrument that was played by the star Miles Davis is | brass |  | The kind of music that made a legend of the star Miles Davis is | jazz | 
+drums | instrument | Ringo Starr | The wooden things in the hands of people who play the instrument of Ringo Starr are the | sticks |  | The English city that was the birthplace of Ringo Starr is | Liverpool | 
+cello | instrument | Yo-Yo Ma | The number of strings on the instrument that is played by the star Yo-Yo Ma is | four | 4 | The European city that was the birthplace of the star Yo-Yo Ma is | Paris | 
+== films-games
+Batman | hero | Alfred | The dark city that is protected by the hero whose butler is Alfred is | Gotham | Gotham City | The European country from which comes the butler Alfred is | England | Britain, the United Kingdom, UK
+Superman | hero | Lois Lane | The planet that was the first home of the hero who loves Lois Lane is | Krypton |  | The job at a newspaper of the young woman Lois Lane is | reporter | journalist
+Hulk | hero | Bruce Banner | The color of the angry giant inside the scientist Bruce Banner is | green |  | The dangerous radiation that changed the body of the scientist Bruce Banner is | gamma | gamma rays, gamma radiation
+Bond | hero | Moneypenny | The number with two zeros of the spy who jokes with Moneypenny is | 007 | 7 | The job at a desk in London of the young Moneypenny is | secretary | assistant
+Vader | villain | Luke Skywalker | The color of the helmet of the bad father of Luke Skywalker is | black |  | The small green teacher of Luke Skywalker is | Yoda | 
+Sherlock | hero | Dr. Watson | The famous address in London of the detective who is the friend of Dr. Watson is | Baker Street | 221B Baker Street, 221B | The country in Asia where in a war was wounded Dr. Watson is | Afghanistan | 
+Titanic | ship | Jack and Rose | The cold thing in the sea that sank the ship of Jack and Rose is the | iceberg |  | The actor who plays the poor boy in the film about Jack and Rose is | Leonardo DiCaprio | DiCaprio
+== earth-sky
+Mars | planet | Curiosity rover | The color of the planet that is studied by the Curiosity rover is | red |  | The number of wheels under the Curiosity rover is | six | 6
+Saturn | planet | Titan | The flat bright things around the planet with the big moon Titan are the | rings | ring | The gas that fills most of the air on the big moon Titan is | nitrogen | 
+Jupiter | planet | Europa | The color of the great spot on the planet with the icy moon Europa is | red |  | The liquid that may lie deep under the ice of the icy moon Europa is | water | 
+sun | star | solar eclipse | The number of planets around the star that disappears in a solar eclipse is | eight | 8 | The thing in the sky that throws its shadow on us in a solar eclipse is the | moon | 
+volcano | mountain | Vesuvius | The hot liquid rock that can come out of the kind of mountain like Vesuvius is | lava | magma | The Roman city that was buried in the year 79 by Vesuvius is | Pompeii | 
+== time
+Christmas | holiday | Rudolph | The month of the holiday that is the great night of the reindeer Rudolph is | December |  | The color of the bright nose of the reindeer Rudolph is | red | 
+Halloween | holiday | trick or treat | The month of the holiday when children in costumes say trick or treat is | October |  | The sweet things that children want when they say trick or treat are the | candies | candy, sweets
+Easter | holiday | painted eggs | The season of the holiday when children look for painted eggs is | spring |  | The animal with long ears that hides the painted eggs is the | rabbit | bunny, hare
+Thanksgiving | holiday | the Pilgrims | The month of the holiday that Americans trace back to the Pilgrims is | November |  | The ship that in 1620 brought to America the Pilgrims is the | Mayflower | 
+winter | season | Jack Frost | The number of months in the cold season that belongs to Jack Frost is | three | 3 | The part of the face that is bitten in a song by Jack Frost is the | nose | 
+== devices-vehicles
+telephone | device | Alexander Graham Bell | The first word that most people say into the device invented by Alexander Graham Bell is | hello | Hello | The people who could not hear and were helped by Alexander Graham Bell are the | deaf | deaf people
+radio | device | Marconi | The thing that people turn up on the device that made famous the inventor Marconi is the | volume |  | The European country that was the birthplace of the inventor Marconi is | Italy | 
+airplane | machine | Wright brothers | The person who flies the machine that was invented by the Wright brothers is the | pilot |  | The things with two wheels that were sold in the shop of the Wright brothers are the | bicycles | bicycle, bikes
+bomb | weapon | Oppenheimer | The food plant that looks like the cloud above the weapon built by Oppenheimer is the | mushroom |  | The US state where in the desert worked the scientist Oppenheimer is | New Mexico | 
+clock | device | cuckoo | The number of hours on the face of the wooden device with a cuckoo is | twelve | 12 | The class of animals with feathers and a beak that includes the cuckoo is the | birds | bird
+train | vehicle | Hogwarts Express | The long metal things on the ground under the kind of vehicle like the Hogwarts Express are the | rails | tracks, track | The color of the old steam engine at the front of the Hogwarts Express is | red | 

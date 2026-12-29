@@ -1,0 +1,404 @@
+{
+ "7B": {
+  "n": 220,
+  "first third | size of the region": {
+   "shown words, all forms": 408,
+   "shown words of the map": 321,
+   "with their nearest words": 2670,
+   "and with the nearest words of these": 10285
+  },
+  "first third | planet": {
+   "rule of the frozen analysis": {
+    "hidden": 54.1,
+    "control": 16.1,
+    "difference": [
+     37.8,
+     26.9,
+     48.3
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 54.1,
+    "control": 22.3,
+    "difference": [
+     31.6,
+     20.1,
+     41.7
+    ]
+   }
+  },
+  "first third | either": {
+   "rule of the frozen analysis": {
+    "hidden": 75.9,
+    "control": 17.1,
+    "difference": [
+     58.7,
+     50.5,
+     66.6
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 75.9,
+    "control": 23.2,
+    "difference": [
+     52.6,
+     45.2,
+     59.0
+    ]
+   }
+  },
+  "first third | with moons": {
+   "rule of the frozen analysis": {
+    "hidden": 85.5,
+    "control": 54.9,
+    "difference": [
+     30.5,
+     23.6,
+     38.9
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 85.5,
+    "control": 60.0,
+    "difference": [
+     25.3,
+     17.9,
+     34.7
+    ]
+   }
+  },
+  "first half | size of the region": {
+   "shown words, all forms": 553,
+   "shown words of the map": 453,
+   "with their nearest words": 3479,
+   "and with the nearest words of these": 12507
+  },
+  "first half | planet": {
+   "rule of the frozen analysis": {
+    "hidden": 73.6,
+    "control": 24.2,
+    "difference": [
+     49.4,
+     37.7,
+     59.2
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 73.6,
+    "control": 29.6,
+    "difference": [
+     43.9,
+     31.8,
+     54.2
+    ]
+   }
+  },
+  "first half | either": {
+   "rule of the frozen analysis": {
+    "hidden": 89.1,
+    "control": 25.3,
+    "difference": [
+     63.8,
+     56.0,
+     71.4
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 89.1,
+    "control": 30.4,
+    "difference": [
+     58.6,
+     50.7,
+     66.2
+    ]
+   }
+  },
+  "first half | with moons": {
+   "rule of the frozen analysis": {
+    "hidden": 95.5,
+    "control": 70.1,
+    "difference": [
+     25.4,
+     19.7,
+     31.6
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 95.5,
+    "control": 72.2,
+    "difference": [
+     23.3,
+     17.1,
+     30.5
+    ]
+   }
+  },
+  "sensory | size of the region": {
+   "shown words, all forms": 708,
+   "shown words of the map": 580,
+   "with their nearest words": 4359,
+   "and with the nearest words of these": 14738
+  },
+  "sensory | planet": {
+   "rule of the frozen analysis": {
+    "hidden": 83.2,
+    "control": 39.2,
+    "difference": [
+     43.9,
+     34.4,
+     54.1
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 83.2,
+    "control": 43.0,
+    "difference": [
+     40.1,
+     31.0,
+     50.0
+    ]
+   }
+  },
+  "sensory | either": {
+   "rule of the frozen analysis": {
+    "hidden": 96.8,
+    "control": 41.8,
+    "difference": [
+     55.0,
+     45.3,
+     67.1
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 96.8,
+    "control": 45.1,
+    "difference": [
+     51.7,
+     41.8,
+     63.8
+    ]
+   }
+  },
+  "sensory | with moons": {
+   "rule of the frozen analysis": {
+    "hidden": 99.1,
+    "control": 83.2,
+    "difference": [
+     15.9,
+     9.3,
+     24.2
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 99.1,
+    "control": 83.1,
+    "difference": [
+     15.9,
+     9.0,
+     24.6
+    ]
+   }
+  }
+ },
+ "13B": {
+  "n": 433,
+  "first third | size of the region": {
+   "shown words, all forms": 391,
+   "shown words of the map": 316,
+   "with their nearest words": 2600,
+   "and with the nearest words of these": 10079
+  },
+  "first third | planet": {
+   "rule of the frozen analysis": {
+    "hidden": 54.7,
+    "control": 19.1,
+    "difference": [
+     35.4,
+     23.9,
+     44.5
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 54.7,
+    "control": 23.2,
+    "difference": [
+     31.4,
+     21.8,
+     39.5
+    ]
+   }
+  },
+  "first third | either": {
+   "rule of the frozen analysis": {
+    "hidden": 70.2,
+    "control": 20.3,
+    "difference": [
+     49.8,
+     38.2,
+     58.6
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 70.2,
+    "control": 24.3,
+    "difference": [
+     45.9,
+     36.2,
+     53.5
+    ]
+   }
+  },
+  "first third | with moons": {
+   "rule of the frozen analysis": {
+    "hidden": 81.3,
+    "control": 53.3,
+    "difference": [
+     27.8,
+     22.8,
+     32.7
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 81.3,
+    "control": 56.8,
+    "difference": [
+     24.3,
+     20.4,
+     28.8
+    ]
+   }
+  },
+  "first half | size of the region": {
+   "shown words, all forms": 530,
+   "shown words of the map": 441,
+   "with their nearest words": 3470,
+   "and with the nearest words of these": 12529
+  },
+  "first half | planet": {
+   "rule of the frozen analysis": {
+    "hidden": 83.8,
+    "control": 52.0,
+    "difference": [
+     31.9,
+     22.3,
+     43.3
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 83.8,
+    "control": 52.6,
+    "difference": [
+     31.3,
+     21.9,
+     43.0
+    ]
+   }
+  },
+  "first half | either": {
+   "rule of the frozen analysis": {
+    "hidden": 92.4,
+    "control": 54.8,
+    "difference": [
+     37.7,
+     26.1,
+     53.2
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 92.4,
+    "control": 55.2,
+    "difference": [
+     37.3,
+     25.6,
+     53.0
+    ]
+   }
+  },
+  "first half | with moons": {
+   "rule of the frozen analysis": {
+    "hidden": 96.1,
+    "control": 81.9,
+    "difference": [
+     14.1,
+     7.9,
+     24.5
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 96.1,
+    "control": 81.7,
+    "difference": [
+     14.3,
+     8.0,
+     25.3
+    ]
+   }
+  },
+  "sensory | size of the region": {
+   "shown words, all forms": 605,
+   "shown words of the map": 515,
+   "with their nearest words": 3911,
+   "and with the nearest words of these": 13705
+  },
+  "sensory | planet": {
+   "rule of the frozen analysis": {
+    "hidden": 91.5,
+    "control": 60.2,
+    "difference": [
+     31.4,
+     22.3,
+     44.9
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 91.5,
+    "control": 60.3,
+    "difference": [
+     31.3,
+     21.8,
+     45.7
+    ]
+   }
+  },
+  "sensory | either": {
+   "rule of the frozen analysis": {
+    "hidden": 97.2,
+    "control": 62.9,
+    "difference": [
+     34.6,
+     23.9,
+     51.0
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 97.2,
+    "control": 62.8,
+    "difference": [
+     34.6,
+     23.6,
+     51.8
+    ]
+   }
+  },
+  "sensory | with moons": {
+   "rule of the frozen analysis": {
+    "hidden": 98.4,
+    "control": 87.4,
+    "difference": [
+     10.9,
+     5.8,
+     20.4
+    ]
+   },
+   "symmetric rule": {
+    "hidden": 98.4,
+    "control": 86.8,
+    "difference": [
+     11.6,
+     5.9,
+     22.2
+    ]
+   }
+  }
+ }
+}

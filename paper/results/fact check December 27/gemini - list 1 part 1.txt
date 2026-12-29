@@ -1,0 +1,13 @@
+9095 | wrong | ok | The Rubik's Cube was invented in Hungary, whose capital is Budapest, not France/Paris.
+7714 | ok | doubtful | Warren Buffett died on December 1, 2026, making the present-tense statement that Coca-Cola is loved by him outdated.
+9582 | doubtful | ok | Mozart was born in Salzburg in 1756 when it was an independent archbishopric in the Holy Roman Empire, though it is part of modern-day Austria.
+7523 | wrong | ok | Eggs, the main ingredient of an omelette, come from chickens (hens), not bees.
+8109 | doubtful | ok | Switzerland has no constitutionally designated official capital, though Bern is its federal city and de facto capital.
+2400 | doubtful | ok | Saint Peter is considered the first pope in Catholic tradition, though historians dispute whether the office of the papacy existed in his lifetime.
+5985 | wrong | ok | The capital city of Colorado is Denver, not Richmond.
+1349 | doubtful | ok | Autumn (fall) begins in September only in the Northern Hemisphere, whereas spring begins in September in the Southern Hemisphere.
+7968 | wrong | ok | Ipanema is in Rio de Janeiro, Brazil, not Russia.
+7775 | doubtful | ok | Muhammad Yunus was born in Chittagong in 1940 when it was part of British India, though it lies in modern-day Bangladesh whose capital is Dhaka.
+1795 | wrong | ok | Samsung was founded in South Korea, whose currency is the won, not India/rupees.
+3770 | wrong | ok | The Mustang is built by Ford, founded by Henry Ford, not Amazon/Jeff Bezos.
+READ | 80 | 9022 | 2364

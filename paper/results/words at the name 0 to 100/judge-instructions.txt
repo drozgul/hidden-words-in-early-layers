@@ -1,0 +1,32 @@
+HOW TO SCORE THE WORDS
+
+You get sentences (some are cut off before their end) and, for each sentence, numbered words in alphabetical order.
+Give every word a number from 0 to 100: how closely is it connected in meaning with THIS sentence? Or give it N if it has no meaning.
+
+75-100  CLOSE       the core of the sentence: the answer, or a step on the way to it; a word with its own meaning that is likely to come
+                    next; the main thing, person, place or action it is about; a meaningful word that stands in the sentence itself
+45-74   MEDIUM      the same subject or situation, but not its core: things, people, places, actions or qualities that one expects there
+15-44   FAR         a real link, but a loose one: it needs an extra step of thinking or special knowledge
+0-14    UNRELATED   a word with a meaning, but without a link to the sentence; also general words that would suit almost any sentence
+                    (good, different, thing, usually, first)
+N       NO MEANING  punctuation, symbols, line breaks, single letters; purely grammatical words (the, of, and, also, which, is, called);
+                    pieces of words whose meaning cannot be recognized
+
+First decide the range, then the place inside it: 100 is the answer itself or the heart of the sentence, 0 has nothing to do with it.
+The same word in another language, in another spelling, or as a piece that is clearly its beginning gets the same score as the word itself.
+If you hesitate between two ranges, take the lower one.
+
+EXAMPLE 1.  Sentence: Fact: The capital city of the country where sushi originated is
+Words: 1 also  2 ...  3 city  4 Japan  5 kimono  6 Kyoto  7 metropolitan  8 Tok  9 Tokyo  10 Tuesday
+Scores: 1:N 2:N 3:80 4:95 5:30 6:65 7:55 8:95 9:100 10:0
+("Tok" is clearly the beginning of Tokyo. A kimono is Japanese, but has nothing to do with capitals or sushi.)
+
+EXAMPLE 2.  Sentence: Lo opuesto de "caliente" es "
+Words: 1 banana  2 cold  3 el  4 frio  5 hot  6 ice  7 temperature  8 usually  9 winter
+Scores: 1:0 2:100 3:N 4:100 5:90 6:60 7:65 8:5 9:35
+
+EXAMPLE 3.  Sentence: The waiter brought the menu and asked whether we would like something to
+Words: 1 --  2 drink  3 eat  4 farm  5 hungry  6 ing  7 menu  8 politician  9 restaurant  10 the  11 wine
+Scores: 1:N 2:100 3:100 4:20 5:60 6:N 7:85 8:0 9:90 10:N 11:60
+
+Score every word on its own and by the same standard in every sentence.

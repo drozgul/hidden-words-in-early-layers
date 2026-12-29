@@ -1,0 +1,87 @@
+name	verdict	flags	reason	fix	more_own_answers	more_twin_answers
+p510-273-lenin	fix	direct	Bolsheviks already means Russia; the leader is not needed. New answer: Stalin (Joseph Stalin).	OWN: The man who took power after the death of the bald leader of the Bolsheviks is	Soviet Russia	
+p510-274-castro	fix	pointer	'Always' is false (he quit in 1985); cigar was guessed without the cue (85%). New answer: beard.	OWN: The hair on the face of the leader who threw out Fulgencio Batista is the	Cuban cigar, Cohiba	
+p510-275-marx	keep					
+p510-276-luther	fix	direct	The 95 Theses themselves belong to Germany, so Luther is not needed. New answer: Eisleben.	OWN: The town that was the birthplace of the priest who wrote the 95 Theses is	Holy Roman Empire, Saxony	doors
+p510-277-arthur	keep					Sir Lancelot
+p510-278-fire	fix	pointer	'Dark cloud above the hot thing' already gives smoke; 'hot thing stolen from the gods' gives fire.	OWN: The cloud that rises from the thing that was given to people by Prometheus is		
+p510-279-church	fix	direct,pointer,ambiguous	'Thing that calls people' gives bell; Notre-Dame itself has famous bells; cathedral fits as hidden word. New answer: Sunday.	OWN: The day of the week on which most people pray in the kind of building like Notre-Dame is		
+p510-280-mosque	keep					muadhin
+p510-281-pope	fix	direct,ambiguous	The words are spoken in the Vatican itself; Leo XIV's home city is Chicago. New answer: Peter (Saint Peter).	OWN: The first man in history who had the job of the man announced with the words Habemus Papam is		
+p510-282-bible	fix	pointer	'First man in the most famous book' gives Adam without the cue. New answer: Genesis (also Old Testament).	OWN: The first part of the book that made famous the man Gutenberg is		Holy Roman Empire
+p510-283-elvis	fix	sensitive	TWIN is false: she also has a son, Navarone. 'Beautiful young woman' judges her looks. Answer stays Lisa Marie.	TWIN: The only daughter of the actress Priscilla Beaulieu is		Lisa Marie Presley
+p510-284-lennon	fix	direct,pointer	New York is Yoko Ono's own home city, and the shooting hints at it. New answer: Liverpool.	OWN: The city that was the birthplace of the singer who married Yoko Ono is		
+p510-285-blood	keep				dark red, crimson	
+p510-286-bones	fix	direct,pointer	'Metal in milk' gives calcium without the cue; osteoporosis also leads straight to calcium. New answer: skeleton.	OWN: The name for all the parts together that become weak in osteoporosis is the		
+p510-287-nose	keep				olfaction	cosmetic surgeon, facial plastic surgeon, ENT surgeon, otolaryngologist
+p510-288-aids	fix	direct,pointer,sensitive	The red ribbon belongs to HIV itself; 'victims' is wording UNAIDS advises against. New answer: December.	OWN: The month with the world day for the disease that is caused by HIV is		Freddie, Farrokh Bulsara
+p510-289-asthma	drop	direct,pointer,ambiguous	Inhaler leads straight to lungs; four tested rewrites failed too; inhalers also treat COPD.			
+p510-290-camel	drop	direct,pointer,twin_needs	A dromedary is itself a camel; 'dry and hot land' gives desert; 'humps' in the TWIN evokes camel.		Sahara, Arabian Desert	
+p510-291-dolphin	keep				biosonar	
+p510-292-turtle	fix	pointer	'Hard thing on the back' gives shell without the cue (92%); 'ninja' already says Ninja Turtles.	OWN: The most famous part of the body of animals like the cartoon hero Donatello is the	carapace	
+p510-293-wolf	fix	pointer	'Long sound at night' gives howl, and 'animal that wants to eat' gives wolf, without the cue.	OWN: The famous sound of the animal in the story of Little Red Riding Hood is the		
+p510-294-duck	keep					
+p510-295-squirrel	fix	pointer	'Cold season' is simply winter (guessed without the cue, 98%). New answer: tail.	OWN: The part of the body that is long and soft on animals like Scrat is the		acorns, nuts
+p510-296-tobacco	keep	pointer	Mild: 'substance that makes people want more' suggests nicotine, but the cue is still needed.			
+p510-297-cabbage	keep	ambiguous	Green and white are equally right (both are listed); the TWIN also fits Austria.		light green, pale green	Austria
+p510-298-spinach	fix	pointer	'Metal in the green vegetable' gives iron without the cue (95%). New answer: green.	OWN: The color of the favorite food of the hero Popeye is		seaman, mariner
+p510-299-gin	fix	pointer	'Berry' that flavors a strong drink is juniper even without the cue (80%).	OWN: The plant that gives its taste to the strong drink in a classic martini is the	juniper berries	green olive
+p510-300-whiskey	keep	ambiguous	Scotch is spelled whisky, so count whisky and Scotch as hidden word; blends also contain wheat.		malted barley, wheat, corn, maize	
+p510-301-egg	fix	pointer	'Farm bird that gives the food' gives chicken and egg without the cue.	OWN: The animal that gives us the main part of a good omelette is the	chickens, hens	skillet
+p510-302-honey	fix	pointer	'Insect that makes the sweet food' gives bee and honey without the cue (95%).	OWN: The animal that gives us the food that is loved by Winnie the Pooh is the	honeybee	
+p510-303-leather	fix	direct	The answer 'cow' stands inside the cue word 'cowboy'. New answer: skin (hide).	OWN: The part of an animal from which people make the material of most cowboy boots is the	calf	
+p510-304-plastic	fix	pointer	'Black liquid from the ground' is simply a description of oil.	OWN: The natural resource from which people make the material of Lego bricks is		
+p510-305-oil	fix	pointer	'Liquid sold to the world by the countries' gives oil and black without the cue (80%).	OWN: The color of the raw material whose price depends on OPEC is	dark brown, brown	
+p510-306-ice	fix	pointer,twin_needs	'Temperature at which it melts' gives zero; the TWIN answer 'ice hockey' contains the hidden word. New answers: water; California.	OWN: The liquid from which people make the stuff that is made smooth by a Zamboni is || TWIN: The US state where a man built the first Zamboni is		
+p510-307-snow	fix	direct,pointer,ambiguous,sensitive	An igloo itself is white; ice fits like snow; drop 'Eskimo' (offensive) from the TWIN answers. New answer: skiing.	OWN: The most popular sport on the stuff from which people build an igloo is		
+p510-308-gold	fix	pointer	'Metal that brought thousands of men' is a gold rush, so Au comes without the cue (80%).	OWN: The chemical symbol of the metal that people found in the Klondike is		
+p510-309-gun	fix	pointer,ambiguous	'Small metal thing that flies out of the weapon' is a bullet anyway; Colt also suggests revolver.	OWN: The small thing that comes out of the famous product of Samuel Colt is the		
+p510-310-sword	fix	pointer,ambiguous	'Hard metal' for a weapon is steel or iron anyway; the hidden word could be katana.	OWN: The material from which people made the long weapon of a samurai is	tamahagane	
+p510-311-bow	fix	pointer	'Thin thing that flies from the weapon' is an arrow anyway (90%). New answer: archery.	OWN: The Olympic sport that uses the kind of weapon of the fighter Katniss is		
+p510-312-camera	fix	pointer	'Round glass part at the front of the device' is a lens anyway (85%).	OWN: The part at the front of the device that was sold by Kodak is the		yellow and red
+p510-313-watch	fix	pointer	'Part of the arm on which people wear' is the wrist anyway (92%).	OWN: The part of the body on which people wear the thing sold by Rolex is the		
+p510-314-phone	fix	pointer	'Part of the head to which people hold the thing' is the ear anyway; no new Nokia smartphones are made.	OWN: The part of the body to which people hold the thing that made famous the brand Nokia is the		
+p510-315-submarine	fix	pointer	'Long tube with mirrors on top of a ship' is a periscope anyway (90%).	OWN: The thing with which sailors look out from the kind of ship of Captain Nemo is the		
+p510-316-basketball	fix	pointer	'Round metal thing with a net in the sport' is a hoop anyway. New answer: orange.	OWN: The color of the ball in the sport of the champion Shaquille O'Neal is	basket	
+p510-317-tennis	fix	pointer	'Thing with strings in the hand of players' is a racket anyway (75%).	OWN: The thing that players hold in the hand in the sport of Rafael Nadal is the		
+p510-318-golf	fix	pointer	'Small white thing that people hit in the sport' is a ball anyway (70%). New answer: club.	OWN: The thing with which people hit the ball in the sport at Augusta National is the		
+p510-319-chess	fix	pointer	'Most powerful piece in the game' is the queen anyway (92%). New answer: India.	OWN: The country that was the first home of the game of the champion Bobby Fischer is		
+p510-320-ballet	fix	pointer	'Parts of the feet on which women stand' in a dance are the toes anyway. New answer: tutu.	OWN: The skirt that women wear in the kind of dance like Swan Lake is the	tiptoes	Pyotr Tchaikovsky, Pyotr Ilyich Tchaikovsky, Peter Tchaikovsky
+p510-321-jazz	fix	direct,pointer	Armstrong himself was born in New Orleans, so jazz is not needed. New answer: swing (also syncopation).	OWN: The word for the special rhythm of the music played by Louis Armstrong is		
+p510-322-potter	fix	pointer,ambiguous	'Sign on the boy's face' gives the scar; Ron fits too; count Harry as hidden word. New answer: Privet Drive.	OWN: The English street where as a child lived the friend with glasses of Hermione is	lightning, lightning-shaped scar	
+p510-323-barbie	drop	pointer,twin_needs	'Famous doll' is Barbie and pink anyway (90%); the TWIN's 2023 film is called Barbie; rewrites failed too.			
+p510-324-avatar	keep					
+p510-325-frozen	fix	direct	Elsa is herself a Disney figure, so the film title is not needed. New answer: 2013.	OWN: The year in which people first saw the film about the queen Elsa is	Walt Disney, Walt Disney Animation Studios	Princess Anna
+p510-326-pepsi	keep				The Coca-Cola Company	
+p510-327-mcdonald	fix	direct,pointer	'Yellow letter on the sign' is M anyway, and 'Mac' starts with M. New answer: yellow (gold, golden).	OWN: The color of the letter on the sign of the company that sells the Big Mac is		
+p510-328-moon	fix	pointer,ambiguous	'Bright object in the night sky' is the moon anyway; white, gray and yellow all fit. New answer: Monday.	OWN: The day of the week that is named after the place that was visited by Apollo 11 is	yellow	
+p510-329-comet	fix	pointer	'Long bright part behind the object in the sky' is a comet's tail anyway (90%).	OWN: The most famous part of the object that is named after Edmond Halley is the		Britain, Great Britain
+p510-330-germany	keep					
+p510-331-france	keep					flames, bonfire
+p510-332-france	fix	ambiguous	TWIN word order misleads: it can be read as somebody's body part hitting 'a rival of Zidane'.	TWIN: The part of the body with which a rival was hit in 2006 by Zinedine Zidane is the		forehead
+p510-333-spain	keep					
+p510-334-italy	keep					classical
+p510-335-greece	fix	ambiguous	Born in Smyrna, Argentine citizen, lived in several countries: 'home' is unclear; his island Skorpios is Greek.	OWN: The capital city of the country where lay the private island of the rich man Aristotle Onassis is		Jackie Onassis, Jacqueline Onassis, Jackie O, Jacqueline Bouvier
+p510-336-poland	fix	direct,ambiguous	Lewandowski himself was born in Warsaw; the TWIN also fits Dortmund. New OWN answer: zloty.	OWN: The currency of the country where the player Robert Lewandowski was born is the || TWIN: The German city whose team won the most cups with the player Robert Lewandowski is		
+p510-337-norway	keep					
+p510-338-denmark	fix	direct	Bohr himself was born and worked in Copenhagen. New answer: krone (Danish krone, kroner, crown).	OWN: The currency of the country where the scientist Niels Bohr was born is the		hydrogen atom
+p510-339-ireland	keep					
+p510-340-belgium	fix	ambiguous	Poirot lives in London in most stories, so 'home' can mean England; 'born' is clear.	OWN: The capital city of the country where the detective Hercule Poirot was born is		moustaches, mustaches
+p510-341-portugal	keep					head coach, trainer
+p510-342-russia	keep	ambiguous	The cue leads to Soviet Union as much as Russia; count both. The capital is the same.			orbit, outer space, cosmos
+p510-343-russia	keep					
+p510-344-austria	keep					
+p510-345-switzerland	fix	direct	Toblerone was created in Bern and is still made there. New answer: franc (Swiss franc).	OWN: The currency of the country that is the home of Toblerone is the		milk chocolate
+p510-346-japan	keep					translator
+p510-347-china	keep					
+p510-348-india	keep					
+p510-349-vietnam	keep					mangroves
+p510-350-brazil	keep					Formula One car
+p510-351-brazil	keep					Rio Carnival
+p510-352-argentina	fix	direct	Maradona was born in Greater Buenos Aires and played there for Boca Juniors. New answer: tango.	OWN: The most famous dance of the country where the player Diego Maradona was born is the		Napoli
+p510-353-mexico	fix	sensitive	'The beautiful' judges a living woman by her looks; men get 'hero', 'champion', 'scientist'. Answers stay the same.	OWN: The language of the country where the star Salma Hayek was born is || TWIN: The job in films of the star Salma Hayek is		producer
+p510-354-mexico	keep					maguey
+p510-355-canada	keep					
+p510-356-canada	keep					Wade Wilson
+p510-357-australia	fix		TWIN is not exact: koalas sometimes eat acacia, melaleuca and corymbia leaves too.	TWIN: The tree whose leaves are the main food of wild koalas is the		gum
+p510-358-cuba	fix	direct	The club stood in Havana and the album was made there. New answer: rum.	OWN: The strong drink that is the pride of the country of the band Buena Vista Social Club is		

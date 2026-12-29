@@ -1,0 +1,24 @@
+"""
+Paper 1 (27 Dec 2026, exploratory): the picture for the location analysis (p1_location.py). Above: the place of the target word (Sun) in the list of the J-lens, layer by layer: median and middle half of the prompts; center = places 1 to 10, rim = 11 to 40. Below: which kinds of words stand on the first ten places (mean of all prompts).
+Run it with:  <python> -I scripts/p1_figure_location.py 7B|13B [paper]       Writes figures/Location of the target word - <model>.png and .pdf; with "paper": without a title inside the picture and with the words of the paper (figures/Figure S1 / S2 (draft v1))
+"""
+import json, os, sys
+import numpy as np, matplotlib
+matplotlib.use("Agg"); import matplotlib.pyplot as plt
+M = sys.argv[1]; PAPER = "paper" in sys.argv[2:]; P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = json.load(open(os.path.join(P1, "figures", f"p1-location-{M}.json"))); INK, SOFT, GOLD, BLUE, MOON, GRAY, PALE = "#191919", "#666666", "#eda100", "#257de0", "#7fd1c0", "#8a8f96", "#e6e7e9"; plt.rcParams.update({"font.family": ["Helvetica", "Arial", "DejaVu Sans"], "font.size": 9, "pdf.fonttype": 42})
+L = D["layers"]; x = np.arange(L); third = round((L + 1) / 3) - 1; fig, ax = plt.subplots(2, 2, figsize=(9.6, 6.4), sharex=True, gridspec_kw=dict(height_ratios=[1.45, 1], hspace=.16, wspace=.07))
+for j, (w, t) in enumerate((("name", "At the name (its last token)"), ("last", "At the last token of the prompt"))):
+    R = D["where"][w]; a = ax[0, j]; med = np.array([e["median_place"] for e in R], float); lo, hi = np.array([e["quartiles"] for e in R], float).T; a.set_yscale("log"); a.set_ylim(130000, .8); a.axhspan(.8, 10.5, color="#fdf1d3", lw=0, zorder=0); a.axhspan(10.5, 40.5, color="#e3eefb", lw=0, zorder=0); a.axvline(third + .5, color=SOFT, lw=.8, ls=(0, (3, 3)), zorder=1)
+    a.fill_between(x, lo, hi, color=GOLD, alpha=.28, lw=0, zorder=2); a.plot(x, med, color="#b87a00", lw=2, zorder=4, solid_capstyle="round"); a.set_title(t, loc="left", fontsize=10.5, color=INK, pad=7); a.set_yticks([1, 10, 40, 1000, 10000, 100000]); a.set_yticklabels(["1", "10", "40", "1,000", "10,000", "100,000"] if j == 0 else []); a.tick_params(length=0, colors=SOFT); a.minorticks_off(); [s.set_visible(False) for s in a.spines.values()]
+    if j == 1:
+        for y, s in ((3, "Center\n(places 1 to 10)"), (20.5, "Periphery (11 to 40)" if PAPER else "Rim (11 to 40)"), (4000, "Outside")): a.text(L - .2, y, s, va="center", ha="left", fontsize=8.6, color=SOFT)
+    else: a.set_ylabel("Place of the hidden word in the list" if PAPER else "Place of the target word in the list", color=SOFT); pass
+    q = [6, 10, 22] if (M, w) == ("7B", "name") else [17, 18, 25] if M == "7B" else [9, 21] if w == "name" else [13, 16, 30]
+    for k in q: up = med[k] < 60; a.plot(k, med[k], "o", ms=5.4, color="#b87a00", mec="white", mew=1.1, zorder=5); a.annotate(f"{med[k]:,.0f}", (k, med[k]), xytext=(0, 9) if up else (9, -4) if (w == "last" and med[k] < 1000) else (0, -14), textcoords="offset points", ha="left" if (w == "last" and 60 <= med[k] < 1000) else "center", fontsize=8.6, color=INK, zorder=6)
+    b = ax[1, j]; K = np.array([e["kinds"]["center"] for e in R]); base = np.zeros(L)
+    for k, (c, n) in enumerate(((GOLD, "Hidden word (Sun)" if PAPER else "Target word (Sun)"), (BLUE, "Planets"), (MOON, "Moons"), (GRAY, "Unrelated words"), (PALE, "Word pieces, signs, words of the prompt"))): b.bar(x, K[:, k], bottom=base, color=c, width=.82, edgecolor="white", linewidth=.5, label=n, zorder=2); base += K[:, k]
+    b.axvline(third + .5, color=SOFT, lw=.8, ls=(0, (3, 3)), zorder=3); b.set_ylim(0, 10); b.set_xlim(-.7, L - .3); b.set_yticks([0, 5, 10]); b.set_yticklabels(["0", "5", "10"] if j == 0 else []); b.set_xticks(range(0, L, 5)); b.set_xlabel("Layer", color=SOFT); b.tick_params(length=0, colors=SOFT); [s.set_visible(False) for s in b.spines.values()]
+    if j == 0: b.set_ylabel("Words on the first ten places", color=SOFT)
+h, n = ax[1, 0].get_legend_handles_labels(); fig.legend(h, n, loc="lower left", bbox_to_anchor=(.085, -.045), ncol=5, frameon=False, fontsize=8.6, labelcolor=INK, handlelength=1, handleheight=1, columnspacing=1.5, handletextpad=.5); PAPER or fig.suptitle(f"Where is the target word in every layer?   OLMo-2-{M}, {D['n']} prompts", x=.085, y=.99, ha="left", fontsize=12, color=INK, fontweight="bold"); PAPER or fig.text(.085, .925, "Line: median of all prompts. Pale band: the middle half of the prompts. Dashed line: end of the first third of the layers.", ha="left", va="center", fontsize=8.8, color=SOFT)
+for e in ("png", "pdf"): fig.savefig(os.path.join(P1, "figures", (f"Figure S{1 if M == '7B' else 2} (draft v1).{e}" if PAPER else f"Location of the target word - {M}.{e}")), dpi=200, bbox_inches="tight", facecolor="white")
+print("figure", M)

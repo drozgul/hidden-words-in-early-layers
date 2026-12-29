@@ -1,0 +1,131 @@
+{
+ "check_old_values_equal": true,
+ "sensory_layers": [
+  0,
+  24
+ ],
+ "result": {
+  "n": 433,
+  "hidden word": {
+   "table [not shown, shown] x [no planet, planet]": [
+    [
+     12.0,
+     24.0
+    ],
+    [
+     25.0,
+     372.0
+    ]
+   ],
+   "planet shown when the word itself is shown": [
+    93.7,
+    89.8,
+    96.4
+   ],
+   "planet shown when the word itself is not shown": [
+    66.7,
+    50.0,
+    80.8
+   ],
+   "difference": [
+    27.0,
+    12.1,
+    44.6
+   ],
+   "word itself shown when a planet is shown": [
+    93.9,
+    90.5,
+    96.8
+   ],
+   "word itself shown when no planet is shown": [
+    67.6,
+    51.4,
+    83.8
+   ],
+   "two layers in a row at the name, first half": [
+    82.2,
+    74.3,
+    88.7
+   ],
+   "first third": [
+    48.3,
+    36.1,
+    58.9
+   ]
+  },
+  "control words": {
+   "table [not shown, shown] x [no planet, planet]": [
+    [
+     161.1,
+     160.6
+    ],
+    [
+     12.3,
+     95.0
+    ]
+   ],
+   "planet shown when the word itself is shown": [
+    88.5,
+    84.1,
+    91.5
+   ],
+   "planet shown when the word itself is not shown": [
+    49.9,
+    36.9,
+    60.0
+   ],
+   "difference": [
+    38.6,
+    29.3,
+    49.4
+   ],
+   "word itself shown when a planet is shown": [
+    37.2,
+    30.9,
+    42.6
+   ],
+   "word itself shown when no planet is shown": [
+    7.1,
+    4.3,
+    10.6
+   ],
+   "two layers in a row at the name, first half": [
+    4.7,
+    2.5,
+    7.5
+   ],
+   "first third": [
+    1.5,
+    0.4,
+    2.8
+   ]
+  },
+  "hidden word minus control words": {
+   "planet shown when the word itself is shown": [
+    5.2,
+    1.8,
+    8.8
+   ],
+   "planet shown when the word itself is not shown": [
+    16.7,
+    -0.2,
+    34.2
+   ],
+   "difference": [
+    -11.6,
+    -30.0,
+    6.5
+   ],
+   "word itself shown when a planet is shown": [
+    56.8,
+    50.4,
+    63.7
+   ],
+   "word itself shown when no planet is shown": [
+    60.5,
+    44.1,
+    76.8
+   ]
+  }
+ }
+}
