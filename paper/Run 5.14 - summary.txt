@@ -57,6 +57,12 @@ WHAT WENT WRONG, AND WHAT WE CHANGED
 - Our rule for the dose was built on a wrong assumption (the second prompts do not change). We did not change the rule. We report its results first and fixed seven new tests for the 13B model (amendments 3 and 4).
 - The second program gave another value for test 25 of the 13B model (21.3 and not 20.2 points). Reason: it took curved quotation marks as letters and did not recognize "orange" in "Bridge Orange". The main program was right. The frozen program stays as it was; scripts/p1_run514_second_corrected.py starts it with the corrected rule, and all values are equal.
 
+AFTER THE REVIEW (Claude Fable 5.2, 29 December; 1,353 numbers compared, no difference)
+- The sentences were made more careful. We may say: a word that we WRITE into the cue can decide the answer. We may not say: the untouched model uses its own hidden word.
+- One of the failed tests (17b, first third of the layers) was at the standard strength. The paper says this now.
+- New values (figures/p1-run514-after-review.json): after the exchange at dose 1, the new word is shown at the last token in 50.8% / 34.3% of the prompts, at dose 2 in 87.1% / 75.4%. Without the directions of the answers, the effect at dose 1 falls by more than half. The later sensory layers have the larger share (34.7% / 26.9%, first third alone 13.7% / 7.5%). At dose 1, the control move gives the answer of its word in 11.8% / 5.7%, and the exchange in 38.2% / 35.0% of the same prompts.
+- New page: Change the hidden word.html (all pairs of both models; 389 values and 2,096 states tested).
+
 GUESSES BEFORE THE RUN (Claude; the investigator gave no guesses)
    Tests 14 to 19, 13B model: 14 passed 65%: right. 15 passed 60%: right. 16 passed 70%: right. 17a passed 60%: wrong. 17b passed 25%: not passed. 18a passed 45%: not passed. 18b passed 20%: not passed. 19a passed 55%: passed. 19b passed 75%: passed.
    Tests 20 to 26: passed 75%, 60%, 80%, 75%, 75%, 65% and 75%: all passed.
