@@ -141,18 +141,21 @@ def prompts_by_anthropic(data: dict):
     return title, head, rows, None
 
 
+SHORT = {"exchange": "Exchange", "without": "Without answers", "only": "Only answers", "control": "Control move", "random": "Random move",
+         "logit": "Logit lens", "place": "Before the cue"}
+
+
 def all_conditions(data: dict, model: str):
     """Supplement: every condition of the exchange for one model."""
     part, rows = data[model]["part 3"], []
     for _, block, name in BLOCKS:
-        rows.append([f"Exchange in {'the ' if block == 'first third' else ''}{name}"
-                     f"{' of the layers' if block == 'first third' else ''}"] + [""] * 12)
+        rows.append([f"{name[0].upper()}{name[1:]}"] + [""] * 12)
         for kind, text in KINDS:
             tables = [part[f"{block} | dose {d}"][kind] for d in DOSES]
-            rows.append([text] + [one(t["partner"][0]) for t in tables] + [one(t["lost"][0]) for t in tables]
+            rows.append([SHORT[kind]] + [one(t["partner"][0]) for t in tables] + [one(t["lost"][0]) for t in tables]
                         + [one(t["lost_second"][0]) if "lost_second" in t else "–" for t in tables])
         whole = part[f"{block} | whole state"]
-        rows.append(["Complete state of the partner’s cue", *[c for k in ("partner", "lost", "lost_second")
+        rows.append(["Complete state", *[c for k in ("partner", "lost", "lost_second")
                                                              for c in ("–", one(whole[k][0]), "–", "–")]])
     head = ["Condition"] + [f"{name} {strength(float(d))}" if d == DOSES[0] else strength(float(d))
                             for name in ("Partner", "Own lost", "Second lost") for d in DOSES]
@@ -161,7 +164,9 @@ def all_conditions(data: dict, model: str):
              f"percentage of the first prompts (n = {n[0]}) in which the model wrote the answer of the partner. Own lost: percentage of the same "
              "prompts in which it no longer wrote its own correct answer. "
              f"Second lost: percentage of the second prompts (n = {n[1]}) in which it no longer wrote a "
-             "correct answer. –: not measured.")
+             "correct answer. Without answers, only answers: exchange without, or only along, the directions of the answers. Logit lens: the "
+             "directions of this lens. Before the cue: the same move at the tokens before the cue. Complete state: the state of the cue was taken "
+             "from the prompt of the partner. –: not measured.")
     return title, head, rows, None
 
 
