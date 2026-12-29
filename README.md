@@ -52,7 +52,7 @@ The folder `docs` contains four pages. Download them and open them in a browser;
 - `table-s1.html`: all 677 facts, and in which layers the hidden word was shown
 - `before-and-after-the-cue.html`: read a prompt together with the model, token by token
 - `words-from-0-to-100.html`: related words at every token, scored by two language models
-- `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D
+- `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D (six prompts; the web version shows 322)
 
 ## Repeat all analyses (no GPU needed)
 
@@ -138,7 +138,7 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Figure S3 | `p1_figure_periphery.py` |
 | Figure S5 | `p1_figure_layer_groups.py` |
 | Figure S6 | `p1_figure_region.py` |
-| Interactive pages | `p1_table_s1_page.py`, `p1_name_page_sensory.py`, `p1_words_page.py`, `p1_sky_one_map.py` |
+| Interactive pages | `p1_table_s1_page.py`, `p1_name_page_sensory.py`, `p1_words_page.py`, `p1_sky_one_map.py`; all prompts: `p1_sky_choose_prompts.py`, `p1_sky_many.py`, `p1_sky_many_page.py`, test: `p1_sky_many_test.py` |
 | Web version and PDF | `paper/web-and-pdf/` |
 
 ## Words in the older files
