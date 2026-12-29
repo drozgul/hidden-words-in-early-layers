@@ -8,8 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Install the packages (CPU only)
@@ -23,6 +23,15 @@ jobs:
         run: python paper/core/tests/test_core.py
       - name: Main tables from the small data files
         run: python paper/core/make_tables.py
+      - name: The frozen analysis finds the right answers in invented data
+        run: |
+          python -I paper/scripts/p1_run510_test_synthetic_frozen.py | tee /tmp/frozen.log
+          grep "ALL CASES AS EXPECTED" /tmp/frozen.log
+      - name: The program of run 5.14 with a very small model, checked by separate code
+        run: |
+          mkdir -p /tmp/run514
+          python -I paper/scripts/p1_test_run514_cpu.py 7B /tmp/run514 | tee /tmp/run514.log
+          grep "ALL TESTS PASSED" /tmp/run514.log
       - name: The lens program is the same as the reference code of Anthropic
         run: |
           git clone --quiet https://github.com/anthropics/jacobian-lens reference

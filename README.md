@@ -126,7 +126,7 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Tables S29 and S30 | `p1_after_review.py` |
 | Table S31: search without knowing the hidden word | `p1_rank_at_cue.py`; second calculation: `p1_rank_at_cue_check.py` |
 | Table S32: planets and moons | `p1_three_rings.py` |
-| Tables S33, S34 and S35: tests of the R-lens, diagnostic values, further checks | `p1_second_review_numbers.py` |
+| Tables S33, S34 and S35: tests of the R-lens, diagnostic values, further checks | `p1_second_review_numbers.py` (the readouts of the R-lens for Table S33 are not in this repository) |
 | Table S36: reduced direction of the hidden word | `p1_direction_answer.py` |
 | Section 16: other rules for tests 6 and 9 | `p1_control_rule_checks.py` |
 | Run 5.14: cue alone, prompts by Anthropic, exchange of the hidden word | plan `Run 5.14 - test plan.md`; notebook `p1_run514_colab.ipynb`; `paper/core/run514.py`, `p1_run514_analyze.py`; second calculation: `p1_run514_second.py` |
