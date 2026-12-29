@@ -1,8 +1,8 @@
 """
 Repeats the analyses of the paper from the saved readouts and compares every result with the file in this repository.
-  python reproduce.py            all analyses (about 20 minutes on a laptop with 8 GB of memory; one program at a time)
+  python reproduce.py            all analyses (about 35 minutes on a laptop with 8 GB of memory; one program at a time)
   python reproduce.py main       only the main results (about 3 minutes)
-  python reproduce.py exchange   only the third experiment, run 5.14 (about 5 minutes)
+  python reproduce.py exchange   only the third experiment, run 5.14 (about 12 minutes)
   python reproduce.py figures    only the figures
 First run:  python get_data.py   (downloads the large readouts and checks their SHA-256)
 A result counts as "same" if every number is equal. The files of the repository are restored after the comparison.
