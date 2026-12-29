@@ -5,7 +5,7 @@ Figure S8   the exchange layer by layer: in one layer only, and from every layer
 
 Run it with:  <python> -I scripts/p1_run514_figures.py ["<analysis file>" "<output folder>"]
 Reads         figures/p1-run514-analysis.json
-Writes        figures/Figure 6 (draft v11).png/.pdf and figures/Figure S8 (draft v1).png/.pdf
+Writes        figures/Figure 6 (draft v12).png/.pdf and figures/Figure S8 (draft v2).png/.pdf
 """
 import json
 import os
@@ -91,7 +91,7 @@ def by_dose(data: dict) -> None:
     figure.tight_layout(w_pad=2, h_pad=1.6)
     figure.legend(handles, labels, loc="lower left", bbox_to_anchor=(.05, .995), ncol=2, frameon=False,
                   fontsize=8.6, labelcolor=INK, columnspacing=1.6, handlelength=2.9)
-    save(figure, "Figure 6 (draft v11)")
+    save(figure, "Figure 6 (draft v12)")
 
 
 def by_layer(data: dict) -> None:
@@ -123,7 +123,7 @@ def by_layer(data: dict) -> None:
     figure.tight_layout(w_pad=2, h_pad=1.6)
     figure.legend(handles, labels, loc="lower left", bbox_to_anchor=(.05, .995), ncol=3, frameon=False,
                   fontsize=8.8, labelcolor=INK, columnspacing=1.8, handlelength=2.6)
-    save(figure, "Figure S8 (draft v1)")
+    save(figure, "Figure S8 (draft v2)")
 
 
 if __name__ == "__main__":

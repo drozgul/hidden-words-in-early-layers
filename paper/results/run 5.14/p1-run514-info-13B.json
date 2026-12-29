@@ -1,0 +1,18 @@
+{
+ "run": "5.14",
+ "started": "2026-12-29 15:30:51 UTC",
+ "models": {
+  "13B": {
+   "seconds": 1923,
+   "gpu_memory_gb": 35.0
+  }
+ },
+ "checks": {},
+ "inputs_sha256": "a0736478e42235f3ca990ef1dc24651d401118370afe5a87949777461cb8e962",
+ "plan_sha256": "37317c284e4f080b59422259a8c271650c556f5a812cebb76ddc97ddba123155",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "amendment": "1: only the 13B model in this session",
+ "finished": "2026-12-29 16:03:21 UTC"
+}

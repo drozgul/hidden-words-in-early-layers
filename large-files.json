@@ -40,5 +40,45 @@
   "sha256": "90667e7294cc0d8a4d554a5fe97e362c9c25149ba0b2fef3be14287a843856ec",
   "bytes": 2044723328,
   "lens": true
+ },
+ "run514-13B-anthropic.npz": {
+  "path": "paper/results/run 5.14/p1-run514-13B-anthropic.npz",
+  "sha256": "dda035744315f184bfb54a42eb7d5eda7905e8fdf0d813ddd73a4d34408650a5",
+  "bytes": 10717398
+ },
+ "run514-13B-cue.npz": {
+  "path": "paper/results/run 5.14/p1-run514-13B-cue.npz",
+  "sha256": "4e62ca0450b6411243a6702da4784c171c6c824b963e3a0b02ea5e99285e4846",
+  "bytes": 35542554
+ },
+ "run514-13B-exchange-first.npz": {
+  "path": "paper/results/run 5.14/p1-run514-13B-exchange-first.npz",
+  "sha256": "a3eba830f7690eb03e25c33c17fa939c92bf591a9b4142810c1b1abce7804463",
+  "bytes": 12654083
+ },
+ "run514-13B-exchange-second.npz": {
+  "path": "paper/results/run 5.14/p1-run514-13B-exchange-second.npz",
+  "sha256": "a3f2b65ef58e3e4cd07b515b3cff0736253b16b45b2f9af70c54e48ae5cabbc3",
+  "bytes": 9297939
+ },
+ "run514-7B-anthropic.npz": {
+  "path": "paper/results/run 5.14/p1-run514-7B-anthropic.npz",
+  "sha256": "e5f6c3bc424425fa40c57f6ebcb8766626bb43f8cf3e6a9f7a7f320bbc29fa38",
+  "bytes": 8354110
+ },
+ "run514-7B-cue.npz": {
+  "path": "paper/results/run 5.14/p1-run514-7B-cue.npz",
+  "sha256": "8778630c93be1c1bd0de09fd0912d977cf4d0e73af7f31ebc9526798ce00afbf",
+  "bytes": 29044587
+ },
+ "run514-7B-exchange-first.npz": {
+  "path": "paper/results/run 5.14/p1-run514-7B-exchange-first.npz",
+  "sha256": "f46f6f1720d8b7512095e45319a2e4b952b2f507d344f33dd7488af7b25f0892",
+  "bytes": 8943578
+ },
+ "run514-7B-exchange-second.npz": {
+  "path": "paper/results/run 5.14/p1-run514-7B-exchange-second.npz",
+  "sha256": "8e10874991b0482d6d0bfe72f821098ae3f9fc3a240ebc287cec487cc6b64279",
+  "bytes": 6496689
  }
 }

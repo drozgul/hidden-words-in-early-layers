@@ -1,0 +1,170 @@
+{
+ "7B": {
+  "n": 124,
+  "topics": 16,
+  "topics_second": 16,
+  "outcomes, dose 1": {
+   "partner": 38.7,
+   "own": 33.1,
+   "neither": 28.2
+  },
+  "own answer lost, dose 1": {
+   "exchange": 66.9,
+   "control": 22.6,
+   "random": 1.6
+  },
+  "control word, dose 1": {
+   "exchange": 38.2,
+   "control": 11.8
+  },
+  "outcomes, dose 2": {
+   "partner": 76.6,
+   "own": 5.6,
+   "neither": 17.7
+  },
+  "own answer lost, dose 2": {
+   "exchange": 94.4,
+   "control": 69.4,
+   "random": 8.1
+  },
+  "control word, dose 2": {
+   "exchange": 75.5,
+   "control": 52.0
+  },
+  "questions": {
+   "capital of a country": {
+    "n": 50,
+    "full, dose 1": 44.0,
+    "full, dose 2": 76.0,
+    "without, dose 1": 10.0,
+    "without, dose 2": 60.0
+   },
+   "capital of a US state": {
+    "n": 13,
+    "full, dose 1": 30.8,
+    "full, dose 2": 69.2,
+    "without, dose 1": 23.1,
+    "without, dose 2": 46.2
+   },
+   "other questions": {
+    "n": 61,
+    "full, dose 1": 36.1,
+    "full, dose 2": 78.7,
+    "without, dose 1": 18.0,
+    "without, dose 2": 52.5
+   }
+  },
+  "move": {
+   "real_first_layer": 4.8,
+   "real_last_layer": 31.0,
+   "real_at_dose_2": 58.1,
+   "first_layer": 4.8,
+   "last_layer": 13.1,
+   "smallest": 4.4,
+   "largest": 14.0,
+   "of_two_cues": [
+    3.0,
+    28.1
+   ],
+   "without_answers": 92.9
+  },
+  "one layer, dose 1, largest": 5.6,
+  "only after the first third": {
+   "dose 1": 34.7,
+   "dose 2": 74.2
+  },
+  "last sensory layers": {
+   "layers": [
+    18,
+    21
+   ],
+   "shown": 65.9,
+   "works_if_shown": 13.8
+  },
+  "test 14, same result": 90.9
+ },
+ "13B": {
+  "n": 134,
+  "topics": 18,
+  "topics_second": 17,
+  "outcomes, dose 1": {
+   "partner": 33.6,
+   "own": 37.3,
+   "neither": 29.1
+  },
+  "own answer lost, dose 1": {
+   "exchange": 61.9,
+   "control": 14.9,
+   "random": 3.7
+  },
+  "control word, dose 1": {
+   "exchange": 35.0,
+   "control": 5.7
+  },
+  "outcomes, dose 2": {
+   "partner": 66.4,
+   "own": 9.0,
+   "neither": 24.6
+  },
+  "own answer lost, dose 2": {
+   "exchange": 91.0,
+   "control": 67.2,
+   "random": 7.5
+  },
+  "control word, dose 2": {
+   "exchange": 68.3,
+   "control": 44.7
+  },
+  "questions": {
+   "capital of a country": {
+    "n": 57,
+    "full, dose 1": 36.8,
+    "full, dose 2": 84.2,
+    "without, dose 1": 5.3,
+    "without, dose 2": 61.4
+   },
+   "capital of a US state": {
+    "n": 23,
+    "full, dose 1": 43.5,
+    "full, dose 2": 73.9,
+    "without, dose 1": 26.1,
+    "without, dose 2": 65.2
+   },
+   "other questions": {
+    "n": 54,
+    "full, dose 1": 25.9,
+    "full, dose 2": 44.4,
+    "without, dose 1": 16.7,
+    "without, dose 2": 44.4
+   }
+  },
+  "move": {
+   "real_first_layer": 3.2,
+   "real_last_layer": 29.6,
+   "real_at_dose_2": 53.2,
+   "first_layer": 3.2,
+   "last_layer": 9.4,
+   "smallest": 3.1,
+   "largest": 11.9,
+   "of_two_cues": [
+    2.2,
+    26.4
+   ],
+   "without_answers": 95.8
+  },
+  "one layer, dose 1, largest": 5.2,
+  "only after the first third": {
+   "dose 1": 26.9,
+   "dose 2": 65.7
+  },
+  "last sensory layers": {
+   "layers": [
+    20,
+    24
+   ],
+   "shown": 67.2,
+   "works_if_shown": 7.3
+  },
+  "test 14, same result": 90.1
+ }
+}

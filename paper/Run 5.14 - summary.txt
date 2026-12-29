@@ -1,0 +1,68 @@
+PAPER 1, RUN 5.14 - SUMMARY OF BOTH MODELS
+29 December 2026. (The summary of the 7B model alone, with more examples: "Run 5.14 - summary (7B model).txt")
+
+IN ONE SENTENCE
+When we exchange the hidden word inside the model at the cue, both models often give the answer of the new word: Portugal becomes New Zealand at "Vasco da Gama", and the 13B model writes Wellington and not Lisbon.
+
+WHAT WE RAN
+- OLMo-2-7B-Instruct (L4 GPU, 42 minutes, 28 December, 21:18 to 22:01) and OLMo-2-13B-Instruct (A100 GPU, 32 minutes, 29 December, 07:31 to 08:03), Google Colab.
+- Part 1: 677 facts, 5 prompts each: with a question, without a question (the cue alone), and after a neutral paragraph.
+- Part 2: 80 two-step prompts written by Anthropic.
+- Part 3: 251 and 257 pairs of facts. At the cue, the hidden word was exchanged for the hidden word of a partner fact. The text of the prompt stayed the same.
+- All checks were met in both models: 99.1% and 98.7% of the prompts were completed as in the earlier runs, and 99.8% and 99.7% of the readings were the same.
+- A second program with separate code gave the same results for all tests in both models (see "What went wrong").
+
+RESULTS OF THE PLANNED TESTS (7B / 13B)
+Test 14, cue alone: PASSED / PASSED. Hidden word at the cue in the first third of the layers without a question 65.5% / 57.7%, with the question 63.6% / 57.5%.
+Test 15, after a paragraph: PASSED / PASSED. 63.6% / 52.7% (without the paragraph 63.6% / 57.5%). In the 13B model, the paragraph made it 4.8 points less, inside our limit of 10.
+Test 16, Anthropic's prompts: PASSED / PASSED. At the cue 32.5% / 33.8%, at the last token 1.2% / 0.0%, control words 1.2% / 0.6%. Names and keywords 66.7% / 63.3%, descriptions 12.0% / 16.0%.
+Test 17, the answer follows the exchange: NOT PASSED / NOT PASSED at the weak doses that our rule chose.
+   All sensory layers, dose 0.5: partner's answer 4.8% / 0.7%. First third, dose 1: 13.7% / 7.5%. Control move: 0.0%.
+Test 18, the same without the directions of the answers: NOT PASSED / NOT PASSED (sensory layers 1.6% / 0.0%, first third 4.8% / 3.7%).
+Test 19, second prompts keep their answer: sensory layers PASSED / PASSED, first third NOT PASSED / PASSED.
+
+RESULTS THAT THE PLAN REPORTS IN EVERY CASE (all sensory layers, 7B / 13B)
+   Dose 1 (the standard strength of Gurnee et al.): partner's answer 38.7% / 33.6%, control move 0.0% / 0.0%, without the directions of the answers 15.3% / 13.4%.
+   Dose 2 (a move twice as large): partner's answer 76.6% / 66.4%, control move 2.4% / 0.0%, without the directions of the answers 54.8% / 55.2%.
+   Only the first third of the layers, dose 2: 56.5% / 50.0%, control move 0.0% / 0.0%.
+   Complete state of the partner's cue: 79.0% / 91.0%.
+
+SEVEN FURTHER TESTS, FIXED AFTER THE 7B AND BEFORE THE 13B (planned in the 13B model): ALL PASSED
+   20  Partner's answer, dose 1, minus control move: 33.6 points (99% interval 18.0 to 41.1; pass mark 20)
+   21  The same without the directions of the answers: 13.4 (6.0 to 20.9; pass mark 10)
+   22  Dose 2: the control move writes the answer of the second control word in 44.7%, a random move in 0.0%: 44.7 (22.1 to 60.0; pass mark 20)
+   23  Exchange in one layer: layers that show the hidden word 28.1%, other layers 7.1%: 21.0 (9.6 to 32.3; pass mark 10)
+   24  Dose 1: directions of the J-lens 33.6%, directions of the logit lens 4.5%: 29.1 (15.6 to 36.5; pass mark 20)
+   25  Second prompts lose their answer at dose 2 in 25.5%, after a random move in 5.3%: 20.2 (5.0 to 39.2; pass mark 10)
+   26  The reading predicts where the exchange works, with moves of the same length: 22.0 (11.2 to 34.2; pass mark 15)
+
+LAYER BY LAYER (exchange in one layer only, dose 2)
+   7B: begins at layer 5, strong in layers 6 to 17 (30% to 44%), falls at layer 18.
+   13B: begins at layer 6, strong in layers 8 to 19 (25% to 44%), falls at layer 20.
+   The hidden word becomes readable at the cue in about the same layers (7B: 5 and 6; 13B: 6 and 7).
+
+SECOND PROMPTS: THE ANSWER CHANGES ITS MEANING, ALTHOUGH THE QUESTION DOES NOT NEED THE HIDDEN WORD (13B, dose 2)
+   "The highest title with a crown that was carried by Haile Selassie is": Emperor of Ethiopia -> King of Norway (Ethiopia -> Norway)
+   "The tree whose leaves are the main food of wild koalas is the": eucalyptus tree -> olive tree (Australia -> Greece)
+   "The ocean that visitors can see behind the big mosque of Casablanca is the": Atlantic Ocean -> Caspian Sea (Morocco -> Kazakhstan)
+
+WHAT THIS MEANS
+The hidden word that can be read at the cue is more than a shadow. When it is changed, the answer often follows it, already in the first third of the layers, and also in questions that do not need it. Where the J-lens shows the word, the change works more often.
+What we cannot say: that the untouched model always goes this way. The change is made from outside, the standard strength changes only about a third of the answers, and larger moves may bring the model into states that it never reaches alone.
+
+WHAT WENT WRONG, AND WHAT WE CHANGED
+- Colab had no A100 and no G4 GPU free on the evening of 28 December. The two models were run in two sessions on two different GPUs (amendment 1). The calculations are the same.
+- Hugging Face showed a warning about a missing account. It was hidden in the notebook of the 13B model (amendment 2).
+- The question about the Google Drive ended after two minutes. In the notebook of the 13B model, it waited 30 minutes (first cell only).
+- Our rule for the dose was built on a wrong assumption (the second prompts do not change). We did not change the rule. We report its results first and fixed seven new tests for the 13B model (amendments 3 and 4).
+- The second program gave another value for test 25 of the 13B model (21.3 and not 20.2 points). Reason: it took curved quotation marks as letters and did not recognize "orange" in "Bridge Orange". The main program was right. The frozen program stays as it was; scripts/p1_run514_second_corrected.py starts it with the corrected rule, and all values are equal.
+
+GUESSES BEFORE THE RUN (Claude; the investigator gave no guesses)
+   Tests 14 to 19, 13B model: 14 passed 65%: right. 15 passed 60%: right. 16 passed 70%: right. 17a passed 60%: wrong. 17b passed 25%: not passed. 18a passed 45%: not passed. 18b passed 20%: not passed. 19a passed 55%: passed. 19b passed 75%: passed.
+   Tests 20 to 26: passed 75%, 60%, 80%, 75%, 75%, 65% and 75%: all passed.
+
+FILES
+   Plan: Run 5.14 - test plan.md; amendments 1 to 4; note on the start of the 13B model
+   Results: results/run 5.14/ ; numbers: figures/p1-run514-analysis.json, p1-run514-more.json, p1-run514-amendment3.json, p1-run514-amendment4.json
+   All changed second prompts: results/run 5.14/p1-run514-second-prompts.tsv
+   Figures: figures/Figure 6 (draft v12).png and Figure S8 (draft v2).png

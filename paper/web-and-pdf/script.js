@@ -1,6 +1,6 @@
 {
   const $ = q => document.querySelector(q), all = q => [...document.querySelectorAll(q)];
-  const LIVE = {"table-s1": "Table S1: all 677 facts", "before-and-after-the-cue": "Before and after the cue", "words-from-0-to-100": "Words from 0 to 100", "the-sky-of-one-prompt": "The sky of one prompt"};
+  const LIVE = {"table-s1": "Table S1: all 677 facts", "before-and-after-the-cue": "Before and after the cue", "words-from-0-to-100": "Words from 0 to 100", "the-sky-of-one-prompt": "The sky of one prompt", "change-the-hidden-word": "Change the hidden word"};
   const frame = $("#live iframe");
   function view(name, link) {
     for (const v of ["paper", "supplement", "live", "code"]) $("#" + v).hidden = v !== name;

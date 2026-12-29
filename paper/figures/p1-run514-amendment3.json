@@ -1,0 +1,174 @@
+{
+ "7B": {
+  "20 partner's answer, dose 1: exchange minus control move": {
+   "least": 20,
+   "shares": [
+    38.7,
+    0.0
+   ],
+   "value": [
+    38.7,
+    22.2,
+    53.5
+   ],
+   "n": 124,
+   "passed": true
+  },
+  "21 partner's answer, dose 1: without the directions of the answers minus control move": {
+   "least": 10,
+   "shares": [
+    15.3,
+    0.0
+   ],
+   "value": [
+    15.3,
+    5.1,
+    25.9
+   ],
+   "n": 124,
+   "passed": true
+  },
+  "22 answer of the second control word, dose 2: control move minus random direction": {
+   "least": 20,
+   "shares": [
+    52.0,
+    0.0
+   ],
+   "value": [
+    52.0,
+    33.7,
+    67.2
+   ],
+   "n": 102,
+   "passed": true
+  },
+  "23 exchange in one layer, dose 2: layers that show the hidden word minus the other layers": {
+   "least": 10,
+   "shares": [
+    34.7,
+    12.0
+   ],
+   "value": [
+    22.7,
+    10.6,
+    32.4
+   ],
+   "n": 108,
+   "passed": true
+  },
+  "24 partner's answer, dose 1: J-lens directions minus logit lens directions": {
+   "least": 20,
+   "shares": [
+    38.7,
+    1.6
+   ],
+   "value": [
+    37.1,
+    20.4,
+    51.0
+   ],
+   "n": 124,
+   "passed": true
+  },
+  "25 answer of the second prompt lost, dose 2: exchange minus random direction": {
+   "least": 10,
+   "shares": [
+    24.7,
+    6.7
+   ],
+   "value": [
+    18.0,
+    6.1,
+    33.3
+   ],
+   "n": 89,
+   "passed": true
+  }
+ },
+ "13B": {
+  "20 partner's answer, dose 1: exchange minus control move": {
+   "least": 20,
+   "shares": [
+    33.6,
+    0.0
+   ],
+   "value": [
+    33.6,
+    18.0,
+    41.1
+   ],
+   "n": 134,
+   "passed": true
+  },
+  "21 partner's answer, dose 1: without the directions of the answers minus control move": {
+   "least": 10,
+   "shares": [
+    13.4,
+    0.0
+   ],
+   "value": [
+    13.4,
+    6.0,
+    20.9
+   ],
+   "n": 134,
+   "passed": true
+  },
+  "22 answer of the second control word, dose 2: control move minus random direction": {
+   "least": 20,
+   "shares": [
+    44.7,
+    0.0
+   ],
+   "value": [
+    44.7,
+    22.1,
+    60.0
+   ],
+   "n": 123,
+   "passed": true
+  },
+  "23 exchange in one layer, dose 2: layers that show the hidden word minus the other layers": {
+   "least": 10,
+   "shares": [
+    28.1,
+    7.1
+   ],
+   "value": [
+    21.0,
+    9.6,
+    32.3
+   ],
+   "n": 115,
+   "passed": true
+  },
+  "24 partner's answer, dose 1: J-lens directions minus logit lens directions": {
+   "least": 20,
+   "shares": [
+    33.6,
+    4.5
+   ],
+   "value": [
+    29.1,
+    15.6,
+    36.5
+   ],
+   "n": 134,
+   "passed": true
+  },
+  "25 answer of the second prompt lost, dose 2: exchange minus random direction": {
+   "least": 10,
+   "shares": [
+    25.5,
+    5.3
+   ],
+   "value": [
+    20.2,
+    5.0,
+    39.2
+   ],
+   "n": 94,
+   "passed": true
+  }
+ }
+}

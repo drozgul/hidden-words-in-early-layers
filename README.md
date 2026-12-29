@@ -8,7 +8,7 @@ Web version with the supplement and the interactive pages: https://claude.ai/art
 
 1. A language model completes "The capital city of the country where Vasco da Gama was born is" with "Lisbon". **Portugal** stays hidden. The unchanged Jacobian lens (J-lens; Gurnee et al., 2026) shows this hidden word in the first third of the layers, if it is read at the *cue* (Vasco da Gama): in 63.6% (7B) and 57.5% (13B) of the prompts, and in 0 of 220 and 1 of 433 prompts at the last token.
 2. At the cue, the word is shown almost as often when the question does not need it. At the last token, it is shown more than twice as often when the question needs it.
-3. When its direction is reduced at the cue, the probability of the correct answer falls by 7.6 percentage points (another word: 0.8). Whether the model uses the hidden word to find its answer is the question of run 5.14.
+3. A word that is written into the cue can decide the answer. We exchanged the hidden word inside the model for another word, while the text stayed the same. For example, Italy became Pakistan at the cue *Vespa*, and the 7B model wrote Islamabad and not Rome. The answer followed the new word in 38.7% (7B) and 33.6% (13B) of the prompts, and in 76.6% and 66.4% with a move twice as large (after a control move: at most 2.4%). The first planned tests, with a weaker exchange or with fewer layers, were not passed. The exchange does not prove that the untouched model uses its own hidden word.
 
 ![The hidden word at the cue (left) and at the last token (right), layer by layer](figures/figure-4.png)
 
@@ -19,7 +19,7 @@ Web version with the supplement and the interactive pages: https://claude.ai/art
 | File | What it shows |
 |---|---|
 | [`paper/core/lens.py`](paper/core/lens.py) | how a state of the model is translated into words, and which direction belongs to a word |
-| [`paper/core/interventions.py`](paper/core/interventions.py) | how one hidden word is exchanged for another (Portugal for Spain) without a change of the text |
+| [`paper/core/interventions.py`](paper/core/interventions.py) | how one hidden word is exchanged for another (for example Italy for Pakistan) without a change of the text |
 | [`paper/core/make_tables.py`](paper/core/make_tables.py) | how the main tables and figures are calculated from the saved places of the words |
 | [`paper/core/tests/test_core.py`](paper/core/tests/test_core.py) | what we tested in these functions, with a very small model |
 | [`paper/Run 5.14 - test plan.md`](paper/Run%205.14%20-%20test%20plan.md) | a complete plan, frozen before the run, with the pass mark of every test |
@@ -44,23 +44,28 @@ Two open models: OLMo-2-1124-7B-Instruct (220 new prompts) and OLMo-2-1124-13B-I
 | Found without knowing it: among the first ten words of a simple ranking of the words at the cue | 75.9% (1.5%) | 74.6% (1.5%) |
 | At the cue, when the question does not need the hidden word (sensory layers) | 84.5% | 81.5% |
 | At the last token: needed / not needed (second half of the layers) | 93.6% / 44.5% | 89.6% / 39.5% |
+| The cue alone, without any question (first third of the layers) | 65.5% | 57.7% |
+| Exchange of the hidden word at the cue: answer of the new word, strength 1 / strength 2 | 38.7% / 76.6% | 33.6% / 66.4% |
+| The same after a control move, strength 1 / strength 2 | 0.0% / 2.4% | 0.0% / 0.0% |
 
 ## Interactive pages
 
-The folder `docs` contains four pages. Download them and open them in a browser; they work without the internet.
+The folder `docs` contains five pages. Download them and open them in a browser; they work without the internet.
 
 - `table-s1.html`: all 677 facts, and in which layers the hidden word was shown
 - `before-and-after-the-cue.html`: read a prompt together with the model, token by token
 - `words-from-0-to-100.html`: related words at every token, scored by two language models
 - `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D (six prompts; the web version shows 322)
+- `change-the-hidden-word.html`: exchange the hidden word inside the model and see what it writes, for all pairs of both models (third experiment)
 
 ## Repeat all analyses (no GPU needed)
 
 ```
 pip install -r requirements.txt
-python get_data.py             # six large files with the saved readouts (605 MB); checks their SHA-256
+python get_data.py             # 14 files with the saved readouts (726 MB); checks their SHA-256
 python check_fingerprints.py   # are the plans and programs still the versions that were frozen before the runs?
 python reproduce.py main       # repeats the main results and compares every number (a few minutes)
+python reproduce.py exchange   # repeats the third experiment: the exchange of the hidden word
 python reproduce.py            # repeats all analyses
 ```
 
@@ -90,7 +95,7 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | `independent-checks/` | programs that the two reviewing models (Claude Fable 5.2 and Claude Sonnet 5.6) wrote to repeat the calculations |
 | `figures/` | the figures of the paper and of the supplement |
 | `tables/` | Table S1, the complete list of the 677 facts, as an Excel file |
-| `docs/` | the four interactive pages |
+| `docs/` | the five interactive pages |
 
 `Exp #5 - J-lens tool` is only a link to `first-experiment`, because the frozen programs use the old folder name. (Windows: if the link does not work, make a copy of `first-experiment` with this name.)
 
@@ -129,7 +134,10 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Tables S33, S34 and S35: tests of the R-lens, diagnostic values, further checks | `p1_second_review_numbers.py` (the readouts of the R-lens for Table S33 are not in this repository) |
 | Table S36: reduced direction of the hidden word | `p1_direction_answer.py` |
 | Section 16: other rules for tests 6 and 9 | `p1_control_rule_checks.py` |
-| Run 5.14: cue alone, prompts by Anthropic, exchange of the hidden word | plan `Run 5.14 - test plan.md`; notebook `p1_run514_colab.ipynb`; `paper/core/run514.py`, `p1_run514_analyze.py`; second calculation: `p1_run514_second.py` |
+| Third experiment (run 5.14): plan and notebooks | `Run 5.14 - test plan.md` with four amendments; `p1_run514_colab (7B only).ipynb`, `p1_run514_colab (13B only, no warnings).ipynb`; `paper/core/run514.py`; summary: `Run 5.14 - summary.txt` |
+| Tables 10 and S37 to S42 (tests 14 to 19) | `p1_run514_analyze.py`, `paper/core/analyse514.py`, `p1_run514_tables.py`; second calculation: `p1_run514_second_corrected.py` |
+| Tables 11, S43 and S44 (tests 20 to 26) | `p1_run514_amendment3.py`, `p1_run514_amendment4.py`, `p1_run514_more.py`, `p1_run514_list_with_answers.py`; second calculation: `p1_run514_second_corrected.py` |
+| Table S45, outcomes, size of the move | `p1_run514_after_review.py` |
 | Figure 1 | `p1_figure1_13b.py` |
 | Figures 2, 4 and S7 | `p1_figures_v10_sensory.py` |
 | Figure 3 | `p1_figure3_v11.py` |
@@ -138,7 +146,9 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Figure S3 | `p1_figure_periphery.py` |
 | Figure S5 | `p1_figure_layer_groups.py` |
 | Figure S6 | `p1_figure_region.py` |
-| Interactive pages | `p1_table_s1_page.py`, `p1_name_page_sensory.py`, `p1_words_page.py`, `p1_sky_one_map.py`; all prompts: `p1_sky_choose_prompts.py`, `p1_sky_many.py`, `p1_sky_many_page.py`, test: `p1_sky_many_test.py` |
+| Figures 6 and S8 | `p1_run514_figures.py` |
+| Page “Change the hidden word” | `p1_exchange_page_data.py`, `p1_exchange_page.py`, `p1_exchange_page.html`, test: `p1_exchange_page_test.py` |
+| Other interactive pages | `p1_table_s1_page.py`, `p1_name_page_sensory.py`, `p1_words_page.py`, `p1_sky_one_map.py`; all prompts: `p1_sky_choose_prompts.py`, `p1_sky_many.py`, `p1_sky_many_page.py`, test: `p1_sky_many_test.py` |
 | Web version and PDF | `paper/web-and-pdf/` |
 
 ## Words in the older files
@@ -158,7 +168,7 @@ The plans and programs were written while the study was running, and some names 
 | "half" in `p1-sensory-checks-*.json` | sensory layers (the program reuses older programs with another range) |
 | investigator | author |
 | "CV chat", reviewer | a second session of Claude that checked the plans and the programs |
-| run 5.14; its tests 14 to 19 | the exchange experiment; the same numbers in the paper |
+| run 5.14; its tests 14 to 26 | third experiment; the same numbers in the paper |
 
 ## The saved readouts
 
@@ -170,7 +180,7 @@ The J-lens and its reference code are by Anthropic (Gurnee et al., 2026; https:/
 
 ## Use of artificial intelligence
 
-The author proposed the questions, decided on the experiments and stated predictions before the runs. The programs and the prompts were written by Claude Opus 5.6 (Anthropic) under the direction of the author, and other models checked them. The paper describes this in detail.
+The author proposed the questions, decided on the experiments and stated predictions before the second experiment and two later runs. The programs and the prompts were written by Claude Opus 5.6 (Anthropic) under the direction of the author, and other models checked them. The paper describes this in detail.
 
 ## License
 

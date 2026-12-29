@@ -1,6 +1,6 @@
 """
 Downloads the large files from the release "data-v1" of this repository, puts them into the right folders and checks their SHA-256.
-  python get_data.py           six files with the saved readouts (605 MB): enough to repeat all analyses
+  python get_data.py           14 files with the saved readouts (726 MB): enough to repeat all analyses
   python get_data.py lenses    the two J-lenses (3.1 GB), only needed to read the models again
 Files that are already there and correct are not downloaded again. While the repository is private, the GitHub program "gh" is used (you must be signed in).
 """

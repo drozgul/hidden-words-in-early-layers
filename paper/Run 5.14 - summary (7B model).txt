@@ -1,0 +1,64 @@
+PAPER 1, RUN 5.14 - SUMMARY OF THE 7B MODEL
+28 December 2026. The 13B model follows.
+
+IN ONE SENTENCE
+When we exchange the hidden word inside the model (Italy becomes Pakistan at the cue "Vespa"), the 7B model often gives the answer of the new word (Islamabad instead of Rome), and this already works in the early layers.
+
+WHAT WE RAN
+- OLMo-2-7B-Instruct on Google Colab (L4 GPU, 42 minutes, 21:18 to 22:01).
+- Part 1: 677 facts, 5 prompts each: with a question, without a question (the cue alone), and after a neutral paragraph.
+- Part 2: 80 two-step prompts written by Anthropic.
+- Part 3: 251 pairs of facts. At the cue, the hidden word was exchanged for the hidden word of a partner fact. The text of the prompt stayed the same.
+- All checks were met: 99.1% of the prompts were completed as in the earlier runs, and 99.8% of the readings were the same.
+- A second program with separate code gave the same results for all tests.
+
+RESULTS OF THE PLANNED TESTS
+Test 14, cue alone: PASSED. Hidden word at the cue in the first third of the layers: 65.5% without a question, 63.6% with the question (difference 1.8 points, 95% interval -1.4 to 6.2).
+Test 15, after a paragraph: PASSED. 63.6% and 63.6% (difference 0.0, -2.3 to 2.2).
+Test 16, Anthropic's prompts: PASSED. At the cue 32.5%, at the last token 1.2%, control words 1.2%. Names and keywords 66.7%, descriptions 12.0%.
+Test 17, the answer follows the exchange: NOT PASSED at the dose that our rule chose.
+   All sensory layers, dose 0.5: partner's answer 4.8%, control 0.0%.
+   First third, dose 1: 13.7%, control 0.0% (pass mark 20 points).
+Test 18, the same without the directions of the answers: NOT PASSED at these doses (1.6% and 4.8%).
+Test 19, second prompts keep their answer: PASSED for the sensory layers (dose 0.5), NOT PASSED for the first third (6.7% lost; the upper limit of the difference was 10.3, just above 10).
+
+RESULTS THAT THE PLAN REPORTS IN EVERY CASE (dose 1 = the standard strength of Gurnee et al.; all sensory layers)
+   Partner's answer 38.7%, control 0.0% (difference 38.7, 99% interval 22.2 to 53.5).
+   Without the directions of the answers 15.3% (99% interval 5.1 to 25.9).
+   Second prompts that lost their answer: 13.5%, control 5.6%.
+Stronger exchange (dose 2): partner's answer 76.6%, control 2.4%. This is as much as with the complete state of the partner's cue (79.0%).
+Only the first third of the layers, dose 2: 56.5%, control 0.0%.
+
+WHY TESTS 17 AND 18 WERE NOT PASSED
+Our rule allowed only doses at which at most 10% of the second prompts lose their answer. We had assumed that the second prompts do not change, because their question does not need the hidden word. This assumption was wrong. The second prompts did not break; they got a new meaning. Examples (dose 2):
+   "The water on which cargo ships were attacked by the Houthis is the": Red Sea -> Baltic Sea (Yemen -> Denmark)
+   "The people who built the walls of Machu Picchu are the": Incas -> Taino (Peru -> Cuba)
+   "The heavy thing for the floor that tourists buy at the Grand Bazaar is the": carpet -> famous Danish design lamp (Istanbul -> Copenhagen)
+With a random move of the same length, these answers stayed the same.
+The rule therefore chose a very weak dose, and a weak dose changes little.
+
+NEW FINDINGS (exploratory, found after we saw the data)
+1. The control move is no neutral control. It writes another word into the cue, for example Russia. At dose 2, the model then gave the answer of this word (Moscow) in 52.0% of the prompts. A random direction did this in 0.0%.
+2. The exchange in only one layer works better in the layers in which the J-lens shows the hidden word: 34.7% against 12.0% in the other layers of the same prompts (dose 2). It begins at layer 5 (19.4%), is strong from layer 6 to layer 17 (30% to 44%), and falls to 12% at layer 18. At the cue, the hidden word also becomes readable at layers 5 and 6.
+3. The directions of the J-lens work much better than the directions of the logit lens (dose 1: 38.7% and 1.6%).
+4. The reading predicts where the exchange works. In the same layer (6 to 17), the exchange changed the answer in 44% to 59% of the prompts that show the hidden word at the cue in this layer, and in 3% to 24% of the prompts that do not show it. With moves of the same length, the difference was 26.9 points (99% interval 17.3 to 33.6; all sensory layers).
+
+WHAT THIS MEANS
+The hidden word that can be read at the cue is not only a shadow. It can decide the answer. It also acts on questions that do not need it. This fits our main result: the word appears at the cue with every question, also without any question.
+What we cannot say: that the untouched model always goes this way. Our change is made from outside.
+
+WHAT WENT WRONG, AND WHAT WE CHANGED
+- Colab had no A100 and no G4 GPU free in the evening. We ran the 7B alone on a smaller GPU (amendment 1). The calculations are the same.
+- Hugging Face showed a warning about a missing account. It is hidden in the next notebook (amendment 2).
+- The rule for the dose was too strict, for the reason above. We did not change it. We report its results first.
+- For the 13B model, we fixed seven new tests from these findings, before any 13B result (amendments 3 and 4, tests 20 to 26).
+
+GUESSES BEFORE THE RUN (Claude; the investigator gave no guesses)
+   Test 14 passed 65%: right. Test 15 passed 60%: right. Test 16 passed 70%: right (names 55% guessed, 66.7% found; descriptions 20% guessed, 12.0% found).
+   Test 17a passed 60%: wrong (at dose 1 it would be right: guessed 35%, found 38.7%). Test 17b passed 25%: not passed. Test 18a passed 45%: not passed. Test 18b passed 20%: not passed. Test 19a passed 55%: passed. Test 19b passed 75%: wrong.
+
+FILES
+   Plan: Run 5.14 - test plan.md; amendments 1 to 4
+   Results: results/run 5.14/ ; numbers: figures/p1-run514-analysis.json, p1-run514-more.json, p1-run514-amendment3.json, p1-run514-amendment4.json
+   All changed second prompts: results/run 5.14/p1-run514-second-prompts.tsv
+   Figures: figures/Figure 6 (draft v11).png and Figure S8 (draft v1).png

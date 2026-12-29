@@ -9,3 +9,11 @@ paper/results/run 5.9 with the program of run 5.10/p1-run510-7B.npz
 first-experiment/results/run 5.9/exp5-run5.9-reading.npz
 first-experiment/results/run 5.8/lens/exp5-lens-average-f16.npy
 paper/results/run 5.10/13B/lens/p1-run510-13B-J-lens-average-f16.npy
+paper/results/run 5.14/p1-run514-13B-anthropic.npz
+paper/results/run 5.14/p1-run514-13B-cue.npz
+paper/results/run 5.14/p1-run514-13B-exchange-first.npz
+paper/results/run 5.14/p1-run514-13B-exchange-second.npz
+paper/results/run 5.14/p1-run514-7B-anthropic.npz
+paper/results/run 5.14/p1-run514-7B-cue.npz
+paper/results/run 5.14/p1-run514-7B-exchange-first.npz
+paper/results/run 5.14/p1-run514-7B-exchange-second.npz
