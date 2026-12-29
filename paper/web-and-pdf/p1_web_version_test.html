@@ -1,0 +1,29 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Test of the web version</title><!-- Paper 1: lies beside index.html; clicks on all cards, checks the numbers, the contents and the widths. Result in <pre id="r">. The picture /slow comes from a small test server after 24 seconds, and the browser waits for it (real clock). -->
+<pre id="r">running</pre><img src="/slow?24" alt=""><script>
+const wait = ms => new Promise(r => setTimeout(r, ms)), out = [], bad = [];
+async function open(w, h, hash = "") { const f = document.createElement("iframe"); f.width = w; f.height = h; f.src = "/index.html?" + Math.random() + hash; document.body.append(f); await new Promise(r => f.onload = r); f.contentWindow.addEventListener("error", e => bad.push("error on the page: " + e.message)); await wait(350); return f; }
+(async () => {
+  let f = await open(1400, 900), d = f.contentDocument, W = f.contentWindow;
+  const cards = [...d.querySelectorAll(".cards a")]; out.push(cards.length + " cards");
+  for (const a of cards) {
+    a.click(); await wait(120); const t = d.getElementById(a.getAttribute("href").slice(1)), y = t.getBoundingClientRect().top;
+    if (y < 40 || y > 130) bad.push(`card ${a.textContent.slice(-30)}: the section is at ${Math.round(y)}`);
+    out.push(a.querySelector("b").textContent + " -> " + t.textContent + " (" + Math.round(y) + ")"); W.scrollTo(0, 0);
+    for (const x of a.querySelectorAll("text")) { const b = x.getBBox(); if (b.x < 3 || b.x + b.width > 237 || b.y < -6 || b.y + b.height > 246)          /* the line of a letter is higher than the letter */ bad.push(`text outside the card: ${x.textContent} ${Math.round(b.x)} to ${Math.round(b.x + b.width)}`); }
+  }
+  for (const id of ["paper", "supplement"]) {
+    const page = d.getElementById(id), H = [...page.querySelectorAll("article h2[id], article h3[id]")], L = [...page.querySelectorAll(".toc a")];
+    if (H.length !== L.length || H.some((h, i) => "#" + h.id !== L[i].getAttribute("href") || h.textContent.trim() !== L[i].textContent.trim())) bad.push("contents and headings are different: " + id);
+    out.push(id + ": " + L.length + " entries, " + L.map(a => a.querySelector(".no").textContent).join(" "));
+  }
+  for (const id of ["limitations", "statistical-analysis", "section-28"]) {
+    W.location.hash = id; await wait(450); const nav = d.getElementById(id).closest(".page").querySelector(".toc"), a = nav.querySelector("[aria-current]"), n = nav.getBoundingClientRect(), r = a && a.getBoundingClientRect();
+    if (!a || a.getAttribute("href") !== "#" + id || r.top < n.top || r.bottom > n.bottom) bad.push(`contents do not show the section ${id}: ${a && a.textContent}`); else out.push("contents follow: " + a.textContent);
+  }
+  W.location.hash = "blocking-the-attention-to-the-cue"; await wait(450); W.scrollBy(0, -330); await wait(450); { const c = d.querySelector("#paper .toc [aria-current]"); if (!c || !/Further checks/.test(c.textContent)) bad.push("after scrolling back, the contents show " + (c && c.textContent)); else out.push("after scrolling back: " + c.textContent); }
+  W.location.hash = "paper"; await wait(100); const s = d.getElementById("layer"); s.value = 20; s.dispatchEvent(new W.Event("input")); if (!/Layer 20/.test(d.querySelector(".now").textContent)) bad.push("the slider does not work");
+  d.querySelectorAll(".ask button")[1].click(); if (!/spice/.test(d.querySelector(".sentence").textContent)) bad.push("the second question does not work"); f.remove();
+  for (const w of [340, 390, 560, 720, 860, 1079, 1080, 1280, 1700]) for (const id of ["paper", "supplement"]) { f = await open(w, 800, "#" + id); const e = f.contentDocument.documentElement; if (e.scrollWidth > w) bad.push(`${id} is too wide at ${w}: ${e.scrollWidth}`); f.remove(); }
+  out.push("widths 340 to 1700 checked"); document.getElementById("r").textContent = out.join("\n") + "\nPROBLEMS: " + bad.length + "\n" + bad.join("\n") + "\nEND";
+})();
+</script>

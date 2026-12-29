@@ -37,11 +37,20 @@ for d in "ms":
     for i, b in enumerate(DOC[d].B):
         if b[0] == "p" and style(b[1]) in ("Heading1", "Heading2"):
             t = plain(b); h1 = style(b[1]) == "Heading1"; part = t if h1 else part; n = re.match(r"(\d+)\. ", t); a = f"section-{n.group(1)}" if n and d == "s" else slug(t) if d == "m" else "s-" + slug(t); IDS[a] += 1; a = a if IDS[a] == 1 else f"{a}-{slug(part)}"; HEAD[d][i] = (a, t, h1, part)
+# ---------- numbers of the sections (1, 1.1, ...): the supplement has them in its headings, the paper gets them here
+NO, PLAIN, one, two = {"m": {}, "s": {}}, ("Abstract", "Data and code availability", "Use of artificial intelligence", "References"), 0, 0
+for i, (_, t, h1, part) in HEAD["m"].items():
+    if h1: one, two = one + (t not in PLAIN), 0; NO["m"][i] = "" if t in PLAIN else str(one)
+    else: assert part not in PLAIN, t; two += 1; NO["m"][i] = f"{one}.{two}"
+for i, (_, t, _, _) in HEAD["s"].items(): NO["s"][i] = (re.match(r"(\d+)\. ", t) or [None, ""])[1]
+number = lambda n: f'<span class="no">{n}</span>'
 REF = []
 for b in DOC["m"].B + DOC["s"].B:                       # the paper first, then the references that stand only in the supplement
     if b[0] == "p" and style(b[1]) == "Reference":
         t = plain(b); y = re.search(r"\((\d{4})", t).group(1); who = t[:t.index(f"({y}")].strip(); names = re.findall(r"([^,&]+?), ((?:[A-Z][a-z]?\.[ -]?)+)", who.replace("... ", "")); s = [n.strip(" ,&") for n, _ in names]; first = names[0][1].strip() if names else ""
         lab = [who.rstrip(".")] if not s else [s[0]] if len(s) == 1 else [f"{s[0]} and {s[1]}"] if len(s) == 2 else [f"{s[0]} et al."]; lab = [f"{first} {lab[0]}"] if s and s[0] == "Yang" else lab; _ = None if any(r[2] == f"ref-{slug(lab[0])}-{y}" for r in REF) else REF.append((lab[0], y, f"ref-{slug(lab[0])}-{y}", t))
+long = [t[:90] for d in "ms" for _, t, _, _ in HEAD[d].values() if len(t) > 90 or t.rstrip().endswith(".")]          # a paragraph with the format of a heading?
+assert not long, long
 assert len({r[2] for r in REF}) == len(REF); TITLE = {r[2]: r[3] for r in REF}
 LIVE = {"interactive Table S1": "table-s1", "“Before and after the cue”": "before-and-after-the-cue", "“Words from 0 to 100”": "words-from-0-to-100", "“The sky of one prompt”": "the-sky-of-one-prompt", "“Change the hidden word”": "change-the-hidden-word"}
 NOTE = {"of Table S1 (Claude artifact)": "Interactive version: ⟦table-s1|Table S1⟧.", "to the HTML pages (Claude artifacts)": "", "“The sky of one prompt” (Claude artifact)": "Interactive version: ⟦the-sky-of-one-prompt|The sky of one prompt⟧. It shows this prompt and five others in all layers of both models.", "HTML version (Claude artifact)": "Interactive version: ⟦before-and-after-the-cue|Before and after the cue⟧.", "“Words from 0 to 100” (Claude artifact)": "Interactive version: ⟦words-from-0-to-100|Words from 0 to 100⟧."}; used = collections.Counter()
@@ -100,7 +109,7 @@ def article(d):
         if t != "tbl" and not txt and "<w:drawing" not in x: i += 1; continue
         if s in ("Title", "Centered", "DraftNote", "Note"): i += 1; continue
         if i in HEAD[d]:
-            a, h, h1, part = HEAD[d][i]; n = "h2" if h1 else "h3"; out.append(f'<{n} id="{a}">{esc(h)}</{n}>'); toc.append((a, h, h1))
+            a, h, h1, part = HEAD[d][i]; no = NO[d][i]; h = h[len(no) + 2:] if d == "s" and no else h; n = "h2" if h1 else "h3"; out.append(f'<{n} id="{a}">{number(no) + " " if no else ""}{esc(h)}</{n}>'); toc.append((a, h, h1, no))
         elif s == "Figure" and "<w:drawing" in x:
             a, cap = legend(D.B[i + 1][1], d); f = re.search(rf'<Relationship [^>]*Id="{re.search(chr(114) + ":embed=" + chr(34) + "([^" + chr(34) + "]+)", x).group(1)}"[^>]*>', rel).group(0); png = files["word/" + re.search(r'Target="([^"]+)"', f).group(1)]; alt = un((re.search(r'descr="([^"]*)"', x) or [None, ""])[1]); open(os.path.join(OUT, "img", a + ".png"), "wb").write(png); w, h = int.from_bytes(png[16:20], "big"), int.from_bytes(png[20:24], "big"); out.append(f'<figure class="fig" id="{a}"><div class="scroll"><img src="img/{a}.png" width="{w}" height="{h}" alt="{esc(alt)}"></div><figcaption>{cap}</figcaption></figure>'); i += 1
         elif s == "Legend" and D.B[i + 1][0] == "tbl": a, cap = legend(x, d); out.append(f'<figure class="tab" id="{a}"><figcaption>{cap}</figcaption>{table(D.B[i + 1][1], d)}</figure>'); i += 1
@@ -113,9 +122,10 @@ def article(d):
         else: assert t == "p" and s != "Legend", (i, t, s, txt[:80]); out.append(f"<p>{inline(x, d, part)}</p>")
         i += 1
     nav, open_ = "<ul>", False
-    for a, h, h1 in toc:
-        if h1: nav += ("</ul></li>" if open_ == "sub" else "</li>" if open_ else "") + f'<li><a href="#{a}">{esc(h)}</a>'; open_ = True
-        else: nav += ("<ul>" if open_ is True else "") + f'<li><a href="#{a}">{esc(h)}</a></li>'; open_ = "sub"
+    for a, h, h1, no in toc:
+        link = f'<li><a href="#{a}">{number(no)} <span>{esc(h)}</span></a>'
+        if h1: nav += ("</ul></li>" if open_ == "sub" else "</li>" if open_ else "") + link; open_ = True
+        else: nav += ("<ul>" if open_ is True else "") + link + "</li>"; open_ = "sub"
     return "\n".join(out), nav + ("</ul></li>" if open_ == "sub" else "</li>") + "</ul>"
 paper, toc_m = article("m"); supplement, toc_s = article("s")
 # ---------- the example at the top (saved readouts of run 5.10, 13B model): one cue, two questions
@@ -183,13 +193,25 @@ def SRC(n):
     f = os.path.join(P1, "web version files", n)
     if os.stat(f).st_flags & 0x40000000: f = os.path.join(REPO, "paper", "web-and-pdf", n); print("from the repository:", n)
     return open(f, encoding="utf8").read()
+def result(n):
+    """A saved result; if it is only in iCloud at the moment, the copy in the repository is used."""
+    f = os.path.join(P1, "results", n); return f if os.path.exists(f) and not os.stat(f).st_flags & 0x40000000 else os.path.join(REPO, "paper", "results", n)
+# ---------- the picture cards (p1_web_cards.py), with the values and words of the saved results
+sp = importlib.util.spec_from_file_location("cards", os.path.join(P1, "scripts", "p1_web_cards.py")); web_cards = importlib.util.module_from_spec(sp); sp.loader.exec_module(web_cards)
+z7 = np.load(result("run 5.10/7B/p1-run510-7B.npz")); FORM = {w: k for k, w in enumerate(z7["forms"].astype(str))}; NEAR = z7["near20"][:, :10]          # word map of the 7B model
+close = lambda w, target: FORM[target] in NEAR[FORM[w]]                                                                                      # the target is among the ten nearest words of w
+S7 = json.load(open(near("p1-sensory-numbers.json"), encoding="utf8"))["7B"]; PAGE = json.load(open(near("p1-exchange-page.json"), encoding="utf8")); VESPA = PAGE["facts"]["p510-001-italy"]
+pair = next(q for q in PAGE["models"]["7B"]["pairs"] if q["f"] == "p510-001-italy" and q["p"] == "p510-036-pakistan"); assert [pair["x"].index("Islamabad"), 1] in pair["r"]          # the model wrote the new answer
+CARDS = web_cards.cards(ids={h[0] for h in HEAD["m"].values()}, shown=EX[0]["cue"][14], count=(S7["first third | cue"]["itself"]["count"], S7["first third | last token"]["itself"]["count"], S7["n"]),
+                        curves=json.load(open(result("run 5.10/7B/p1-run510-7B-tests.json"), encoding="utf8"))["main"]["by layer"], is_planet=lambda w: close(w, "portugal"), is_moon=lambda w, p: close(w, p) and not close(w, "portugal"),
+                        change=("".join(VESPA["t"]), VESPA["h"], VESPA["a"], PAGE["facts"]["p510-036-pakistan"]["h"], PAGE["facts"]["p510-036-pakistan"]["a"]), headings=[h[1] for h in HEAD["m"].values() if h[3] == "Discussion"])
 fonts = "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&amp;display=swap"
 page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Identifying Hidden Words in Early Layers</title>
-<meta name="claude:search" content="Research paper about language models with its supplement and five interactive pages. It asks whether the Jacobian lens can show words that a model does not write in its early layers. Readers move a slider through the layers of one example, read the paper with linked figures, tables and references, and open interactive pages with all 677 prompts. White page with a serif text, yellow marks the hidden word.">
+<meta name="claude:search" content="Research paper about language models with its supplement and five interactive pages. It asks whether the Jacobian lens can show words that a model does not write in its early layers. Eight picture cards lead to the main sections. Readers move a slider through the layers of one example, read the paper with linked figures, tables and references, and open interactive pages with all 677 prompts. White page with a serif text, yellow marks the hidden word.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="{fonts}">
 <style>
@@ -200,7 +222,9 @@ page = f'''<!DOCTYPE html>
 <main id="paper">
 <header class="hero">
 <h1>Identifying Hidden Words in Early Layers</h1>
-<p class="by"><b>Mustafa Ozgul, M.D.</b><br>A1 Diagnosis, Irvine, California, USA<br>Version of {DATE}{'. Places in a dashed frame are still open.' if '<mark>' in paper + supplement else ''}</p>
+{CARDS}
+<dl class="who"><div><dt>Author</dt><dd>Mustafa Ozgul, M.D.</dd></div><div><dt>Affiliation</dt><dd>A1 Diagnosis, Irvine, California, USA</dd></div><div><dt>Version</dt><dd>{DATE}{'. Places in a dashed frame are still open.' if '<mark>' in paper + supplement else ''}</dd></div></dl>
+<h2 id="layer-by-layer">One example, layer by layer</h2>
 <figure class="demo">
 <div class="ask" role="group" aria-label="Question"><button type="button" data-q="0" aria-pressed="true">Question that needs the hidden word</button><button type="button" data-q="1" aria-pressed="false">Question that does not need it</button></div>
 <p class="sentence">{sentence}</p>
@@ -217,7 +241,7 @@ page = f'''<!DOCTYPE html>
 </main>
 <main id="supplement">
 <header class="hero"><h1>Supplementary information</h1><p class="by">Identifying Hidden Words in Early Layers. <b>Mustafa Ozgul, M.D.</b>, A1 Diagnosis, Irvine, California, USA</p></header>
-<div class="page"><details class="toc"><summary>Contents</summary>{toc_s}</details><article>
+<div class="page"><details class="toc flat"><summary>Contents</summary>{toc_s}</details><article>
 {supplement}
 </article></div>
 </main>

@@ -21,9 +21,19 @@
   addEventListener("hashchange", route); route();
   if (innerWidth >= 1080) for (const d of all(".toc")) d.open = true;
 
-  // contents: mark the section that is being read
-  const seen = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { const nav = e.target.closest(".page").querySelector(".toc"); for (const a of nav.querySelectorAll("a")) a.getAttribute("href") === "#" + e.target.id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); } }, {rootMargin: "-60px 0px -75% 0px"});
-  all("article h2[id], article h3[id]").forEach(h => seen.observe(h));
+  // contents: mark the section that is being read (the last heading above the first quarter of the window)
+  let due = 0;
+  function mark() {
+    due = 0;
+    const page = ["#paper", "#supplement"].map($).find(p => !p.hidden); if (!page) return;
+    const nav = page.querySelector(".toc"), now = [...page.querySelectorAll("article h2[id], article h3[id]")].filter(h => h.getBoundingClientRect().top < innerHeight / 4).pop();
+    const link = (now && [...nav.querySelectorAll("a")].find(a => a.hash === "#" + now.id)) || null, old = nav.querySelector("[aria-current]");
+    if (link === old) return;
+    if (old) old.removeAttribute("aria-current");
+    if (link) { link.setAttribute("aria-current", "true"); if (nav.scrollHeight > nav.clientHeight) nav.scrollTop = link.offsetTop - nav.clientHeight / 3; }
+  }
+  const later = () => { due = due || requestAnimationFrame(mark); };
+  addEventListener("scroll", later, {passive: true}); addEventListener("resize", later); addEventListener("hashchange", later); later();
 
   // the example at the top: real readouts of the 13B model, layer by layer, for one cue and two questions
   const EXAMPLES = JSON.parse($("#example").textContent), range = $("#layer"), play = $("#play"), sentence = $(".sentence");
