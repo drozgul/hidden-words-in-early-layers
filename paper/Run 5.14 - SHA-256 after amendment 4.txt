@@ -1,0 +1,4 @@
+Amendment 4 (28 December 2026, 22:26 PST, before any data of the 13B model):
+145096c8fff7d0371e34f16eb3cb837e60889c50af675452e2864c1f15257438  Run 5.14 - amendment 4 (test 26 for the 13B model).md
+fc65830d04593c6f6917f46821363405f961be21969b221f874991695c62618a  scripts/p1_run514_amendment4.py
+981ff6e66eada812ad5c40045e52229717e06467f9edb3f917087b9763624dc2  scripts/p1_run514_amendment4_second.py
