@@ -1,4 +1,5 @@
 """
+OLD: this test belongs to draft 2 of the analysis (tests A, B and C) and stops with the frozen program (draft 3, tests 1 to 6). It is kept as a record. The test of the frozen program is p1_run510_test_synthetic_frozen.py.
 Paper 1, run 5.10: does the analysis say the right thing when the truth is known? Made-up facts, 60 studies per case, 180 facts answered right in 25 topics (topics differ from each other).
 Run it with:  <python> -I scripts/p1_run510_test_synthetic.py
 """

@@ -4,9 +4,33 @@ Code, data, plans and interactive pages for the paper by **Mustafa Ozgul, M.D.**
 Paper: *link follows (arXiv)*  
 Web version with the supplement and the interactive pages: https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn
 
-## The question
+## The result in three lines
 
-A language model completes "The capital city of the country where Vasco da Gama was born is" with "Lisbon". The word in between, **Portugal**, stays hidden. We call Vasco da Gama the *cue*, Portugal the *hidden word* and Lisbon the *answer*. The Jacobian lens (J-lens; Gurnee et al., 2026) translates the internal states of a model into words. Its readouts in the early layers have been described as noisy. We left the lens unchanged, read it at every token, and asked whether it shows hidden words in the early layers.
+1. A language model completes "The capital city of the country where Vasco da Gama was born is" with "Lisbon". **Portugal** stays hidden. The unchanged Jacobian lens (J-lens; Gurnee et al., 2026) shows this hidden word in the first third of the layers, if it is read at the *cue* (Vasco da Gama): in 63.6% (7B) and 57.5% (13B) of the prompts, and in 0 of 220 and 1 of 433 prompts at the last token.
+2. At the cue, the word is shown almost as often when the question does not need it. At the last token, it is shown more than twice as often when the question needs it.
+3. When its direction is reduced at the cue, the probability of the correct answer falls by 7.6 percentage points (another word: 0.8). Whether the model uses the hidden word to find its answer is the question of run 5.14.
+
+![The hidden word at the cue (left) and at the last token (right), layer by layer](figures/figure-4.png)
+
+*Violet: the question needs the hidden word. Pink: it does not. Gray: control words. Left: at the cue. Right: at the last token.*
+
+## If you have ten minutes, read these five files
+
+| File | What it shows |
+|---|---|
+| [`paper/core/lens.py`](paper/core/lens.py) | how a state of the model is translated into words, and which direction belongs to a word |
+| [`paper/core/interventions.py`](paper/core/interventions.py) | how one hidden word is exchanged for another (Portugal for Spain) without a change of the text |
+| [`paper/core/make_tables.py`](paper/core/make_tables.py) | how the main tables and figures are calculated from the saved places of the words |
+| [`paper/core/tests/test_core.py`](paper/core/tests/test_core.py) | what we tested in these functions, with a very small model |
+| [`paper/Run 5.14 - test plan.md`](paper/Run%205.14%20-%20test%20plan.md) | a complete plan, frozen before the run, with the pass mark of every test |
+
+## Three commands (no GPU, no download of large files)
+
+```
+pip install -r requirements.txt
+python paper/core/make_tables.py        # Tables 7 and 8, Figures 2 and 4 from 1.4 MB of data, in some seconds
+python check_fingerprints.py            # are the plans and programs still the versions that were frozen before the runs?
+```
 
 ## Main results
 
@@ -14,14 +38,12 @@ Two open models: OLMo-2-1124-7B-Instruct (220 new prompts) and OLMo-2-1124-13B-I
 
 | | 7B | 13B |
 |---|---|---|
-| Hidden word shown at the cue, all layers before the workspace (sensory layers: 0 to 21 of 32, and 0 to 24 of 40) | 87.3% (4.9%) | 87.1% (7.7%) |
+| Hidden word shown at the cue, first third of the layers (strictest check) | 63.6% (2.2%) | 57.5% (2.3%) |
 | The same in the first half of the layers | 76.4% (4.0%) | 82.2% (5.8%) |
-| The same in the first third of the layers | 63.6% (2.2%) | 57.5% (2.3%) |
+| The same in all layers before the workspace (sensory layers: 0 to 21 of 32, and 0 to 24 of 40) | 87.3% (4.9%) | 87.1% (7.7%) |
 | Found without knowing it: among the first ten words of a simple ranking of the words at the cue | 75.9% (1.5%) | 74.6% (1.5%) |
 | At the cue, when the question does not need the hidden word (sensory layers) | 84.5% | 81.5% |
 | At the last token: needed / not needed (second half of the layers) | 93.6% / 44.5% | 89.6% / 39.5% |
-
-Whether the models use the hidden word to find their answer remains open.
 
 ## Interactive pages
 
@@ -32,7 +54,7 @@ The folder `docs` contains four pages. Download them and open them in a browser;
 - `words-from-0-to-100.html`: related words at every token, scored by two language models
 - `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D
 
-## Repeat the analysis (no GPU needed)
+## Repeat all analyses (no GPU needed)
 
 ```
 pip install -r requirements.txt
@@ -46,7 +68,7 @@ One program can also be started alone, for example `cd paper` and `python -I scr
 
 ## Read the models again (GPU needed)
 
-The notebooks `paper/p1_run510_7B_colab.ipynb`, `p1_run510_13B_colab.ipynb`, `p1_run512_colab.ipynb` and `p1_run513_colab.ipynb` were run on Google Colab (A100 with 40 GB; transformers 5.24.1, torch 2.14.1). All prompts are inside the notebooks. The analysis was made with Python 3.12.0.
+The notebooks `paper/p1_run510_7B_colab.ipynb`, `p1_run510_13B_colab.ipynb`, `p1_run512_colab.ipynb`, `p1_run513_colab.ipynb` and `p1_run514_colab (…).ipynb` were run on Google Colab (A100 with 40 GB; run 5.14 with the 7B model: L4 with 24 GB; transformers 5.24.1, torch 2.14.1). On another computer: `pip install -r requirements-gpu.txt`. All prompts are inside the notebooks. The analysis was made with Python 3.12.0.
 
 | Model | Version on Hugging Face |
 |---|---|
@@ -59,6 +81,8 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 
 | Folder | Content |
 |---|---|
+| `paper/core/` | short, readable modules: the lens, the exchange of a word, the statistics, the main tables, and their tests. They give the same values as the frozen programs |
+| `paper/core-data/` | the places of the hidden words and of the control words that the main tables need (1.4 MB) |
 | `paper/` | plans (frozen before each run, with SHA-256), notebooks, programs (`scripts`), prompts (`data`), saved results (`results`) and the numbers of the paper as JSON files (`figures/p1-*.json`) |
 | `first-experiment/` | prompts, notebook, programs and results of the first experiment (330 facts, 7B model) |
 | `paper/web-and-pdf/` | programs for the web version and the PDF |
@@ -82,7 +106,7 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Table 5: tests 1 to 6 | `p1_run510_analyze.py`; second calculation: `p1_run510_second_calculation.py` |
 | Table 5: tests 7 to 10 | `p1_run510_amendment2.py` |
 | Tables 3, 6, S24 and S25: groups of layers | `p1_run512_analyze.py`, `p1_layer_groups_summary.py`, `p1_layer_groups_shares.py`, `p1_layer_blocks.py`, `p1_sensory_sharpness.py`; second calculation: `p1_run512_second.py`; texts: `p1_layer_groups_texts.py` |
-| Tables 7 and 8 | `p1_sensory_numbers.py`; planets and moons: `p1_three_rings.py` |
+| Tables 7 and 8, Figures 2 and 4 | `paper/core/make_tables.py`; also `p1_sensory_numbers.py` |
 | Tables 9 and S18: layer 0 | `p1_layer_zero_all_names.py` |
 | Table S1 | `p1_supp_table1_data.py`, `p1_supp_table1_sensory.py`, `p1_table_s1_word.py`, `p1_supp_table1_excel.py` |
 | Table S2 | `p1_table_layers.py` |
@@ -101,9 +125,14 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Tables S27 and S28: wider search, tests 11 to 13 | `p1_run513_analyze.py`, `p1_run513_sensory.py`; second calculation: `p1_run513_second.py` |
 | Tables S29 and S30 | `p1_after_review.py` |
 | Table S31: search without knowing the hidden word | `p1_rank_at_cue.py`; second calculation: `p1_rank_at_cue_check.py` |
+| Table S32: planets and moons | `p1_three_rings.py` |
+| Tables S33, S34 and S35: tests of the R-lens, diagnostic values, further checks | `p1_second_review_numbers.py` |
+| Table S36: reduced direction of the hidden word | `p1_direction_answer.py` |
 | Section 16: other rules for tests 6 and 9 | `p1_control_rule_checks.py` |
+| Run 5.14: cue alone, prompts by Anthropic, exchange of the hidden word | plan `Run 5.14 - test plan.md`; notebook `p1_run514_colab.ipynb`; `paper/core/run514.py`, `p1_run514_analyze.py`; second calculation: `p1_run514_second.py` |
 | Figure 1 | `p1_figure1_13b.py` |
-| Figures 2, 3, 4 and 6 | `p1_figures_v10_sensory.py` |
+| Figures 2, 4 and S7 | `p1_figures_v10_sensory.py` |
+| Figure 3 | `p1_figure3_v11.py` |
 | Figure 5 | `p1_figure_solar_system.py` |
 | Figures S1, S2 and S4 | `p1_figures_supp_sensory.py` |
 | Figure S3 | `p1_figure_periphery.py` |
@@ -128,11 +157,16 @@ The plans and programs were written while the study was running, and some names 
 | run 5.13; its tests 1a, 1b, 2 and 3 | wider search; tests 11a, 11b, 12 and 13 |
 | "half" in `p1-sensory-checks-*.json` | sensory layers (the program reuses older programs with another range) |
 | investigator | author |
-| CV chat, reviewer | a second session of Claude that checked the work |
+| "CV chat", reviewer | a second session of Claude that checked the plans and the programs |
+| run 5.14; its tests 14 to 19 | the exchange experiment; the same numbers in the paper |
 
 ## The saved readouts
 
 `p1-run510-7B.npz` and `p1-run510-13B.npz` contain, for every prompt, token and layer, the first 40 words of the J-lens (`top`, as numbers of `forms`) and the exact place of the hidden word (`place`). `offsets` gives the first token of every prompt, `cond` the kind of the prompt (0 = needs the hidden word, 1 = does not need it, 2 = third prompt), and `ok` says whether the model completed it correctly. `near20` contains the 20 nearest words on the word map. `p1-run513-*.npz` contain the exact places of the hidden words, the answers and the control words.
+
+## Credit
+
+The J-lens and its reference code are by Anthropic (Gurnee et al., 2026; https://github.com/anthropics/jacobian-lens, Apache License 2.0). Our program for the calculation of the lens follows this code closely. `paper/core/tests/test_against_reference.py` compares both on a very small model: the matrices are the same. Layer *i* of the reference code is layer *i* + 1 in our paper. The two-step prompts in `paper/data/run 5.14/lens-eval-multihop.json` are also from this repository.
 
 ## Use of artificial intelligence
 

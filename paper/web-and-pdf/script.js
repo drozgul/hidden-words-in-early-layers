@@ -25,9 +25,10 @@
   const seen = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { const nav = e.target.closest(".page").querySelector(".toc"); for (const a of nav.querySelectorAll("a")) a.getAttribute("href") === "#" + e.target.id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); } }, {rootMargin: "-60px 0px -75% 0px"});
   all("article h2[id], article h3[id]").forEach(h => seen.observe(h));
 
-  // the example at the top: real readouts of the 13B model, layer by layer
-  const D = JSON.parse($("#example").textContent), spans = all(".sentence span"), range = $("#layer"), play = $("#play");
-  const kind = w => w === "Portugal" ? "h" : w === "Lisbon" ? "a" : /[\p{L}\p{N}]/u.test(w) ? "" : "s";
+  // the example at the top: real readouts of the 13B model, layer by layer, for one cue and two questions
+  const EXAMPLES = JSON.parse($("#example").textContent), range = $("#layer"), play = $("#play"), sentence = $(".sentence");
+  let D = EXAMPLES[0], spans = all(".sentence span");
+  const kind = w => w.toLowerCase() === "portugal" ? "h" : w.toLowerCase() === D.a.toLowerCase() ? "a" : /[\p{L}\p{N}]/u.test(w) ? "" : "s";
   function list(el, words) { el.replaceChildren(...words.map(w => { const li = document.createElement("li"); li.textContent = w; li.className = kind(w); return li; })); }
   function draw() {
     const l = +range.value;
@@ -35,6 +36,14 @@
     $(".now").textContent = `Layer ${l} (${l < 25 ? "sensory" : l < 33 ? "workspace" : "motor"} layers)`;
     list($("#at-cue"), D.cue[l]); list($("#at-last"), D.last[l]);
   }
+  function choose(q) {
+    D = EXAMPLES[q];
+    sentence.replaceChildren(...D.words.flatMap(([t, gap, cue]) => { const s = document.createElement("span"); s.textContent = t; if (cue) s.className = "cue"; return gap ? [" ", s] : [s]; }));
+    spans = all(".sentence span"); $("#note").innerHTML = D.note;
+    for (const b of all(".ask button")) b.setAttribute("aria-pressed", b.dataset.q === String(q));
+    draw();
+  }
+  for (const b of all(".ask button")) b.addEventListener("click", () => choose(+b.dataset.q));
   let timer = 0;
   function stop() { clearInterval(timer); timer = 0; play.textContent = "Play"; }
   play.addEventListener("click", () => { if (timer) return stop(); if (+range.value >= +range.max) range.value = 0; play.textContent = "Stop"; timer = setInterval(() => { if (+range.value >= +range.max) return stop(); range.value = +range.value + 1; draw(); }, 520); });

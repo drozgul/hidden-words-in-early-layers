@@ -1,0 +1,5 @@
+Amendment 1 (28 December 2026, 21:15 PST, before any data):
+ffff5e47664ffb7985ea8ec0c489c1603cc23eb61d897f15c4accc3899a599b0  Run 5.14 - amendment 1 (two sessions).md
+48bf015ca82ebf5a8789e928f1f765b9cd5ab6f66c3aebf487965120173082e2  p1_run514_colab (7B only).ipynb
+3c83ed7169a39039ee36077ced2f1187098d96636249588850e0be47bf5af96b  p1_run514_colab (13B only).ipynb
+9532b2cfd7042bf436e6cc05968e7f767dc92f9d4fc3e309165478da971420bb  scripts/p1_make_run514_one_model.py

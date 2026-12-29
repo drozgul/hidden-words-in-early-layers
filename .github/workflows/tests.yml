@@ -1,0 +1,30 @@
+# Runs the small tests after every change of the repository. No GPU, no large files.
+name: tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the packages (CPU only)
+        run: |
+          pip install -r requirements.txt
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "transformers>=5.20,<6"
+      - name: Frozen plans and programs are unchanged
+        run: python check_fingerprints.py
+      - name: Unit tests of the readable modules
+        run: python paper/core/tests/test_core.py
+      - name: Main tables from the small data files
+        run: python paper/core/make_tables.py
+      - name: The lens program is the same as the reference code of Anthropic
+        run: |
+          git clone --quiet https://github.com/anthropics/jacobian-lens reference
+          git -C reference checkout --quiet 581d398613e5
+          python paper/core/tests/test_against_reference.py first-experiment/make_the_lens_7B.py reference

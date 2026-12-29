@@ -108,11 +108,61 @@ def article(d):
         else: nav += ("<ul>" if open_ is True else "") + f'<li><a href="#{a}">{esc(h)}</a></li>'; open_ = "sub"
     return "\n".join(out), nav + ("</ul></li>" if open_ == "sub" else "</li>") + "</ul>"
 paper, toc_m = article("m"); supplement, toc_s = article("s")
-# ---------- the example at the top (saved readouts of run 5.10, 13B model)
-tk = Tokenizer.from_file(os.path.join(os.path.dirname(P1), "OLMo-2-7B tokenizer", "tokenizer.json")); z = np.load(os.path.join(P1, "results", "run 5.10", "13B", "p1-run510-13B.npz")); k = next(k for k, (n, c) in enumerate(zip(z["name"].astype(str), z["cond"])) if n == "twostep4-portugal" and c == 0); a, b = int(z["offsets"][k]), int(z["offsets"][k + 1]); word = lambda j: tk.decode([int(j)]); tok = [word(j) for j in z["token_ids"][a:b]]; cue = next(x for x in json.load(open(os.path.join(P1, "data", "p1-run510-all.json"), encoding="utf8"))["items"] if x["name"] == "twostep4-portugal")["cue_tokens"][0]; T10 = z["top_token"][a:b, :, :10]; L = T10.shape[1]; top = lambda t, l: [word(j) for j in T10[t, l]]
-show = lambda w: "↵" if w.strip() == "" and "\n" in w else re.sub(r"\s*\n+", "↵", w).strip().replace("\u200b", "").replace("\u200e", "").replace("\xad", "") or "(space)"; flag = lambda w: ["".join("1" if any(v.strip() == w for v in top(t, l)) else "0" for l in range(L)) for t in range(len(tok))]; start = next(i for i, t in enumerate(tok) if t.strip() == "The"); EX = dict(hidden=flag("Portugal")[start:], answer=flag("Lisbon")[start:], cue=[[show(w) for w in top(cue[-1], l)] for l in range(L)], last=[[show(w) for w in top(len(tok) - 1, l)] for l in range(L)]); assert EX["hidden"][-1][20] == "1" and "1" not in EX["hidden"][-1][:20] and EX["hidden"][cue[-1] - start][6] == "1"
-sentence = "".join((" " if t.startswith(" ") and i > start else "") + f'<span{" class=" + chr(34) + "cue" + chr(34) if i in cue else ""}>{esc(t.strip())}</span>' for i, t in enumerate(tok) if i >= start)
+# ---------- the example at the top (saved readouts of run 5.10, 13B model): one cue, two questions
+tk = Tokenizer.from_file(os.path.join(os.path.dirname(P1), "OLMo-2-7B tokenizer", "tokenizer.json"))
+z = np.load(os.path.join(P1, "results", "run 5.10", "13B", "p1-run510-13B.npz"))
+FACT = next(x for x in json.load(open(os.path.join(P1, "data", "p1-run510-all.json"), encoding="utf8"))["items"]
+            if x["name"] == "twostep4-portugal")
+word = lambda j: tk.decode([int(j)])
+
+
+def show(w):
+    """A word of a list as text; signs that cannot be seen get a name."""
+    if w.strip() == "" and "\n" in w:
+        return "↵"
+    return re.sub(r"\s*\n+", "↵", w).strip().replace("\u200b", "").replace("\u200e", "").replace("\xad", "") or "(space)"
+
+
+def example(question, answer, note):
+    """The real lists of the J-lens for one prompt: which tokens show the hidden word or the answer, layer by layer."""
+    k = next(k for k, (n, c) in enumerate(zip(z["name"].astype(str), z["cond"])) if n == FACT["name"] and c == question)
+    a, b = int(z["offsets"][k]), int(z["offsets"][k + 1])
+    tokens, top, cue = [word(j) for j in z["token_ids"][a:b]], z["top_token"][a:b, :, :10], FACT["cue_tokens"][question]
+    start = next(i for i, t in enumerate(tokens) if t.strip() == "The")
+    marks = lambda w: ["".join("1" if any(word(j).strip().lower() == w.lower() for j in row) else "0" for row in top[t])
+                       for t in range(start, len(tokens))]
+    return dict(words=[[t.strip(), int(t.startswith(" ") and i > start), int(i in cue)]
+                       for i, t in enumerate(tokens) if i >= start],
+                hidden=marks("Portugal"), answer=marks(answer), a=answer, note=note,
+                cue=[[show(word(j)) for j in row] for row in top[cue[-1]]], last=[[show(word(j)) for j in row] for row in top[-1]])
+
+
+EX = [example(0, "Lisbon", 'To continue this text with <span class="a">Lisbon</span>, the model needs a word that it never writes: '
+              '<span class="h">Portugal</span>. Move the slider through the layers of the 13B model. A piece of the text lights up '
+              'where the Jacobian lens shows Portugal (yellow) or Lisbon (green) among its first ten words. The cue, Vasco da Gama, is '
+              'underlined. Portugal appears first at the cue, and 14 layers later at the last token.'),
+      example(1, "pepper", 'The same cue, but another question. For the answer <span class="a">pepper</span>, the model does not need '
+              '<span class="h">Portugal</span>. The lens still shows Portugal at the cue, from layer 6 on, but never at the last token. '
+              'A word that can be read is therefore no sign that the question needs it.')]
+L = len(EX[0]["cue"])
+assert EX[0]["hidden"][-1].index("1") == 20 and EX[0]["hidden"][-2].count("1") >= 0
+assert "1" not in EX[1]["hidden"][-1] and any(q[6] == "1" for q in EX[1]["hidden"])
+sentence = "".join((" " if gap else "") + f'<span{" class=" + chr(34) + "cue" + chr(34) if c else ""}>{esc(t)}</span>'
+                   for t, gap, c in EX[0]["words"])
 REPO = os.path.join(os.path.dirname(P1), "GitHub - Paper 1", "upload", "hidden-words-in-early-layers"); print(subprocess.run([sys.executable, "-I", os.path.join(P1, "scripts", "p1_make_web_code.py"), REPO, OUT], capture_output=True, text=True, check=True).stdout.split("\n")[0]); INFO = json.load(open(os.path.join(OUT, "code-info.json"), encoding="utf8"))
+# ---------- the paper in short, with Figure 4 (proposal of the second review)
+FIGURE4 = re.search(r'<figure[^>]*id="figure-4".*?(<img[^>]*>)', paper, re.S).group(1)
+DIRECTION = json.load(open(os.path.join(P1, "figures", "p1-direction-answer.json"), encoding="utf8"))
+fall = [f"{-DIRECTION[k][0]:.1f}" for k in ("hidden_word_minus_untouched", "other_word_minus_untouched")]
+SHORT = f'''<section class="short" aria-labelledby="short"><h2 id="short">In short</h2>
+<ol>
+<li><b>The open question.</b> Gurnee et al. (2026) found almost no meaningful words in the early layers of a model. Either there are none, or the lens fails there.</li>
+<li><b>It matters where the lens is read.</b> In the first third of the layers, the last token showed the hidden word in 0 of 220 (7B) and 1 of 433 prompts (13B). The cue showed it in 140 and 249.</li>
+<li><b>A word that can be read is not always needed.</b> At the cue, it hardly mattered whether the question needed the hidden word. At the last token, it mattered a lot.</li>
+<li><b>Does the model use it?</b> There is a first sign. When we reduced the hidden word at the cue, the probability of the correct answer fell by {fall[0]} percentage points (another word: {fall[1]}).</li>
+</ol>
+<a class="shot" href="#figure-4">{FIGURE4}</a>
+<p class="cap">The hidden word at the cue (left) and at the last token (right), layer by layer. Violet: the question needs it. Pink: it does not. <a href="#figure-4">Figure 4 in the paper</a></p></section>'''
 SRC = lambda n: open(os.path.join(P1, "web version files", n), encoding="utf8").read(); fonts = "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&amp;display=swap"
 page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -132,12 +182,14 @@ page = f'''<!DOCTYPE html>
 <h1>Identifying Hidden Words in Early Layers</h1>
 <p class="by"><b>Mustafa Ozgul, M.D.</b><br>A1 Diagnosis, Irvine, California, USA<br>Version of {DATE}{'. Places in a dashed frame are still open.' if '<mark>' in paper + supplement else ''}</p>
 <figure class="demo">
+<div class="ask" role="group" aria-label="Question"><button type="button" data-q="0" aria-pressed="true">Question that needs the hidden word</button><button type="button" data-q="1" aria-pressed="false">Question that does not need it</button></div>
 <p class="sentence">{sentence}</p>
 <div class="run"><button id="play" type="button">Play</button><div><input id="layer" type="range" min="0" max="{L - 1}" value="14" aria-label="Layer"><div class="parts"><i style="flex:25">sensory</i><i style="flex:8">workspace</i><i style="flex:{L - 33}">motor</i></div></div></div>
 <p class="now" aria-live="polite">Layer 14</p>
 <div class="lists"><div><h2>First ten words at the end of the cue (“ama”)</h2><ol id="at-cue"></ol></div><div><h2>First ten words at the last token (“is”)</h2><ol id="at-last"></ol></div></div>
-<figcaption>To continue this text with <span class="a">Lisbon</span>, the model needs a word that it never writes: <span class="h">Portugal</span>. Move the slider through the layers of the 13B model. A piece of the text lights up where the Jacobian lens shows Portugal (yellow) or Lisbon (green) among its first ten words. The cue, Vasco da Gama, is underlined.</figcaption>
+<figcaption id="note">{EX[0]["note"]}</figcaption>
 </figure>
+{SHORT}
 </header>
 <div class="page"><details class="toc"><summary>Contents</summary>{toc_m}</details><article>
 {paper}

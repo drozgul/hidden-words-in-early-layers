@@ -1,0 +1,65 @@
+{
+ "n": 405,
+ "topics": 39,
+ "probability": {
+  "untouched": [
+   76.4,
+   73.2,
+   79.4
+  ],
+  "hidden_word": [
+   68.8,
+   66.0,
+   71.7
+  ],
+  "other_word": [
+   75.6,
+   72.2,
+   78.7
+  ]
+ },
+ "hidden_word_minus_untouched": [
+  -7.6,
+  -10.3,
+  -5.2
+ ],
+ "other_word_minus_untouched": [
+  -0.8,
+  -1.5,
+  -0.3
+ ],
+ "hidden_word_minus_other_word": [
+  -6.8,
+  -9.5,
+  -4.3
+ ],
+ "hidden_word_minus_other_word_99": [
+  -6.8,
+  -10.4,
+  -3.8
+ ],
+ "halved": {
+  "hidden_word": [
+   8.4,
+   5.7,
+   11.1
+  ],
+  "other_word": [
+   1.2,
+   0.3,
+   2.6
+  ]
+ },
+ "hidden_word_lost_at_the_last_token": {
+  "hidden_word": [
+   4.4,
+   2.5,
+   7.0
+  ],
+  "other_word": [
+   0.5,
+   0.0,
+   1.4
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "facts": 320,
+ "topics": 31,
+ "shown_in_both": 287,
+ "spearman": [
+  0.58,
+  0.49,
+  0.64
+ ],
+ "first_third": {
+  "agreement": 74.4,
+  "kappa": 0.46,
+  "early_13B_if_early_7B": 76.1,
+  "early_13B_if_not": 28.8
+ }
+}

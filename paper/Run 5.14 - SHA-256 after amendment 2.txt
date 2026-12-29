@@ -1,0 +1,4 @@
+Amendment 2 (28 December 2026, 21:23 PST, before any data of the 13B model):
+79dd03c8876808ada7dc930d545caf13479c51dcb4c18540ca70804e90c57f6b  Run 5.14 - amendment 2 (no warnings).md
+3eaa8bdc85b2ae1e2e2397ff742ca844eab8f82c79bcd01885dd1e012d71630b  p1_run514_colab (13B only, no warnings).ipynb
+dd9da7f5830526beda1d2a0557af1b585035aad3afb7b634030aa3e5391d739e  scripts/p1_make_run514_quiet.py

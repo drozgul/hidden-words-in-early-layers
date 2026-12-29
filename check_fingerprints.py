@@ -12,4 +12,5 @@ for f in sorted(glob.glob(os.path.join(ROOT, "paper", "*SHA-256*.txt"))):
         elif sha(p) == h: ok += 1; print(f"   unchanged                {n}")
         elif "SHA-256 of the frozen files" in f and "colab.ipynb" in n: later += 1; print(f"   changed by an amendment  {n}   (see the list after the amendment)")
         else: wrong.append(n); print(f"   DIFFERENT                {n}")
+if not ok + later + absent + len(wrong): sys.exit("ERROR: no list with SHA-256 fingerprints was found in the folder paper. Nothing was checked.")
 print(f"\n{ok} files unchanged, {later} changed by a documented amendment, {absent} not in this repository, {len(wrong)} different"); sys.exit(bool(wrong))

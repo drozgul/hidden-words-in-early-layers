@@ -22,6 +22,8 @@ def load(p, cmd):
     x = json.load(open(p, encoding="utf8"))
     if cmd[0] == "p1_layer_groups_summary.py": x = {k: {a: b for a, b in v.items() if a != "cka"} if isinstance(v, dict) else v for k, v in x.items()}          # this entry is added by the next program, p1_layer_blocks.py
     return x
+need = [os.path.join(R[m], f"p1-run510-{m}.npz") for m in B] + [os.path.join(P, "results", "run 5.13", f"p1-run513-{m}.npz") for m in B]; gone = [os.path.relpath(f, ROOT) for f in need if not os.path.exists(f)]
+if gone: sys.exit("The large files with the saved readouts are missing (" + ", ".join(gone) + ").\nRun this first:  python get_data.py")
 good = wrong = 0
 for cmd, files in {"main": MAIN, "figures": FIGS}.get(what, MAIN + MORE + FIGS):
     keep = tempfile.mkdtemp(); old = {}; t = time.time()

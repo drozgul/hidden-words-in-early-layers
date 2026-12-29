@@ -1,0 +1,509 @@
+model	experiment	question	fact	hidden word	partner	its hidden word	answer	answer of the partner	control words
+7B	second	capital of the country	p510-001-italy	italy	p510-036-pakistan	pakistan	Rome	Islamabad	Vietnam, Russia
+7B	second	capital of the country	p510-002-greece	greece	p510-057-libya	libya	Athens	Tripoli	Kazakhstan, Bulgaria
+7B	second	currency of the country	p510-003-poland	poland	p510-013-serbia	serbia	zloty	dinar	Sweden, China
+7B	second	currency of the country	p510-004-sweden	sweden	p510-024-china	china	krona	yuan	Japan, India
+7B	second	capital of the country	p510-009-ukraine	ukraine	p510-010-croatia	croatia	Kyiv	Zagreb	Uganda, Indonesia
+7B	second	capital of the country	p510-010-croatia	croatia	p510-001-italy	italy	Zagreb	Rome	Australia, Bulgaria
+7B	second	capital of the country	p510-011-iceland	iceland	p510-348-india	india	Reykjavik	New Delhi	Switzerland, Scotland
+7B	second	currency of the country	p510-013-serbia	serbia	p510-024-china	china	dinar	yuan	Switzerland, Japan
+7B	second	capital of the country	p510-014-bulgaria	bulgaria	p510-330-germany	germany	Sofia	Berlin	Thailand, Portugal
+7B	second	capital of the country	p510-015-cyprus	cyprus	p510-014-bulgaria	bulgaria	Nicosia	Sofia	Japan, Belgium
+7B	second	currency of the country	p510-018-japan	japan	p510-004-sweden	sweden	yen	krona	Poland, Turkey
+7B	second	capital of the country	p510-019-japan	japan	p510-330-germany	germany	Tokyo	Berlin	Saudi, Afghanistan
+7B	second	currency of the country	p510-021-india	india	p510-032-malaysia	malaysia	rupee	ringgit	Sweden, Philippines
+7B	second	currency of the country	p510-022-china	china	p510-018-japan	japan	yuan	yen	Israel, Philippines
+7B	second	capital of the country	p510-023-china	china	p510-014-bulgaria	bulgaria	Beijing	Sofia	Rwanda, Cuba
+7B	second	currency of the country	p510-024-china	china	p510-004-sweden	sweden	yuan	krona	Turkey, Korea
+7B	second	currency of the country	p510-025-korea	korea	p510-013-serbia	serbia	won	dinar	Turkey, Philippines
+7B	second	capital of the country	p510-027-thailand	thailand	p510-035-afghanistan	afghanistan	Bangkok	Kabul	Morocco, Cyprus
+7B	second	capital of the country	p510-028-vietnam	vietnam	p510-079-uruguay	uruguay	Hanoi	Montevideo	Iceland, Haiti
+7B	second	capital of the country	p510-029-indonesia	indonesia	p510-060-uganda	uganda	Jakarta	Kampala	Ethiopia, Bulgaria
+7B	second	currency of the country	p510-031-philippines	philippines	p510-022-china	china	peso	yuan	Serbia, Iran
+7B	second	currency of the country	p510-032-malaysia	malaysia	p510-338-denmark	denmark	ringgit	krone	Japan, Poland
+7B	second	capital of the country	p510-033-taiwan	taiwan	p510-357-australia	australia	Taipei	Canberra	Kazakhstan, Mali
+7B	second	capital of the country	p510-034-mongolia	mongolia	p510-339-ireland	ireland	Ulaanbaatar	Dublin	Vietnam, Mali
+7B	second	capital of the country	p510-035-afghanistan	afghanistan	p510-050-turkey	turkey	Kabul	Ankara	Jordan, Peru
+7B	second	capital of the country	p510-036-pakistan	pakistan	p510-001-italy	italy	Islamabad	Rome	Saudi, Egypt
+7B	second	capital of the country	p510-037-bangladesh	bangladesh	p510-002-greece	greece	Dhaka	Athens	Ukraine, Colombia
+7B	second	capital of the country	p510-038-kazakhstan	kazakhstan	p510-009-ukraine	ukraine	Astana	Kyiv	Iceland, Ethiopia
+7B	second	capital of the country	p510-039-cambodia	cambodia	p510-339-ireland	ireland	Phnom Penh	Dublin	Romania, Zimbabwe
+7B	second	capital of the country	p510-042-iran	iran	p510-344-austria	austria	Tehran	Vienna	Nicaragua, Canada
+7B	second	capital of the country	p510-043-iraq	iraq	p510-340-belgium	belgium	Baghdad	Brussels	Tanzania, Cameroon
+7B	second	currency of the country	p510-044-israel	israel	p510-049-yemen	yemen	shekel	rial	Greece, India
+7B	second	capital of the country	p510-047-syria	syria	p510-033-taiwan	taiwan	Damascus	Taipei	Romania, Nepal
+7B	second	capital of the country	p510-048-jordan	jordan	p510-332-france	france	Amman	Paris	Taiwan, Uruguay
+7B	second	currency of the country	p510-049-yemen	yemen	p510-338-denmark	denmark	rial	krone	Greece, Serbia
+7B	second	capital of the country	p510-050-turkey	turkey	p510-069-peru	peru	Ankara	Lima	Serbia, Ecuador
+7B	second	capital of the country	p510-051-kenya	kenya	p510-029-indonesia	indonesia	Nairobi	Jakarta	Colombia, Cameroon
+7B	second	language of the country	p510-052-tanzania	tanzania	p510-351-brazil	brazil	Swahili	Portuguese	Mexico, Israel
+7B	second	capital of the country	p510-053-ethiopia	ethiopia	p510-043-iraq	iraq	Addis Ababa	Baghdad	Morocco, Korea
+7B	second	capital of the country	p510-056-morocco	morocco	p510-023-china	china	Rabat	Beijing	Wales, Sudan
+7B	second	capital of the country	p510-057-libya	libya	p510-331-france	france	Tripoli	Paris	Zimbabwe, Bulgaria
+7B	second	capital of the country	p510-058-sudan	sudan	p510-014-bulgaria	bulgaria	Khartoum	Sofia	Egypt, Netherlands
+7B	second	capital of the country	p510-059-rwanda	rwanda	p510-050-turkey	turkey	Kigali	Ankara	Cameroon, Kazakhstan
+7B	second	capital of the country	p510-060-uganda	uganda	p510-348-india	india	Kampala	New Delhi	Vietnam, Congo
+7B	second	capital of the country	p510-061-congo	congo	p510-002-greece	greece	Kinshasa	Athens	Peru, Netherlands
+7B	second	capital of the country	p510-063-mali	mali	p510-056-morocco	morocco	Bamako	Rabat	Turkey, Canada
+7B	second	language of the country	p510-065-brazil	brazil	p510-353-mexico	mexico	Portuguese	Spanish	Monaco, Singapore
+7B	second	language of the country	p510-066-brazil	brazil	p510-074-mexico	mexico	Portuguese	Spanish	Monaco, Singapore
+7B	second	capital of the country	p510-068-chile	chile	p510-043-iraq	iraq	Santiago	Baghdad	Bulgaria, Ghana
+7B	second	capital of the country	p510-069-peru	peru	p510-072-cuba	cuba	Lima	Havana	Iran, Albania
+7B	second	capital of the country	p510-071-colombia	colombia	p510-330-germany	germany	Bogota	Berlin	Sweden, Afghanistan
+7B	second	capital of the country	p510-072-cuba	cuba	p510-027-thailand	thailand	Havana	Bangkok	Wales, Haiti
+7B	second	language of the country	p510-074-mexico	mexico	p510-351-brazil	brazil	Spanish	Portuguese	Monaco, Tunisia
+7B	second	capital of the country	p510-076-australia	australia	p510-330-germany	germany	Canberra	Berlin	Ghana, Spain
+7B	second	capital of the country	p510-078-zealand	zealand	p510-053-ethiopia	ethiopia	Wellington	Addis Ababa	Canada, Colombia
+7B	second	capital of the country	p510-079-uruguay	uruguay	p510-331-france	france	Montevideo	Paris	Romania, Nigeria
+7B	second	capital of the US state	p510-084-florida	florida	p510-090-colorado	colorado	Tallahassee	Denver	Montana, Tennessee
+7B	second	capital of the US state	p510-085-alaska	alaska	p510-111-arkansas	arkansas	Juneau	Little Rock	Maine, Michigan
+7B	second	capital of the US state	p510-087-arizona	arizona	p510-088-utah	utah	Phoenix	Salt Lake City	Illinois, Carolina
+7B	second	capital of the US state	p510-088-utah	utah	p510-084-florida	florida	Salt Lake City	Tallahassee	Georgia, Colorado
+7B	second	capital of the US state	p510-089-colorado	colorado	p510-102-missouri	missouri	Denver	Jefferson City	Washington, Texas
+7B	second	capital of the US state	p510-090-colorado	colorado	p510-085-alaska	alaska	Denver	Juneau	Iowa, Washington
+7B	second	capital of the US state	p510-093-georgia	georgia	p510-102-missouri	missouri	Atlanta	Jefferson City	Jersey, Utah
+7B	second	capital of the US state	p510-100-washington	washington	p510-084-florida	florida	Olympia	Tallahassee	Vermont, Alaska
+7B	second	capital of the US state	p510-101-dakota	dakota	p510-087-arizona	arizona	Pierre	Phoenix	Massachusetts, Georgia
+7B	second	capital of the US state	p510-102-missouri	missouri	p510-090-colorado	colorado	Jefferson City	Denver	Pennsylvania, Nevada
+7B	second	capital of the US state	p510-109-vermont	vermont	p510-090-colorado	colorado	Montpelier	Denver	Kansas, Montana
+7B	second	capital of the US state	p510-111-arkansas	arkansas	p510-088-utah	utah	Little Rock	Salt Lake City	Virginia, Michigan
+7B	second	capital of the US state	p510-112-carolina	carolina	p510-084-florida	florida	Raleigh	Tallahassee	Louisiana, Maine
+7B	second	US state of the city	p510-114-boston	boston	p510-119-pittsburgh	pittsburgh	Massachusetts	Pennsylvania	Dallas, Cleveland
+7B	second	US state of the city	p510-115-seattle	seattle	p510-124-francisco	francisco	Washington	California	Philadelphia, Nashville
+7B	second	US state of the city	p510-116-atlanta	atlanta	p510-119-pittsburgh	pittsburgh	Georgia	Pennsylvania	Denver, Nashville
+7B	second	US state of the city	p510-118-denver	denver	p510-119-pittsburgh	pittsburgh	Colorado	Pennsylvania	Dallas, Boston
+7B	second	US state of the city	p510-119-pittsburgh	pittsburgh	p510-116-atlanta	atlanta	Pennsylvania	Georgia	Miami, Denver
+7B	second	US state of the city	p510-120-orleans	orleans	p510-119-pittsburgh	pittsburgh	Louisiana	Pennsylvania	Houston, Boston
+7B	second	US state of the city	p510-123-cleveland	cleveland	p510-116-atlanta	atlanta	Ohio	Georgia	Pittsburgh, Miami
+7B	second	US state of the city	p510-124-francisco	francisco	p510-123-cleveland	cleveland	California	Ohio	Boston, Orleans
+7B	second	river of the city	p510-127-rome	rome	p510-128-vienna	vienna	Tiber	Danube	Paris, Florence
+7B	second	river of the city	p510-128-vienna	vienna	p510-127-rome	rome	Danube	Tiber	Berlin, Paris
+7B	second	country of the city	p510-130-istanbul	istanbul	p510-135-copenhagen	copenhagen	Turkey	Denmark	Amsterdam, Jerusalem
+7B	second	country of the city	p510-131-venice	venice	p510-134-manchester	manchester	Italy	England	Amsterdam, Istanbul
+7B	second	country of the city	p510-134-manchester	manchester	p510-131-venice	venice	England	Italy	Istanbul, Sydney
+7B	second	country of the city	p510-135-copenhagen	copenhagen	p510-130-istanbul	istanbul	Denmark	Turkey	Milan, Jerusalem
+7B	second	country with this capital	p510-138-lisbon	lisbon	p510-139-oslo	oslo	Portugal	Norway	Tokyo, Cairo
+7B	second	country with this capital	p510-139-oslo	oslo	p510-138-lisbon	lisbon	Norway	Portugal	Budapest, Geneva
+7B	second	first name of the person	p510-144-churchill	churchill	p510-164-edison	edison	Winston	Thomas	Lenin, Bond
+7B	second	first name of the person	p510-145-thatcher	thatcher	p510-164-edison	edison	Margaret	Thomas	Churchill, Lenin
+7B	second	holy building of the religion	p510-158-islam	islam	p510-159-judaism	judaism	mosque	synagogue	Moses, Muhammad
+7B	second	holy building of the religion	p510-159-judaism	judaism	p510-158-islam	islam	synagogue	mosque	Santa, Noah
+7B	second	first name of the person	p510-164-edison	edison	p510-144-churchill	churchill	Thomas	Winston	Mandela, Washington
+7B	second	sense of the organ	p510-178-eyes	eyes	p510-287-nose	nose	sight	smell	cancer, skin
+7B	second	sense of the organ	p510-179-skin	skin	p510-178-eyes	eyes	touch	sight	stomach, heart
+7B	second	food of the animal	p510-190-mouse	mouse	p510-200-monkey	monkey	cheese	banana	wolf, penguin
+7B	second	food of the animal	p510-200-monkey	monkey	p510-190-mouse	mouse	banana	cheese	squirrel, pig
+7B	second	chemical symbol	p510-217-gold	gold	p510-219-iron	iron	Au	Fe	silver, helium
+7B	second	chemical symbol	p510-219-iron	iron	p510-217-gold	gold	Fe	Au	silver, mercury
+7B	second	chemical symbol	p510-226-helium	helium	p510-308-gold	gold	He	Au	oxygen, mercury
+7B	second	first name of the founder	p510-227-apple	apple	p510-229-amazon	amazon	Steve	Jeff	Ford, Facebook
+7B	second	first name of the founder	p510-229-amazon	amazon	p510-227-apple	apple	Jeff	Steve	Microsoft, Ford
+7B	second	country of the company	p510-233-sony	sony	p510-236-volkswagen	volkswagen	Japan	Germany	Netflix, Mercedes
+7B	second	country of the company	p510-235-toyota	toyota	p510-236-volkswagen	volkswagen	Japan	Germany	Disney, Facebook
+7B	second	country of the company	p510-236-volkswagen	volkswagen	p510-233-sony	sony	Germany	Japan	Adidas, Pepsi
+7B	second	day of prayer in the building	p510-279-church	church	p510-280-mosque	mosque	Sunday	Friday	Buddha, Hindu
+7B	second	day of prayer in the building	p510-280-mosque	mosque	p510-279-church	church	Friday	Sunday	fire, Buddha
+7B	second	sense of the organ	p510-287-nose	nose	p510-179-skin	skin	smell	touch	cancer, malaria
+7B	second	chemical symbol	p510-308-gold	gold	p510-226-helium	helium	Au	He	oxygen, silver
+7B	second	capital of the country	p510-330-germany	germany	p510-071-colombia	colombia	Berlin	Bogota	Nicaragua, Nigeria
+7B	second	capital of the country	p510-331-france	france	p510-014-bulgaria	bulgaria	Paris	Sofia	Netherlands, India
+7B	second	capital of the country	p510-332-france	france	p510-063-mali	mali	Paris	Bamako	Greece, Russia
+7B	second	capital of the country	p510-335-greece	greece	p510-037-bangladesh	bangladesh	Athens	Dhaka	Libya, Afghanistan
+7B	second	currency of the country	p510-338-denmark	denmark	p510-003-poland	poland	krone	zloty	Korea, Iran
+7B	second	capital of the country	p510-339-ireland	ireland	p510-332-france	france	Dublin	Paris	Nepal, Ghana
+7B	second	capital of the country	p510-340-belgium	belgium	p510-053-ethiopia	ethiopia	Brussels	Addis Ababa	Sudan, Rwanda
+7B	second	capital of the country	p510-341-portugal	portugal	p510-050-turkey	turkey	Lisbon	Ankara	Iraq, Sudan
+7B	second	capital of the country	p510-344-austria	austria	p510-015-cyprus	cyprus	Vienna	Nicosia	Ethiopia, Nicaragua
+7B	second	currency of the country	p510-345-switzerland	switzerland	p510-024-china	china	franc	yuan	Malaysia, Yemen
+7B	second	currency of the country	p510-346-japan	japan	p510-044-israel	israel	yen	shekel	Iran, Turkey
+7B	second	currency of the country	p510-347-china	china	p510-345-switzerland	switzerland	yuan	franc	Yemen, Malaysia
+7B	second	capital of the country	p510-348-india	india	p510-051-kenya	kenya	New Delhi	Nairobi	Estonia, Ethiopia
+7B	second	language of the country	p510-350-brazil	brazil	p510-354-mexico	mexico	Portuguese	Spanish	Tanzania, Israel
+7B	second	language of the country	p510-351-brazil	brazil	p510-052-tanzania	tanzania	Portuguese	Swahili	Israel, Monaco
+7B	second	language of the country	p510-353-mexico	mexico	p510-052-tanzania	tanzania	Spanish	Swahili	Brazil, Israel
+7B	second	language of the country	p510-354-mexico	mexico	p510-052-tanzania	tanzania	Spanish	Swahili	Monaco, Singapore
+7B	second	capital of the country	p510-357-australia	australia	p510-023-china	china	Canberra	Beijing	Belgium, Mongolia
+7B	first	currency of the country	twostep4-japan	japan	twostep4-iran	iran	yen	rial	Korea, Poland
+7B	first	currency of the country	twostep4-china	china	twostep4-greece	greece	yuan	euro	Korea, Israel
+7B	first	capital of the country	twostep4-vietnam	vietnam	twostep4-venezuela	venezuela	Hanoi	Caracas	Netherlands, Jordan
+7B	first	capital of the country	twostep4-nepal	nepal	twostep4-serbia	serbia	Kathmandu	Belgrade	Ghana, Algeria
+7B	first	capital of the country	twostep4-indonesia	indonesia	twostep4-belgium	belgium	Jakarta	Brussels	Egypt, Denmark
+7B	first	capital of the country	twostep4-korea	korea	twostep4-kenya	kenya	Seoul	Nairobi	Jamaica, Hungary
+7B	first	capital of the country	twostep4-cambodia	cambodia	twostep4-finland	finland	Phnom Penh	Helsinki	Kenya, Italy
+7B	first	language of the country	twostep4-singapore	singapore	twostep4-israel	israel	English	Hebrew	Tunisia, Monaco
+7B	first	capital of the country	twostep4-malaysia	malaysia	twostep4-ecuador	ecuador	Kuala Lumpur	Quito	England, Haiti
+7B	first	capital of the country	twostep4-bangladesh	bangladesh	twostep4-colombia	colombia	Dhaka	Bogota	Bulgaria, Uruguay
+7B	first	currency of the country	twostep4-iran	iran	twostep4-japan	japan	rial	yen	Greece, Sweden
+7B	first	currency of the country	twostep4-turkey	turkey	twostep4-china	china	lira	yuan	Malaysia, Korea
+7B	first	language of the country	twostep4-israel	israel	twostep4-monaco	monaco	Hebrew	French	Singapore, Brazil
+7B	first	capital of the country	twostep4-saudi	saudi	twostep4-cuba	cuba	Riyadh	Havana	Pakistan, Algeria
+7B	first	capital of the country	twostep4-iraq	iraq	twostep4-denmark	denmark	Baghdad	Copenhagen	China, Estonia
+7B	first	capital of the country	twostep4-jordan	jordan	twostep4-libya	libya	Amman	Tripoli	Croatia, Spain
+7B	first	capital of the country	twostep4-syria	syria	twostep4-croatia	croatia	Damascus	Zagreb	Haiti, India
+7B	first	capital of the country	twostep4-afghanistan	afghanistan	twostep4-zimbabwe	zimbabwe	Kabul	Harare	Norway, Spain
+7B	first	capital of the country	twostep4-morocco	morocco	twostep4-libya	libya	Rabat	Tripoli	Afghanistan, Mali
+7B	first	capital of the country	twostep4-kenya	kenya	twostep4-serbia	serbia	Nairobi	Belgrade	Cambodia, Sweden
+7B	first	capital of the country	twostep4-ethiopia	ethiopia	twostep4-zimbabwe	zimbabwe	Addis Ababa	Harare	Kazakhstan, Sweden
+7B	first	capital of the country	twostep4-ghana	ghana	twostep4-indonesia	indonesia	Accra	Jakarta	Jordan, Nepal
+7B	first	capital of the country	twostep4-zimbabwe	zimbabwe	twostep4-portugal	portugal	Harare	Lisbon	Saudi, Mali
+7B	first	capital of the country	twostep4-tanzania	tanzania	twostep4-croatia	croatia	Dodoma	Zagreb	Scotland, Congo
+7B	first	capital of the country	twostep4-sudan	sudan	twostep4-cuba	cuba	Khartoum	Havana	Iraq, Saudi
+7B	first	capital of the country	twostep4-libya	libya	twostep4-zimbabwe	zimbabwe	Tripoli	Harare	China, Thailand
+7B	first	capital of the country	twostep4-algeria	algeria	twostep4-hungary	hungary	Algiers	Budapest	Venezuela, India
+7B	first	capital of the country	twostep4-congo	congo	twostep4-vietnam	vietnam	Kinshasa	Hanoi	China, Venezuela
+7B	first	capital of the country	twostep4-france	france	twostep4-kenya	kenya	Paris	Nairobi	Mongolia, Australia
+7B	first	currency of the country	twostep4-greece	greece	twostep4-turkey	turkey	euro	lira	Korea, Israel
+7B	first	capital of the country	twostep4-portugal	portugal	twostep4-bangladesh	bangladesh	Lisbon	Dhaka	Bulgaria, Peru
+7B	first	capital of the country	twostep4-norway	norway	twostep4-croatia	croatia	Oslo	Zagreb	Poland, Korea
+7B	first	capital of the country	twostep4-sweden	sweden	twostep4-hungary	hungary	Stockholm	Budapest	Spain, Nepal
+7B	first	capital of the country	twostep4-denmark	denmark	twostep4-ghana	ghana	Copenhagen	Accra	Colombia, Algeria
+7B	first	capital of the country	twostep4-finland	finland	twostep4-peru	peru	Helsinki	Lima	Nepal, Slovenia
+7B	first	capital of the country	twostep4-iceland	iceland	twostep4-colombia	colombia	Reykjavik	Bogota	Australia, Cameroon
+7B	first	capital of the country	twostep4-ireland	ireland	twostep4-denmark	denmark	Dublin	Copenhagen	China, Bulgaria
+7B	first	capital of the country	twostep4-hungary	hungary	twostep4-indonesia	indonesia	Budapest	Jakarta	Cambodia, Bulgaria
+7B	first	capital of the country	twostep4-romania	romania	twostep4-croatia	croatia	Bucharest	Zagreb	Peru, Kazakhstan
+7B	first	capital of the country	twostep4-croatia	croatia	twostep4-syria	syria	Zagreb	Damascus	Greece, Pakistan
+7B	first	capital of the country	twostep4-serbia	serbia	twostep4-sudan	sudan	Belgrade	Khartoum	Italy, Australia
+7B	first	capital of the country	twostep4-ukraine	ukraine	twostep4-zimbabwe	zimbabwe	Kyiv	Harare	Spain, Jordan
+7B	first	capital of the country	twostep4-belgium	belgium	twostep4-wales	wales	Brussels	Cardiff	Kenya, Hungary
+7B	first	capital of the country	twostep4-wales	wales	twostep4-saudi	saudi	Cardiff	Riyadh	India, Ethiopia
+7B	first	capital of the country	twostep4-lithuania	lithuania	twostep4-iceland	iceland	Vilnius	Reykjavik	Peru, Japan
+7B	first	capital of the country	twostep4-slovenia	slovenia	twostep4-vietnam	vietnam	Ljubljana	Hanoi	Pakistan, Albania
+7B	first	capital of the country	twostep4-albania	albania	twostep4-cuba	cuba	Tirana	Havana	Sudan, Kazakhstan
+7B	first	language of the country	twostep4-monaco	monaco	twostep4-mexico	mexico	French	Spanish	Israel, Singapore
+7B	first	capital of the country	twostep4-england	england	twostep4-canada	canada	London	Ottawa	Cyprus, Greece
+7B	first	capital of the country	twostep4-peru	peru	twostep4-ghana	ghana	Lima	Accra	Serbia, Albania
+7B	first	language of the country	twostep4-brazil	brazil	twostep4-singapore	singapore	Portuguese	English	Tanzania, Tunisia
+7B	first	language of the country	twostep4-mexico	mexico	twostep4-brazil	brazil	Spanish	Portuguese	Israel, Tunisia
+7B	first	capital of the country	twostep4-canada	canada	twostep4-albania	albania	Ottawa	Tirana	Finland, Ukraine
+7B	first	capital of the country	twostep4-cuba	cuba	twostep4-zealand	zealand	Havana	Wellington	Nigeria, Ecuador
+7B	first	capital of the country	twostep4-jamaica	jamaica	twostep4-iceland	iceland	Kingston	Reykjavik	Russia, Spain
+7B	first	capital of the country	twostep4-colombia	colombia	twostep4-peru	peru	Bogota	Lima	Portugal, Zimbabwe
+7B	first	capital of the country	twostep4-chile	chile	twostep4-nepal	nepal	Santiago	Kathmandu	Mongolia, Afghanistan
+7B	first	capital of the country	twostep4-venezuela	venezuela	twostep4-nepal	nepal	Caracas	Kathmandu	Peru, Japan
+7B	first	capital of the country	twostep4-ecuador	ecuador	twostep4-syria	syria	Quito	Damascus	Vietnam, Haiti
+7B	first	capital of the country	twostep4-zealand	zealand	twostep4-portugal	portugal	Wellington	Lisbon	Finland, Spain
+7B	first	capital of the country	twostep4-haiti	haiti	twostep4-hungary	hungary	Port-au-Prince	Budapest	Canada, England
+7B	first	capital of the country	twostep4-nicaragua	nicaragua	twostep4-canada	canada	Managua	Ottawa	Ghana, Romania
+7B	first	capital of the US state	twostep4-hawaii	hawaii	twostep4-nevada	nevada	Honolulu	Carson City	Michigan, Washington
+7B	first	capital of the US state	twostep4-nevada	nevada	twostep4-hawaii	hawaii	Carson City	Honolulu	Wisconsin, Georgia
+7B	first	capital of the US state	twostep4-alaska	alaska	twostep4-mississippi	mississippi	Juneau	Jackson	Wyoming, Georgia
+7B	first	capital of the US state	twostep4-kentucky	kentucky	twostep4-mississippi	mississippi	Frankfort	Jackson	Oregon, Pennsylvania
+7B	first	capital of the US state	twostep4-virginia	virginia	twostep4-colorado	colorado	Richmond	Denver	Alabama, Georgia
+7B	first	capital of the US state	twostep4-oregon	oregon	twostep4-montana	montana	Salem	Helena	Arkansas, Missouri
+7B	first	capital of the US state	twostep4-colorado	colorado	twostep4-kentucky	kentucky	Denver	Frankfort	Dakota, Maryland
+7B	first	capital of the US state	twostep4-ohio	ohio	twostep4-kentucky	kentucky	Columbus	Frankfort	Delaware, California
+7B	first	capital of the US state	twostep4-montana	montana	twostep4-mississippi	mississippi	Helena	Jackson	Tennessee, Ohio
+7B	first	capital of the US state	twostep4-mississippi	mississippi	twostep4-montana	montana	Jackson	Helena	Iowa, Connecticut
+7B	first	capital of the US state	twostep4-arkansas	arkansas	twostep4-hawaii	hawaii	Little Rock	Honolulu	Pennsylvania, Michigan
+7B	first	capital of the US state	twostep4-jersey	jersey	twostep4-ohio	ohio	Trenton	Columbus	Michigan, Connecticut
+7B	first	US state of the city	twostep4-atlanta	atlanta	twostep4-dallas	dallas	Georgia	Texas	Nashville, Memphis
+7B	first	US state of the city	twostep4-detroit	detroit	twostep4-dallas	dallas	Michigan	Texas	Philadelphia, Memphis
+7B	first	US state of the city	twostep4-dallas	dallas	twostep4-nashville	nashville	Texas	Tennessee	Chicago, Francisco
+7B	first	US state of the city	twostep4-vegas	vegas	twostep4-nashville	nashville	Nevada	Tennessee	Orleans, Pittsburgh
+7B	first	US state of the city	twostep4-nashville	nashville	twostep4-detroit	detroit	Tennessee	Michigan	Cleveland, Vegas
+7B	first	river of the city	twostep4-london	london	twostep4-vienna	vienna	Thames	Danube	Berlin, Paris
+7B	first	river of the city	twostep4-paris	paris	twostep4-berlin	berlin	Seine	Spree	Vienna, London
+7B	first	river of the city	twostep4-rome	rome	twostep4-london	london	Tiber	Thames	Cairo, Paris
+7B	first	river of the city	twostep4-berlin	berlin	twostep4-paris	paris	Spree	Seine	Budapest, Vienna
+7B	first	country of the city	twostep4-moscow	moscow	twostep4-copenhagen	copenhagen	Russia	Denmark	Liverpool, Amsterdam
+7B	first	country of the city	twostep4-sydney	sydney	twostep4-beijing	beijing	Australia	China	Liverpool, Manchester
+7B	first	country of the city	twostep4-tokyo	tokyo	twostep4-athens	athens	Japan	Greece	Prague, Milan
+7B	first	country of the city	twostep4-istanbul	istanbul	twostep4-milan	milan	Turkey	Italy	Amsterdam, Manchester
+7B	first	country of the city	twostep4-venice	venice	twostep4-jerusalem	jerusalem	Italy	Israel	Istanbul, Copenhagen
+7B	first	river of the city	twostep4-florence	florence	twostep4-berlin	berlin	Arno	Spree	Budapest, Vienna
+7B	first	country of the city	twostep4-liverpool	liverpool	twostep4-tokyo	tokyo	England	Japan	Copenhagen, Dublin
+7B	first	country of the city	twostep4-dublin	dublin	twostep4-barcelona	barcelona	Ireland	Spain	Manchester, Jerusalem
+7B	first	country of the city	twostep4-geneva	geneva	twostep4-prague	prague	Switzerland	Czech Republic	Copenhagen, Tokyo
+7B	first	country of the city	twostep4-jerusalem	jerusalem	twostep4-tokyo	tokyo	Israel	Japan	Rio, Madrid
+7B	first	country of the city	twostep4-copenhagen	copenhagen	twostep4-beijing	beijing	Denmark	China	Rio, Geneva
+7B	first	river of the city	twostep4-vienna	vienna	twostep4-paris	paris	Danube	Seine	London, Cairo
+7B	first	river of the city	twostep4-cairo	cairo	twostep4-budapest	budapest	Nile	Danube	Berlin, Rome
+7B	first	country of the city	twostep4-amsterdam	amsterdam	twostep4-barcelona	barcelona	Netherlands	Spain	Milan, Brussels
+7B	first	country of the city	twostep4-barcelona	barcelona	twostep4-venice	venice	Spain	Italy	Amsterdam, Istanbul
+7B	first	country of the city	twostep4-athens	athens	twostep4-milan	milan	Greece	Italy	Dublin, Rio
+7B	first	country of the city	twostep4-prague	prague	twostep4-venice	venice	Czech Republic	Italy	Amsterdam, Istanbul
+7B	first	country of the city	twostep4-milan	milan	twostep4-tokyo	tokyo	Italy	Japan	Jerusalem, Copenhagen
+7B	first	country of the city	twostep4-rio	rio	twostep4-prague	prague	Brazil	Czech Republic	Athens, Milan
+7B	first	country of the city	twostep4-madrid	madrid	twostep4-tokyo	tokyo	Spain	Japan	Geneva, Venice
+7B	first	country of the city	twostep4-beijing	beijing	twostep4-milan	milan	China	Italy	Manchester, Brussels
+7B	first	country of the city	twostep4-brussels	brussels	twostep4-jerusalem	jerusalem	Belgium	Israel	Venice, Prague
+7B	first	river of the city	twostep4-budapest	budapest	twostep4-rome	rome	Danube	Tiber	Cairo, Berlin
+7B	first	country of the city	twostep4-mumbai	mumbai	twostep4-athens	athens	India	Greece	Milan, Venice
+7B	first	birth country of the person	twostep4-einstein	einstein	twostep4-darwin	darwin	Germany	England	Hitler, Leonardo
+7B	first	birth country of the person	twostep4-darwin	darwin	twostep4-picasso	picasso	England	Spain	Einstein, Dante
+7B	first	birth state of the person	twostep4-edison	edison	twostep4-obama	obama	Ohio	Hawaii	Franklin, Freud
+7B	first	first name of the person	twostep4-mandela	mandela	twostep4-lenin	lenin	Nelson	Vladimir	Jefferson, Churchill
+7B	first	birth state of the person	twostep4-obama	obama	twostep4-edison	edison	Hawaii	Ohio	Gandhi, Churchill
+7B	first	first name of the person	twostep4-washington	washington	twostep4-mandela	mandela	George	Nelson	Lenin, Jefferson
+7B	first	first name of the person	twostep4-jefferson	jefferson	twostep4-mandela	mandela	Thomas	Nelson	Thatcher, Washington
+7B	first	first name of the person	twostep4-lenin	lenin	twostep4-nixon	nixon	Vladimir	Richard	Mandela, Edison
+7B	first	first name of the person	twostep4-nixon	nixon	twostep4-mandela	mandela	Richard	Nelson	Jefferson, Edison
+7B	first	month of the holiday	twostep4-christmas	christmas	twostep4-halloween	halloween	December	October	Judaism, Hindu
+7B	first	month of the holiday	twostep4-halloween	halloween	twostep4-christmas	christmas	October	December	Jesus, Hindu
+7B	first	birth country of the person	twostep4-leonardo	leonardo	twostep4-darwin	darwin	Italy	England	Mozart, Einstein
+7B	first	birth country of the person	twostep4-picasso	picasso	twostep4-dante	dante	Spain	Italy	Einstein, Hitler
+7B	first	birth country of the person	twostep4-dante	dante	twostep4-einstein	einstein	Italy	Germany	Darwin, Shakespeare
+7B	first	continent of the wild animal	twostep4-lion	lion	twostep4-tiger	tiger	Africa	Asia	bat, cat
+7B	first	continent of the wild animal	twostep4-tiger	tiger	twostep4-lion	lion	Asia	Africa	camel, bat
+7B	first	color of the fruit	twostep4-tomato	tomato	twostep4-avocado	avocado	red	green	spinach, cabbage
+7B	first	color of the fruit	twostep4-avocado	avocado	twostep4-tomato	tomato	green	red	cabbage, grape
+7B	first	first name of the founder	twostep4-microsoft	microsoft	twostep4-amazon	amazon	Bill	Jeff	Apple, Ford
+7B	first	first name of the founder	twostep4-amazon	amazon	twostep4-microsoft	microsoft	Jeff	Bill	Disney, Apple
+13B	second	capital of the country	p510-000-spain	spain	p510-038-kazakhstan	kazakhstan	Madrid	Astana	Haiti, Netherlands
+13B	second	capital of the country	p510-001-italy	italy	p510-079-uruguay	uruguay	Rome	Montevideo	Saudi, Vietnam
+13B	second	capital of the country	p510-002-greece	greece	p510-048-jordan	jordan	Athens	Amman	Morocco, Finland
+13B	second	currency of the country	p510-004-sweden	sweden	p510-049-yemen	yemen	krona	rial	Greece, Japan
+13B	second	capital of the country	p510-010-croatia	croatia	p510-057-libya	libya	Zagreb	Tripoli	Kazakhstan, Uganda
+13B	second	capital of the country	p510-011-iceland	iceland	p510-356-canada	canada	Reykjavik	Ottawa	Romania, Afghanistan
+13B	second	currency of the country	p510-013-serbia	serbia	p510-031-philippines	philippines	dinar	peso	China, Malaysia
+13B	second	capital of the country	p510-015-cyprus	cyprus	p510-036-pakistan	pakistan	Nicosia	Islamabad	Kazakhstan, Belgium
+13B	second	currency of the country	p510-018-japan	japan	p510-021-india	india	yen	rupee	Denmark, Korea
+13B	second	capital of the country	p510-019-japan	japan	p510-339-ireland	ireland	Tokyo	Dublin	Switzerland, Thailand
+13B	second	currency of the country	p510-021-india	india	p510-345-switzerland	switzerland	rupee	franc	China, Serbia
+13B	second	currency of the country	p510-022-china	china	p510-004-sweden	sweden	yuan	krona	Serbia, Korea
+13B	second	capital of the country	p510-023-china	china	p510-039-cambodia	cambodia	Beijing	Phnom Penh	Denmark, Portugal
+13B	second	currency of the country	p510-024-china	china	p510-044-israel	israel	yuan	shekel	Greece, Sweden
+13B	second	currency of the country	p510-025-korea	korea	p510-338-denmark	denmark	won	krone	Yemen, Turkey
+13B	second	capital of the country	p510-027-thailand	thailand	p510-029-indonesia	indonesia	Bangkok	Jakarta	Congo, Ireland
+13B	second	capital of the country	p510-028-vietnam	vietnam	p510-068-chile	chile	Hanoi	Santiago	Nigeria, Sweden
+13B	second	capital of the country	p510-029-indonesia	indonesia	p510-340-belgium	belgium	Jakarta	Brussels	Cameroon, Croatia
+13B	second	capital of the country	p510-030-nepal	nepal	p510-047-syria	syria	Kathmandu	Damascus	Nigeria, Hungary
+13B	second	currency of the country	p510-031-philippines	philippines	p510-049-yemen	yemen	peso	rial	Greece, Korea
+13B	second	currency of the country	p510-032-malaysia	malaysia	p510-345-switzerland	switzerland	ringgit	franc	Israel, Yemen
+13B	second	capital of the country	p510-033-taiwan	taiwan	p510-075-canada	canada	Taipei	Ottawa	Uruguay, Norway
+13B	second	capital of the country	p510-034-mongolia	mongolia	p510-058-sudan	sudan	Ulaanbaatar	Khartoum	Iran, Congo
+13B	second	capital of the country	p510-035-afghanistan	afghanistan	p510-030-nepal	nepal	Kabul	Kathmandu	Nigeria, Spain
+13B	second	capital of the country	p510-036-pakistan	pakistan	p510-331-france	france	Islamabad	Paris	Russia, Indonesia
+13B	second	capital of the country	p510-037-bangladesh	bangladesh	p510-047-syria	syria	Dhaka	Damascus	Cambodia, Italy
+13B	second	capital of the country	p510-038-kazakhstan	kazakhstan	p510-030-nepal	nepal	Astana	Kathmandu	Mali, England
+13B	second	capital of the country	p510-039-cambodia	cambodia	p510-000-spain	spain	Phnom Penh	Madrid	Tanzania, Ireland
+13B	second	capital of the country	p510-042-iran	iran	p510-073-jamaica	jamaica	Tehran	Kingston	Indonesia, Nepal
+13B	second	capital of the country	p510-043-iraq	iraq	p510-077-australia	australia	Baghdad	Canberra	Wales, Austria
+13B	second	currency of the country	p510-044-israel	israel	p510-049-yemen	yemen	shekel	rial	Denmark, Philippines
+13B	second	capital of the country	p510-047-syria	syria	p510-356-canada	canada	Damascus	Ottawa	Turkey, Bulgaria
+13B	second	capital of the country	p510-048-jordan	jordan	p510-051-kenya	kenya	Amman	Nairobi	Austria, England
+13B	second	currency of the country	p510-049-yemen	yemen	p510-024-china	china	rial	yuan	Israel, Turkey
+13B	second	capital of the country	p510-050-turkey	turkey	p510-010-croatia	croatia	Ankara	Zagreb	Russia, Scotland
+13B	second	capital of the country	p510-051-kenya	kenya	p510-039-cambodia	cambodia	Nairobi	Phnom Penh	Switzerland, Malaysia
+13B	second	language of the country	p510-052-tanzania	tanzania	p510-353-mexico	mexico	Swahili	Spanish	Singapore, Monaco
+13B	second	capital of the country	p510-053-ethiopia	ethiopia	p510-337-norway	norway	Addis Ababa	Oslo	Cyprus, Egypt
+13B	second	capital of the country	p510-055-nigeria	nigeria	p510-075-canada	canada	Abuja	Ottawa	Uganda, Uruguay
+13B	second	capital of the country	p510-056-morocco	morocco	p510-038-kazakhstan	kazakhstan	Rabat	Astana	Zealand, Cuba
+13B	second	capital of the country	p510-057-libya	libya	p510-078-zealand	zealand	Tripoli	Wellington	Japan, Peru
+13B	second	capital of the country	p510-058-sudan	sudan	p510-038-kazakhstan	kazakhstan	Khartoum	Astana	Spain, Indonesia
+13B	second	capital of the country	p510-059-rwanda	rwanda	p510-340-belgium	belgium	Kigali	Brussels	Estonia, Venezuela
+13B	second	capital of the country	p510-060-uganda	uganda	p510-002-greece	greece	Kampala	Athens	Iraq, Russia
+13B	second	capital of the country	p510-061-congo	congo	p510-038-kazakhstan	kazakhstan	Kinshasa	Astana	Croatia, Nigeria
+13B	second	capital of the country	p510-063-mali	mali	p510-028-vietnam	vietnam	Bamako	Hanoi	Taiwan, Egypt
+13B	second	language of the country	p510-065-brazil	brazil	p510-354-mexico	mexico	Portuguese	Spanish	Tanzania, Singapore
+13B	second	language of the country	p510-066-brazil	brazil	p510-052-tanzania	tanzania	Portuguese	Swahili	Madagascar, Israel
+13B	second	capital of the country	p510-068-chile	chile	p510-029-indonesia	indonesia	Santiago	Jakarta	Netherlands, Scotland
+13B	second	capital of the country	p510-069-peru	peru	p510-048-jordan	jordan	Lima	Amman	Kenya, Syria
+13B	second	capital of the country	p510-071-colombia	colombia	p510-036-pakistan	pakistan	Bogota	Islamabad	Kenya, Norway
+13B	second	capital of the country	p510-072-cuba	cuba	p510-060-uganda	uganda	Havana	Kampala	Finland, Austria
+13B	second	capital of the country	p510-073-jamaica	jamaica	p510-078-zealand	zealand	Kingston	Wellington	Hungary, Slovenia
+13B	second	language of the country	p510-074-mexico	mexico	p510-066-brazil	brazil	Spanish	Portuguese	Tunisia, Madagascar
+13B	second	capital of the country	p510-075-canada	canada	p510-015-cyprus	cyprus	Ottawa	Nicosia	Haiti, Greece
+13B	second	capital of the country	p510-076-australia	australia	p510-050-turkey	turkey	Canberra	Ankara	Vietnam, Bangladesh
+13B	second	capital of the country	p510-077-australia	australia	p510-039-cambodia	cambodia	Canberra	Phnom Penh	Slovenia, Congo
+13B	second	capital of the country	p510-078-zealand	zealand	p510-073-jamaica	jamaica	Wellington	Kingston	Mongolia, Nigeria
+13B	second	capital of the country	p510-079-uruguay	uruguay	p510-063-mali	mali	Montevideo	Bamako	Romania, Norway
+13B	second	capital of the US state	p510-081-california	california	p510-089-colorado	colorado	Sacramento	Denver	Minnesota, Georgia
+13B	second	capital of the US state	p510-082-texas	texas	p510-099-ohio	ohio	Austin	Columbus	Arizona, Illinois
+13B	second	capital of the US state	p510-083-florida	florida	p510-104-pennsylvania	pennsylvania	Tallahassee	Harrisburg	Illinois, Connecticut
+13B	second	capital of the US state	p510-084-florida	florida	p510-081-california	california	Tallahassee	Sacramento	Texas, Tennessee
+13B	second	capital of the US state	p510-085-alaska	alaska	p510-102-missouri	missouri	Juneau	Jefferson City	Utah, California
+13B	second	capital of the US state	p510-086-nevada	nevada	p510-089-colorado	colorado	Carson City	Denver	Virginia, Oregon
+13B	second	capital of the US state	p510-087-arizona	arizona	p510-082-texas	texas	Phoenix	Austin	Vermont, Tennessee
+13B	second	capital of the US state	p510-089-colorado	colorado	p510-083-florida	florida	Denver	Tallahassee	Georgia, Illinois
+13B	second	capital of the US state	p510-092-tennessee	tennessee	p510-094-louisiana	louisiana	Nashville	Baton Rouge	Michigan, Delaware
+13B	second	capital of the US state	p510-093-georgia	georgia	p510-095-mississippi	mississippi	Atlanta	Jackson	Alabama, Massachusetts
+13B	second	capital of the US state	p510-094-louisiana	louisiana	p510-084-florida	florida	Baton Rouge	Tallahassee	Maine, Nebraska
+13B	second	capital of the US state	p510-095-mississippi	mississippi	p510-108-vermont	vermont	Jackson	Montpelier	Arizona, Ohio
+13B	second	capital of the US state	p510-098-illinois	illinois	p510-086-nevada	nevada	Springfield	Carson City	Missouri, Oregon
+13B	second	capital of the US state	p510-099-ohio	ohio	p510-108-vermont	vermont	Columbus	Montpelier	Arizona, Dakota
+13B	second	capital of the US state	p510-100-washington	washington	p510-102-missouri	missouri	Olympia	Jefferson City	Jersey, Carolina
+13B	second	capital of the US state	p510-101-dakota	dakota	p510-105-virginia	virginia	Pierre	Richmond	California, Alabama
+13B	second	capital of the US state	p510-102-missouri	missouri	p510-105-virginia	virginia	Jefferson City	Richmond	California, Georgia
+13B	second	capital of the US state	p510-103-wisconsin	wisconsin	p510-107-maryland	maryland	Madison	Annapolis	Florida, Oregon
+13B	second	capital of the US state	p510-104-pennsylvania	pennsylvania	p510-108-vermont	vermont	Harrisburg	Montpelier	Idaho, Delaware
+13B	second	capital of the US state	p510-105-virginia	virginia	p510-081-california	california	Richmond	Sacramento	Delaware, Carolina
+13B	second	capital of the US state	p510-107-maryland	maryland	p510-094-louisiana	louisiana	Annapolis	Baton Rouge	Illinois, Connecticut
+13B	second	capital of the US state	p510-108-vermont	vermont	p510-102-missouri	missouri	Montpelier	Jefferson City	Massachusetts, Carolina
+13B	second	capital of the US state	p510-112-carolina	carolina	p510-104-pennsylvania	pennsylvania	Raleigh	Harrisburg	Massachusetts, Illinois
+13B	second	US state of the city	p510-114-boston	boston	p510-115-seattle	seattle	Massachusetts	Washington	Philadelphia, Chicago
+13B	second	US state of the city	p510-115-seattle	seattle	p510-119-pittsburgh	pittsburgh	Washington	Pennsylvania	Detroit, Francisco
+13B	second	US state of the city	p510-118-denver	denver	p510-124-francisco	francisco	Colorado	California	Pittsburgh, Detroit
+13B	second	US state of the city	p510-119-pittsburgh	pittsburgh	p510-124-francisco	francisco	Pennsylvania	California	Cleveland, Miami
+13B	second	US state of the city	p510-124-francisco	francisco	p510-119-pittsburgh	pittsburgh	California	Pennsylvania	Denver, Houston
+13B	second	river of the city	p510-127-rome	rome	p510-128-vienna	vienna	Tiber	Danube	Paris, Cairo
+13B	second	river of the city	p510-128-vienna	vienna	p510-127-rome	rome	Danube	Tiber	London, Berlin
+13B	second	country of the city	p510-134-manchester	manchester	p510-135-copenhagen	copenhagen	England	Denmark	Madrid, Tokyo
+13B	second	country of the city	p510-135-copenhagen	copenhagen	p510-134-manchester	manchester	Denmark	England	Dublin, Mumbai
+13B	second	first name of the person	p510-144-churchill	churchill	p510-164-edison	edison	Winston	Thomas	Thatcher, Washington
+13B	second	first name of the person	p510-145-thatcher	thatcher	p510-256-bond	bond	Margaret	James	Edison, Mandela
+13B	second	first name of the person	p510-164-edison	edison	p510-145-thatcher	thatcher	Thomas	Margaret	Mandela, Churchill
+13B	second	sense of the organ	p510-178-eyes	eyes	p510-287-nose	nose	sight	smell	AIDS, malaria
+13B	second	sense of the organ	p510-179-skin	skin	p510-287-nose	nose	touch	smell	cancer, heart
+13B	second	food of the animal	p510-190-mouse	mouse	p510-200-monkey	monkey	cheese	banana	frog, snake
+13B	second	sound of the animal	p510-194-cat	cat	p510-294-duck	duck	meow	quack	owl, pig
+13B	second	sound of the animal	p510-195-pig	pig	p510-197-owl	owl	oink	hoot	cat, duck
+13B	second	sound of the animal	p510-197-owl	owl	p510-294-duck	duck	hoot	quack	cat, pig
+13B	second	food of the animal	p510-200-monkey	monkey	p510-190-mouse	mouse	banana	cheese	penguin, pig
+13B	second	country that grows most of it	p510-201-coffee	coffee	p510-211-corn	corn	Brazil	United States	whiskey, butter
+13B	second	country that grows most of it	p510-211-corn	corn	p510-201-coffee	coffee	United States	Brazil	cabbage, rice
+13B	second	chemical symbol	p510-217-gold	gold	p510-226-helium	helium	Au	He	iron, copper
+13B	second	chemical symbol	p510-218-silver	silver	p510-220-mercury	mercury	Ag	Hg	gold, helium
+13B	second	chemical symbol	p510-219-iron	iron	p510-220-mercury	mercury	Fe	Hg	gold, oxygen
+13B	second	chemical symbol	p510-220-mercury	mercury	p510-226-helium	helium	Hg	He	oxygen, silver
+13B	second	chemical symbol	p510-225-oxygen	oxygen	p510-308-gold	gold	O	Au	silver, copper
+13B	second	chemical symbol	p510-226-helium	helium	p510-217-gold	gold	He	Au	iron, copper
+13B	second	first name of the person	p510-256-bond	bond	p510-144-churchill	churchill	James	Winston	Mandela, Jefferson
+13B	second	day of prayer in the building	p510-279-church	church	p510-280-mosque	mosque	Sunday	Friday	Hindu, Islam
+13B	second	day of prayer in the building	p510-280-mosque	mosque	p510-279-church	church	Friday	Sunday	Bible, Halloween
+13B	second	sense of the organ	p510-287-nose	nose	p510-179-skin	skin	smell	touch	malaria, blood
+13B	second	sound of the animal	p510-294-duck	duck	p510-194-cat	cat	quack	meow	owl, pig
+13B	second	chemical symbol	p510-308-gold	gold	p510-218-silver	silver	Au	Ag	copper, oxygen
+13B	second	capital of the country	p510-330-germany	germany	p510-331-france	france	Berlin	Paris	Romania, Zealand
+13B	second	capital of the country	p510-331-france	france	p510-050-turkey	turkey	Paris	Ankara	Colombia, Mongolia
+13B	second	capital of the country	p510-333-spain	spain	p510-072-cuba	cuba	Madrid	Havana	Ecuador, Nigeria
+13B	second	capital of the country	p510-334-italy	italy	p510-043-iraq	iraq	Rome	Baghdad	Mali, Kazakhstan
+13B	second	capital of the country	p510-335-greece	greece	p510-039-cambodia	cambodia	Athens	Phnom Penh	Philippines, Jordan
+13B	second	capital of the country	p510-337-norway	norway	p510-055-nigeria	nigeria	Oslo	Abuja	Kenya, Netherlands
+13B	second	currency of the country	p510-338-denmark	denmark	p510-049-yemen	yemen	krone	rial	Israel, Serbia
+13B	second	capital of the country	p510-339-ireland	ireland	p510-034-mongolia	mongolia	Dublin	Ulaanbaatar	Iraq, Indonesia
+13B	second	capital of the country	p510-340-belgium	belgium	p510-011-iceland	iceland	Brussels	Reykjavik	Korea, Ireland
+13B	second	capital of the country	p510-341-portugal	portugal	p510-059-rwanda	rwanda	Lisbon	Kigali	Colombia, Sweden
+13B	second	capital of the country	p510-344-austria	austria	p510-050-turkey	turkey	Vienna	Ankara	Russia, Mongolia
+13B	second	currency of the country	p510-345-switzerland	switzerland	p510-032-malaysia	malaysia	franc	ringgit	Japan, China
+13B	second	currency of the country	p510-346-japan	japan	p510-022-china	china	yen	yuan	Malaysia, Yemen
+13B	second	currency of the country	p510-347-china	china	p510-346-japan	japan	yuan	yen	Israel, Iran
+13B	second	capital of the country	p510-348-india	india	p510-043-iraq	iraq	New Delhi	Baghdad	Romania, Rwanda
+13B	second	language of the country	p510-350-brazil	brazil	p510-353-mexico	mexico	Portuguese	Spanish	Tunisia, Madagascar
+13B	second	language of the country	p510-351-brazil	brazil	p510-052-tanzania	tanzania	Portuguese	Swahili	Singapore, Madagascar
+13B	second	language of the country	p510-353-mexico	mexico	p510-066-brazil	brazil	Spanish	Portuguese	Madagascar, Monaco
+13B	second	language of the country	p510-354-mexico	mexico	p510-350-brazil	brazil	Spanish	Portuguese	Tanzania, Monaco
+13B	second	capital of the country	p510-356-canada	canada	p510-333-spain	spain	Ottawa	Madrid	Switzerland, Albania
+13B	second	capital of the country	p510-357-australia	australia	p510-002-greece	greece	Canberra	Athens	Nepal, Bulgaria
+13B	first	currency of the country	twostep4-japan	japan	twostep4-iran	iran	yen	rial	China, Korea
+13B	first	currency of the country	twostep4-china	china	twostep4-turkey	turkey	yuan	lira	Yemen, Israel
+13B	first	capital of the country	twostep4-vietnam	vietnam	twostep4-cuba	cuba	Hanoi	Havana	Bulgaria, Haiti
+13B	first	capital of the country	twostep4-nepal	nepal	twostep4-ethiopia	ethiopia	Kathmandu	Addis Ababa	Greece, Saudi
+13B	first	capital of the country	twostep4-indonesia	indonesia	twostep4-hungary	hungary	Jakarta	Budapest	Greece, Belgium
+13B	first	capital of the country	twostep4-philippines	philippines	twostep4-saudi	saudi	Manila	Riyadh	Zealand, Spain
+13B	first	capital of the country	twostep4-korea	korea	twostep4-slovenia	slovenia	Seoul	Ljubljana	Egypt, India
+13B	first	capital of the country	twostep4-cambodia	cambodia	twostep4-romania	romania	Phnom Penh	Bucharest	Ethiopia, Thailand
+13B	first	capital of the country	twostep4-taiwan	taiwan	twostep4-portugal	portugal	Taipei	Lisbon	Indonesia, Sudan
+13B	first	language of the country	twostep4-singapore	singapore	twostep4-brazil	brazil	English	Portuguese	Mexico, Tunisia
+13B	first	capital of the country	twostep4-malaysia	malaysia	twostep4-poland	poland	Kuala Lumpur	Warsaw	Russia, Korea
+13B	first	capital of the country	twostep4-bangladesh	bangladesh	twostep4-finland	finland	Dhaka	Helsinki	Mongolia, Austria
+13B	first	capital of the country	twostep4-kazakhstan	kazakhstan	twostep4-poland	poland	Astana	Warsaw	Nepal, Pakistan
+13B	first	currency of the country	twostep4-iran	iran	twostep4-greece	greece	rial	euro	Japan, Philippines
+13B	first	currency of the country	twostep4-turkey	turkey	twostep4-greece	greece	lira	euro	Philippines, Switzerland
+13B	first	language of the country	twostep4-israel	israel	twostep4-monaco	monaco	Hebrew	French	Tanzania, Tunisia
+13B	first	capital of the country	twostep4-saudi	saudi	twostep4-slovenia	slovenia	Riyadh	Ljubljana	Ghana, Ecuador
+13B	first	capital of the country	twostep4-iraq	iraq	twostep4-estonia	estonia	Baghdad	Tallinn	Haiti, Philippines
+13B	first	capital of the country	twostep4-jordan	jordan	twostep4-belgium	belgium	Amman	Brussels	Tanzania, Denmark
+13B	first	capital of the country	twostep4-syria	syria	twostep4-iraq	iraq	Damascus	Baghdad	Spain, Colombia
+13B	first	capital of the country	twostep4-afghanistan	afghanistan	twostep4-jamaica	jamaica	Kabul	Kingston	Scotland, Russia
+13B	first	capital of the country	twostep4-egypt	egypt	twostep4-kenya	kenya	Cairo	Nairobi	Mali, Croatia
+13B	first	capital of the country	twostep4-morocco	morocco	twostep4-iraq	iraq	Rabat	Baghdad	Norway, Ireland
+13B	first	capital of the country	twostep4-kenya	kenya	twostep4-ireland	ireland	Nairobi	Dublin	Colombia, Turkey
+13B	first	capital of the country	twostep4-ethiopia	ethiopia	twostep4-afghanistan	afghanistan	Addis Ababa	Kabul	India, Jamaica
+13B	first	capital of the country	twostep4-ghana	ghana	twostep4-philippines	philippines	Accra	Manila	Romania, Syria
+13B	first	capital of the country	twostep4-nigeria	nigeria	twostep4-malaysia	malaysia	Abuja	Kuala Lumpur	Australia, Iran
+13B	first	capital of the country	twostep4-zimbabwe	zimbabwe	twostep4-tanzania	tanzania	Harare	Dodoma	Estonia, Chile
+13B	first	capital of the country	twostep4-tanzania	tanzania	twostep4-ireland	ireland	Dodoma	Dublin	Malaysia, Cambodia
+13B	first	language of the country	twostep4-madagascar	madagascar	twostep4-mexico	mexico	Malagasy	Spanish	Israel, Tunisia
+13B	first	capital of the country	twostep4-sudan	sudan	twostep4-australia	australia	Khartoum	Canberra	Jordan, Nepal
+13B	first	language of the country	twostep4-tunisia	tunisia	twostep4-monaco	monaco	Arabic	French	Singapore, Madagascar
+13B	first	capital of the country	twostep4-libya	libya	twostep4-finland	finland	Tripoli	Helsinki	Algeria, Zimbabwe
+13B	first	capital of the country	twostep4-congo	congo	twostep4-wales	wales	Kinshasa	Cardiff	Nepal, India
+13B	first	capital of the country	twostep4-france	france	twostep4-taiwan	taiwan	Paris	Taipei	Japan, Serbia
+13B	first	capital of the country	twostep4-italy	italy	twostep4-belgium	belgium	Rome	Brussels	Netherlands, Portugal
+13B	first	currency of the country	twostep4-greece	greece	twostep4-turkey	turkey	euro	lira	Japan, China
+13B	first	capital of the country	twostep4-portugal	portugal	twostep4-zealand	zealand	Lisbon	Wellington	Netherlands, Serbia
+13B	first	capital of the country	twostep4-poland	poland	twostep4-belgium	belgium	Warsaw	Brussels	Morocco, Sweden
+13B	first	capital of the country	twostep4-norway	norway	twostep4-chile	chile	Oslo	Santiago	Zimbabwe, Mongolia
+13B	first	capital of the country	twostep4-finland	finland	twostep4-cambodia	cambodia	Helsinki	Phnom Penh	Germany, Australia
+13B	first	capital of the country	twostep4-ireland	ireland	twostep4-ukraine	ukraine	Dublin	Kyiv	Turkey, Sweden
+13B	first	capital of the country	twostep4-scotland	scotland	twostep4-libya	libya	Edinburgh	Tripoli	Romania, Spain
+13B	first	capital of the country	twostep4-austria	austria	twostep4-portugal	portugal	Vienna	Lisbon	Pakistan, Jamaica
+13B	first	capital of the country	twostep4-hungary	hungary	twostep4-nepal	nepal	Budapest	Kathmandu	Russia, France
+13B	first	capital of the country	twostep4-romania	romania	twostep4-vietnam	vietnam	Bucharest	Hanoi	Austria, Kazakhstan
+13B	first	capital of the country	twostep4-serbia	serbia	twostep4-australia	australia	Belgrade	Canberra	Spain, Mongolia
+13B	first	capital of the country	twostep4-ukraine	ukraine	twostep4-libya	libya	Kyiv	Tripoli	Cuba, Chile
+13B	first	capital of the country	twostep4-belgium	belgium	twostep4-england	england	Brussels	London	Vietnam, Syria
+13B	first	capital of the country	twostep4-netherlands	netherlands	twostep4-romania	romania	Amsterdam	Bucharest	Afghanistan, China
+13B	first	capital of the country	twostep4-bulgaria	bulgaria	twostep4-afghanistan	afghanistan	Sofia	Kabul	Ireland, Estonia
+13B	first	capital of the country	twostep4-wales	wales	twostep4-belgium	belgium	Cardiff	Brussels	Ireland, Jordan
+13B	first	capital of the country	twostep4-estonia	estonia	twostep4-malaysia	malaysia	Tallinn	Kuala Lumpur	Iceland, Algeria
+13B	first	capital of the country	twostep4-slovenia	slovenia	twostep4-jordan	jordan	Ljubljana	Amman	Hungary, Cyprus
+13B	first	capital of the country	twostep4-albania	albania	twostep4-serbia	serbia	Tirana	Belgrade	Indonesia, Ireland
+13B	first	language of the country	twostep4-monaco	monaco	twostep4-israel	israel	French	Hebrew	Brazil, Tanzania
+13B	first	capital of the country	twostep4-england	england	twostep4-indonesia	indonesia	London	Jakarta	Nepal, Netherlands
+13B	first	capital of the country	twostep4-peru	peru	twostep4-sudan	sudan	Lima	Khartoum	Canada, Nicaragua
+13B	first	language of the country	twostep4-brazil	brazil	twostep4-tunisia	tunisia	Portuguese	Arabic	Singapore, Monaco
+13B	first	language of the country	twostep4-mexico	mexico	twostep4-israel	israel	Spanish	Hebrew	Monaco, Tanzania
+13B	first	capital of the country	twostep4-cuba	cuba	twostep4-portugal	portugal	Havana	Lisbon	Kenya, Albania
+13B	first	capital of the country	twostep4-jamaica	jamaica	twostep4-nigeria	nigeria	Kingston	Abuja	Saudi, Turkey
+13B	first	capital of the country	twostep4-colombia	colombia	twostep4-morocco	morocco	Bogota	Rabat	Syria, Egypt
+13B	first	capital of the country	twostep4-chile	chile	twostep4-france	france	Santiago	Paris	Rwanda, Ethiopia
+13B	first	capital of the country	twostep4-australia	australia	twostep4-serbia	serbia	Canberra	Belgrade	Nicaragua, Nigeria
+13B	first	capital of the country	twostep4-venezuela	venezuela	twostep4-indonesia	indonesia	Caracas	Jakarta	Ethiopia, Finland
+13B	first	capital of the country	twostep4-ecuador	ecuador	twostep4-sudan	sudan	Quito	Khartoum	Switzerland, India
+13B	first	capital of the country	twostep4-zealand	zealand	twostep4-jamaica	jamaica	Wellington	Kingston	Croatia, Taiwan
+13B	first	capital of the country	twostep4-haiti	haiti	twostep4-colombia	colombia	Port-au-Prince	Bogota	Nigeria, Ghana
+13B	first	capital of the US state	twostep4-arizona	arizona	twostep4-ohio	ohio	Phoenix	Columbus	Carolina, Arkansas
+13B	first	capital of the US state	twostep4-hawaii	hawaii	twostep4-kentucky	kentucky	Honolulu	Frankfort	Kansas, Wyoming
+13B	first	capital of the US state	twostep4-florida	florida	twostep4-nevada	nevada	Tallahassee	Carson City	Alabama, Texas
+13B	first	capital of the US state	twostep4-georgia	georgia	twostep4-connecticut	connecticut	Atlanta	Hartford	Kentucky, Kansas
+13B	first	capital of the US state	twostep4-nevada	nevada	twostep4-colorado	colorado	Carson City	Denver	Massachusetts, Wyoming
+13B	first	capital of the US state	twostep4-alaska	alaska	twostep4-alabama	alabama	Juneau	Montgomery	Iowa, Maine
+13B	first	capital of the US state	twostep4-pennsylvania	pennsylvania	twostep4-kansas	kansas	Harrisburg	Topeka	Nevada, Arkansas
+13B	first	capital of the US state	twostep4-kentucky	kentucky	twostep4-minnesota	minnesota	Frankfort	Saint Paul	Colorado, Florida
+13B	first	capital of the US state	twostep4-illinois	illinois	twostep4-kansas	kansas	Springfield	Topeka	Massachusetts, Nevada
+13B	first	capital of the US state	twostep4-oregon	oregon	twostep4-illinois	illinois	Salem	Springfield	Georgia, Maryland
+13B	first	capital of the US state	twostep4-colorado	colorado	twostep4-kentucky	kentucky	Denver	Frankfort	Iowa, Washington
+13B	first	capital of the US state	twostep4-ohio	ohio	twostep4-wyoming	wyoming	Columbus	Cheyenne	Pennsylvania, Massachusetts
+13B	first	capital of the US state	twostep4-missouri	missouri	twostep4-oregon	oregon	Jefferson City	Salem	Nebraska, Massachusetts
+13B	first	capital of the US state	twostep4-montana	montana	twostep4-jersey	jersey	Helena	Trenton	Idaho, California
+13B	first	capital of the US state	twostep4-kansas	kansas	twostep4-delaware	delaware	Topeka	Dover	Jersey, Ohio
+13B	first	capital of the US state	twostep4-wyoming	wyoming	twostep4-minnesota	minnesota	Cheyenne	Saint Paul	Oregon, Hawaii
+13B	first	capital of the US state	twostep4-minnesota	minnesota	twostep4-illinois	illinois	Saint Paul	Springfield	Louisiana, Dakota
+13B	first	capital of the US state	twostep4-alabama	alabama	twostep4-illinois	illinois	Montgomery	Springfield	Wisconsin, Texas
+13B	first	capital of the US state	twostep4-connecticut	connecticut	twostep4-hawaii	hawaii	Hartford	Honolulu	Montana, Illinois
+13B	first	capital of the US state	twostep4-delaware	delaware	twostep4-jersey	jersey	Dover	Trenton	Dakota, Michigan
+13B	first	capital of the US state	twostep4-jersey	jersey	twostep4-hawaii	hawaii	Trenton	Honolulu	Iowa, Maine
+13B	first	US state of the city	twostep4-chicago	chicago	twostep4-memphis	memphis	Illinois	Tennessee	Vegas, Cleveland
+13B	first	US state of the city	twostep4-seattle	seattle	twostep4-memphis	memphis	Washington	Tennessee	Cleveland, Vegas
+13B	first	US state of the city	twostep4-memphis	memphis	twostep4-chicago	chicago	Tennessee	Illinois	Boston, Miami
+13B	first	US state of the city	twostep4-miami	miami	twostep4-chicago	chicago	Florida	Illinois	Cleveland, Atlanta
+13B	first	river of the city	twostep4-london	london	twostep4-berlin	berlin	Thames	Spree	Rome, Cairo
+13B	first	river of the city	twostep4-paris	paris	twostep4-rome	rome	Seine	Tiber	Vienna, Florence
+13B	first	river of the city	twostep4-rome	rome	twostep4-cairo	cairo	Tiber	Nile	London, Florence
+13B	first	river of the city	twostep4-berlin	berlin	twostep4-rome	rome	Spree	Tiber	Budapest, Vienna
+13B	first	country of the city	twostep4-tokyo	tokyo	twostep4-copenhagen	copenhagen	Japan	Denmark	Rio, Istanbul
+13B	first	country of the city	twostep4-venice	venice	twostep4-prague	prague	Italy	Czech Republic	Athens, Rio
+13B	first	river of the city	twostep4-florence	florence	twostep4-cairo	cairo	Arno	Nile	Paris, Budapest
+13B	first	country of the city	twostep4-liverpool	liverpool	twostep4-mumbai	mumbai	England	India	Jerusalem, Geneva
+13B	first	country of the city	twostep4-dublin	dublin	twostep4-venice	venice	Ireland	Italy	Beijing, Istanbul
+13B	first	country of the city	twostep4-geneva	geneva	twostep4-liverpool	liverpool	Switzerland	England	Tokyo, Madrid
+13B	first	country of the city	twostep4-copenhagen	copenhagen	twostep4-dublin	dublin	Denmark	Ireland	Prague, Athens
+13B	first	river of the city	twostep4-vienna	vienna	twostep4-rome	rome	Danube	Tiber	Berlin, Cairo
+13B	first	river of the city	twostep4-cairo	cairo	twostep4-berlin	berlin	Nile	Spree	Rome, Budapest
+13B	first	country of the city	twostep4-prague	prague	twostep4-geneva	geneva	Czech Republic	Switzerland	Sydney, Athens
+13B	first	river of the city	twostep4-budapest	budapest	twostep4-florence	florence	Danube	Arno	Cairo, Paris
+13B	first	country of the city	twostep4-mumbai	mumbai	twostep4-prague	prague	India	Czech Republic	Rio, Copenhagen
+13B	first	first name of the person	twostep4-mandela	mandela	twostep4-nixon	nixon	Nelson	Richard	Thatcher, Churchill
+13B	first	first name of the person	twostep4-washington	washington	twostep4-mandela	mandela	George	Nelson	Lenin, Churchill
+13B	first	first name of the person	twostep4-jefferson	jefferson	twostep4-nixon	nixon	Thomas	Richard	Thatcher, Mandela
+13B	first	first name of the person	twostep4-nixon	nixon	twostep4-mandela	mandela	Richard	Nelson	Jefferson, Edison
+13B	first	continent of the wild animal	twostep4-lion	lion	twostep4-tiger	tiger	Africa	Asia	deer, cat
+13B	first	continent of the wild animal	twostep4-tiger	tiger	twostep4-lion	lion	Asia	Africa	horse, bat
+13B	first	US state of the company	twostep4-google	google	twostep4-nike	nike	California	Oregon	Disney, Toyota
+13B	first	US state of the company	twostep4-apple	apple	twostep4-nike	nike	California	Oregon	Boeing, Nintendo
+13B	first	US state of the company	twostep4-nike	nike	twostep4-apple	apple	Oregon	California	Sony, Toyota
+13B	first	chemical symbol	twostep4-silver	silver	twostep4-copper	copper	Ag	Cu	helium, oxygen
+13B	first	chemical symbol	twostep4-copper	copper	twostep4-silver	silver	Cu	Ag	oxygen, helium

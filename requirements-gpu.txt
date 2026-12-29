@@ -1,0 +1,5 @@
+# only for the notebooks and for run 5.14 (Google Colab, one A100 with 40 GB)
+torch>=2.8
+transformers>=5.20,<6
+accelerate
+numpy
