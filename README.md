@@ -1,7 +1,7 @@
-# Identifying Hidden Words in Early Layers
+# Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy
 
 Code, data, plans and interactive pages for the paper by **Mustafa Ozgul, M.D.** (A1 Diagnosis, Irvine, California, USA).
-Paper: *link follows (arXiv)*  
+Paper: https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers (alphaXiv, DOI [10.83249/mqmj-hf74](https://doi.org/10.83249/mqmj-hf74); earlier title: Identifying Hidden Words in Early Layers)  
 Web version with the supplement and the interactive pages: https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn
 
 ## The result in three lines

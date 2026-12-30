@@ -1,5 +1,5 @@
 """
-Paper 1 (28 Dec 2026): joins the two PDF files that the author made with Word (paper, supplement) into one file for arXiv.
+Paper 1 (28 Dec 2026): joins the two PDF files that the investigator made with Word (paper, supplement) into one file for arXiv.
   1  pdfunite copies all pages without any change of the text, the fonts and the pictures
   2  every web address in the text becomes a real link (also if it goes over two lines); title and author are set. This is only added at the end of the file; nothing that is already in the file is changed.
   3  checks: same text, same pictures of all pages, number of links
@@ -42,7 +42,7 @@ for n, (w, h, p) in zip(P, PAGE):
             t, x0, y0, x1, y1 = W[j]; s = a if j == i else 0; e = min(len(t), s + left); left -= e - s; c = (x1 - x0) / len(t); box = (x0 + s * c, float(h) - y1, x0 + e * c, float(h) - y0); new[nxt] = b"<< /Type /Annot /Subtype /Link /Rect [%.2f %.2f %.2f %.2f] /Border [0 0 0] /A << /S /URI /URI (%s) >> >>" % (*box, u.encode()); ann.append(nxt); nxt += 1
         links.append((P.index(n) + 1, u))
     if ann: s = OBJ[n].group(2).strip(); assert b"/Annots" not in s and s.endswith(b">>"); new[n] = s[:-2] + b" /Annots [" + b" ".join(b"%d 0 R" % v for v in ann) + b"] >>"
-info = nxt; new[info] = b"<< /Title (Identifying Hidden Words in Early Layers) /Author (Mustafa Ozgul) >>"; out = raw if raw.endswith(b"\n") else raw + b"\n"; at = {}
+info = nxt; new[info] = b"<< /Title (Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy) /Author (Mustafa Ozgul) >>"; out = raw if raw.endswith(b"\n") else raw + b"\n"; at = {}
 for n in sorted(new): at[n] = len(out); out += b"%d 0 obj\n%s\nendobj\n" % (n, new[n])
 x = len(out); out += b"xref\n" + b"".join(b"%d 1\n%010d 00000 n \n" % (n, at[n]) for n in sorted(at)) + b"trailer\n<< /Size %d /Root %d 0 R /Info %d 0 R /Prev %d >>\nstartxref\n%d\n%%%%EOF\n" % (info + 1, root, info, prev, x); open(OUT, "wb").write(out)
 both = run("pdftotext", A, "-") + run("pdftotext", B, "-"); assert run("pdftotext", OUT, "-") == both; print("text: the same as in both files")

@@ -8,7 +8,7 @@ import collections, html, importlib.util, json, os, re, subprocess, sys
 import numpy as np
 from tokenizers import Tokenizer
 P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sp = importlib.util.spec_from_file_location("we", os.path.join(P1, "scripts", "p1_word_edit.py")); we = importlib.util.module_from_spec(sp); sp.loader.exec_module(we)
-MAN, SUP, OUT = sys.argv[1:4]; CODE = "https://github.com/drozgul/hidden-words-in-early-layers"; WEB = "https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn"; DATE = "30 December 2026"; SOON = ""          # a note while the repository is private; it is public since 30 December 2026
+MAN, SUP, OUT = sys.argv[1:4]; CODE = "https://github.com/drozgul/hidden-words-in-early-layers"; WEB = "https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn"; DATE = "30 December 2026"; SOON = ""; PAPER_TITLE = "Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy"; PREPRINT = "https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers"; DOI = "10.83249/mqmj-hf74"          # a note while the repository is private; it is public since 30 December 2026
 if os.path.exists(OUT): raise SystemExit("This folder exists already: " + OUT)
 os.makedirs(os.path.join(OUT, "img")); esc = html.escape; un = html.unescape
 RUN = re.compile(r"<w:r(?: [^>]*)?>(.*?)</w:r>", re.S); PIECE = re.compile(r"<w:t(?: [^>]*)?>([^<]*)</w:t>|<w:(tab|br)\b[^>]*/>")
@@ -210,7 +210,7 @@ page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Identifying Hidden Words in Early Layers</title>
+<title>{PAPER_TITLE}</title>
 <meta name="claude:search" content="Research paper about language models with its supplement and five interactive pages. It asks whether the Jacobian lens can show words that a model does not write in its early layers. Eight picture cards lead to the main sections. Readers move a slider through the layers of one example, read the paper with linked figures, tables and references, and open interactive pages with all 677 prompts. White page with a serif text, yellow marks the hidden word.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="{fonts}">
@@ -221,9 +221,9 @@ page = f'''<!DOCTYPE html>
 <nav id="bar" aria-label="Pages"><a href="#paper">Paper</a><a href="#supplement">Supplement</a><a href="#table-s1">Table S1</a><a href="#before-and-after-the-cue">Before and after the cue</a><a href="#words-from-0-to-100">Words from 0 to 100</a><a href="#the-sky-of-one-prompt">The sky of one prompt</a><a href="#change-the-hidden-word">Change the hidden word</a><a href="#code">Code</a></nav>
 <main id="paper">
 <header class="hero">
-<h1>Identifying Hidden Words in Early Layers</h1>
+<h1>{PAPER_TITLE}</h1>
 {CARDS}
-<dl class="who"><div><dt>Author</dt><dd>Mustafa Ozgul, M.D.</dd></div><div><dt>Affiliation</dt><dd>A1 Diagnosis, Irvine, California, USA</dd></div><div><dt>Version</dt><dd>{DATE}{'. Places in a dashed frame are still open.' if '<mark>' in paper + supplement else ''}</dd></div></dl>
+<dl class="who"><div><dt>Author</dt><dd>Mustafa Ozgul, M.D.</dd></div><div><dt>Affiliation</dt><dd>A1 Diagnosis, Irvine, California, USA</dd></div><div><dt>Version</dt><dd>{DATE}{'. Places in a dashed frame are still open.' if '<mark>' in paper + supplement else ''}</dd></div><div><dt>Preprint</dt><dd><a href="{PREPRINT}">alphaXiv</a>, DOI <a href="https://doi.org/{DOI}">{DOI}</a></dd></div></dl>
 <h2 id="layer-by-layer">One example, layer by layer</h2>
 <figure class="demo">
 <div class="ask" role="group" aria-label="Question"><button type="button" data-q="0" aria-pressed="true">Question that needs the hidden word</button><button type="button" data-q="1" aria-pressed="false">Question that does not need it</button></div>
@@ -240,7 +240,7 @@ page = f'''<!DOCTYPE html>
 </article></div>
 </main>
 <main id="supplement">
-<header class="hero"><h1>Supplementary information</h1><p class="by">Identifying Hidden Words in Early Layers. <b>Mustafa Ozgul, M.D.</b>, A1 Diagnosis, Irvine, California, USA</p></header>
+<header class="hero"><h1>Supplementary information</h1><p class="by">{PAPER_TITLE}. <b>Mustafa Ozgul, M.D.</b>, A1 Diagnosis, Irvine, California, USA</p></header>
 <div class="page"><details class="toc flat"><summary>Contents</summary>{toc_s}</details><article>
 {supplement}
 </article></div>
