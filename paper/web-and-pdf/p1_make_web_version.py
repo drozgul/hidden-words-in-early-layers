@@ -8,7 +8,7 @@ import collections, html, importlib.util, json, os, re, subprocess, sys
 import numpy as np
 from tokenizers import Tokenizer
 P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sp = importlib.util.spec_from_file_location("we", os.path.join(P1, "scripts", "p1_word_edit.py")); we = importlib.util.module_from_spec(sp); sp.loader.exec_module(we)
-MAN, SUP, OUT = sys.argv[1:4]; CODE = "https://github.com/drozgul/hidden-words-in-early-layers"; WEB = "https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn"; DATE = "29 December 2026"; SOON = " (public in January)"          # empty when the repository is public
+MAN, SUP, OUT = sys.argv[1:4]; CODE = "https://github.com/drozgul/hidden-words-in-early-layers"; WEB = "https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn"; DATE = "30 December 2026"; SOON = ""          # a note while the repository is private; it is public since 30 December 2026
 if os.path.exists(OUT): raise SystemExit("This folder exists already: " + OUT)
 os.makedirs(os.path.join(OUT, "img")); esc = html.escape; un = html.unescape
 RUN = re.compile(r"<w:r(?: [^>]*)?>(.*?)</w:r>", re.S); PIECE = re.compile(r"<w:t(?: [^>]*)?>([^<]*)</w:t>|<w:(tab|br)\b[^>]*/>")
@@ -36,7 +36,7 @@ for d in "ms":
     part = ""
     for i, b in enumerate(DOC[d].B):
         if b[0] == "p" and style(b[1]) in ("Heading1", "Heading2"):
-            t = plain(b); h1 = style(b[1]) == "Heading1"; part = t if h1 else part; n = re.match(r"(\d+)\. ", t); a = f"section-{n.group(1)}" if n and d == "s" else slug(t) if d == "m" else "s-" + slug(t); IDS[a] += 1; a = a if IDS[a] == 1 else f"{a}-{slug(part)}"; HEAD[d][i] = (a, t, h1, part)
+            t = plain(b); t = re.sub(r"^\d+(?:\.\d+)?[\s\u2002]+", "", t) if d == "m" else t; h1 = style(b[1]) == "Heading1"; part = t if h1 else part; n = re.match(r"(\d+)\. ", t); a = f"section-{n.group(1)}" if n and d == "s" else slug(t) if d == "m" else "s-" + slug(t); IDS[a] += 1; a = a if IDS[a] == 1 else f"{a}-{slug(part)}"; HEAD[d][i] = (a, t, h1, part)
 # ---------- numbers of the sections (1, 1.1, ...): the supplement has them in its headings, the paper gets them here
 NO, PLAIN, one, two = {"m": {}, "s": {}}, ("Abstract", "Data and code availability", "Use of artificial intelligence", "References"), 0, 0
 for i, (_, t, h1, part) in HEAD["m"].items():
@@ -247,7 +247,7 @@ page = f'''<!DOCTYPE html>
 </main>
 <main id="code" hidden><div class="repo">
 <h1>hidden-words-in-early-layers</h1>
-<p class="lead">All programs and notebooks of the paper: {INFO["programs"]} programs and {INFO["notebooks"]} notebooks. The saved readouts, the results and the study plans come with the <a href="{CODE}">GitHub repository</a>, which becomes public in January 2027.</p>
+<p class="lead">All programs and notebooks of the paper: {INFO["programs"]} programs and {INFO["notebooks"]} notebooks. The saved readouts, the results and the study plans are in the <a href="{CODE}">GitHub repository</a>.</p>
 <p class="start"><b>Start here</b> <a href="#code-paper-core-lens-py">The J-lens</a> <a href="#code-paper-core-interventions-py">Exchange of a word</a> <a href="#code-paper-core-make-tables-py">Main results</a> <a href="#code-paper-core-tests-test-core-py">Unit tests</a> <a href="#code-paper-scripts-p1-run510-analyze-py">Planned tests</a> <a href="#code-paper-scripts-p1-rank-at-cue-py">Search without knowing the hidden word</a> <a href="#code-paper-scripts-p1-run513-analyze-py">Wider search</a> <a href="#code-paper-scripts-p1-run512-analyze-py">Groups of layers</a> <a href="#code-first-experiment-make-the-lens-7b-py">J-lens of the 7B model</a> <a href="#code-paper-p1-run510-13b-colab-ipynb">Notebook of the 13B model</a></p>
 <input class="find" id="find" type="search" placeholder="Go to a file, or search for a word in the code" aria-label="Go to a file, or search for a word in the code">
 <p class="path" id="where"></p>
