@@ -19,6 +19,9 @@ import sys
 
 import numpy as np
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from p1_sky_review import review                             # noqa: E402
+
 P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1]
 CACHES = dict(q.split("=", 1) for q in sys.argv[2:])
@@ -364,7 +367,7 @@ def page(models: dict, stars: dict) -> str:
     blobs = "".join(f'<script type="text/plain" id="v-{m}-stars">{v}</script>\n' for m, v in stars.items())
     change("/*DATA*/", text(dict(m=models)).replace("</", "<\\/"))
     change("<!--BLOBS-->", blobs)
-    return t
+    return review(t)                                            # improvements of 30 December 2026
 
 
 if __name__ == "__main__":
