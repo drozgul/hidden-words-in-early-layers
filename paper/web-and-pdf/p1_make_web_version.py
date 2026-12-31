@@ -8,7 +8,7 @@ import collections, html, importlib.util, json, os, re, subprocess, sys
 import numpy as np
 from tokenizers import Tokenizer
 P1 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sp = importlib.util.spec_from_file_location("we", os.path.join(P1, "scripts", "p1_word_edit.py")); we = importlib.util.module_from_spec(sp); sp.loader.exec_module(we)
-MAN, SUP, OUT = sys.argv[1:4]; CODE = "https://github.com/drozgul/hidden-words-in-early-layers"; WEB = "https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn"; DATE = "30 December 2026"; SOON = ""; PAPER_TITLE = "Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy"; PREPRINT = "https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers"; DOI = "10.83249/mqmj-hf74"          # a note while the repository is private; it is public since 30 December 2026
+MAN, SUP, OUT = sys.argv[1:4]; CODE = "https://github.com/drozgul/hidden-words-in-early-layers"; WEB = "https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn"; DATE = "30 December 2026"; SOON = ""; PAPER_TITLE = "Hidden Words in Early Layers and a Sky of Words"; PREPRINT = "https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers"; DOI = "10.83249/mqmj-hf74"          # a note while the repository is private; it is public since 30 December 2026
 if os.path.exists(OUT): raise SystemExit("This folder exists already: " + OUT)
 os.makedirs(os.path.join(OUT, "img")); esc = html.escape; un = html.unescape
 RUN = re.compile(r"<w:r(?: [^>]*)?>(.*?)</w:r>", re.S); PIECE = re.compile(r"<w:t(?: [^>]*)?>([^<]*)</w:t>|<w:(tab|br)\b[^>]*/>")

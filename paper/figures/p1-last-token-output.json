@@ -1,0 +1,56 @@
+{
+ "7B": {
+  "n": 220,
+  "shown at the last token (needed, not needed)": [
+   93.6,
+   44.5
+  ],
+  "likely output there (needed, not needed)": [
+   75.0,
+   16.8
+  ],
+  "likely output in neither prompt": {
+   "n": 49,
+   "shown (needed, not needed)": [
+    77.6,
+    32.7
+   ],
+   "difference, 95% CI": [
+    44.9,
+    31.8,
+    59.6
+   ]
+  },
+  "not a likely output of the first prompt": {
+   "n": 55,
+   "shown": 74.5
+  }
+ },
+ "13B": {
+  "n": 433,
+  "shown at the last token (needed, not needed)": [
+   89.6,
+   39.5
+  ],
+  "likely output there (needed, not needed)": [
+   55.7,
+   9.5
+  ],
+  "likely output in neither prompt": {
+   "n": 180,
+   "shown (needed, not needed)": [
+    77.2,
+    25.6
+   ],
+   "difference, 95% CI": [
+    51.7,
+    39.4,
+    63.0
+   ]
+  },
+  "not a likely output of the first prompt": {
+   "n": 192,
+   "shown": 76.6
+  }
+ }
+}

@@ -4,6 +4,7 @@
   3  "Play all layers" can be paused and continued
   4  the limit of the number fields fits when "Best three" is chosen; a link with #p= cannot point behind the last prompt
   5  the text says that other related words are not shown on this page
+  6  after the review of the paper by Claude Fable 5.2: the page no longer says that the Sun "can be reached" from a planet. A planet is only close to the Sun on the word map; the paper does not show that one word leads to the other
 Used by p1_sky_many_page.py. For a finished page:  <python> -I scripts/p1_sky_review.py "<page.html>" "<new page.html>"
 """
 import os, sys
@@ -23,8 +24,18 @@ CHANGES = [
     ('Math.min(5,+(H.get("p")||0))', 'Math.min(5,P.length-1,+(H.get("p")||0))'),
     ('<p><b>Why the words move.</b>', '<p><b>What is not shown.</b> This page shows only the Sun, its planets and its moons. The J-lens shows many other words, too. In 60 prompts that we examined, more than half of the related words among the first 40 words at the cue were neither planets nor moons (55% in the 7B model and 54% in the 13B model). The page “Words from 0 to 100” shows them.</p>\n<p><b>Why the words move.</b>'),
 ]
+WORDS = [
+    ("the way to “${q.hidden}”", "words close to “${q.hidden}”"), ('"The Sun cannot be reached yet."', '"Neither the Sun nor one of its planets or moons is shown in this layer."'),
+    ('"The Sun can be reached in <strong>two steps</strong>: moon, planet, Sun."', '"A <strong>moon</strong> is shown: two steps from the Sun on the word map."'), ('"The Sun can be reached in <strong>one step</strong>, from a planet."', '"A <strong>planet</strong> is shown: one step from the Sun on the word map."'),
+    ("<th>At which token</th><th>Way to the Sun</th>", "<th>At which token</th><th>On the word map</th>"), ('<th class="num">Words around</th><th>Way to the Sun</th>', '<th class="num">Words around</th><th>Closest word shown</th>'),
+    ('<span class="ar">not yet</span>\',"two steps","one step",', '<span class="ar">none</span>\',"a moon","a planet",'),
+    ("<p><b>Why the words move.</b>", "<p><b>Close does not mean cause.</b> A planet or a moon is only close to the Sun on the word map of the model. This page does not show that one word leads to the other.</p>\n<p><b>Why the words move.</b>"),
+]
+def words(t):
+    for a, b in WORDS: assert t.count(a) == 1, (t.count(a), a[:90]); t = t.replace(a, b)
+    return t
 def review(t):
     for a, b in CHANGES: assert t.count(a) == 1, (t.count(a), a[:90]); t = t.replace(a, b)
-    return t
+    return words(t)
 if __name__ == "__main__":
     A, B = sys.argv[1:3]; assert not os.path.exists(B), B; s = review(open(A, encoding="utf8").read()); open(B, "w", encoding="utf8").write(s); print(os.path.basename(B), len(s), "characters,", len(CHANGES), "changes")

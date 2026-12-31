@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these data, please cite the paper."
-title: "Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy (code and data)"
+title: "Hidden Words in Early Layers and a Sky of Words (code and data)"
 type: software
 authors:
   - family-names: Ozgul
@@ -10,7 +10,7 @@ date-released: 2026-12-28
 license: MIT
 preferred-citation:
   type: article
-  title: "Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy"
+  title: "Hidden Words in Early Layers and a Sky of Words"
   authors:
     - family-names: Ozgul
       given-names: Mustafa

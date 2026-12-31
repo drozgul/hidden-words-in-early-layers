@@ -1,7 +1,7 @@
-# Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy
+# Hidden Words in Early Layers and a Sky of Words
 
 Code, data, plans and interactive pages for the paper by **Mustafa Ozgul, M.D.** (A1 Diagnosis, Irvine, California, USA).
-Paper: https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers (alphaXiv, DOI [10.83249/mqmj-hf74](https://doi.org/10.83249/mqmj-hf74); earlier title: Identifying Hidden Words in Early Layers)  
+Paper: https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers (alphaXiv, DOI [10.83249/mqmj-hf74](https://doi.org/10.83249/mqmj-hf74); version 2, 30 December 2026; earlier titles: Identifying Hidden Words in Early Layers; Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy)  
 Web version with the supplement and the interactive pages: https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn
 
 ## The result in three lines
@@ -173,6 +173,10 @@ The plans and programs were written while the study was running, and some names 
 ## The saved readouts
 
 `p1-run510-7B.npz` and `p1-run510-13B.npz` contain, for every prompt, token and layer, the first 40 words of the J-lens (`top`, as numbers of `forms`) and the exact place of the hidden word (`place`). `offsets` gives the first token of every prompt, `cond` the kind of the prompt (0 = needs the hidden word, 1 = does not need it, 2 = third prompt), and `ok` says whether the model completed it correctly. `near20` contains the 20 nearest words on the word map. `p1-run513-*.npz` contain the exact places of the hidden words, the answers and the control words.
+
+`p1-run514-*.npz` (third experiment). In `-cue.npz` and `-anthropic.npz`, `first_row` gives the first token of every prompt, `place` (layer x pair) the exact place of the word `words[pair_word]` at the token `pair_row`, `top` the first 10 tokens of every list, `following` the 40 most likely next tokens of the model, and `answer` the 8 tokens that the model wrote. In `-exchange-first.npz` and `-exchange-second.npz` (first and second prompts), the conditions are described by `kind` (`clean` untouched, `full` exchange, `without` without the directions of the answers, `only` only these directions, `control` two other words, `random` a random direction, `logit` directions of the logit lens, `place` the tokens before the cue, `whole` the complete state of the cue of the partner), `first` and `last` (layers), `dose`, `where` (tokens), and `like` (the number of the exchange whose length was used). `tokens` (pair x condition x 8) is the text that the model wrote, and `chance` (pair x condition x 2) the natural logarithm of the probability of the first token of the own answers and of the answers of the partner. `measured` lists the conditions whose states were read with the lens; `place` (pair x measured condition x layer x token x word) gives exact places in the list of the lens (token 0 = last token of the cue, 1 = last token of the prompt; word 0 = own hidden word, 1 = hidden word of the partner), and `moved` the distance of the state at the last token of the cue from the untouched state in every layer.
+
+An answer counts as given if an accepted answer stands as whole words among the 8 tokens; capital letters and punctuation are ignored (`paper/core/analyse514.py`, `clean` and `first_position`).
 
 ## Credit
 
