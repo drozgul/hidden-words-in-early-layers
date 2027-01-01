@@ -111,7 +111,7 @@ def page() -> None:
         here = d["layers"][k]
         want = ([d["hidden"].lower()] if here["sun"] else []) + [d["words"][x[0]] for x in here["p"] + here["m"]]
         good = graphs == len(d["planets"]) == scores and rows == len(d["layers"]) and sorted(words) == sorted(want)
-        bad += not (good and label.startswith(f"Layer {k} "))
+        bad += not (good and label.startswith(f"Layer {k - 1} " if k else "Token embedding (E)"))      # layers counted as in the code of Gurnee et al.
     print(len(r["o"]), "states on the screen,", bad, "different | search:", r["f"], "| errors:", r["err"])
 
 

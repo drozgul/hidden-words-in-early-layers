@@ -24,5 +24,5 @@ if WHAT not in ("all", "examples"):          # the vectors of the background wor
     empty = base64.b64encode(gzip.compress(b"", mtime=0)).decode(); s, n = re.subn(r'(<script type="text/plain" id="v-(?:7B|13B)-stars">)[^<]*', lambda m: m.group(1) + empty, s); assert n == 2
     f = 't==="examples"?q.example:'; assert s.count(f) == 1; s = s.replace(f, 't==="examples"?true:')
 if WHAT != "all":
-    t = re.search(r"This page shows all 320 prompts.*?(?=</p>|</li>|</div>|</details>)", s, re.S); assert t; s = s.replace(t.group(0), f"This file shows only {'the six examples' if WHAT == 'examples' else 'one example'}. All 320 prompts are on the web page: {WEB}")
+    t = re.search(r"This page shows (?:all|265 of the) 320 prompts.*?(?=</p>|</li>|</div>|</details>)", s, re.S); assert t; s = s.replace(t.group(0), f"This file shows only {'the six examples' if WHAT == 'examples' else 'one example'}. More prompts are on the web page: {WEB}")
 open(OUT, "w", encoding="utf8").write(s); print(os.path.basename(OUT), f"{os.path.getsize(OUT) / 1e6:.2f} MB |", {m: len(d['prompts']) for m, d in DATA['m'].items()}, "prompts |", len(sky), "data files inside | fetch left:", s.count("fetch("))

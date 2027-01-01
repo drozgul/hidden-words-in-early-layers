@@ -5,7 +5,7 @@ same target layer and without the first 16 tokens. The matrices must be equal. O
 order of the words as the reference readout. The idea of this test came from a review by Claude Fable 5.2.
 
 Run it with:  <python> -I core/tests/test_against_reference.py <make_the_lens_7B.py> <folder that holds jlens/>
-Layer i of the reference code (output of block i) is layer i + 1 of the paper.
+Layer i of the reference code (output of block i) has index i + 1 in our files. Since version 3 of the paper, it is layer i in the paper, too.
 """
 import importlib
 import os

@@ -1,7 +1,7 @@
 # Hidden Words in Early Layers and a Sky of Words
 
 Code, data, plans and interactive pages for the paper by **Mustafa Ozgul, M.D.** (A1 Diagnosis, Irvine, California, USA).
-Paper: https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers (alphaXiv, DOI [10.83249/mqmj-hf74](https://doi.org/10.83249/mqmj-hf74); version 2, 30 December 2026; earlier titles: Identifying Hidden Words in Early Layers; Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy)  
+Paper: https://www.alphaxiv.org/abs/2612.hidden-words-in-early-layers (alphaXiv, DOI [10.83249/mqmj-hf74](https://doi.org/10.83249/mqmj-hf74); version 3, 31 December 2026; earlier titles: Identifying Hidden Words in Early Layers; Identifying Hidden Words in the Early Layers of LLMs: A Planetary Analogy)  
 Web version with the supplement and the interactive pages: https://claude.ai/artifact/TMRwjKih44voZniWMCcsQn
 
 ## The result in three lines
@@ -40,13 +40,19 @@ Two open models: OLMo-2-1124-7B-Instruct (220 new prompts) and OLMo-2-1124-13B-I
 |---|---|---|
 | Hidden word shown at the cue, first third of the layers (strictest check) | 63.6% (2.2%) | 57.5% (2.3%) |
 | The same in the first half of the layers | 76.4% (4.0%) | 82.2% (5.8%) |
-| The same in all layers before the workspace (sensory layers: 0 to 21 of 32, and 0 to 24 of 40) | 87.3% (4.9%) | 87.1% (7.7%) |
+| The same in all layers before the workspace (sensory layers: the token embedding and layers 0 to 20 of 32, or 0 to 23 of 40) | 87.3% (4.9%) | 87.1% (7.7%) |
 | Found without knowing it: among the first ten words of a simple ranking of the words at the cue | 75.9% (1.5%) | 74.6% (1.5%) |
 | At the cue, when the question does not need the hidden word (sensory layers) | 84.5% | 81.5% |
 | At the last token: needed / not needed (second half of the layers) | 93.6% / 44.5% | 89.6% / 39.5% |
 | The cue alone, without any question (first third of the layers) | 65.5% | 57.7% |
 | Exchange of the hidden word at the cue: answer of the new word, strength 1 / strength 2 | 38.7% / 76.6% | 33.6% / 66.4% |
 | The same after a control move, strength 1 / strength 2 | 0.0% / 2.4% | 0.0% / 0.0% |
+
+## How the layers are counted
+
+Since version 3 of the paper, the layers are counted as in the code of Gurnee et al. (2026): **layer 0 is the state after the first block** of the model, and the state before it is the token embedding (E). Versions 1 and 2 of the paper called the token embedding layer 0, and all other numbers were higher by one. No result changed.
+
+The plans, the programs and the data files are older and were frozen before the runs. In them, index 0 is the token embedding, and **index *l* is layer *l* − 1 of the paper**. For example, the range (0, 22) of the 7B model in `make_tables.py` means the token embedding and layers 0 to 20.
 
 ## Interactive pages
 
@@ -55,8 +61,10 @@ The folder `docs` contains five pages. Download them and open them in a browser;
 - `table-s1.html`: all 677 facts, and in which layers the hidden word was shown
 - `before-and-after-the-cue.html`: read a prompt together with the model, token by token
 - `words-from-0-to-100.html`: related words at every token, scored by two language models
-- `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D (six prompts with fixed places; in the web version, 322 prompts, and the words move with the layers)
-- `change-the-hidden-word.html`: exchange the hidden word inside the model and see what it writes, for all pairs of both models (third experiment)
+- `the-sky-of-one-prompt.html`: the hidden word (Sun), its planets and moons, layer by layer, in 3D (six prompts; in the web version, 267 prompts)
+- `change-the-hidden-word.html`: exchange the hidden word inside the model and see what it writes, for the pairs of both models (third experiment)
+
+Questions about politicians, wars and political events are counted in all numbers, but the pages do not show them as examples. The complete list is in `table-s1.html`.
 
 ## Repeat all analyses (no GPU needed)
 
@@ -112,7 +120,7 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Table 5: tests 7 to 10 | `p1_run510_amendment2.py` |
 | Tables 3, 6, S24 and S25: groups of layers | `p1_run512_analyze.py`, `p1_layer_groups_summary.py`, `p1_layer_groups_shares.py`, `p1_layer_blocks.py`, `p1_sensory_sharpness.py`; second calculation: `p1_run512_second.py`; texts: `p1_layer_groups_texts.py` |
 | Tables 7 and 8, Figures 2 and 4 | `paper/core/make_tables.py`; also `p1_sensory_numbers.py` |
-| Tables 9 and S18: layer 0 | `p1_layer_zero_all_names.py` |
+| Tables 9 and S18: token embedding | `p1_layer_zero_all_names.py` |
 | Table S1 | `p1_supp_table1_data.py`, `p1_supp_table1_sensory.py`, `p1_table_s1_word.py`, `p1_supp_table1_excel.py` |
 | Table S2 | `p1_table_layers.py` |
 | Table S3 | `p1_run510_analyze.py`, `p1_new_hidden_words.py` |
@@ -147,6 +155,7 @@ The notebooks need the average Jacobian (the J-lens) of the model. The J-lens of
 | Figure S5 | `p1_figure_layer_groups.py` |
 | Figure S6 | `p1_figure_region.py` |
 | Figures 6 and S8 | `p1_run514_figures.py` |
+| Layer numbers in the Figures 1, 2, 4, 5, S1, S2, S4, S5, S6 and S8, and in the pages (version 3) | `p1_figures_new_layers.py`, `p1_figure5_new_layers.py`, `p1_figure_s6_new_layers.py`, `p1_new_layer_numbers_pages.py` |
 | Page “Change the hidden word” | `p1_exchange_page_data.py`, `p1_exchange_page.py`, `p1_exchange_page.html`, test: `p1_exchange_page_test.py` |
 | Other interactive pages | `p1_table_s1_page.py`, `p1_name_page_sensory.py`, `p1_words_page.py`, `p1_sky_one_map.py`; all prompts: `p1_sky_choose_prompts.py`, `p1_sky_many.py`, `p1_sky_moves.py`, `p1_sky_many_page.py`, tests: `p1_sky_many_test.py`, `p1_sky_moves_test.py` |
 | Web version and PDF | `paper/web-and-pdf/` |
@@ -158,6 +167,7 @@ The plans and programs were written while the study was running, and some names 
 | In the older files | In the paper |
 |---|---|
 | name | cue |
+| layer *l* | layer *l* − 1 (layer 0 = token embedding, E) |
 | Sun, target word | hidden word |
 | own prompt, twin, named twin | first, second and third prompt |
 | early | first half of the layers (plan of run 5.10) |
@@ -180,7 +190,7 @@ An answer counts as given if an accepted answer stands as whole words among the 
 
 ## Credit
 
-The J-lens and its reference code are by Anthropic (Gurnee et al., 2026; https://github.com/anthropics/jacobian-lens, Apache License 2.0). Our program for the calculation of the lens follows this code closely. `paper/core/tests/test_against_reference.py` compares both on a very small model: the matrices are the same. Layer *i* of the reference code is layer *i* + 1 in our paper. The two-step prompts in `paper/data/run 5.14/lens-eval-multihop.json` are also from this repository.
+The J-lens and its reference code are by Anthropic (Gurnee et al., 2026; https://github.com/anthropics/jacobian-lens, Apache License 2.0). Our program for the calculation of the lens follows this code closely. `paper/core/tests/test_against_reference.py` compares both on a very small model: the matrices are the same. Layer *i* of the reference code is layer *i* in our paper (since version 3) and index *i* + 1 in our files. The two-step prompts in `paper/data/run 5.14/lens-eval-multihop.json` are also from this repository.
 
 ## Use of artificial intelligence
 
